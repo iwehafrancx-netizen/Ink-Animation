@@ -1,0 +1,31 @@
+{
+  "name": "ink-animation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Faceless cartoon explainer Shorts: Remotion + Three.js + local TTS",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "voice": "python3 tools/make_voice.py",
+    "render": "remotion render src/index.ts",
+    "still": "remotion still src/index.ts"
+  },
+  "dependencies": {
+    "@fontsource/montserrat": "5.2.6",
+    "@fontsource/permanent-marker": "5.2.6",
+    "@react-three/fiber": "9.2.0",
+    "@remotion/bundler": "4.0.545",
+    "@remotion/cli": "4.0.545",
+    "@remotion/google-fonts": "4.0.545",
+    "@remotion/renderer": "4.0.545",
+    "@remotion/three": "4.0.545",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.545",
+    "three": "0.178.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/three": "0.178.0",
+    "typescript": "5.8.3"
+  }
+}

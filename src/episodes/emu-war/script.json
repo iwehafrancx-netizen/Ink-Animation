@@ -1,0 +1,27 @@
+{
+  "title": "The Great Emu War",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Emu_War",
+    "https://www.britannica.com/topic/Emu-War",
+    "https://www.nationalgeographic.com/history/article/australian-emu-war-history"
+  ],
+  "lines": [
+    {"id": "war", "text": "In 1932, Australia went to war...", "say": "In nineteen thirty-two, Australia went to war...", "pause": 0.35},
+    {"id": "birds", "text": "against birds.", "pause": 0.5},
+    {"id": "invade", "text": "About 20,000 emus were eating their way through the wheat farms of Western Australia.", "say": "About twenty thousand emus were eating their way through the wheat farms of Western Australia.", "pause": 0.35},
+    {"id": "sent", "text": "So the army sent Major Meredith,", "pause": 0.15},
+    {"id": "guns", "text": "two soldiers, two machine guns...", "pause": 0.3},
+    {"id": "ammo", "text": "and 10,000 bullets.", "say": "and ten thousand bullets.", "pause": 0.45},
+    {"id": "jam", "text": "In one ambush, a gun jammed after about a dozen shots.", "pause": 0.35},
+    {"id": "scatter", "text": "And the emus? They split into small groups and ran.", "pause": 0.45},
+    {"id": "report", "text": "Meredith reported 986 kills...", "say": "Meredith reported nine hundred eighty-six kills...", "pause": 0.2},
+    {"id": "rounds", "text": "for 9,860 bullets.", "say": "for nine thousand, eight hundred sixty bullets.", "pause": 0.3},
+    {"id": "ten", "text": "That's ten bullets per bird.", "pause": 0.5},
+    {"id": "quote", "text": "He said with soldiers who could take bullets like these birds, he could face any army in the world.", "pause": 0.45},
+    {"id": "home", "text": "In December, the soldiers went home.", "pause": 0.4},
+    {"id": "stayed", "text": "The emus stayed.", "pause": 0.7},
+    {"id": "cta", "text": "Follow for more history that sounds fake.", "pause": 0.6}
+  ]
+}

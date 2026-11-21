@@ -1,0 +1,645 @@
+{
+ "duration": 48.745,
+ "lines": [
+  {
+   "id": "war",
+   "text": "In 1932, Australia went to war...",
+   "start": 0.25,
+   "end": 3.278,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.25,
+     "end": 0.417
+    },
+    {
+     "text": "1932,",
+     "start": 0.417,
+     "end": 1.52
+    },
+    {
+     "text": "Australia",
+     "start": 1.83,
+     "end": 2.451
+    },
+    {
+     "text": "went",
+     "start": 2.451,
+     "end": 2.727
+    },
+    {
+     "text": "to",
+     "start": 2.727,
+     "end": 3.002
+    },
+    {
+     "text": "war...",
+     "start": 3.002,
+     "end": 3.278
+    }
+   ]
+  },
+  {
+   "id": "birds",
+   "text": "against birds.",
+   "start": 3.628,
+   "end": 4.707,
+   "words": [
+    {
+     "text": "against",
+     "start": 3.628,
+     "end": 4.296
+    },
+    {
+     "text": "birds.",
+     "start": 4.296,
+     "end": 4.707
+    }
+   ]
+  },
+  {
+   "id": "invade",
+   "text": "About 20,000 emus were eating their way through the wheat farms of Western Australia.",
+   "start": 5.207,
+   "end": 11.169,
+   "words": [
+    {
+     "text": "About",
+     "start": 5.207,
+     "end": 5.701
+    },
+    {
+     "text": "20,000",
+     "start": 5.701,
+     "end": 6.574
+    },
+    {
+     "text": "emus",
+     "start": 6.574,
+     "end": 7.068
+    },
+    {
+     "text": "were",
+     "start": 7.068,
+     "end": 7.372
+    },
+    {
+     "text": "eating",
+     "start": 7.372,
+     "end": 7.865
+    },
+    {
+     "text": "their",
+     "start": 7.865,
+     "end": 8.169
+    },
+    {
+     "text": "way",
+     "start": 8.169,
+     "end": 8.473
+    },
+    {
+     "text": "through",
+     "start": 8.473,
+     "end": 8.777
+    },
+    {
+     "text": "the",
+     "start": 8.777,
+     "end": 9.081
+    },
+    {
+     "text": "wheat",
+     "start": 9.081,
+     "end": 9.384
+    },
+    {
+     "text": "farms",
+     "start": 9.384,
+     "end": 9.688
+    },
+    {
+     "text": "of",
+     "start": 9.688,
+     "end": 9.992
+    },
+    {
+     "text": "Western",
+     "start": 9.992,
+     "end": 10.486
+    },
+    {
+     "text": "Australia.",
+     "start": 10.486,
+     "end": 11.169
+    }
+   ]
+  },
+  {
+   "id": "sent",
+   "text": "So the army sent Major Meredith,",
+   "start": 11.519,
+   "end": 13.617,
+   "words": [
+    {
+     "text": "So",
+     "start": 11.519,
+     "end": 11.766
+    },
+    {
+     "text": "the",
+     "start": 11.766,
+     "end": 12.013
+    },
+    {
+     "text": "army",
+     "start": 12.013,
+     "end": 12.414
+    },
+    {
+     "text": "sent",
+     "start": 12.414,
+     "end": 12.661
+    },
+    {
+     "text": "Major",
+     "start": 12.661,
+     "end": 13.062
+    },
+    {
+     "text": "Meredith,",
+     "start": 13.062,
+     "end": 13.617
+    }
+   ]
+  },
+  {
+   "id": "guns",
+   "text": "two soldiers, two machine guns...",
+   "start": 13.767,
+   "end": 15.811,
+   "words": [
+    {
+     "text": "two",
+     "start": 13.767,
+     "end": 14.083
+    },
+    {
+     "text": "soldiers,",
+     "start": 14.083,
+     "end": 14.597
+    },
+    {
+     "text": "two",
+     "start": 14.727,
+     "end": 15.026
+    },
+    {
+     "text": "machine",
+     "start": 15.026,
+     "end": 15.512
+    },
+    {
+     "text": "guns...",
+     "start": 15.512,
+     "end": 15.811
+    }
+   ]
+  },
+  {
+   "id": "ammo",
+   "text": "and 10,000 bullets.",
+   "start": 16.111,
+   "end": 17.633,
+   "words": [
+    {
+     "text": "and",
+     "start": 16.111,
+     "end": 16.423
+    },
+    {
+     "text": "10,000",
+     "start": 16.423,
+     "end": 17.126
+    },
+    {
+     "text": "bullets.",
+     "start": 17.126,
+     "end": 17.633
+    }
+   ]
+  },
+  {
+   "id": "jam",
+   "text": "In one ambush, a gun jammed after about a dozen shots.",
+   "start": 18.083,
+   "end": 22.033,
+   "words": [
+    {
+     "text": "In",
+     "start": 18.083,
+     "end": 18.331
+    },
+    {
+     "text": "one",
+     "start": 18.331,
+     "end": 18.579
+    },
+    {
+     "text": "ambush,",
+     "start": 18.579,
+     "end": 18.983
+    },
+    {
+     "text": "a",
+     "start": 19.363,
+     "end": 19.617
+    },
+    {
+     "text": "gun",
+     "start": 19.617,
+     "end": 19.871
+    },
+    {
+     "text": "jammed",
+     "start": 19.871,
+     "end": 20.284
+    },
+    {
+     "text": "after",
+     "start": 20.284,
+     "end": 20.698
+    },
+    {
+     "text": "about",
+     "start": 20.698,
+     "end": 21.111
+    },
+    {
+     "text": "a",
+     "start": 21.111,
+     "end": 21.365
+    },
+    {
+     "text": "dozen",
+     "start": 21.365,
+     "end": 21.778
+    },
+    {
+     "text": "shots.",
+     "start": 21.778,
+     "end": 22.033
+    }
+   ]
+  },
+  {
+   "id": "scatter",
+   "text": "And the emus? They split into small groups and ran.",
+   "start": 22.383,
+   "end": 25.559,
+   "words": [
+    {
+     "text": "And",
+     "start": 22.383,
+     "end": 22.614
+    },
+    {
+     "text": "the",
+     "start": 22.614,
+     "end": 22.846
+    },
+    {
+     "text": "emus?",
+     "start": 22.846,
+     "end": 23.223
+    },
+    {
+     "text": "They",
+     "start": 23.563,
+     "end": 23.824
+    },
+    {
+     "text": "split",
+     "start": 23.824,
+     "end": 24.086
+    },
+    {
+     "text": "into",
+     "start": 24.086,
+     "end": 24.512
+    },
+    {
+     "text": "small",
+     "start": 24.512,
+     "end": 24.773
+    },
+    {
+     "text": "groups",
+     "start": 24.773,
+     "end": 25.035
+    },
+    {
+     "text": "and",
+     "start": 25.035,
+     "end": 25.297
+    },
+    {
+     "text": "ran.",
+     "start": 25.297,
+     "end": 25.559
+    }
+   ]
+  },
+  {
+   "id": "report",
+   "text": "Meredith reported 986 kills...",
+   "start": 26.009,
+   "end": 29.225,
+   "words": [
+    {
+     "text": "Meredith",
+     "start": 26.009,
+     "end": 26.715
+    },
+    {
+     "text": "reported",
+     "start": 26.715,
+     "end": 27.421
+    },
+    {
+     "text": "986",
+     "start": 27.421,
+     "end": 28.911
+    },
+    {
+     "text": "kills...",
+     "start": 28.911,
+     "end": 29.225
+    }
+   ]
+  },
+  {
+   "id": "rounds",
+   "text": "for 9,860 bullets.",
+   "start": 29.425,
+   "end": 32.337,
+   "words": [
+    {
+     "text": "for",
+     "start": 29.425,
+     "end": 29.763
+    },
+    {
+     "text": "9,860",
+     "start": 29.763,
+     "end": 31.788
+    },
+    {
+     "text": "bullets.",
+     "start": 31.788,
+     "end": 32.337
+    }
+   ]
+  },
+  {
+   "id": "ten",
+   "text": "That's ten bullets per bird.",
+   "start": 32.637,
+   "end": 34.227,
+   "words": [
+    {
+     "text": "That's",
+     "start": 32.637,
+     "end": 32.919
+    },
+    {
+     "text": "ten",
+     "start": 32.919,
+     "end": 33.202
+    },
+    {
+     "text": "bullets",
+     "start": 33.202,
+     "end": 33.661
+    },
+    {
+     "text": "per",
+     "start": 33.661,
+     "end": 33.944
+    },
+    {
+     "text": "bird.",
+     "start": 33.944,
+     "end": 34.227
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "text": "He said with soldiers who could take bullets like these birds, he could face any army in the world.",
+   "start": 34.727,
+   "end": 40.841,
+   "words": [
+    {
+     "text": "He",
+     "start": 34.727,
+     "end": 34.997
+    },
+    {
+     "text": "said",
+     "start": 34.997,
+     "end": 35.267
+    },
+    {
+     "text": "with",
+     "start": 35.267,
+     "end": 35.537
+    },
+    {
+     "text": "soldiers",
+     "start": 35.537,
+     "end": 35.977
+    },
+    {
+     "text": "who",
+     "start": 35.977,
+     "end": 36.247
+    },
+    {
+     "text": "could",
+     "start": 36.247,
+     "end": 36.517
+    },
+    {
+     "text": "take",
+     "start": 36.517,
+     "end": 36.787
+    },
+    {
+     "text": "bullets",
+     "start": 36.787,
+     "end": 37.226
+    },
+    {
+     "text": "like",
+     "start": 37.226,
+     "end": 37.496
+    },
+    {
+     "text": "these",
+     "start": 37.496,
+     "end": 37.767
+    },
+    {
+     "text": "birds,",
+     "start": 37.767,
+     "end": 38.037
+    },
+    {
+     "text": "he",
+     "start": 38.167,
+     "end": 38.456
+    },
+    {
+     "text": "could",
+     "start": 38.456,
+     "end": 38.745
+    },
+    {
+     "text": "face",
+     "start": 38.745,
+     "end": 39.034
+    },
+    {
+     "text": "any",
+     "start": 39.034,
+     "end": 39.504
+    },
+    {
+     "text": "army",
+     "start": 39.504,
+     "end": 39.974
+    },
+    {
+     "text": "in",
+     "start": 39.974,
+     "end": 40.263
+    },
+    {
+     "text": "the",
+     "start": 40.263,
+     "end": 40.552
+    },
+    {
+     "text": "world.",
+     "start": 40.552,
+     "end": 40.841
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "text": "In December, the soldiers went home.",
+   "start": 41.291,
+   "end": 43.451,
+   "words": [
+    {
+     "text": "In",
+     "start": 41.291,
+     "end": 41.5
+    },
+    {
+     "text": "December,",
+     "start": 41.5,
+     "end": 41.971
+    },
+    {
+     "text": "the",
+     "start": 42.181,
+     "end": 42.456
+    },
+    {
+     "text": "soldiers",
+     "start": 42.456,
+     "end": 42.902
+    },
+    {
+     "text": "went",
+     "start": 42.902,
+     "end": 43.177
+    },
+    {
+     "text": "home.",
+     "start": 43.177,
+     "end": 43.451
+    }
+   ]
+  },
+  {
+   "id": "stayed",
+   "text": "The emus stayed.",
+   "start": 43.851,
+   "end": 45.0,
+   "words": [
+    {
+     "text": "The",
+     "start": 43.851,
+     "end": 44.168
+    },
+    {
+     "text": "emus",
+     "start": 44.168,
+     "end": 44.683
+    },
+    {
+     "text": "stayed.",
+     "start": 44.683,
+     "end": 45.0
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Follow for more history that sounds fake.",
+   "start": 45.7,
+   "end": 48.145,
+   "words": [
+    {
+     "text": "Follow",
+     "start": 45.7,
+     "end": 46.147
+    },
+    {
+     "text": "for",
+     "start": 46.147,
+     "end": 46.423
+    },
+    {
+     "text": "more",
+     "start": 46.423,
+     "end": 46.698
+    },
+    {
+     "text": "history",
+     "start": 46.698,
+     "end": 47.318
+    },
+    {
+     "text": "that",
+     "start": 47.318,
+     "end": 47.594
+    },
+    {
+     "text": "sounds",
+     "start": 47.594,
+     "end": 47.869
+    },
+    {
+     "text": "fake.",
+     "start": 47.869,
+     "end": 48.145
+    }
+   ]
+  }
+ ]
+}

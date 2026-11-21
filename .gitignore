@@ -1,0 +1,5 @@
+node_modules/
+out/
+tools/voices/*.onnx
+tools/voices/*.bin
+.DS_Store
