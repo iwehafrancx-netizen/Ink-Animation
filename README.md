@@ -91,3 +91,9 @@ Emus: `<Emu state={{eye: 'smug', peck: 0..1, run: phase, chew: true, hat: 'peake
 - Add background music and sound effects (YouTube Audio Library is free) with `<Audio>`.
 - Record your own voice and line up the timings.
 - Add more sets (prison, lab, castle, street) and outfits; each new set can be reused in every future episode.
+
+## Final step: loudness for YouTube
+Shorts sound best at about -14 LUFS. After rendering:
+```bash
+ffmpeg -i out/emu-war.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -c:a aac -b:a 192k out/emu-war-final.mp4
+```
