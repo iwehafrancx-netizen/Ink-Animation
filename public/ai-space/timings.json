@@ -1,0 +1,1506 @@
+{
+ "duration": 81.394,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Mark Zuckerberg is spending billions building massive AI data centers on Earth.",
+   "start": 0.05,
+   "end": 3.43,
+   "words": [
+    {
+     "text": "Mark",
+     "start": 0.05,
+     "end": 0.18
+    },
+    {
+     "text": "Zuckerberg",
+     "start": 0.18,
+     "end": 0.63
+    },
+    {
+     "text": "is",
+     "start": 0.64,
+     "end": 0.7
+    },
+    {
+     "text": "spending",
+     "start": 0.71,
+     "end": 1.05
+    },
+    {
+     "text": "billions",
+     "start": 1.06,
+     "end": 1.57
+    },
+    {
+     "text": "building",
+     "start": 1.58,
+     "end": 1.9
+    },
+    {
+     "text": "massive",
+     "start": 1.91,
+     "end": 2.27
+    },
+    {
+     "text": "AI",
+     "start": 2.28,
+     "end": 2.53
+    },
+    {
+     "text": "data",
+     "start": 2.54,
+     "end": 2.75
+    },
+    {
+     "text": "centers",
+     "start": 2.76,
+     "end": 3.04
+    },
+    {
+     "text": "on",
+     "start": 3.05,
+     "end": 3.15
+    },
+    {
+     "text": "Earth.",
+     "start": 3.16,
+     "end": 3.43
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "But Elon Musk is thinking about something completely different.",
+   "start": 3.43,
+   "end": 5.634,
+   "words": [
+    {
+     "text": "But",
+     "start": 3.43,
+     "end": 3.547
+    },
+    {
+     "text": "Elon",
+     "start": 3.547,
+     "end": 3.663
+    },
+    {
+     "text": "Musk",
+     "start": 3.663,
+     "end": 3.781
+    },
+    {
+     "text": "is",
+     "start": 3.781,
+     "end": 3.891
+    },
+    {
+     "text": "thinking",
+     "start": 3.901,
+     "end": 4.151
+    },
+    {
+     "text": "about",
+     "start": 4.161,
+     "end": 4.362
+    },
+    {
+     "text": "something",
+     "start": 4.372,
+     "end": 4.732
+    },
+    {
+     "text": "completely",
+     "start": 4.742,
+     "end": 5.253
+    },
+    {
+     "text": "different.",
+     "start": 5.263,
+     "end": 5.634
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "What if the future of artificial intelligence isn't on Earth at all?",
+   "start": 5.755,
+   "end": 8.502,
+   "words": [
+    {
+     "text": "What",
+     "start": 5.755,
+     "end": 5.908
+    },
+    {
+     "text": "if",
+     "start": 5.908,
+     "end": 6.06
+    },
+    {
+     "text": "the",
+     "start": 6.06,
+     "end": 6.118
+    },
+    {
+     "text": "future",
+     "start": 6.127,
+     "end": 6.499
+    },
+    {
+     "text": "of",
+     "start": 6.509,
+     "end": 6.566
+    },
+    {
+     "text": "artificial",
+     "start": 6.576,
+     "end": 6.985
+    },
+    {
+     "text": "intelligence",
+     "start": 6.995,
+     "end": 7.529
+    },
+    {
+     "text": "isn't",
+     "start": 7.596,
+     "end": 7.806
+    },
+    {
+     "text": "on",
+     "start": 7.815,
+     "end": 7.978
+    },
+    {
+     "text": "Earth",
+     "start": 7.988,
+     "end": 8.235
+    },
+    {
+     "text": "at",
+     "start": 8.235,
+     "end": 8.283
+    },
+    {
+     "text": "all?",
+     "start": 8.245,
+     "end": 8.502
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "Here's where things get interesting.",
+   "start": 8.611,
+   "end": 9.78,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 8.611,
+     "end": 8.795
+    },
+    {
+     "text": "where",
+     "start": 8.795,
+     "end": 8.98
+    },
+    {
+     "text": "things",
+     "start": 8.98,
+     "end": 9.237
+    },
+    {
+     "text": "get",
+     "start": 9.246,
+     "end": 9.357
+    },
+    {
+     "text": "interesting.",
+     "start": 9.366,
+     "end": 9.78
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Musk wants to take AI computing into space.",
+   "start": 9.78,
+   "end": 12.443,
+   "words": [
+    {
+     "text": "Musk",
+     "start": 9.78,
+     "end": 10.095
+    },
+    {
+     "text": "wants",
+     "start": 10.095,
+     "end": 10.411
+    },
+    {
+     "text": "to",
+     "start": 10.411,
+     "end": 10.491
+    },
+    {
+     "text": "take",
+     "start": 10.501,
+     "end": 10.751
+    },
+    {
+     "text": "AI",
+     "start": 10.821,
+     "end": 11.162
+    },
+    {
+     "text": "computing",
+     "start": 11.172,
+     "end": 11.762
+    },
+    {
+     "text": "into",
+     "start": 11.772,
+     "end": 11.953
+    },
+    {
+     "text": "space.",
+     "start": 11.963,
+     "end": 12.443
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "Think about companies like OpenAI, Google and Meta.",
+   "start": 12.579,
+   "end": 14.347,
+   "words": [
+    {
+     "text": "Think",
+     "start": 12.579,
+     "end": 12.66
+    },
+    {
+     "text": "about",
+     "start": 12.667,
+     "end": 12.86
+    },
+    {
+     "text": "companies",
+     "start": 12.941,
+     "end": 13.181
+    },
+    {
+     "text": "like",
+     "start": 13.188,
+     "end": 13.289
+    },
+    {
+     "text": "OpenAI,",
+     "start": 13.289,
+     "end": 13.857
+    },
+    {
+     "text": "Google",
+     "start": 13.857,
+     "end": 14.111
+    },
+    {
+     "text": "and",
+     "start": 14.118,
+     "end": 14.205
+    },
+    {
+     "text": "Meta.",
+     "start": 14.205,
+     "end": 14.347
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "They need enormous data centers filled with powerful computers to train their AI models.",
+   "start": 14.483,
+   "end": 19.355,
+   "words": [
+    {
+     "text": "They",
+     "start": 14.483,
+     "end": 14.736
+    },
+    {
+     "text": "need",
+     "start": 14.736,
+     "end": 14.988
+    },
+    {
+     "text": "enormous",
+     "start": 14.988,
+     "end": 15.625
+    },
+    {
+     "text": "data",
+     "start": 15.637,
+     "end": 15.872
+    },
+    {
+     "text": "centers",
+     "start": 15.884,
+     "end": 16.286
+    },
+    {
+     "text": "filled",
+     "start": 16.297,
+     "end": 16.616
+    },
+    {
+     "text": "with",
+     "start": 16.628,
+     "end": 16.782
+    },
+    {
+     "text": "powerful",
+     "start": 16.794,
+     "end": 17.242
+    },
+    {
+     "text": "computers",
+     "start": 17.254,
+     "end": 17.809
+    },
+    {
+     "text": "to",
+     "start": 17.82,
+     "end": 17.927
+    },
+    {
+     "text": "train",
+     "start": 17.939,
+     "end": 18.41
+    },
+    {
+     "text": "their",
+     "start": 18.422,
+     "end": 18.576
+    },
+    {
+     "text": "AI",
+     "start": 18.588,
+     "end": 18.87
+    },
+    {
+     "text": "models.",
+     "start": 18.882,
+     "end": 19.355
+    }
+   ]
+  },
+  {
+   "id": "l8",
+   "text": "But there's a problem.",
+   "start": 19.487,
+   "end": 20.252,
+   "words": [
+    {
+     "text": "But",
+     "start": 19.487,
+     "end": 19.568
+    },
+    {
+     "text": "there's",
+     "start": 19.578,
+     "end": 19.748
+    },
+    {
+     "text": "a",
+     "start": 19.759,
+     "end": 19.809
+    },
+    {
+     "text": "problem.",
+     "start": 19.799,
+     "end": 20.252
+    }
+   ]
+  },
+  {
+   "id": "l9",
+   "text": "These facilities consume huge amounts of electricity and need complex cooling systems.",
+   "start": 20.39,
+   "end": 24.677,
+   "words": [
+    {
+     "text": "These",
+     "start": 20.39,
+     "end": 20.571
+    },
+    {
+     "text": "facilities",
+     "start": 20.581,
+     "end": 21.022
+    },
+    {
+     "text": "consume",
+     "start": 21.032,
+     "end": 21.422
+    },
+    {
+     "text": "huge",
+     "start": 21.432,
+     "end": 21.813
+    },
+    {
+     "text": "amounts",
+     "start": 21.823,
+     "end": 22.103
+    },
+    {
+     "text": "of",
+     "start": 22.113,
+     "end": 22.173
+    },
+    {
+     "text": "electricity",
+     "start": 22.183,
+     "end": 22.804
+    },
+    {
+     "text": "and",
+     "start": 22.804,
+     "end": 23.075
+    },
+    {
+     "text": "need",
+     "start": 23.075,
+     "end": 23.345
+    },
+    {
+     "text": "complex",
+     "start": 23.345,
+     "end": 23.886
+    },
+    {
+     "text": "cooling",
+     "start": 23.896,
+     "end": 24.206
+    },
+    {
+     "text": "systems.",
+     "start": 24.216,
+     "end": 24.677
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "text": "Musk believes space could offer a different solution.",
+   "start": 24.81,
+   "end": 27.278,
+   "words": [
+    {
+     "text": "Musk",
+     "start": 24.81,
+     "end": 25.244
+    },
+    {
+     "text": "believes",
+     "start": 25.244,
+     "end": 25.677
+    },
+    {
+     "text": "space",
+     "start": 25.677,
+     "end": 26.03
+    },
+    {
+     "text": "could",
+     "start": 26.039,
+     "end": 26.249
+    },
+    {
+     "text": "offer",
+     "start": 26.258,
+     "end": 26.563
+    },
+    {
+     "text": "a",
+     "start": 26.573,
+     "end": 26.62
+    },
+    {
+     "text": "different",
+     "start": 26.601,
+     "end": 26.887
+    },
+    {
+     "text": "solution.",
+     "start": 26.897,
+     "end": 27.278
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "text": "His idea is to use SpaceX rockets to launch satellites carrying powerful computers into orbit.",
+   "start": 27.386,
+   "end": 31.794,
+   "words": [
+    {
+     "text": "His",
+     "start": 27.386,
+     "end": 27.62
+    },
+    {
+     "text": "idea",
+     "start": 27.62,
+     "end": 27.873
+    },
+    {
+     "text": "is",
+     "start": 27.882,
+     "end": 28.009
+    },
+    {
+     "text": "to",
+     "start": 28.018,
+     "end": 28.115
+    },
+    {
+     "text": "use",
+     "start": 28.125,
+     "end": 28.349
+    },
+    {
+     "text": "SpaceX",
+     "start": 28.349,
+     "end": 28.757
+    },
+    {
+     "text": "rockets",
+     "start": 28.757,
+     "end": 29.166
+    },
+    {
+     "text": "to",
+     "start": 29.166,
+     "end": 29.254
+    },
+    {
+     "text": "launch",
+     "start": 29.264,
+     "end": 29.527
+    },
+    {
+     "text": "satellites",
+     "start": 29.536,
+     "end": 30.061
+    },
+    {
+     "text": "carrying",
+     "start": 30.061,
+     "end": 30.421
+    },
+    {
+     "text": "powerful",
+     "start": 30.421,
+     "end": 30.84
+    },
+    {
+     "text": "computers",
+     "start": 30.85,
+     "end": 31.317
+    },
+    {
+     "text": "into",
+     "start": 31.317,
+     "end": 31.423
+    },
+    {
+     "text": "orbit.",
+     "start": 31.423,
+     "end": 31.794
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "text": "These satellites could use solar energy to power AI systems.",
+   "start": 31.92,
+   "end": 35.018,
+   "words": [
+    {
+     "text": "These",
+     "start": 31.92,
+     "end": 32.228
+    },
+    {
+     "text": "satellites",
+     "start": 32.228,
+     "end": 32.795
+    },
+    {
+     "text": "could",
+     "start": 32.805,
+     "end": 32.988
+    },
+    {
+     "text": "use",
+     "start": 32.997,
+     "end": 33.19
+    },
+    {
+     "text": "solar",
+     "start": 33.2,
+     "end": 33.498
+    },
+    {
+     "text": "energy",
+     "start": 33.507,
+     "end": 33.806
+    },
+    {
+     "text": "to",
+     "start": 33.815,
+     "end": 33.912
+    },
+    {
+     "text": "power",
+     "start": 33.921,
+     "end": 34.287
+    },
+    {
+     "text": "AI",
+     "start": 34.297,
+     "end": 34.538
+    },
+    {
+     "text": "systems.",
+     "start": 34.547,
+     "end": 35.018
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "text": "And here is the interesting part.",
+   "start": 35.146,
+   "end": 36.311,
+   "words": [
+    {
+     "text": "And",
+     "start": 35.146,
+     "end": 35.352
+    },
+    {
+     "text": "here",
+     "start": 35.352,
+     "end": 35.514
+    },
+    {
+     "text": "is",
+     "start": 35.523,
+     "end": 35.594
+    },
+    {
+     "text": "the",
+     "start": 35.603,
+     "end": 35.719
+    },
+    {
+     "text": "interesting",
+     "start": 35.729,
+     "end": 36.052
+    },
+    {
+     "text": "part.",
+     "start": 36.061,
+     "end": 36.311
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "text": "Musk controls two important pieces of this puzzle.",
+   "start": 36.452,
+   "end": 39.726,
+   "words": [
+    {
+     "text": "Musk",
+     "start": 36.452,
+     "end": 37.204
+    },
+    {
+     "text": "controls",
+     "start": 37.204,
+     "end": 37.692
+    },
+    {
+     "text": "two",
+     "start": 37.692,
+     "end": 37.914
+    },
+    {
+     "text": "important",
+     "start": 37.914,
+     "end": 38.317
+    },
+    {
+     "text": "pieces",
+     "start": 38.317,
+     "end": 38.666
+    },
+    {
+     "text": "of",
+     "start": 38.666,
+     "end": 38.751
+    },
+    {
+     "text": "this",
+     "start": 38.751,
+     "end": 39.239
+    },
+    {
+     "text": "puzzle.",
+     "start": 39.239,
+     "end": 39.726
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "text": "SpaceX, which builds rockets and operates Starlink,",
+   "start": 39.856,
+   "end": 41.79,
+   "words": [
+    {
+     "text": "SpaceX,",
+     "start": 39.856,
+     "end": 40.214
+    },
+    {
+     "text": "which",
+     "start": 40.214,
+     "end": 40.331
+    },
+    {
+     "text": "builds",
+     "start": 40.331,
+     "end": 40.549
+    },
+    {
+     "text": "rockets",
+     "start": 40.549,
+     "end": 40.922
+    },
+    {
+     "text": "and",
+     "start": 40.93,
+     "end": 41.047
+    },
+    {
+     "text": "operates",
+     "start": 41.047,
+     "end": 41.418
+    },
+    {
+     "text": "Starlink,",
+     "start": 41.418,
+     "end": 41.79
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "text": "and xAI, the company behind Grok.",
+   "start": 41.937,
+   "end": 43.89,
+   "words": [
+    {
+     "text": "and",
+     "start": 41.937,
+     "end": 42.369
+    },
+    {
+     "text": "xAI,",
+     "start": 42.369,
+     "end": 42.802
+    },
+    {
+     "text": "the",
+     "start": 42.802,
+     "end": 42.857
+    },
+    {
+     "text": "company",
+     "start": 42.866,
+     "end": 43.175
+    },
+    {
+     "text": "behind",
+     "start": 43.183,
+     "end": 43.437
+    },
+    {
+     "text": "Grok.",
+     "start": 43.437,
+     "end": 43.89
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "text": "In February 2026, SpaceX acquired xAI, bringing his space and AI ambitions together under one company.",
+   "start": 44.039,
+   "end": 50.571,
+   "words": [
+    {
+     "text": "In",
+     "start": 44.039,
+     "end": 44.119
+    },
+    {
+     "text": "February",
+     "start": 44.129,
+     "end": 44.718
+    },
+    {
+     "text": "2026,",
+     "start": 44.728,
+     "end": 45.577
+    },
+    {
+     "text": "SpaceX",
+     "start": 45.577,
+     "end": 46.176
+    },
+    {
+     "text": "acquired",
+     "start": 46.176,
+     "end": 46.566
+    },
+    {
+     "text": "xAI,",
+     "start": 46.566,
+     "end": 47.105
+    },
+    {
+     "text": "bringing",
+     "start": 47.105,
+     "end": 47.644
+    },
+    {
+     "text": "his",
+     "start": 47.644,
+     "end": 47.774
+    },
+    {
+     "text": "space",
+     "start": 47.784,
+     "end": 48.183
+    },
+    {
+     "text": "and",
+     "start": 48.193,
+     "end": 48.393
+    },
+    {
+     "text": "AI",
+     "start": 48.403,
+     "end": 48.703
+    },
+    {
+     "text": "ambitions",
+     "start": 48.713,
+     "end": 49.192
+    },
+    {
+     "text": "together",
+     "start": 49.202,
+     "end": 49.671
+    },
+    {
+     "text": "under",
+     "start": 49.681,
+     "end": 49.881
+    },
+    {
+     "text": "one",
+     "start": 49.891,
+     "end": 50.111
+    },
+    {
+     "text": "company.",
+     "start": 50.121,
+     "end": 50.571
+    }
+   ]
+  },
+  {
+   "id": "l18",
+   "text": "Meanwhile, Mark Zuckerberg is building Meta's AI infrastructure on Earth, investing heavily in data centers and computing power.",
+   "start": 50.682,
+   "end": 56.924,
+   "words": [
+    {
+     "text": "Meanwhile,",
+     "start": 50.682,
+     "end": 51.222
+    },
+    {
+     "text": "Mark",
+     "start": 51.312,
+     "end": 51.503
+    },
+    {
+     "text": "Zuckerberg",
+     "start": 51.513,
+     "end": 51.983
+    },
+    {
+     "text": "is",
+     "start": 51.993,
+     "end": 52.073
+    },
+    {
+     "text": "building",
+     "start": 52.083,
+     "end": 52.413
+    },
+    {
+     "text": "Meta's",
+     "start": 52.413,
+     "end": 52.763
+    },
+    {
+     "text": "AI",
+     "start": 52.763,
+     "end": 53.043
+    },
+    {
+     "text": "infrastructure",
+     "start": 53.053,
+     "end": 53.763
+    },
+    {
+     "text": "on",
+     "start": 53.773,
+     "end": 53.903
+    },
+    {
+     "text": "Earth,",
+     "start": 53.903,
+     "end": 54.333
+    },
+    {
+     "text": "investing",
+     "start": 54.333,
+     "end": 54.763
+    },
+    {
+     "text": "heavily",
+     "start": 54.773,
+     "end": 55.183
+    },
+    {
+     "text": "in",
+     "start": 55.193,
+     "end": 55.294
+    },
+    {
+     "text": "data",
+     "start": 55.304,
+     "end": 55.514
+    },
+    {
+     "text": "centers",
+     "start": 55.524,
+     "end": 55.924
+    },
+    {
+     "text": "and",
+     "start": 55.924,
+     "end": 56.155
+    },
+    {
+     "text": "computing",
+     "start": 56.155,
+     "end": 56.564
+    },
+    {
+     "text": "power.",
+     "start": 56.574,
+     "end": 56.924
+    }
+   ]
+  },
+  {
+   "id": "l19",
+   "text": "So now the competition:",
+   "start": 57.049,
+   "end": 58.484,
+   "words": [
+    {
+     "text": "So",
+     "start": 57.049,
+     "end": 57.171
+    },
+    {
+     "text": "now",
+     "start": 57.171,
+     "end": 57.741
+    },
+    {
+     "text": "the",
+     "start": 57.741,
+     "end": 57.802
+    },
+    {
+     "text": "competition:",
+     "start": 57.812,
+     "end": 58.484
+    }
+   ]
+  },
+  {
+   "id": "l20",
+   "text": "Zuckerberg is building the infrastructure to power AI on Earth.",
+   "start": 58.622,
+   "end": 61.667,
+   "words": [
+    {
+     "text": "Zuckerberg",
+     "start": 58.622,
+     "end": 59.249
+    },
+    {
+     "text": "is",
+     "start": 59.249,
+     "end": 59.355
+    },
+    {
+     "text": "building",
+     "start": 59.364,
+     "end": 59.634
+    },
+    {
+     "text": "the",
+     "start": 59.643,
+     "end": 59.759
+    },
+    {
+     "text": "infrastructure",
+     "start": 59.768,
+     "end": 60.395
+    },
+    {
+     "text": "to",
+     "start": 60.404,
+     "end": 60.491
+    },
+    {
+     "text": "power",
+     "start": 60.501,
+     "end": 60.897
+    },
+    {
+     "text": "AI",
+     "start": 60.906,
+     "end": 61.282
+    },
+    {
+     "text": "on",
+     "start": 61.291,
+     "end": 61.416
+    },
+    {
+     "text": "Earth.",
+     "start": 61.426,
+     "end": 61.667
+    }
+   ]
+  },
+  {
+   "id": "l21",
+   "text": "Musk wants to explore building it in space.",
+   "start": 61.776,
+   "end": 63.813,
+   "words": [
+    {
+     "text": "Musk",
+     "start": 61.776,
+     "end": 62.041
+    },
+    {
+     "text": "wants",
+     "start": 62.041,
+     "end": 62.305
+    },
+    {
+     "text": "to",
+     "start": 62.305,
+     "end": 62.399
+    },
+    {
+     "text": "explore",
+     "start": 62.408,
+     "end": 62.772
+    },
+    {
+     "text": "building",
+     "start": 62.781,
+     "end": 63.153
+    },
+    {
+     "text": "it",
+     "start": 63.153,
+     "end": 63.199
+    },
+    {
+     "text": "in",
+     "start": 63.162,
+     "end": 63.292
+    },
+    {
+     "text": "space.",
+     "start": 63.302,
+     "end": 63.813
+    }
+   ]
+  },
+  {
+   "id": "l22",
+   "text": "But there's a catch.",
+   "start": 63.947,
+   "end": 64.692,
+   "words": [
+    {
+     "text": "But",
+     "start": 63.947,
+     "end": 64.038
+    },
+    {
+     "text": "there's",
+     "start": 64.048,
+     "end": 64.219
+    },
+    {
+     "text": "a",
+     "start": 64.229,
+     "end": 64.28
+    },
+    {
+     "text": "catch.",
+     "start": 64.259,
+     "end": 64.692
+    }
+   ]
+  },
+  {
+   "id": "l23",
+   "text": "Space based data centers are still an experimental idea.",
+   "start": 64.823,
+   "end": 67.495,
+   "words": [
+    {
+     "text": "Space",
+     "start": 64.823,
+     "end": 65.096
+    },
+    {
+     "text": "based",
+     "start": 65.106,
+     "end": 65.358
+    },
+    {
+     "text": "data",
+     "start": 65.368,
+     "end": 65.549
+    },
+    {
+     "text": "centers",
+     "start": 65.559,
+     "end": 65.902
+    },
+    {
+     "text": "are",
+     "start": 65.912,
+     "end": 65.973
+    },
+    {
+     "text": "still",
+     "start": 65.983,
+     "end": 66.335
+    },
+    {
+     "text": "an",
+     "start": 66.335,
+     "end": 66.386
+    },
+    {
+     "text": "experimental",
+     "start": 66.345,
+     "end": 66.981
+    },
+    {
+     "text": "idea.",
+     "start": 66.991,
+     "end": 67.495
+    }
+   ]
+  },
+  {
+   "id": "l24",
+   "text": "Radiation, repairs, launch costs and cooling remain major challenges.",
+   "start": 67.6,
+   "end": 71.507,
+   "words": [
+    {
+     "text": "Radiation,",
+     "start": 67.6,
+     "end": 68.273
+    },
+    {
+     "text": "repairs,",
+     "start": 68.424,
+     "end": 68.936
+    },
+    {
+     "text": "launch",
+     "start": 69.087,
+     "end": 69.368
+    },
+    {
+     "text": "costs",
+     "start": 69.378,
+     "end": 69.739
+    },
+    {
+     "text": "and",
+     "start": 69.749,
+     "end": 69.84
+    },
+    {
+     "text": "cooling",
+     "start": 69.85,
+     "end": 70.201
+    },
+    {
+     "text": "remain",
+     "start": 70.211,
+     "end": 70.513
+    },
+    {
+     "text": "major",
+     "start": 70.523,
+     "end": 70.874
+    },
+    {
+     "text": "challenges.",
+     "start": 70.884,
+     "end": 71.507
+    }
+   ]
+  },
+  {
+   "id": "l25",
+   "text": "If Musk can overcome those problems, he could change how AI infrastructure is built.",
+   "start": 71.633,
+   "end": 75.472,
+   "words": [
+    {
+     "text": "If",
+     "start": 71.633,
+     "end": 71.763
+    },
+    {
+     "text": "Musk",
+     "start": 71.763,
+     "end": 71.979
+    },
+    {
+     "text": "can",
+     "start": 71.979,
+     "end": 72.194
+    },
+    {
+     "text": "overcome",
+     "start": 72.194,
+     "end": 72.625
+    },
+    {
+     "text": "those",
+     "start": 72.635,
+     "end": 72.806
+    },
+    {
+     "text": "problems,",
+     "start": 72.816,
+     "end": 73.407
+    },
+    {
+     "text": "he",
+     "start": 73.507,
+     "end": 73.567
+    },
+    {
+     "text": "could",
+     "start": 73.577,
+     "end": 73.708
+    },
+    {
+     "text": "change",
+     "start": 73.718,
+     "end": 74.039
+    },
+    {
+     "text": "how",
+     "start": 74.049,
+     "end": 74.169
+    },
+    {
+     "text": "AI",
+     "start": 74.169,
+     "end": 74.5
+    },
+    {
+     "text": "infrastructure",
+     "start": 74.5,
+     "end": 74.831
+    },
+    {
+     "text": "is",
+     "start": 74.831,
+     "end": 75.161
+    },
+    {
+     "text": "built.",
+     "start": 75.161,
+     "end": 75.472
+    }
+   ]
+  },
+  {
+   "id": "l26",
+   "text": "And that's why this isn't just another billionaire rivalry.",
+   "start": 75.598,
+   "end": 78.195,
+   "words": [
+    {
+     "text": "And",
+     "start": 75.598,
+     "end": 75.695
+    },
+    {
+     "text": "that's",
+     "start": 75.706,
+     "end": 75.88
+    },
+    {
+     "text": "why",
+     "start": 75.891,
+     "end": 76.085
+    },
+    {
+     "text": "this",
+     "start": 76.096,
+     "end": 76.377
+    },
+    {
+     "text": "isn't",
+     "start": 76.476,
+     "end": 76.768
+    },
+    {
+     "text": "just",
+     "start": 76.779,
+     "end": 77.093
+    },
+    {
+     "text": "another",
+     "start": 77.103,
+     "end": 77.418
+    },
+    {
+     "text": "billionaire",
+     "start": 77.429,
+     "end": 77.927
+    },
+    {
+     "text": "rivalry.",
+     "start": 77.927,
+     "end": 78.195
+    }
+   ]
+  },
+  {
+   "id": "l27",
+   "text": "It's a battle over where the future of artificial intelligence will live.",
+   "start": 78.326,
+   "end": 81.23,
+   "words": [
+    {
+     "text": "It's",
+     "start": 78.326,
+     "end": 78.545
+    },
+    {
+     "text": "a",
+     "start": 78.545,
+     "end": 78.766
+    },
+    {
+     "text": "battle",
+     "start": 78.766,
+     "end": 79.043
+    },
+    {
+     "text": "over",
+     "start": 79.051,
+     "end": 79.168
+    },
+    {
+     "text": "where",
+     "start": 79.168,
+     "end": 79.31
+    },
+    {
+     "text": "the",
+     "start": 79.31,
+     "end": 79.355
+    },
+    {
+     "text": "future",
+     "start": 79.364,
+     "end": 79.864
+    },
+    {
+     "text": "of",
+     "start": 79.873,
+     "end": 79.962
+    },
+    {
+     "text": "artificial",
+     "start": 79.971,
+     "end": 80.418
+    },
+    {
+     "text": "intelligence",
+     "start": 80.426,
+     "end": 80.855
+    },
+    {
+     "text": "will",
+     "start": 80.864,
+     "end": 80.98
+    },
+    {
+     "text": "live.",
+     "start": 80.989,
+     "end": 81.23
+    }
+   ]
+  }
+ ]
+}

@@ -36,7 +36,14 @@ TEXTURES = {
     "dirt_aerial_03": ["Diffuse", "nor_gl", "Rough"],
     "bark_bluegum": ["Diffuse", "nor_gl", "Rough"],
     "brown_planks_09": ["Diffuse", "nor_gl", "Rough"],
+    "concrete_floor_02": ["Diffuse", "nor_gl", "Rough"],
+    "box_profile_metal_sheet": ["Diffuse", "nor_gl", "Rough"],
+    "aerial_grass_rock": ["Diffuse", "nor_gl", "Rough"],
+    "clean_asphalt": ["Diffuse", "nor_gl", "Rough"],
+    "brushed_concrete": ["Diffuse", "nor_gl", "Rough"],
 }
+# Earth images that ship with the open-source three.js examples (NASA Blue Marble based)
+THREE_EARTH = ["earth_atmos_2048.jpg", "earth_normal_2048.jpg", "earth_lights_2048.png", "earth_clouds_1024.png", "earth_specular_2048.jpg"]
 
 
 def get(url: str, dest: Path):
@@ -78,6 +85,9 @@ def main():
         for mp in maps:
             get(f[mp]["1k"]["jpg"]["url"], OUT / t / f"{t}_{mp}_1k.jpg")
         print("texture", t)
+    for f in THREE_EARTH:
+        get(f"https://raw.githubusercontent.com/mrdoob/three.js/r178/examples/textures/planets/{f}", OUT / "earth" / f)
+    print("earth textures")
     total = sum(p.stat().st_size for p in OUT.rglob("*") if p.is_file())
     print(f"done: {total / 1e6:.0f} MB in {OUT}")
 

@@ -205,7 +205,7 @@ const loadHdri = (id: string) =>
 	});
 
 /** Real sky background + sky lighting + a sun light lined up with the sun in the photo. */
-export const HdriEnv: React.FC<{time: HdriTime; focus?: V3; area?: number}> = ({time, focus = [0, 0, 0], area = 22}) => {
+export const HdriEnv: React.FC<{time: HdriTime; focus?: V3; area?: number; fog?: boolean; bgIntensity?: number}> = ({time, focus = [0, 0, 0], area = 22, fog = true, bgIntensity = 1}) => {
 	const cfg = HDRI[time];
 	const res = useAsset(`hdr:${cfg.id}`, () => loadHdri(cfg.id));
 	const {scene, gl} = useThree();
@@ -259,9 +259,16 @@ export const HdriEnv: React.FC<{time: HdriTime; focus?: V3; area?: number}> = ({
 				shadow-bias={-0.0004}
 				shadow-normalBias={0.03}
 			/>
-			<fog attach="fog" args={[cfg.fog, 60, 320]} />
+			{fog && <fog attach="fog" args={[cfg.fog, 60, 320]} />}
+			<BgIntensity v={bgIntensity} />
 		</>
 	);
+};
+
+const BgIntensity: React.FC<{v: number}> = ({v}) => {
+	const {scene} = useThree();
+	scene.backgroundIntensity = v;
+	return null;
 };
 
 // ---------------- realistic wheat (alpha cards) ----------------
@@ -405,6 +412,36 @@ export const AssetGate: React.FC<{children: React.ReactNode}> = ({children}) => 
 			})
 			.catch((e) => {
 				console.error('asset preload failed', e);
+				setReady(true);
+				continueRender(handle);
+			});
+	}, [handle]);
+	return ready ? <>{children}</> : null;
+};
+
+/** Any image from public/ as a texture, ready before the frame is captured. */
+export const useTex = (url: string, srgb = true) => useAsset<THREE.Texture>(`tex:${url}`, () => loadTex(url, srgb));
+
+const loadTex = (url: string, srgb = true) =>
+	once(`tex:${url}`, () =>
+		new THREE.TextureLoader().loadAsync(staticFile(url)).then((t) => {
+			if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+			t.anisotropy = 8;
+			return t;
+		}),
+	);
+
+/**
+ * Holds the first frame until the listed assets are loaded, so the 3D canvases find them
+ * ready (inside a 3D canvas a late-loading asset can be captured as a black/empty frame).
+ */
+export const Preload: React.FC<{hdri?: HdriTime[]; pbr?: [string, [number, number]][]; tex?: [string, boolean?][]; models?: string[]; children: React.ReactNode}> = ({hdri = [], pbr = [], tex: texs = [], models = [], children}) => {
+	const [ready, setReady] = useState(false);
+	const [handle] = useState(() => delayRender('Preloading episode assets', {timeoutInMilliseconds: 300000}));
+	useLayoutEffect(() => {
+		Promise.all([...hdri.map((t) => loadHdri(HDRI[t].id)), ...pbr.map(([id, r]) => loadSet(id, r)), ...texs.map(([u, s]) => loadTex(u, s ?? true)), ...models.map((m) => loadGLTF(m))])
+			.catch((e) => console.error('preload failed', e))
+			.finally(() => {
 				setReady(true);
 				continueRender(handle);
 			});
