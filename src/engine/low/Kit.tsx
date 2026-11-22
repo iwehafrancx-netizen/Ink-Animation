@@ -471,7 +471,7 @@ const crowdFaceTex = () =>
 		c.stroke();
 	});
 
-export const StickCrowd: React.FC<{pts: {x: number; z: number; ry?: number}[]; bounce?: number; scale?: number}> = ({pts, bounce = 0.03, scale = 1}) => {
+export const StickCrowd: React.FC<{pts: {x: number; z: number; ry?: number}[]; bounce?: number; scale?: number; cols?: string[]}> = ({pts, bounce = 0.03, scale = 1, cols = PILL_COLS}) => {
 	const f = useCurrentFrame();
 	const refs = {
 		body: useRef<THREE.InstancedMesh>(null),
@@ -486,13 +486,13 @@ export const StickCrowd: React.FC<{pts: {x: number; z: number; ry?: number}[]; b
 		const hc = new Float32Array(pts.length * 3);
 		const HAIR = ['#2a1d14', '#4a2c1a', '#7a4a24', '#1d1a16', '#c9a15a'];
 		pts.forEach((_, i) => {
-			const c = new THREE.Color(PILL_COLS[Math.floor(hash(i * 9.1) * PILL_COLS.length)]);
+			const c = new THREE.Color(cols[Math.floor(hash(i * 9.1) * cols.length)]);
 			a.set([c.r, c.g, c.b], i * 3);
 			const h = new THREE.Color(HAIR[Math.floor(hash(i * 4.3) * HAIR.length)]);
 			hc.set([h.r, h.g, h.b], i * 3);
 		});
 		return {a, hc};
-	}, [pts]);
+	}, [pts, cols]);
 	useLayoutEffect(() => {
 		const d = new THREE.Object3D();
 		const parent = new THREE.Object3D();

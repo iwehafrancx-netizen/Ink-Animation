@@ -21,8 +21,8 @@ export type SMouth = 'flat' | 'smile' | 'smirk' | 'grin' | 'teeth' | 'open' | 's
 export type SHair = 'mop' | 'bun' | 'bald' | 'curly' | 'short';
 export type SHat = 'none' | 'slouch' | 'peaked' | 'straw' | 'helmet';
 export type SOutfit = 'army' | 'officer' | 'farmer' | 'vest' | 'tee';
-export type SHeld = 'none' | 'gun' | 'paper' | 'pitchfork' | 'pen';
-export type SPoseName = 'ask' | 'type' | 'drive' | 'pockets' | 'down' | 'hips' | 'salute' | 'wave' | 'point' | 'head' | 'hold' | 'think' | 'shrug' | 'fist' | 'present' | 'write';
+export type SHeld = 'none' | 'gun' | 'paper' | 'pitchfork' | 'pen' | 'ticket' | 'ball' | 'coin' | 'mic';
+export type SPoseName = 'ask' | 'type' | 'drive' | 'pockets' | 'down' | 'hips' | 'salute' | 'wave' | 'point' | 'head' | 'hold' | 'think' | 'shrug' | 'fist' | 'present' | 'write' | 'cup' | 'giveR' | 'takeL' | 'mic' | 'up' | 'reach' | 'offer' | 'cheer';
 export type SPose = SPoseName | {l: Vec; r: Vec};
 
 export interface SLook {
@@ -58,6 +58,12 @@ export interface SState {
 	run?: boolean;
 	held?: SHeld;
 	tilt?: number; // radians
+	/** 0..1 bend the knees (crouch down to look under things) */
+	crouch?: number;
+	/** blindfold over the eyes */
+	blind?: boolean;
+	/** number of coins stacked in the right hand */
+	coins?: number;
 	lean?: number; // body lean radians
 	bounce?: number; // 0..1 hop
 	squash?: number; // -1..1
@@ -81,6 +87,14 @@ const THIGH = 205;
 const SHIN = 205;
 
 const POSES: Record<SPoseName, {l: Vec; r: Vec}> = {
+	cup: {l: [330, 860], r: [438, 860]},
+	giveR: {l: [420, 860], r: [520, 860]},
+	takeL: {l: [250, 860], r: [350, 860]},
+	mic: {l: [240, 940], r: [420, 640]},
+	up: {l: [240, 940], r: [560, 260]},
+	reach: {l: [300, 960], r: [470, 960]},
+	offer: {l: [240, 940], r: [560, 820]},
+	cheer: {l: [160, 260], r: [608, 260]},
 	ask: {l: [120, 760], r: [648, 760]},
 	type: {l: [300, 880], r: [468, 880]},
 	drive: {l: [300, 840], r: [468, 840]},

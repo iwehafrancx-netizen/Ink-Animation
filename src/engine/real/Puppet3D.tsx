@@ -36,6 +36,14 @@ const LEG = 0.032;
 const INK = '#111111';
 
 const POSES: Record<SPoseName, {l: V3; r: V3}> = {
+	cup: {l: [-0.09, 1.02, 0.36], r: [0.09, 1.02, 0.36]},
+	giveR: {l: [0.12, 1.04, 0.34], r: [0.3, 1.04, 0.3]},
+	takeL: {l: [-0.3, 1.04, 0.3], r: [-0.12, 1.04, 0.34]},
+	mic: {l: [-0.25, 0.8, 0.04], r: [0.07, 1.22, 0.26]},
+	up: {l: [-0.25, 0.8, 0.04], r: [0.3, 1.78, 0.14]},
+	reach: {l: [-0.14, 0.9, 0.5], r: [0.12, 1.0, 0.55]},
+	offer: {l: [-0.25, 0.8, 0.04], r: [0.16, 1.05, 0.5]},
+	cheer: {l: [-0.4, 1.72, 0.12], r: [0.4, 1.72, 0.12]},
 	ask: {l: [-0.36, 1.12, 0.3], r: [0.36, 1.12, 0.3]},
 	type: {l: [-0.16, 0.98, 0.46], r: [0.16, 0.98, 0.46]},
 	drive: {l: [-0.14, 1.02, 0.42], r: [0.14, 1.02, 0.42]},
@@ -447,7 +455,7 @@ export const Puppet3D: React.FC<{
 	const hop = (s.bounce ?? 0) * 0.16;
 	const breathe = Math.sin(frame / 22 + seed) * 0.006;
 	const shake = s.shake ? Math.sin(frame * 2.7 + seed) * 0.012 * s.shake : 0;
-	const lift = bob + hop;
+	const lift = bob + hop - (s.crouch ?? 0) * 0.34;
 	const camYaw = Math.atan2(cam.pos[0] - position[0], cam.pos[2] - position[2]);
 	const bodyYaw = camYaw * faceCam + yaw + (s.act ? Math.sin(frame / 41 + seed) * 0.22 : 0);
 
@@ -471,7 +479,7 @@ export const Puppet3D: React.FC<{
 	hr = [hr[0] + idle(4), hr[1] + lift + idle(5), hr[2] + idle(6)];
 	// talking: beat gestures with the free hands (not while holding a gun / writing)
 	const hk = s.held ?? 'none';
-	const busy = hk === 'gun' || hk === 'pen' || hk === 'pitchfork' || s.pose === 'salute' || s.pose === 'head';
+	const busy = hk === 'gun' || hk === 'pen' || hk === 'pitchfork' || hk === 'ball' || hk === 'mic' || s.pose === 'salute' || s.pose === 'head';
 	if (s.talk && !busy) {
 		const g1 = Math.sin(frame * 0.32 + seed) * 0.5 + 0.5;
 		const g2 = Math.sin(frame * 0.27 + seed * 2 + 1.3) * 0.5 + 0.5;
@@ -555,6 +563,18 @@ export const Puppet3D: React.FC<{
 					</mesh>
 					<Hair look={look} />
 					<Hat look={look} />
+					{s.blind && (
+						<group>
+							<mesh position={[0, 0.0, 0]} castShadow>
+								<cylinderGeometry args={[HEAD_R * 1.04, HEAD_R * 1.04, 0.1, 32, 1, true]} />
+								<meshStandardMaterial color="#1a1a1a" roughness={0.8} side={THREE.DoubleSide} />
+							</mesh>
+							<mesh position={[0, 0, -HEAD_R * 1.05]} castShadow>
+								<sphereGeometry args={[0.035, 10, 8]} />
+								<meshStandardMaterial color="#1a1a1a" roughness={0.8} />
+							</mesh>
+						</group>
+					)}
 					{look.glasses &&
 						[-1, 1].map((sd) => (
 							<mesh key={sd} position={[sd * 0.068, -0.006, HEAD_R * 1.02]} rotation={[0, sd * 0.27, 0]} castShadow>
@@ -580,6 +600,48 @@ export const Puppet3D: React.FC<{
 						<boxGeometry args={[0.2, 0.27, 0.004]} />
 						<meshStandardMaterial map={paperTex()} roughness={0.9} />
 					</mesh>
+				)}
+				{held === 'ticket' && (
+					<group position={[hr[0] + 0.02, hr[1] + 0.1, hr[2] + 0.03]} rotation={[-0.2, 0.2, 0.15]}>
+						<mesh castShadow>
+							<boxGeometry args={[0.24, 0.13, 0.006]} />
+							<meshStandardMaterial color="#ffcf3a" emissive="#ffb300" emissiveIntensity={0.9} metalness={0.8} roughness={0.25} />
+						</mesh>
+						<sprite scale={[0.7, 0.7, 1]}>
+							<spriteMaterial map={softDisc('rgba(255,210,80,1)', 'tick-glow')} transparent opacity={0.7} blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} />
+						</sprite>
+					</group>
+				)}
+				{held === 'ball' && (
+					<group position={[(hl[0] + hr[0]) / 2, (hl[1] + hr[1]) / 2 + 0.1, (hl[2] + hr[2]) / 2]}>
+						<mesh>
+							<sphereGeometry args={[0.11, 32, 20]} />
+							<meshStandardMaterial color="#cfefff" transparent opacity={0.42} roughness={0.04} metalness={0.2} depthWrite={false} />
+						</mesh>
+						<mesh position={[-0.035, 0.045, 0.08]}>
+							<sphereGeometry args={[0.022, 10, 8]} />
+							<meshBasicMaterial color="#ffffff" toneMapped={false} />
+						</mesh>
+					</group>
+				)}
+				{(held === 'coin' || (s.coins ?? 0) > 0) &&
+					Array.from({length: Math.max(1, s.coins ?? 1)}, (_, i) => (
+						<mesh key={i} position={[hr[0], hr[1] + 0.07 + i * 0.022, hr[2] + 0.03]} castShadow>
+							<cylinderGeometry args={[0.055, 0.055, 0.018, 20]} />
+							<meshStandardMaterial color="#f2c230" emissive="#8a5a00" emissiveIntensity={0.4} metalness={0.9} roughness={0.25} />
+						</mesh>
+					))}
+				{held === 'mic' && (
+					<group position={[hr[0], hr[1] + 0.06, hr[2]]} rotation={[0.35, 0, 0]}>
+						<mesh castShadow>
+							<cylinderGeometry args={[0.018, 0.013, 0.17, 10]} />
+							<meshStandardMaterial color="#1b1b1b" roughness={0.4} metalness={0.5} />
+						</mesh>
+						<mesh position={[0, 0.1, 0]} castShadow>
+							<sphereGeometry args={[0.032, 12, 10]} />
+							<meshStandardMaterial color="#9a9ea6" roughness={0.5} metalness={0.7} />
+						</mesh>
+					</group>
 				)}
 				{held === 'pen' && (
 					<mesh position={[hr[0] + 0.02, hr[1] + 0.05, hr[2]]} rotation={[0.5, 0, -0.5]} castShadow>
