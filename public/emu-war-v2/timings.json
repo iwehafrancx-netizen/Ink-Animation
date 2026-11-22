@@ -1,0 +1,967 @@
+{
+ "duration": 65.393,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "In 1932, Australia sent machine guns to fight an enemy... and lost.",
+   "start": 0.25,
+   "end": 5.435,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.25,
+     "end": 0.414
+    },
+    {
+     "text": "1932,",
+     "start": 0.414,
+     "end": 1.5
+    },
+    {
+     "text": "Australia",
+     "start": 1.7,
+     "end": 2.392
+    },
+    {
+     "text": "sent",
+     "start": 2.392,
+     "end": 2.699
+    },
+    {
+     "text": "machine",
+     "start": 2.699,
+     "end": 3.199
+    },
+    {
+     "text": "guns",
+     "start": 3.199,
+     "end": 3.506
+    },
+    {
+     "text": "to",
+     "start": 3.506,
+     "end": 3.813
+    },
+    {
+     "text": "fight",
+     "start": 3.813,
+     "end": 4.121
+    },
+    {
+     "text": "an",
+     "start": 4.121,
+     "end": 4.428
+    },
+    {
+     "text": "enemy...",
+     "start": 4.428,
+     "end": 5.12
+    },
+    {
+     "text": "and",
+     "start": 5.21,
+     "end": 5.322
+    },
+    {
+     "text": "lost.",
+     "start": 5.322,
+     "end": 5.435
+    }
+   ]
+  },
+  {
+   "id": "enemy",
+   "text": "The enemy? Emus.",
+   "start": 5.785,
+   "end": 7.206,
+   "words": [
+    {
+     "text": "The",
+     "start": 5.785,
+     "end": 6.139
+    },
+    {
+     "text": "enemy?",
+     "start": 6.139,
+     "end": 6.935
+    },
+    {
+     "text": "Emus.",
+     "start": 7.025,
+     "end": 7.206
+    }
+   ]
+  },
+  {
+   "id": "invade",
+   "text": "About 20,000 of them were eating the wheat farms of Western Australia.",
+   "start": 7.706,
+   "end": 12.434,
+   "words": [
+    {
+     "text": "About",
+     "start": 7.706,
+     "end": 8.158
+    },
+    {
+     "text": "20,000",
+     "start": 8.158,
+     "end": 8.958
+    },
+    {
+     "text": "of",
+     "start": 8.958,
+     "end": 9.236
+    },
+    {
+     "text": "them",
+     "start": 9.236,
+     "end": 9.514
+    },
+    {
+     "text": "were",
+     "start": 9.514,
+     "end": 9.792
+    },
+    {
+     "text": "eating",
+     "start": 9.792,
+     "end": 10.244
+    },
+    {
+     "text": "the",
+     "start": 10.244,
+     "end": 10.522
+    },
+    {
+     "text": "wheat",
+     "start": 10.522,
+     "end": 10.8
+    },
+    {
+     "text": "farms",
+     "start": 10.8,
+     "end": 11.078
+    },
+    {
+     "text": "of",
+     "start": 11.078,
+     "end": 11.357
+    },
+    {
+     "text": "Western",
+     "start": 11.357,
+     "end": 11.809
+    },
+    {
+     "text": "Australia.",
+     "start": 11.809,
+     "end": 12.434
+    }
+   ]
+  },
+  {
+   "id": "farmers",
+   "text": "The farmers were ex-soldiers, and they knew one thing works... machine guns.",
+   "start": 12.734,
+   "end": 17.324,
+   "words": [
+    {
+     "text": "The",
+     "start": 12.734,
+     "end": 13.024
+    },
+    {
+     "text": "farmers",
+     "start": 13.024,
+     "end": 13.494
+    },
+    {
+     "text": "were",
+     "start": 13.494,
+     "end": 13.783
+    },
+    {
+     "text": "ex-soldiers,",
+     "start": 13.783,
+     "end": 14.434
+    },
+    {
+     "text": "and",
+     "start": 14.544,
+     "end": 14.781
+    },
+    {
+     "text": "they",
+     "start": 14.781,
+     "end": 15.018
+    },
+    {
+     "text": "knew",
+     "start": 15.018,
+     "end": 15.254
+    },
+    {
+     "text": "one",
+     "start": 15.254,
+     "end": 15.491
+    },
+    {
+     "text": "thing",
+     "start": 15.491,
+     "end": 15.728
+    },
+    {
+     "text": "works...",
+     "start": 15.728,
+     "end": 15.964
+    },
+    {
+     "text": "machine",
+     "start": 16.354,
+     "end": 16.954
+    },
+    {
+     "text": "guns.",
+     "start": 16.954,
+     "end": 17.324
+    }
+   ]
+  },
+  {
+   "id": "sent",
+   "text": "So the army sent Major Meredith, two soldiers, two machine guns...",
+   "start": 17.674,
+   "end": 22.052,
+   "words": [
+    {
+     "text": "So",
+     "start": 17.674,
+     "end": 18.036
+    },
+    {
+     "text": "the",
+     "start": 18.036,
+     "end": 18.398
+    },
+    {
+     "text": "army",
+     "start": 18.398,
+     "end": 18.987
+    },
+    {
+     "text": "sent",
+     "start": 18.987,
+     "end": 19.35
+    },
+    {
+     "text": "Major",
+     "start": 19.35,
+     "end": 19.938
+    },
+    {
+     "text": "Meredith,",
+     "start": 19.938,
+     "end": 20.754
+    },
+    {
+     "text": "two",
+     "start": 20.884,
+     "end": 21.223
+    },
+    {
+     "text": "soldiers,",
+     "start": 21.223,
+     "end": 21.774
+    },
+    {
+     "text": "two",
+     "start": 21.914,
+     "end": 21.952
+    },
+    {
+     "text": "machine",
+     "start": 21.952,
+     "end": 22.014
+    },
+    {
+     "text": "guns...",
+     "start": 22.014,
+     "end": 22.052
+    }
+   ]
+  },
+  {
+   "id": "ammo",
+   "text": "and 10,000 bullets.",
+   "start": 22.252,
+   "end": 23.71,
+   "words": [
+    {
+     "text": "and",
+     "start": 22.252,
+     "end": 22.551
+    },
+    {
+     "text": "10,000",
+     "start": 22.551,
+     "end": 23.224
+    },
+    {
+     "text": "bullets.",
+     "start": 23.224,
+     "end": 23.71
+    }
+   ]
+  },
+  {
+   "id": "easy",
+   "text": "How hard can it be?",
+   "start": 24.01,
+   "end": 25.014,
+   "words": [
+    {
+     "text": "How",
+     "start": 24.01,
+     "end": 24.211
+    },
+    {
+     "text": "hard",
+     "start": 24.211,
+     "end": 24.411
+    },
+    {
+     "text": "can",
+     "start": 24.411,
+     "end": 24.612
+    },
+    {
+     "text": "it",
+     "start": 24.612,
+     "end": 24.813
+    },
+    {
+     "text": "be?",
+     "start": 24.813,
+     "end": 25.014
+    }
+   ]
+  },
+  {
+   "id": "day1",
+   "text": "On day one, the emus split into small groups and ran out of range.",
+   "start": 25.464,
+   "end": 29.594,
+   "words": [
+    {
+     "text": "On",
+     "start": 25.464,
+     "end": 25.684
+    },
+    {
+     "text": "day",
+     "start": 25.684,
+     "end": 25.904
+    },
+    {
+     "text": "one,",
+     "start": 25.904,
+     "end": 26.124
+    },
+    {
+     "text": "the",
+     "start": 26.534,
+     "end": 26.783
+    },
+    {
+     "text": "emus",
+     "start": 26.783,
+     "end": 27.189
+    },
+    {
+     "text": "split",
+     "start": 27.189,
+     "end": 27.439
+    },
+    {
+     "text": "into",
+     "start": 27.439,
+     "end": 27.845
+    },
+    {
+     "text": "small",
+     "start": 27.845,
+     "end": 28.095
+    },
+    {
+     "text": "groups",
+     "start": 28.095,
+     "end": 28.345
+    },
+    {
+     "text": "and",
+     "start": 28.345,
+     "end": 28.595
+    },
+    {
+     "text": "ran",
+     "start": 28.595,
+     "end": 28.844
+    },
+    {
+     "text": "out",
+     "start": 28.844,
+     "end": 29.094
+    },
+    {
+     "text": "of",
+     "start": 29.094,
+     "end": 29.344
+    },
+    {
+     "text": "range.",
+     "start": 29.344,
+     "end": 29.594
+    }
+   ]
+  },
+  {
+   "id": "dam",
+   "text": "Days later, they ambushed a thousand emus at a dam.",
+   "start": 29.944,
+   "end": 33.082,
+   "words": [
+    {
+     "text": "Days",
+     "start": 29.944,
+     "end": 30.191
+    },
+    {
+     "text": "later,",
+     "start": 30.191,
+     "end": 30.594
+    },
+    {
+     "text": "they",
+     "start": 30.754,
+     "end": 30.976
+    },
+    {
+     "text": "ambushed",
+     "start": 30.976,
+     "end": 31.474
+    },
+    {
+     "text": "a",
+     "start": 31.474,
+     "end": 31.696
+    },
+    {
+     "text": "thousand",
+     "start": 31.696,
+     "end": 32.057
+    },
+    {
+     "text": "emus",
+     "start": 32.057,
+     "end": 32.417
+    },
+    {
+     "text": "at",
+     "start": 32.417,
+     "end": 32.639
+    },
+    {
+     "text": "a",
+     "start": 32.639,
+     "end": 32.86
+    },
+    {
+     "text": "dam.",
+     "start": 32.86,
+     "end": 33.082
+    }
+   ]
+  },
+  {
+   "id": "jam",
+   "text": "About twelve shots in... the gun jammed.",
+   "start": 33.332,
+   "end": 35.831,
+   "words": [
+    {
+     "text": "About",
+     "start": 33.332,
+     "end": 33.74
+    },
+    {
+     "text": "twelve",
+     "start": 33.74,
+     "end": 33.99
+    },
+    {
+     "text": "shots",
+     "start": 33.99,
+     "end": 34.241
+    },
+    {
+     "text": "in...",
+     "start": 34.241,
+     "end": 34.492
+    },
+    {
+     "text": "the",
+     "start": 34.802,
+     "end": 35.086
+    },
+    {
+     "text": "gun",
+     "start": 35.086,
+     "end": 35.37
+    },
+    {
+     "text": "jammed.",
+     "start": 35.37,
+     "end": 35.831
+    }
+   ]
+  },
+  {
+   "id": "notnow",
+   "text": "Not now, not now!",
+   "start": 36.031,
+   "end": 36.972,
+   "words": [
+    {
+     "text": "Not",
+     "start": 36.031,
+     "end": 36.266
+    },
+    {
+     "text": "now,",
+     "start": 36.266,
+     "end": 36.502
+    },
+    {
+     "text": "not",
+     "start": 36.502,
+     "end": 36.737
+    },
+    {
+     "text": "now!",
+     "start": 36.737,
+     "end": 36.972
+    }
+   ]
+  },
+  {
+   "id": "truck",
+   "text": "So they put a machine gun on a truck.",
+   "start": 37.372,
+   "end": 39.324,
+   "words": [
+    {
+     "text": "So",
+     "start": 37.372,
+     "end": 37.575
+    },
+    {
+     "text": "they",
+     "start": 37.575,
+     "end": 37.778
+    },
+    {
+     "text": "put",
+     "start": 37.778,
+     "end": 37.981
+    },
+    {
+     "text": "a",
+     "start": 37.981,
+     "end": 38.183
+    },
+    {
+     "text": "machine",
+     "start": 38.183,
+     "end": 38.513
+    },
+    {
+     "text": "gun",
+     "start": 38.513,
+     "end": 38.716
+    },
+    {
+     "text": "on",
+     "start": 38.716,
+     "end": 38.918
+    },
+    {
+     "text": "a",
+     "start": 38.918,
+     "end": 39.121
+    },
+    {
+     "text": "truck.",
+     "start": 39.121,
+     "end": 39.324
+    }
+   ]
+  },
+  {
+   "id": "slow",
+   "text": "But the truck couldn't keep up, and the ride was too bumpy to aim.",
+   "start": 39.574,
+   "end": 43.107,
+   "words": [
+    {
+     "text": "But",
+     "start": 39.574,
+     "end": 39.766
+    },
+    {
+     "text": "the",
+     "start": 39.766,
+     "end": 39.957
+    },
+    {
+     "text": "truck",
+     "start": 39.957,
+     "end": 40.149
+    },
+    {
+     "text": "couldn't",
+     "start": 40.149,
+     "end": 40.341
+    },
+    {
+     "text": "keep",
+     "start": 40.341,
+     "end": 40.532
+    },
+    {
+     "text": "up,",
+     "start": 40.532,
+     "end": 40.724
+    },
+    {
+     "text": "and",
+     "start": 41.144,
+     "end": 41.372
+    },
+    {
+     "text": "the",
+     "start": 41.372,
+     "end": 41.599
+    },
+    {
+     "text": "ride",
+     "start": 41.599,
+     "end": 41.827
+    },
+    {
+     "text": "was",
+     "start": 41.827,
+     "end": 42.054
+    },
+    {
+     "text": "too",
+     "start": 42.054,
+     "end": 42.282
+    },
+    {
+     "text": "bumpy",
+     "start": 42.282,
+     "end": 42.651
+    },
+    {
+     "text": "to",
+     "start": 42.651,
+     "end": 42.879
+    },
+    {
+     "text": "aim.",
+     "start": 42.879,
+     "end": 43.107
+    }
+   ]
+  },
+  {
+   "id": "report",
+   "text": "Meredith reported 986 kills, for 9,860 bullets.",
+   "start": 43.507,
+   "end": 49.951,
+   "words": [
+    {
+     "text": "Meredith",
+     "start": 43.507,
+     "end": 44.176
+    },
+    {
+     "text": "reported",
+     "start": 44.176,
+     "end": 44.846
+    },
+    {
+     "text": "986",
+     "start": 44.846,
+     "end": 46.259
+    },
+    {
+     "text": "kills,",
+     "start": 46.259,
+     "end": 46.557
+    },
+    {
+     "text": "for",
+     "start": 46.967,
+     "end": 47.313
+    },
+    {
+     "text": "9,860",
+     "start": 47.313,
+     "end": 49.389
+    },
+    {
+     "text": "bullets.",
+     "start": 49.389,
+     "end": 49.951
+    }
+   ]
+  },
+  {
+   "id": "ten",
+   "text": "Ten bullets per bird.",
+   "start": 50.251,
+   "end": 51.55,
+   "words": [
+    {
+     "text": "Ten",
+     "start": 50.251,
+     "end": 50.532
+    },
+    {
+     "text": "bullets",
+     "start": 50.532,
+     "end": 50.988
+    },
+    {
+     "text": "per",
+     "start": 50.988,
+     "end": 51.269
+    },
+    {
+     "text": "bird.",
+     "start": 51.269,
+     "end": 51.55
+    }
+   ]
+  },
+  {
+   "id": "quote",
+   "text": "He said with soldiers who could take bullets like these birds, he could face any army in the world.",
+   "start": 52.0,
+   "end": 57.952,
+   "words": [
+    {
+     "text": "He",
+     "start": 52.0,
+     "end": 52.261
+    },
+    {
+     "text": "said",
+     "start": 52.261,
+     "end": 52.523
+    },
+    {
+     "text": "with",
+     "start": 52.523,
+     "end": 52.784
+    },
+    {
+     "text": "soldiers",
+     "start": 52.784,
+     "end": 53.208
+    },
+    {
+     "text": "who",
+     "start": 53.208,
+     "end": 53.47
+    },
+    {
+     "text": "could",
+     "start": 53.47,
+     "end": 53.731
+    },
+    {
+     "text": "take",
+     "start": 53.731,
+     "end": 53.992
+    },
+    {
+     "text": "bullets",
+     "start": 53.992,
+     "end": 54.416
+    },
+    {
+     "text": "like",
+     "start": 54.416,
+     "end": 54.678
+    },
+    {
+     "text": "these",
+     "start": 54.678,
+     "end": 54.939
+    },
+    {
+     "text": "birds,",
+     "start": 54.939,
+     "end": 55.2
+    },
+    {
+     "text": "he",
+     "start": 55.33,
+     "end": 55.614
+    },
+    {
+     "text": "could",
+     "start": 55.614,
+     "end": 55.897
+    },
+    {
+     "text": "face",
+     "start": 55.897,
+     "end": 56.18
+    },
+    {
+     "text": "any",
+     "start": 56.18,
+     "end": 56.641
+    },
+    {
+     "text": "army",
+     "start": 56.641,
+     "end": 57.102
+    },
+    {
+     "text": "in",
+     "start": 57.102,
+     "end": 57.385
+    },
+    {
+     "text": "the",
+     "start": 57.385,
+     "end": 57.669
+    },
+    {
+     "text": "world.",
+     "start": 57.669,
+     "end": 57.952
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "text": "In December, the soldiers went home.",
+   "start": 58.352,
+   "end": 60.473,
+   "words": [
+    {
+     "text": "In",
+     "start": 58.352,
+     "end": 58.558
+    },
+    {
+     "text": "December,",
+     "start": 58.558,
+     "end": 59.022
+    },
+    {
+     "text": "the",
+     "start": 59.202,
+     "end": 59.477
+    },
+    {
+     "text": "soldiers",
+     "start": 59.477,
+     "end": 59.924
+    },
+    {
+     "text": "went",
+     "start": 59.924,
+     "end": 60.198
+    },
+    {
+     "text": "home.",
+     "start": 60.198,
+     "end": 60.473
+    }
+   ]
+  },
+  {
+   "id": "stayed",
+   "text": "The emus stayed.",
+   "start": 60.823,
+   "end": 61.908,
+   "words": [
+    {
+     "text": "The",
+     "start": 60.823,
+     "end": 61.123
+    },
+    {
+     "text": "emus",
+     "start": 61.123,
+     "end": 61.609
+    },
+    {
+     "text": "stayed.",
+     "start": 61.609,
+     "end": 61.908
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Follow for more history that sounds fake.",
+   "start": 62.508,
+   "end": 64.893,
+   "words": [
+    {
+     "text": "Follow",
+     "start": 62.508,
+     "end": 62.945
+    },
+    {
+     "text": "for",
+     "start": 62.945,
+     "end": 63.214
+    },
+    {
+     "text": "more",
+     "start": 63.214,
+     "end": 63.482
+    },
+    {
+     "text": "history",
+     "start": 63.482,
+     "end": 64.087
+    },
+    {
+     "text": "that",
+     "start": 64.087,
+     "end": 64.356
+    },
+    {
+     "text": "sounds",
+     "start": 64.356,
+     "end": 64.625
+    },
+    {
+     "text": "fake.",
+     "start": 64.625,
+     "end": 64.893
+    }
+   ]
+  }
+ ]
+}

@@ -20,6 +20,11 @@ for (const frame of frames) {
 	files.push(output);
 	console.log('rendered', frame);
 }
+if (files.length === 1) {
+	fs.copyFileSync(files[0], 'out/preview/sheet.png');
+	console.log('out/preview/sheet.png');
+	process.exit(0);
+}
 const cols = Math.min(6, files.length);
 execSync(`ffmpeg -v error -y ${files.map((f) => `-i ${f}`).join(' ')} -filter_complex "${files.map((_, i) => `[${i}]`).join('')}xstack=inputs=${files.length}:layout=${files.map((_, i) => `${(i % cols) * 432}_${Math.floor(i / cols) * 768}`).join('|')}:fill=black" out/preview/sheet.png`);
 console.log('out/preview/sheet.png');

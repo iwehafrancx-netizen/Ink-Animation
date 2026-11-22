@@ -61,7 +61,7 @@ const Fade: React.FC<{frames: number; children: React.ReactNode}> = ({frames, ch
 	return <AbsoluteFill style={{opacity}}>{children}</AbsoluteFill>;
 };
 
-export const ShotStack: React.FC<{shots: Shot[]; tl: Timeline}> = ({shots, tl}) => {
+export const ShotStack: React.FC<{shots: Shot[]; tl: Timeline; real?: boolean}> = ({shots, tl, real = false}) => {
 	const {width, height, durationInFrames} = useVideoConfig();
 	const starts = shots.map((s, i) => (i === 0 ? 0 : tl.frame(s.at)));
 	return (
@@ -74,7 +74,7 @@ export const ShotStack: React.FC<{shots: Shot[]; tl: Timeline}> = ({shots, tl}) 
 				return (
 					<Sequence key={i} from={start} durationInFrames={dur} name={`Shot ${i + 1} (${String(shot.at)})`}>
 						<Fade frames={i === 0 ? 0 : shot.fade ?? 6}>
-							<ThreeCanvas width={width} height={height} flat gl={{antialias: true, preserveDrawingBuffer: true}} camera={{fov: 42, position: [0, 1.6, 6]}}>
+							<ThreeCanvas width={width} height={height} flat={!real} shadows={real ? 'soft' : false} gl={{antialias: true, preserveDrawingBuffer: true}} camera={{fov: 42, position: [0, 1.6, 6]}}>
 								<ShotScene shot={shot} dur={dur} start={start} tl={tl} />
 							</ThreeCanvas>
 						</Fade>
