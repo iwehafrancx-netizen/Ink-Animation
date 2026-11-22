@@ -7,7 +7,7 @@ import React from 'react';
 import {useCurrentFrame} from 'remotion';
 import * as THREE from 'three';
 import {hash} from '../draw/util';
-import {Box, Crate, Cyl, Dam, Farmhouse, Fence, Glow, GumTree, Sky, SunLight, Terrain, TimeOfDay, TIMES, WaterTank, Wheat, Windmill} from './World';
+import {Box, Crate, Cyl, Dam, Farmhouse, Fence, Glow, GroundDetail, GumTree, Sky, SunLight, Terrain, TimeOfDay, TIMES, WaterTank, Wheat, Windmill} from './World';
 import {fabric, labelTex, planks, speckle, tex} from './tex';
 
 type V3 = [number, number, number];
@@ -28,6 +28,7 @@ export const FarmSet: React.FC<{
 		<Terrain time={time} dam={dam} />
 		{wheat && <Wheat area={wheat} clear={clear} color={time === 'sunset' ? '#e0a454' : '#e2bd62'} count={16000} />}
 		{dam && <Dam position={dam} />}
+		<GroundDetail center={focus} radius={16} clear={dam ? [[dam[0], dam[2], 10.5]] : []} />
 		<Fence z={-27} x0={-40} x1={40} />
 		{house && (
 			<>

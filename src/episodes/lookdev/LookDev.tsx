@@ -1,33 +1,39 @@
 import React from 'react';
-import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
+import {useCurrentFrame} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import {CameraRig} from '../../engine/three/Camera';
 import {FarmSet, TentSet} from '../../engine/real/Sets';
-import {Stick, EmuR} from '../../engine/real/Actors';
+import {Puppet3D} from '../../engine/real/Puppet3D';
 import {SLook} from '../../engine/draw/stickman';
 import {EpisodeFrame} from '../../engine/EpisodeFrame';
 
-const MER: SLook = {shirt:'#8a7a4c',outfit:'officer',hair:'short',hairColor:'#4a3020',hat:'peaked',mustache:true};
-const SOLA: SLook = {shirt:'#a68c5a',outfit:'army',hair:'mop',hairColor:'#6b3f1f',hat:'slouch'};
-const SOLB: SLook = {shirt:'#9c8656',outfit:'army',hair:'mop',hairColor:'#2a1d14',hat:'slouch'};
+const MER: SLook = {shirt:'#857548',outfit:'officer',hair:'short',hairColor:'#4a3020',hat:'peaked',mustache:true};
+const MAC: SLook = {shirt:'#a68c5a',outfit:'army',hair:'mop',hairColor:'#7a4a24',hat:'slouch'};
+const JIM: SLook = {shirt:'#958052',outfit:'army',hair:'mop',hairColor:'#2a1d14',hat:'slouch'};
+const FARMER: SLook = {shirt:'#c0392b',outfit:'farmer',hair:'mop',hairColor:'#8a5a2b',hat:'straw',pattern:'plaid'};
 
 const Shot: React.FC<{i: number}> = ({i}) => (
 	<ThreeCanvas width={1080} height={1920} shadows="soft" gl={{antialias: true, preserveDrawingBuffer: true}} camera={{fov: 42, position: [0, 1.6, 6]}}>
 		{i === 0 && (
-			<CameraRig dur={30} keys={[{pos: [0.3, 1.6, 6.2], look: [0, 1.35, 0]}]}>
-				<FarmSet time="golden" clear={[[0, 0.2, 2.6], [0, 5, 2.2]]}>
-					<Stick look={SOLA} position={[-1.3, 0, -0.4]} seed={2} state={{eyes: 'lidded', brows: 0.6, mouth: 'flat', pose: 'hold', held: 'gun'}} />
-					<Stick look={MER} position={[0, 0, 0.3]} seed={1} state={{eyes: 'lidded', brows: 0.8, mouth: 'frown', pose: 'salute'}} />
-					<Stick look={SOLB} position={[1.3, 0, -0.4]} seed={3} state={{eyes: 'dot', brows: 0.4, mouth: 'smirk', pose: 'hold', held: 'gun', face: -0.5}} />
-					<EmuR position={[3.5, 0, -4]} seed={4} state={{eye: 'smug', chew: true}} flip />
+			<CameraRig dur={30} keys={[{pos: [0.4, 1.5, 4.6], look: [0, 1.15, 0]}]}>
+				<FarmSet time="golden">
+					<Puppet3D look={MAC} position={[-0.75, 0, -0.3]} seed={2} state={{eyes: 'lidded', brows: 0.6, mouth: 'flat', pose: 'hold', held: 'gun', face: 0.3}} />
+					<Puppet3D look={MER} position={[0, 0, 0.2]} seed={1} state={{eyes: 'lidded', brows: 0.8, mouth: 'frown', pose: 'salute'}} />
+					<Puppet3D look={FARMER} position={[0.75, 0, -0.3]} seed={6} state={{eyes: 'wide', brows: -0.8, mouth: 'open', pose: 'head', stress: 1, face: -0.3}} />
 				</FarmSet>
 			</CameraRig>
 		)}
 		{i === 1 && (
-			<CameraRig dur={30} keys={[{pos: [0.6, 1.65, 3.4], look: [0, 1.2, -1.4]}]}>
+			<CameraRig dur={30} keys={[{pos: [0.7, 1.55, 2.0], look: [0, 1.25, 0]}]}>
+				<FarmSet time="day">
+					<Puppet3D look={JIM} position={[0, 0, 0]} seed={3} state={{eyes: 'squeeze', brows: 1, mouth: 'shout', pose: 'hold', held: 'gun', face: 0.4, sweat: 1, flash: 1, smoke: 1}} />
+				</FarmSet>
+			</CameraRig>
+		)}
+		{i === 2 && (
+			<CameraRig dur={30} keys={[{pos: [0.5, 1.6, 2.6], look: [0, 1.25, -1.9]}]}>
 				<TentSet>
-					<Stick look={MER} position={[0.2, 0, -2.2]} seed={1} tint="#ffe2c4" state={{eyes: 'lidded', brows: 0.4, mouth: 'smirk', pose: 'write', held: 'pen', face: -0.3}} />
-					<Stick look={SOLA} position={[-1.6, 0, -0.6]} seed={2} tint="#ffe2c4" state={{eyes: 'dot', brows: -0.3, mouth: 'open', pose: 'shrug', face: 0.5}} />
+					<Puppet3D look={MER} position={[0.1, 0, -2.15]} seed={1} state={{eyes: 'lidded', brows: 0.3, mouth: 'smirk', pose: 'write', held: 'pen', face: -0.3, browCock: 0.6}} />
 				</TentSet>
 			</CameraRig>
 		)}
@@ -38,7 +44,7 @@ export const LookDev: React.FC = () => {
 	const f = useCurrentFrame();
 	return (
 		<EpisodeFrame>
-			<Shot i={f < 10 ? 0 : 1} />
+			<Shot i={f < 7 ? 0 : f < 14 ? 1 : 2} />
 		</EpisodeFrame>
 	);
 };

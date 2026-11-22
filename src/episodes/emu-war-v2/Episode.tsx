@@ -11,7 +11,8 @@ import {Captions} from '../../engine/Captions';
 import {EpisodeFrame} from '../../engine/EpisodeFrame';
 import {SLook, SState} from '../../engine/draw/stickman';
 import {EmuState} from '../../engine/draw/emu';
-import {EmuR, Stick} from '../../engine/real/Actors';
+import {Stick3D as Stick} from '../../engine/real/Puppet3D';
+import {Emu3D as EmuR} from '../../engine/real/Emu3D';
 import {FarmSet, TentSet} from '../../engine/real/Sets';
 import {Crate, Truck} from '../../engine/real/World';
 import {labelTex, tex} from '../../engine/real/tex';
@@ -31,9 +32,6 @@ const JIM: SLook = {shirt: '#958052', outfit: 'army', hair: 'mop', hairColor: '#
 const FARMER: SLook = {shirt: '#c0392b', outfit: 'farmer', hair: 'mop', hairColor: '#8a5a2b', hat: 'straw', pattern: 'plaid'};
 const VET: SLook = {shirt: '#6e7d5a', outfit: 'vest', hair: 'short', hairColor: '#cfcfcf', hat: 'slouch', pattern: 'stripes', beard: true};
 
-const TENT = '#ffdcb8';
-const GOLD = '#fff1e2';
-const DUSK = '#ffd2b4';
 
 // ---------------- helpers ----------------
 const rnd = (i: number, k: number, seed: number) => {
@@ -104,9 +102,9 @@ const SHOTS: Shot[] = [
 		scene: (c) => (
 			<FarmSet time="golden" clear={[[0, 0.1, 2.4], [0, 5, 2.2]]} focus={[0, 0, 0]}>
 				<Truck position={[-5.5, 0, -3.5]} rotY={0.5} />
-				<Stick look={MAC} position={[-1.3, 0, -0.5]} seed={2} tint={GOLD} state={{eyes: 'lidded', brows: 0.6, mouth: 'flat', pose: 'hold', held: 'gun', face: 0.2}} />
-				<Stick look={JIM} position={[1.3, 0, -0.5]} seed={3} tint={GOLD} state={{eyes: 'lidded', brows: 0.6, mouth: 'flat', pose: 'hold', held: 'gun', face: -0.2}} />
-				<Stick look={MER} position={[0, 0, 0.3]} seed={1} tint={GOLD} state={swap(c, 'hook@3', {eyes: 'lidded', brows: 0.8, mouth: 'flat', pose: 'hips'}, {eyes: 'lidded', brows: 0.9, mouth: 'flat', pose: 'salute'})} />
+				<Stick look={MAC} position={[-1.3, 0, -0.5]} seed={2} state={{eyes: 'lidded', brows: 0.6, mouth: 'flat', pose: 'hold', held: 'gun', face: 0.2}} />
+				<Stick look={JIM} position={[1.3, 0, -0.5]} seed={3} state={{eyes: 'lidded', brows: 0.6, mouth: 'flat', pose: 'hold', held: 'gun', face: -0.2}} />
+				<Stick look={MER} position={[0, 0, 0.3]} seed={1} state={swap(c, 'hook@3', {eyes: 'lidded', brows: 0.8, mouth: 'flat', pose: 'hips'}, {eyes: 'lidded', brows: 0.9, mouth: 'flat', pose: 'salute'})} />
 			</FarmSet>
 		),
 	},
@@ -124,7 +122,6 @@ const SHOTS: Shot[] = [
 					look={MER}
 					position={[0, 0, 0.3]}
 					seed={1}
-					tint={GOLD}
 					state={(f) =>
 						f < c.at('hook@11')
 							? {eyes: 'lidded', brows: 0.9, mouth: 'smirk', pose: 'hips'}
@@ -139,14 +136,14 @@ const SHOTS: Shot[] = [
 		at: 'enemy',
 		fade: 0,
 		cam: [
-			{pos: [0.2, 0.9, 4.0], look: [0.1, 1.5, 0]},
-			{pos: [0.15, 1.0, 3.1], look: [0.1, 1.6, 0]},
+			{pos: [0.3, 1.0, 4.8], look: [0.3, 1.35, 0]},
+			{pos: [0.3, 1.1, 4.0], look: [0.3, 1.45, 0]},
 		],
 		scene: (c) => (
 			<FarmSet time="golden" clear={[[0.3, 0, 1.6]]} focus={[0, 0, 0]}>
-				<EmuR position={[0.3, 0, 0]} seed={4} height={2.3} tint={GOLD} state={(f) => ({eye: f > c.at('enemy@2') ? 'smug' : 'dot', chew: true})} />
+				<EmuR position={[0.3, 0, 0]} seed={4} height={2.3} state={(f) => ({eye: f > c.at('enemy@2') ? 'smug' : 'dot', chew: true})} />
 				{herd(5, 11, [-7, 7, -9, -4]).map((e) => (
-					<EmuR key={e.seed} position={[e.x, 0, e.z]} seed={e.seed} flip={e.flip} tint={GOLD} state={(f) => peck(f, e.ph)} />
+					<EmuR key={e.seed} position={[e.x, 0, e.z]} seed={e.seed} flip={e.flip} state={(f) => peck(f, e.ph)} />
 				))}
 			</FarmSet>
 		),
@@ -162,7 +159,7 @@ const SHOTS: Shot[] = [
 		scene: () => (
 			<FarmSet time="golden" focus={[0, 0, -8]} shadowArea={30}>
 				{H_INVADE.map((e) => (
-					<EmuR key={e.seed} position={[e.x, 0, e.z]} seed={e.seed} height={e.h} flip={e.flip} tint={GOLD} state={(f) => peck(f, e.ph)} />
+					<EmuR key={e.seed} position={[e.x, 0, e.z]} seed={e.seed} height={e.h} flip={e.flip} state={(f) => peck(f, e.ph)} />
 				))}
 			</FarmSet>
 		),
@@ -181,11 +178,10 @@ const SHOTS: Shot[] = [
 					look={FARMER}
 					position={[-0.3, 0, 0.2]}
 					seed={6}
-					tint={GOLD}
 					state={swap(c, 'invade@10', {eyes: 'wide', brows: -0.8, mouth: 'o', pose: 'down', face: 0.4}, {eyes: 'squeeze', brows: 1, mouth: 'shout', pose: 'head', stress: 1, face: 0.2})}
 				/>
-				<EmuR position={[1.8, 0, -1.2]} seed={8} tint={GOLD} state={{eye: 'smug', chew: true}} />
-				<EmuR position={[-2.6, 0, -3]} seed={9} tint={GOLD} state={(f) => peck(f, 1)} flip />
+				<EmuR position={[1.8, 0, -1.2]} seed={8} state={{eye: 'smug', chew: true}} />
+				<EmuR position={[-2.6, 0, -3]} seed={9} state={(f) => peck(f, 1)} flip />
 			</FarmSet>
 		),
 	},
@@ -205,14 +201,12 @@ const SHOTS: Shot[] = [
 						look={FARMER}
 						position={[-0.45, 0, 6.2]}
 						seed={6}
-						tint={GOLD}
 						state={(f) => (f < g ? {eyes: 'dot', brows: 0.2, mouth: 'flat', pose: 'hips', face: 0.5} : {eyes: 'lidded', brows: 0.7, mouth: 'teeth', pose: 'hips', face: 0.6, browCock: 1})}
 					/>
 					<Stick
 						look={VET}
 						position={[0.45, 0, 6.0]}
 						seed={12}
-						tint={GOLD}
 						state={(f) =>
 							f < c.at('farmers@3')
 								? {eyes: 'dot', brows: 0, mouth: 'flat', pose: 'down', face: -0.5}
@@ -235,7 +229,7 @@ const SHOTS: Shot[] = [
 		],
 		scene: (c) => (
 			<TentSet>
-				<Stick look={MER} position={[0, 0, -2.25]} seed={1} tint={TENT} state={swap(c, 'sent@5', {eyes: 'dot', brows: 0.4, mouth: 'flat', pose: 'down'}, {eyes: 'lidded', brows: 0.9, mouth: 'smirk', pose: 'salute'})} />
+				<Stick look={MER} position={[0, 0, -2.25]} seed={1} state={swap(c, 'sent@5', {eyes: 'dot', brows: 0.4, mouth: 'flat', pose: 'down'}, {eyes: 'lidded', brows: 0.9, mouth: 'smirk', pose: 'salute'})} />
 			</TentSet>
 		),
 	},
@@ -249,8 +243,8 @@ const SHOTS: Shot[] = [
 		],
 		scene: (c) => (
 			<TentSet>
-				<Stick look={MAC} position={[-0.5, 0, 0.2]} seed={2} tint={TENT} state={(f) => ({eyes: 'dot', brows: 0.3, mouth: f > c.at('sent@8') ? 'grin' : 'smile', pose: 'hold', held: f > c.at('sent@8') ? 'gun' : 'none', face: 0.3})} />
-				<Stick look={JIM} position={[0.5, 0, 0.0]} seed={3} tint={TENT} state={(f) => ({eyes: 'dot', brows: 0.3, mouth: f > c.at('sent@9') ? 'grin' : 'smile', pose: 'hold', held: f > c.at('sent@9') ? 'gun' : 'none', face: -0.3})} />
+				<Stick look={MAC} position={[-0.5, 0, 0.2]} seed={2} state={(f) => ({eyes: 'dot', brows: 0.3, mouth: f > c.at('sent@8') ? 'grin' : 'smile', pose: 'hold', held: f > c.at('sent@8') ? 'gun' : 'none', face: 0.3})} />
+				<Stick look={JIM} position={[0.5, 0, 0.0]} seed={3} state={(f) => ({eyes: 'dot', brows: 0.3, mouth: f > c.at('sent@9') ? 'grin' : 'smile', pose: 'hold', held: f > c.at('sent@9') ? 'gun' : 'none', face: -0.3})} />
 			</TentSet>
 		),
 	},
@@ -274,7 +268,7 @@ const SHOTS: Shot[] = [
 		],
 		scene: (c) => (
 			<TentSet>
-				<Stick look={MAC} position={[-0.2, 0, 0.2]} seed={2} tint={TENT} state={{eyes: 'lidded', brows: -0.2, browCock: 1, mouth: 'smirk', talk: c.speaking('easy'), pose: 'hold', held: 'gun', face: 0.45}} />
+				<Stick look={MAC} position={[-0.2, 0, 0.2]} seed={2} state={{eyes: 'lidded', brows: -0.2, browCock: 1, mouth: 'smirk', talk: c.speaking('easy'), pose: 'hold', held: 'gun', face: 0.45}} />
 			</TentSet>
 		),
 	},
@@ -306,7 +300,6 @@ const SHOTS: Shot[] = [
 								<EmuR
 									key={seed}
 									seed={seed}
-									tint={GOLD}
 									flip={g.dx > 0}
 									position={[bx + g.dx * run * 0.1, 0, bz + g.dz * run * 0.1]}
 									state={(f) => (f < go ? {eye: 'wide', peck: 0} : {run: (f - go) * 0.6 + k, eye: 'dot'})}
@@ -314,8 +307,8 @@ const SHOTS: Shot[] = [
 							);
 						}),
 					)}
-					<Stick look={MAC} position={[-0.55, 0, 3.2]} seed={2} tint={GOLD} state={swap(c, 'day1@9', {eyes: 'lidded', brows: 0.7, mouth: 'flat', pose: 'hold', held: 'gun', face: -0.6}, {eyes: 'wide', brows: -0.8, mouth: 'o', pose: 'shrug', face: -0.4, sweat: 0.8})} />
-					<Stick look={JIM} position={[0.55, 0, 3.0]} seed={3} tint={GOLD} state={swap(c, 'day1@10', {eyes: 'lidded', brows: 0.7, mouth: 'flat', pose: 'hold', held: 'gun', face: 0.6}, {eyes: 'wide', brows: -0.9, mouth: 'wavy', pose: 'hold', held: 'gun', face: 0.4})} />
+					<Stick look={MAC} position={[-0.55, 0, 3.2]} seed={2} state={swap(c, 'day1@9', {eyes: 'lidded', brows: 0.7, mouth: 'flat', pose: 'hold', held: 'gun', face: -0.6}, {eyes: 'wide', brows: -0.8, mouth: 'o', pose: 'shrug', face: -0.4, sweat: 0.8})} />
+					<Stick look={JIM} position={[0.55, 0, 3.0]} seed={3} state={swap(c, 'day1@10', {eyes: 'lidded', brows: 0.7, mouth: 'flat', pose: 'hold', held: 'gun', face: 0.6}, {eyes: 'wide', brows: -0.9, mouth: 'wavy', pose: 'hold', held: 'gun', face: 0.4})} />
 				</FarmSet>
 			);
 		},
@@ -443,7 +436,7 @@ const SHOTS: Shot[] = [
 		],
 		scene: () => (
 			<TentSet>
-				<Stick look={MER} position={[0.1, 0, -2.15]} seed={1} tint={TENT} state={{eyes: 'lidded', brows: 0.3, mouth: 'smirk', pose: 'write', held: 'pen', face: -0.2, browCock: 0.6}} />
+				<Stick look={MER} position={[0.1, 0, -2.15]} seed={1} state={{eyes: 'lidded', brows: 0.3, mouth: 'smirk', pose: 'write', held: 'pen', face: -0.2, browCock: 0.6}} />
 			</TentSet>
 		),
 	},
@@ -487,10 +480,9 @@ const SHOTS: Shot[] = [
 					look={MER}
 					position={[-0.45, 0, 0.4]}
 					seed={1}
-					tint={GOLD}
 					state={swap(c, 'quote@13', {eyes: 'lidded', brows: -0.3, mouth: 'flat', pose: 'think', face: 0.6}, {eyes: 'lidded', brows: 0.9, mouth: 'teeth', pose: 'fist', face: 0.2})}
 				/>
-				<EmuR position={[0.7, 0, -1.0]} seed={4} tint={GOLD} state={(f) => ({eye: f > c.at('quote@9') ? 'smug' : 'dot', chew: true})} />
+				<EmuR position={[0.7, 0, -1.0]} seed={4} state={(f) => ({eye: f > c.at('quote@9') ? 'smug' : 'dot', chew: true})} />
 			</FarmSet>
 		),
 	},
@@ -507,9 +499,9 @@ const SHOTS: Shot[] = [
 			return (
 				<FarmSet time="sunset" focus={[0, 0, 7]}>
 					<Truck position={[wx(-3) - c.f * 0.01, 0, 6.6]} rotY={Math.PI} roll={c.f * 0.06} />
-					<Stick look={MER} position={[wx(1.2), 0, 7.6]} seed={1} tint={DUSK} flip state={(f) => ({eyes: 'lidded', brows: -0.6, mouth: 'frown', walk: f * 0.32, face: -0.5})} />
-					<Stick look={MAC} position={[wx(2.6), 0, 7.8]} seed={2} tint={DUSK} flip state={(f) => ({eyes: 'lidded', brows: -0.6, mouth: 'frown', walk: f * 0.32 + 1, pose: 'hold', held: 'gun', face: -0.5})} />
-					<Stick look={JIM} position={[wx(4.0), 0, 7.6]} seed={3} tint={DUSK} flip state={(f) => ({eyes: 'closed', brows: -0.8, mouth: 'wavy', walk: f * 0.32 + 2, pose: 'hold', held: 'gun', face: -0.5, smoke: 0.6})} />
+					<Stick look={MER} position={[wx(1.2), 0, 7.6]} seed={1} flip state={(f) => ({eyes: 'lidded', brows: -0.6, mouth: 'frown', walk: f * 0.32, face: -0.5})} />
+					<Stick look={MAC} position={[wx(2.6), 0, 7.8]} seed={2} flip state={(f) => ({eyes: 'lidded', brows: -0.6, mouth: 'frown', walk: f * 0.32 + 1, pose: 'hold', held: 'gun', face: -0.5})} />
+					<Stick look={JIM} position={[wx(4.0), 0, 7.6]} seed={3} flip state={(f) => ({eyes: 'closed', brows: -0.8, mouth: 'wavy', walk: f * 0.32 + 2, pose: 'hold', held: 'gun', face: -0.5, smoke: 0.6})} />
 				</FarmSet>
 			);
 		},
@@ -519,15 +511,15 @@ const SHOTS: Shot[] = [
 		at: 'stayed',
 		fade: 8,
 		cam: [
-			{pos: [0.4, 1.55, 4.8], look: [0.15, 1.6, 0]},
-			{pos: [0.25, 1.6, 3.9], look: [0.1, 1.72, 0], at: 'cta'},
-			{pos: [0.2, 1.62, 3.6], look: [0.1, 1.75, 0], t: 1},
+			{pos: [0.5, 1.5, 5.4], look: [0.3, 1.45, 0]},
+			{pos: [0.4, 1.55, 4.5], look: [0.3, 1.55, 0], at: 'cta'},
+			{pos: [0.35, 1.58, 4.2], look: [0.3, 1.6, 0], t: 1},
 		],
 		scene: (c) => (
 			<FarmSet time="sunset" clear={[[0.3, 0, 1.6]]} focus={[0, 0, 0]}>
-				<EmuR position={[0.3, 0, 0]} seed={4} height={2.3} tint={DUSK} state={(f) => ({eye: 'smug', chew: f < c.at('cta'), hat: f > c.at('stayed@2') + 3 ? 'peaked' : 'none'})} />
+				<EmuR position={[0.3, 0, 0]} seed={4} height={2.3} state={(f) => ({eye: 'smug', chew: f < c.at('cta'), hat: f > c.at('stayed@2') + 3 ? 'peaked' : 'none'})} />
 				{H_DUSK.map((e) => (
-					<EmuR key={e.seed} position={[e.x, 0, e.z]} seed={e.seed} flip={e.flip} tint={DUSK} state={(f) => peck(f, e.ph)} />
+					<EmuR key={e.seed} position={[e.x, 0, e.z]} seed={e.seed} flip={e.flip} state={(f) => peck(f, e.ph)} />
 				))}
 			</FarmSet>
 		),

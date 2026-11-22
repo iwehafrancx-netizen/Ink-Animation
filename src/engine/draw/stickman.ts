@@ -231,17 +231,18 @@ export function drawStickman(ctx: Ctx, look: SLook, s: SState, frame: number, se
 	ctx.restore();
 }
 
-function drawOutfit(ctx: Ctx, look: SLook, bp: Path2D, top: number, bot: number) {
+export function drawOutfit(ctx: Ctx, look: SLook, bp: Path2D, top: number, bot: number, flat = false) {
+	const ext = flat ? 1400 : 160;
 	ctx.save();
 	ctx.clip(bp);
 	const base = look.shirt;
 	ctx.fillStyle = base;
-	ctx.fillRect(0, top - 20, SM_W, bot - top + 40);
+	ctx.fillRect(-2000, top - 20, 6000, bot - top + 40);
 	const pat = look.pattern ?? 'none';
 	if (pat === 'stripes') {
 		ctx.strokeStyle = shade(base, 0.82);
 		ctx.lineWidth = 5;
-		for (let x = CX - 160; x < CX + 160; x += 18) {
+		for (let x = CX - ext; x < CX + ext; x += 18) {
 			ctx.beginPath();
 			ctx.moveTo(x, top);
 			ctx.lineTo(x, bot);
@@ -261,7 +262,7 @@ function drawOutfit(ctx: Ctx, look: SLook, bp: Path2D, top: number, bot: number)
 	} else if (pat === 'plaid') {
 		ctx.strokeStyle = 'rgba(40,0,0,0.35)';
 		ctx.lineWidth = 12;
-		for (let x = CX - 160; x < CX + 160; x += 46) {
+		for (let x = CX - ext; x < CX + ext; x += 46) {
 			ctx.beginPath();
 			ctx.moveTo(x, top);
 			ctx.lineTo(x, bot);
@@ -269,14 +270,14 @@ function drawOutfit(ctx: Ctx, look: SLook, bp: Path2D, top: number, bot: number)
 		}
 		for (let y = top; y < bot; y += 46) {
 			ctx.beginPath();
-			ctx.moveTo(CX - 160, y);
-			ctx.lineTo(CX + 160, y);
+			ctx.moveTo(CX - ext, y);
+			ctx.lineTo(CX + ext, y);
 			ctx.stroke();
 		}
 	} else if (pat === 'dots') {
 		ctx.fillStyle = shade(base, 1.5);
 		for (let y = top + 10; y < bot; y += 26)
-			for (let x = CX - 150 + ((y / 26) % 2) * 13; x < CX + 150; x += 26) {
+			for (let x = CX - ext + ((y / 26) % 2) * 13; x < CX + ext; x += 26) {
 				ellipse(ctx, x, y, 4, 4);
 				ctx.fill();
 			}
@@ -318,8 +319,8 @@ function drawOutfit(ctx: Ctx, look: SLook, bp: Path2D, top: number, bot: number)
 		}
 		// belt
 		ctx.fillStyle = '#4b3220';
-		ctx.fillRect(CX - 200, bot - 150, 400, 34);
-		ctx.strokeRect(CX - 200, bot - 150, 400, 34);
+		ctx.fillRect(CX - ext - 40, bot - 150, (ext + 40) * 2, 34);
+		ctx.strokeRect(CX - ext - 40, bot - 150, (ext + 40) * 2, 34);
 		roundRect(ctx, CX - 22, bot - 155, 44, 44, 6);
 		inkFill(ctx, '#d1ad55', 4);
 		if (o === 'officer') {
@@ -371,6 +372,10 @@ function drawOutfit(ctx: Ctx, look: SLook, bp: Path2D, top: number, bot: number)
 		}
 	}
 
+	if (flat) {
+		ctx.restore();
+		return;
+	}
 	// soft form shading: light from upper-left
 	const g = ctx.createLinearGradient(CX - BODY_W / 2, 0, CX + BODY_W / 2, 0);
 	g.addColorStop(0, 'rgba(255,255,255,0.10)');
@@ -560,7 +565,7 @@ function drawHatTop(ctx: Ctx, look: SLook, hx: number, hy: number, face: number)
 	}
 }
 
-function drawFace(ctx: Ctx, look: SLook, s: SState, fx: number, hy: number, frame: number, seed: number) {
+export function drawFace(ctx: Ctx, look: SLook, s: SState, fx: number, hy: number, frame: number, seed: number) {
 	const R = HEAD_R;
 	const eyeY = hy - R * 0.02;
 	const dx = R * 0.32;

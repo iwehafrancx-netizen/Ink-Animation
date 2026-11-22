@@ -6,7 +6,7 @@ import {useThree} from '@react-three/fiber';
 import React, {useLayoutEffect, useMemo, useRef} from 'react';
 import {useCurrentFrame} from 'remotion';
 import * as THREE from 'three';
-import {mergeVertices} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+import {mergeGeometries, mergeVertices} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import {hash} from '../draw/util';
 import {bark, cloudTex, corrugated, fbm, labelTex, planks, speckle, tex, weatherboard} from './tex';
 
@@ -16,7 +16,7 @@ export type TimeOfDay = 'day' | 'golden' | 'sunset';
 export const TIMES: Record<TimeOfDay, {top: string; mid: string; horizon: string; ground: string; sun: string; sunI: number; elev: number; az: number; hemiSky: string; hemiGround: string; hemiI: number; fog: string; exposure: number; tint: string}> = {
 	day: {top: '#2a6fc4', mid: '#6fa6df', horizon: '#d9e8f2', ground: '#7a6a45', sun: '#fff1d6', sunI: 3.2, elev: 0.8, az: 0.7, hemiSky: '#bcd7f5', hemiGround: '#6f5f3c', hemiI: 0.9, fog: '#cfdde6', exposure: 1.0, tint: '#ffffff'},
 	golden: {top: '#3c74c4', mid: '#7ea9da', horizon: '#ffd9a8', ground: '#6e5434', sun: '#ffd09a', sunI: 3.2, elev: 0.42, az: 1.15, hemiSky: '#ffd9b5', hemiGround: '#5a4630', hemiI: 0.75, fog: '#ecd0a4', exposure: 1.0, tint: '#fff3e2'},
-	sunset: {top: '#2a3a78', mid: '#b86f86', horizon: '#ffae68', ground: '#4a3428', sun: '#ff9a58', sunI: 2.8, elev: 0.12, az: 2.55, hemiSky: '#ffae90', hemiGround: '#3a2a2a', hemiI: 0.6, fog: '#e39a74', exposure: 1.05, tint: '#ffe2c8'},
+	sunset: {top: '#2a3a78', mid: '#b86f86', horizon: '#ffae68', ground: '#4a3428', sun: '#ffa060', sunI: 3.0, elev: 0.16, az: 1.75, hemiSky: '#ffc0a0', hemiGround: '#5a4038', hemiI: 1.05, fog: '#e39a74', exposure: 1.05, tint: '#ffe2c8'},
 };
 
 export const sunDir = (t: TimeOfDay): V3 => {
@@ -282,10 +282,10 @@ const blobGeo = (seed: number) => {
 export const GumTree: React.FC<{position: V3; s?: number; seed?: number}> = ({position, s = 1, seed = 1}) => {
 	const clumps = useMemo(
 		() =>
-			Array.from({length: 9}, (_, i) => ({
+			Array.from({length: 22}, (_, i) => ({
 				g: blobGeo(seed * 10 + i),
-				p: [(hash(seed * 9 + i) - 0.5) * 4.2, 5.6 + hash(seed * 5 + i) * 2.6, (hash(seed * 7 + i) - 0.5) * 3.2] as V3,
-				r: 1.1 + hash(seed * 3 + i) * 0.9,
+				p: [(hash(seed * 9 + i) - 0.5) * 5.0, 5.2 + hash(seed * 5 + i) * 3.2, (hash(seed * 7 + i) - 0.5) * 3.8] as V3,
+				r: 0.6 + hash(seed * 3 + i) * 0.6,
 				c: ['#7a9455', '#89a063', '#6c8649', '#9aab6c'][i % 4],
 			})),
 		[seed],
@@ -545,3 +545,66 @@ export const Crate: React.FC<{position: V3; rotY?: number; label?: string; sub?:
 		)}
 	</group>
 );
+
+/** Scattered dry grass tufts + rocks around the action area (instanced, cheap). */
+export const GroundDetail: React.FC<{center?: V3; radius?: number; count?: number; clear?: [number, number, number][]}> = ({center = [0, 0, 0], radius = 14, count = 2200, clear = []}) => {
+	const tufts = useRef<THREE.InstancedMesh>(null);
+	const items = useMemo(() => {
+		const out: {x: number; z: number; s: number; r: number; c: number}[] = [];
+		for (let i = 0; out.length < count && i < count * 3; i++) {
+			const a = hash(i * 1.71) * Math.PI * 2;
+			const d = Math.sqrt(hash(i * 2.39)) * radius;
+			const x = center[0] + Math.cos(a) * d;
+			const z = center[2] + Math.sin(a) * d;
+			if (clear.some(([cx, cz, r]) => (x - cx) ** 2 + (z - cz) ** 2 < r * r)) continue;
+			out.push({x, z, s: 0.5 + hash(i * 3.3) * 0.9, r: hash(i * 4.4) * 6.28, c: hash(i * 5.5)});
+		}
+		return out;
+	}, [center[0], center[2], radius, count, clear]);
+	const geo = useMemo(() => {
+		// a tuft = 5 thin blades fanning out
+		const blades: THREE.BufferGeometry[] = [];
+		for (let b = 0; b < 5; b++) {
+			const g = new THREE.ConeGeometry(0.012, 0.32, 3).translate(0, 0.16, 0);
+			g.rotateZ((b - 2) * 0.22);
+			g.rotateY(b * 1.3);
+			blades.push(g);
+		}
+		return mergeGeometries(blades);
+	}, []);
+	const colors = useMemo(() => {
+		const arr = new Float32Array(items.length * 3);
+		const a = new THREE.Color('#b8a25e');
+		const b = new THREE.Color('#7d8a46');
+		items.forEach((it, i) => {
+			const c = a.clone().lerp(b, it.c * 0.7);
+			arr.set([c.r, c.g, c.b], i * 3);
+		});
+		return arr;
+	}, [items]);
+	useLayoutEffect(() => {
+		const d = new THREE.Object3D();
+		items.forEach((it, i) => {
+			d.position.set(it.x, 0, it.z);
+			d.rotation.set(0, it.r, 0);
+			d.scale.setScalar(it.s);
+			d.updateMatrix();
+			tufts.current!.setMatrixAt(i, d.matrix);
+		});
+		tufts.current!.instanceMatrix.needsUpdate = true;
+	}, [items]);
+	const rocks = useMemo(() => Array.from({length: 14}, (_, i) => ({g: blobGeo(40 + i), a: hash(i * 7.7) * Math.PI * 2, d: 3 + hash(i * 8.8) * radius, s: 0.08 + hash(i * 9.9) * 0.2})), [radius]);
+	return (
+		<group>
+			<instancedMesh ref={tufts} args={[geo, undefined, items.length]} castShadow receiveShadow>
+				<instancedBufferAttribute attach="instanceColor" args={[colors, 3]} />
+				<meshStandardMaterial color="#ffffff" roughness={1} />
+			</instancedMesh>
+			{rocks.map((r, i) => (
+				<mesh key={i} geometry={r.g} position={[center[0] + Math.cos(r.a) * r.d, r.s * 0.3, center[2] + Math.sin(r.a) * r.d]} scale={[r.s * 1.4, r.s, r.s * 1.1]} castShadow receiveShadow>
+					<meshStandardMaterial color={['#8a7f70', '#9c8f7c', '#766b5d'][i % 3]} roughness={0.95} />
+				</mesh>
+			))}
+		</group>
+	);
+};
