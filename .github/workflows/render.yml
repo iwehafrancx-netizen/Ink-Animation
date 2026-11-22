@@ -1,0 +1,92 @@
+# FREE render farm: splits a video into parts, renders them on many GitHub computers
+# at the same time, then joins them and adds the voice. Start it from the GitHub app/website:
+# Actions -> "Render video" -> Run workflow.  The finished MP4 appears under the run's "Artifacts".
+name: Render video
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: Composition id (e.g. Lemonade)
+        default: Lemonade
+        required: true
+      voice:
+        description: Voiceover file in the repo
+        default: public/lemonade/voice.wav
+        required: true
+      parts:
+        description: How many computers to use at once (1-20)
+        default: '10'
+        required: true
+      assets:
+        description: Download the Poly Haven realistic assets first (only for episodes that use them)
+        type: boolean
+        default: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          n=${{ inputs.parts }}
+          echo "matrix=$(seq -s, 0 $((n-1)) | sed 's/^/[/;s/$/]/')" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Cache realistic assets
+        if: ${{ inputs.assets }}
+        uses: actions/cache@v4
+        with:
+          path: public/assets
+          key: polyhaven-${{ hashFiles('tools/fetch_assets.py') }}
+      - name: Download realistic assets
+        if: ${{ inputs.assets }}
+        run: sudo apt-get install -y ffmpeg && python3 tools/fetch_assets.py
+      - name: Render part ${{ matrix.part }}
+        run: node tools/render_part.mjs "${{ inputs.composition }}" ${{ matrix.part }} ${{ inputs.parts }} out/part_${{ matrix.part }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.part }}
+          path: out/part_${{ matrix.part }}.mp4
+          if-no-files-found: ignore
+          retention-days: 2
+
+  combine:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          path: parts
+          merge-multiple: true
+      - name: Join parts + add voice at YouTube loudness
+        run: |
+          ls parts | sort -V | sed "s#^#file '$PWD/parts/#;s#\$#'#" > list.txt
+          cat list.txt
+          ffmpeg -v error -y -f concat -safe 0 -i list.txt -i "${{ inputs.voice }}" -map 0:v -map 1:a -c:v copy \
+            -af "loudnorm=I=-14:TP=-1.5:LRA=11" -c:a aac -b:a 192k -ar 48000 -shortest "${{ inputs.composition }}.mp4"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "${{ inputs.composition }}.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.composition }}
+          path: ${{ inputs.composition }}.mp4
+          retention-days: 30
