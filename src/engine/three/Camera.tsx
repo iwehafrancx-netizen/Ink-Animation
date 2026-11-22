@@ -47,8 +47,11 @@ export const CameraRig: React.FC<{keys: CamKey[]; dur: number; shake?: number; c
 	const frame = useCurrentFrame();
 	const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
 	const pose = camAt(keys, frame, dur);
-	const sx = shake ? Math.sin(frame * 2.3) * shake : 0;
-	const sy = shake ? Math.cos(frame * 3.1) * shake : 0;
+	// gentle handheld drift on every shot (a living camera), plus optional impact shake
+	const hx = Math.sin(frame / 37) * 0.012 + Math.sin(frame / 13 + 1) * 0.004;
+	const hy = Math.sin(frame / 41 + 2) * 0.009 + Math.sin(frame / 11) * 0.003;
+	const sx = (shake ? Math.sin(frame * 2.3) * shake : 0) + hx;
+	const sy = (shake ? Math.cos(frame * 3.1) * shake : 0) + hy;
 	camera.position.set(pose.pos[0] + sx, pose.pos[1] + sy, pose.pos[2]);
 	camera.fov = pose.fov;
 	camera.near = 0.05;

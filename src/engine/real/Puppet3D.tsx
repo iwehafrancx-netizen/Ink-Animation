@@ -55,7 +55,12 @@ const resolve = (p?: SPose): {l: V3; r: V3} => {
 	const m = (q: [number, number]): V3 => [(q[0] - 384) / 768, 1.75 - (q[1] / 1536) * 1.75, 0.15];
 	return {l: m(p.l), r: m(p.r)};
 };
-const easeIO = (t: number) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
+const easeIO = (t: number) => {
+	// ease-out with a small overshoot: poses snap in and settle, like hand-made animation
+	const c1 = 1.9;
+	const c3 = c1 + 1;
+	return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+};
 const mix3 = (a: V3, b: V3, k: number): V3 => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
 
 /** 3D two-bone IK with a pole direction (where the elbow/knee should point). */
@@ -442,6 +447,15 @@ export const Puppet3D: React.FC<{
 	let hr = mix3(p0.r, p1.r, k);
 	hl = [hl[0] + idle(1), hl[1] + lift + idle(2), hl[2] + idle(3)];
 	hr = [hr[0] + idle(4), hr[1] + lift + idle(5), hr[2] + idle(6)];
+	// talking: beat gestures with the free hands (not while holding a gun / writing)
+	const hk = s.held ?? 'none';
+	const busy = hk === 'gun' || hk === 'pen' || hk === 'pitchfork' || s.pose === 'salute' || s.pose === 'head';
+	if (s.talk && !busy) {
+		const g1 = Math.sin(frame * 0.32 + seed) * 0.5 + 0.5;
+		const g2 = Math.sin(frame * 0.27 + seed * 2 + 1.3) * 0.5 + 0.5;
+		hr = [hr[0] + 0.12 * g1, hr[1] + 0.22 * g1, hr[2] + 0.14 * g1];
+		hl = [hl[0] - 0.06 * g2, hl[1] + 0.1 * g2, hl[2] + 0.08 * g2];
+	}
 	if (walking && (s.pose ?? 'down') === 'down') {
 		const sw = Math.sin(wp) * 0.16 * stride;
 		hl[2] += sw;
@@ -479,8 +493,12 @@ export const Puppet3D: React.FC<{
 		return {hip, joint, end, side};
 	});
 
-	const headYaw = (s.face ?? 0) * 0.55;
-	const tilt = (s.tilt ?? 0) + noise1(frame / 45, seed + 3) * 0.03;
+	// idle life: slow head turns + nods while talking
+	const headYaw = (s.face ?? 0) * 0.55 + noise1(frame / 70, seed + 11) * 0.12;
+	const nod = s.talk ? Math.sin(frame * 0.45 + seed) * 0.06 : noise1(frame / 55, seed + 5) * 0.04;
+	const tilt = (s.tilt ?? 0) + noise1(frame / 45, seed + 3) * 0.05;
+	// weight shift from foot to foot when standing
+	const sway = walking ? 0 : noise1(frame / 80, seed + 17) * 0.035;
 	const talkBob = s.talk ? Math.abs(Math.sin(frame * 0.55)) * 0.012 : 0;
 	const sq = s.squash ?? 0;
 
@@ -492,7 +510,7 @@ export const Puppet3D: React.FC<{
 					<meshBasicMaterial map={softDisc('rgba(0,0,0,0.7)', 'contact3d')} transparent opacity={0.45} depthWrite={false} />
 				</mesh>
 			)}
-			<group rotation={[0, bodyYaw, s.lean ?? 0]} scale={[scale * (1 + sq * 0.06), scale * (1 - sq * 0.06), scale]} position={[shake, 0, 0]}>
+			<group rotation={[0, bodyYaw, (s.lean ?? 0) + sway]} scale={[scale * (1 + sq * 0.06), scale * (1 - sq * 0.06), scale]} position={[shake, 0, 0]}>
 				{/* legs + shoes */}
 				{legs.map((l) => (
 					<group key={l.side}>
@@ -505,7 +523,7 @@ export const Puppet3D: React.FC<{
 					<meshStandardMaterial map={outfitTex(look)} roughness={0.85} />
 				</mesh>
 				{/* head */}
-				<group position={[0, HEAD_Y + lift + breathe + talkBob, 0]} rotation={[tilt * 0.3, headYaw, tilt]}>
+				<group position={[0, HEAD_Y + lift + breathe + talkBob, 0]} rotation={[tilt * 0.3 + nod, headYaw, tilt]}>
 					<mesh castShadow receiveShadow>
 						<sphereGeometry args={[HEAD_R, 48, 32]} />
 						<meshStandardMaterial color={look.skin ?? '#f6f4ee'} roughness={0.55} />

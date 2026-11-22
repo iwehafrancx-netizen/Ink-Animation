@@ -249,7 +249,7 @@ export const HdriEnv: React.FC<{time: HdriTime; focus?: V3; area?: number}> = ({
 				intensity={cfg.sunI}
 				color={cfg.sun}
 				castShadow
-				shadow-mapSize={[2048, 2048]}
+				shadow-mapSize={[1024, 1024]}
 				shadow-camera-left={-area}
 				shadow-camera-right={area}
 				shadow-camera-top={area}
@@ -306,7 +306,7 @@ const wheatCardTex = (sunset: boolean) =>
 		}
 	});
 
-export const WheatField: React.FC<{area: [number, number, number, number]; count?: number; clear?: [number, number, number][]; sunset?: boolean; height?: number}> = ({area, count = 5200, clear = [], sunset = false, height = 1.0}) => {
+export const WheatField: React.FC<{area: [number, number, number, number]; count?: number; clear?: [number, number, number][]; sunset?: boolean; height?: number}> = ({area, count = 3200, clear = [], sunset = false, height = 1.0}) => {
 	const frame = useCurrentFrame();
 	const ref = useRef<THREE.InstancedMesh>(null);
 	const items = useMemo(() => scatterItems(count, 11, area, {clear, s: [0.8, 1.15]}), [area, count, clear]);
@@ -379,8 +379,8 @@ const loadSet = (id: string, repeat: [number, number]) =>
 export const usePbr = (id: string, repeat: [number, number]) => useAsset<PbrSet>(`pbr:${id}:${repeat}`, () => loadSet(id, repeat));
 
 // ---------------- preload gate ----------------
-const PRELOAD_MODELS = ['island_tree_02', 'searsia_burchellii', 'dead_tree_trunk_02', 'Lantern_01', 'old_military_crate', 'ammo_box', 'metal_jerrycan_green', 'Barrel_01', 'binoculars'];
-const PRELOAD_SCATTER = ['grass_medium_02', 'namaqualand_stones_01', 'wild_rooibos_bush', 'namaqualand_boulder_05'];
+const PRELOAD_MODELS = ['dead_tree_trunk_02', 'Lantern_01', 'old_military_crate', 'ammo_box', 'metal_jerrycan_green', 'Barrel_01', 'binoculars'];
+const PRELOAD_SCATTER = ['namaqualand_stones_01', 'wild_rooibos_bush', 'namaqualand_boulder_05'];
 const preloadAll = () =>
 	Promise.all([
 		...(['day', 'golden', 'sunset'] as HdriTime[]).map((t) => loadHdri(HDRI[t].id)),

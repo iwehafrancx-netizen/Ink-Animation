@@ -35,7 +35,6 @@ export const FarmSet: React.FC<{
 			<Terrain time={time} dam={dam} />
 			{wheat && <WheatField area={wheat} clear={clear} sunset={time === 'sunset'} />}
 			{dam && <Dam position={dam} />}
-			<Scatter id="grass_medium_02" items={grass} />
 			<Scatter id="namaqualand_stones_01" items={stones} />
 			<Scatter id="wild_rooibos_bush" items={bushes} />
 			<Scatter id="namaqualand_boulder_05" items={rocks} />
@@ -47,9 +46,10 @@ export const FarmSet: React.FC<{
 					<WaterTank position={[31, 0, -33]} />
 				</>
 			)}
-			<PH id="island_tree_02" position={[-15, 0, -33]} scale={2.4} rotation={[0, 0.6, 0]} />
-			<PH id="searsia_burchellii" position={[-30, 0, -46]} scale={2.2} shadow={false} />
-			<PH id="island_tree_02" position={[46, 0, -16]} scale={2.2} rotation={[0, 4.0, 0]} shadow={false} />
+			<GumTree position={[-15, 0, -33]} s={1.3} seed={2} />
+			<GumTree position={[-30, 0, -46]} s={1.6} seed={5} />
+			<GumTree position={[46, 0, -16]} s={1.4} seed={21} />
+			<GumTree position={[38, 0, -52]} s={1.5} seed={13} />
 			<PH id="dead_tree_trunk_02" position={[focus[0] - 6, 0, focus[2] - 5]} rotation={[0, 0.8, 0]} />
 			{children}
 		</group>
