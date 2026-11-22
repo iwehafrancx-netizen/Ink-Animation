@@ -22,7 +22,7 @@ export type SHair = 'mop' | 'bun' | 'bald' | 'curly' | 'short';
 export type SHat = 'none' | 'slouch' | 'peaked' | 'straw' | 'helmet';
 export type SOutfit = 'army' | 'officer' | 'farmer' | 'vest' | 'tee';
 export type SHeld = 'none' | 'gun' | 'paper' | 'pitchfork' | 'pen';
-export type SPoseName = 'pockets' | 'down' | 'hips' | 'salute' | 'wave' | 'point' | 'head' | 'hold' | 'think' | 'shrug' | 'fist' | 'present' | 'write';
+export type SPoseName = 'ask' | 'type' | 'drive' | 'pockets' | 'down' | 'hips' | 'salute' | 'wave' | 'point' | 'head' | 'hold' | 'think' | 'shrug' | 'fist' | 'present' | 'write';
 export type SPose = SPoseName | {l: Vec; r: Vec};
 
 export interface SLook {
@@ -49,6 +49,8 @@ export interface SState {
 	face?: number; // -1 look left .. +1 look right (3/4 turn)
 	look?: number; // pupils only
 	talk?: boolean;
+	/** automatic acting: cycles natural gestures that fit the mood (overrides pose) */
+	act?: 'explain' | 'excited' | 'worried' | 'think' | 'ask' | 'proud';
 	pose?: SPose;
 	poseFrom?: SPose;
 	poseT?: number;
@@ -79,6 +81,9 @@ const THIGH = 205;
 const SHIN = 205;
 
 const POSES: Record<SPoseName, {l: Vec; r: Vec}> = {
+	ask: {l: [120, 760], r: [648, 760]},
+	type: {l: [300, 880], r: [468, 880]},
+	drive: {l: [300, 840], r: [468, 840]},
 	pockets: {l: [250, 960], r: [518, 960]},
 	down: {l: [196, 1000], r: [572, 1000]},
 	hips: {l: [250, 900], r: [518, 900]},

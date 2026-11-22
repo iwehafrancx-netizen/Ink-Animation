@@ -31,11 +31,14 @@ const SH_Y = 1.15;
 const SH_X = 0.165;
 const UPPER = 0.29;
 const FORE = 0.29;
-const LIMB = 0.019;
+const LIMB = 0.03;
 const LEG = 0.032;
 const INK = '#111111';
 
 const POSES: Record<SPoseName, {l: V3; r: V3}> = {
+	ask: {l: [-0.36, 1.12, 0.3], r: [0.36, 1.12, 0.3]},
+	type: {l: [-0.16, 0.98, 0.46], r: [0.16, 0.98, 0.46]},
+	drive: {l: [-0.14, 1.02, 0.42], r: [0.14, 1.02, 0.42]},
 	pockets: {l: [-0.17, 0.86, 0.12], r: [0.17, 0.86, 0.12]},
 	down: {l: [-0.25, 0.8, 0.04], r: [0.25, 0.8, 0.04]},
 	hips: {l: [-0.2, 0.87, 0.07], r: [0.2, 0.87, 0.07]},
@@ -49,6 +52,14 @@ const POSES: Record<SPoseName, {l: V3; r: V3}> = {
 	fist: {l: [-0.25, 0.8, 0.04], r: [0.34, 1.58, 0.18]},
 	present: {l: [-0.44, 1.04, 0.28], r: [0.44, 1.04, 0.28]},
 	write: {l: [-0.14, 0.9, 0.34], r: [0.07, 0.89, 0.38]},
+};
+const ACTS: Record<NonNullable<SState['act']>, SPoseName[]> = {
+	explain: ['present', 'point', 'ask', 'hips', 'present', 'down'],
+	excited: ['fist', 'wave', 'present', 'fist', 'ask'],
+	worried: ['head', 'think', 'shrug', 'head', 'ask'],
+	think: ['think', 'hips', 'think', 'point'],
+	ask: ['ask', 'shrug', 'present', 'ask', 'point'],
+	proud: ['hips', 'fist', 'present', 'hips', 'wave'],
 };
 const resolve = (p?: SPose): {l: V3; r: V3} => {
 	if (p === undefined) return POSES.down;
@@ -438,12 +449,21 @@ export const Puppet3D: React.FC<{
 	const shake = s.shake ? Math.sin(frame * 2.7 + seed) * 0.012 * s.shake : 0;
 	const lift = bob + hop;
 	const camYaw = Math.atan2(cam.pos[0] - position[0], cam.pos[2] - position[2]);
-	const bodyYaw = camYaw * faceCam + yaw;
+	const bodyYaw = camYaw * faceCam + yaw + (s.act ? Math.sin(frame / 41 + seed) * 0.22 : 0);
 
-	// ---- pose ----
-	const p1 = resolve(s.pose);
-	const p0 = s.poseFrom ? resolve(s.poseFrom) : p1;
-	const k = s.poseFrom ? easeIO(Math.min(1, Math.max(0, s.poseT ?? 1))) : 1;
+	// ---- pose (or automatic acting) ----
+	let p1 = resolve(s.pose);
+	let p0 = s.poseFrom ? resolve(s.poseFrom) : p1;
+	let k = s.poseFrom ? easeIO(Math.min(1, Math.max(0, s.poseT ?? 1))) : 1;
+	if (s.act) {
+		const list = ACTS[s.act];
+		const PER = 34;
+		const tt = frame + seed * 13;
+		const i = Math.floor(tt / PER);
+		p0 = resolve(list[(i + list.length - 1) % list.length]);
+		p1 = resolve(list[i % list.length]);
+		k = easeIO(Math.min(1, (tt % PER) / 9));
+	}
 	const idle = (n: number) => noise1(frame / 30 + n, seed) * 0.012;
 	let hl = mix3(p0.l, p1.l, k);
 	let hr = mix3(p0.r, p1.r, k);
@@ -589,12 +609,34 @@ export const Puppet3D: React.FC<{
 				{arms.map((a, i) => (
 					<group key={i}>
 						<Limb a={a.sh} j={a.joint} b={a.end} />
-						<Ball p={a.end} r={0.042} rough={0.4} />
+						<Ball p={a.end} r={0.056} rough={0.4} />
 					</group>
 				))}
 			</group>
 		</group>
 	);
+};
+
+/**
+ * Walk along a path: returns where the character is at progress k (0..1), which way it faces,
+ * and the leg phase so the feet match the distance travelled (no sliding).
+ */
+export const walkAlong = (pts: V3[], k: number): {pos: V3; yaw: number; walk: number} => {
+	const segs = pts.slice(1).map((b, i) => {
+		const a = pts[i];
+		return {a, b, len: Math.hypot(b[0] - a[0], b[2] - a[2])};
+	});
+	const total = segs.reduce((s, g) => s + g.len, 0);
+	let d = Math.max(0, Math.min(1, k)) * total;
+	const dist = d;
+	for (const g of segs) {
+		if (d <= g.len || g === segs[segs.length - 1]) {
+			const u = g.len > 0 ? Math.min(1, d / g.len) : 0;
+			return {pos: [g.a[0] + (g.b[0] - g.a[0]) * u, 0, g.a[2] + (g.b[2] - g.a[2]) * u], yaw: Math.atan2(g.b[0] - g.a[0], g.b[2] - g.a[2]), walk: dist * 6.2};
+		}
+		d -= g.len;
+	}
+	return {pos: pts[0], yaw: 0, walk: 0};
 };
 
 /** Same props as the old 2D <Stick>, so episodes switch with one import. */

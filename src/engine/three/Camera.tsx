@@ -60,3 +60,14 @@ export const CameraRig: React.FC<{keys: CamKey[]; dur: number; shake?: number; c
 	camera.lookAt(pose.look[0] + sx, pose.look[1] + sy, pose.look[2]);
 	return <CamCtx.Provider value={pose}>{children}</CamCtx.Provider>;
 };
+
+/**
+ * Camera keys that ORBIT around a point between two moments (seconds or 'line@word').
+ * a0/a1 = start/end angle in radians (0 = in front, +z side), r = distance, h = camera height.
+ */
+export const orbitKeys = (center: V3, r: number, h: number, a0: number, a1: number, from: number, to: number, n = 6, fov = 50, lookY?: number): CamKey[] =>
+	Array.from({length: n + 1}, (_, i) => {
+		const u = i / n;
+		const a = a0 + (a1 - a0) * u;
+		return {pos: [center[0] + Math.sin(a) * r, h, center[2] + Math.cos(a) * r] as V3, look: [center[0], lookY ?? center[1], center[2]] as V3, fov, at: from + (to - from) * u};
+	});

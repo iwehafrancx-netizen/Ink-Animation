@@ -256,6 +256,12 @@ export const Kart: React.FC<{p: V3; ry?: number; c: string; label: string; roll?
 				<Cy rt={0.14} h={0.3} c="#c9ced6" metal={0.7} />
 			</group>
 		))}
+		{/* steering wheel + column (the driver's hands rest on it) */}
+		<Cy p={[0, 0.72, 0.45]} r={[-0.9, 0, 0]} rt={0.025} h={0.6} c="#222" />
+		<mesh position={[0, 0.9, 0.22]} rotation={[-0.75, 0, 0]} castShadow>
+			<torusGeometry args={[0.15, 0.025, 8, 24]} />
+			<meshStandardMaterial color="#1a1a1a" roughness={0.5} />
+		</mesh>
 		{children}
 	</group>
 );
