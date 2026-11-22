@@ -24,6 +24,10 @@ MODELS = [
     # props
     "old_military_crate", "ammo_box", "Lantern_01", "WoodenTable_01",
     "metal_jerrycan_green", "Barrel_01", "binoculars", "WoodenChair_01",
+    # tech / office / diner (Nvidia episode)
+    "Television_01", "circuit_board", "metal_office_desk", "classic_laptop", "desk_lamp_arm_01",
+    "office_notepads", "stationery_supplies", "wooden_bookshelf_worn", "potted_plant_02",
+    "cardboard_box_01", "pot_enamel_01", "electric_stove", "gaming_console", "modern_arm_chair_01",
 ]
 HDRIS = {
     # id: (lighting .hdr resolution, also download tonemapped JPG background)
@@ -41,6 +45,10 @@ TEXTURES = {
     "aerial_grass_rock": ["Diffuse", "nor_gl", "Rough"],
     "clean_asphalt": ["Diffuse", "nor_gl", "Rough"],
     "brushed_concrete": ["Diffuse", "nor_gl", "Rough"],
+    "long_white_tiles": ["Diffuse", "nor_gl", "Rough"],
+    "floor_tiles_02": ["Diffuse", "nor_gl", "Rough"],
+    "laminate_floor_02": ["Diffuse", "nor_gl", "Rough"],
+    "dirty_carpet": ["Diffuse", "nor_gl", "Rough"],
 }
 # Earth images that ship with the open-source three.js examples (NASA Blue Marble based)
 THREE_EARTH = ["earth_atmos_2048.jpg", "earth_normal_2048.jpg", "earth_lights_2048.png", "earth_clouds_1024.png", "earth_specular_2048.jpg"]

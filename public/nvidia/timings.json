@@ -1,0 +1,2473 @@
+{
+ "duration": 163.051,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Back in the 1990s, Jensen was just an engineer with a big ambition.",
+   "start": 0.03,
+   "end": 4.14,
+   "words": [
+    {
+     "text": "Back",
+     "start": 0.03,
+     "end": 0.221
+    },
+    {
+     "text": "in",
+     "start": 0.231,
+     "end": 0.291
+    },
+    {
+     "text": "the",
+     "start": 0.301,
+     "end": 0.352
+    },
+    {
+     "text": "1990s,",
+     "start": 0.362,
+     "end": 1.326
+    },
+    {
+     "text": "Jensen",
+     "start": 1.336,
+     "end": 1.829
+    },
+    {
+     "text": "was",
+     "start": 1.839,
+     "end": 2.02
+    },
+    {
+     "text": "just",
+     "start": 2.03,
+     "end": 2.281
+    },
+    {
+     "text": "an",
+     "start": 2.291,
+     "end": 2.351
+    },
+    {
+     "text": "engineer",
+     "start": 2.361,
+     "end": 2.954
+    },
+    {
+     "text": "with",
+     "start": 2.964,
+     "end": 3.225
+    },
+    {
+     "text": "a",
+     "start": 3.235,
+     "end": 3.286
+    },
+    {
+     "text": "big",
+     "start": 3.276,
+     "end": 3.607
+    },
+    {
+     "text": "ambition.",
+     "start": 3.617,
+     "end": 4.14
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "He had worked as a dishwasher at Denny's restaurant when he was younger.",
+   "start": 4.273,
+   "end": 7.903,
+   "words": [
+    {
+     "text": "He",
+     "start": 4.273,
+     "end": 4.391
+    },
+    {
+     "text": "had",
+     "start": 4.401,
+     "end": 4.52
+    },
+    {
+     "text": "worked",
+     "start": 4.53,
+     "end": 4.945
+    },
+    {
+     "text": "as",
+     "start": 4.955,
+     "end": 5.153
+    },
+    {
+     "text": "a",
+     "start": 5.163,
+     "end": 5.213
+    },
+    {
+     "text": "dishwasher",
+     "start": 5.203,
+     "end": 5.905
+    },
+    {
+     "text": "at",
+     "start": 5.914,
+     "end": 6.103
+    },
+    {
+     "text": "Denny's",
+     "start": 6.113,
+     "end": 6.449
+    },
+    {
+     "text": "restaurant",
+     "start": 6.459,
+     "end": 7.003
+    },
+    {
+     "text": "when",
+     "start": 7.013,
+     "end": 7.152
+    },
+    {
+     "text": "he",
+     "start": 7.162,
+     "end": 7.29
+    },
+    {
+     "text": "was",
+     "start": 7.3,
+     "end": 7.468
+    },
+    {
+     "text": "younger.",
+     "start": 7.478,
+     "end": 7.903
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Years later, he met two engineers, Chris Malachowsky and Curtis Priem,",
+   "start": 8.038,
+   "end": 12.003,
+   "words": [
+    {
+     "text": "Years",
+     "start": 8.038,
+     "end": 8.454
+    },
+    {
+     "text": "later,",
+     "start": 8.463,
+     "end": 8.831
+    },
+    {
+     "text": "he",
+     "start": 8.84,
+     "end": 8.995
+    },
+    {
+     "text": "met",
+     "start": 9.005,
+     "end": 9.246
+    },
+    {
+     "text": "two",
+     "start": 9.256,
+     "end": 9.469
+    },
+    {
+     "text": "engineers,",
+     "start": 9.479,
+     "end": 10.069
+    },
+    {
+     "text": "Chris",
+     "start": 10.079,
+     "end": 10.32
+    },
+    {
+     "text": "Malachowsky",
+     "start": 10.32,
+     "end": 11.026
+    },
+    {
+     "text": "and",
+     "start": 11.026,
+     "end": 11.191
+    },
+    {
+     "text": "Curtis",
+     "start": 11.2,
+     "end": 11.509
+    },
+    {
+     "text": "Priem,",
+     "start": 11.509,
+     "end": 12.003
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "and together they started Nvidia in 1993.",
+   "start": 12.154,
+   "end": 15.401,
+   "words": [
+    {
+     "text": "and",
+     "start": 12.154,
+     "end": 12.323
+    },
+    {
+     "text": "together",
+     "start": 12.333,
+     "end": 12.797
+    },
+    {
+     "text": "they",
+     "start": 12.807,
+     "end": 12.946
+    },
+    {
+     "text": "started",
+     "start": 12.956,
+     "end": 13.372
+    },
+    {
+     "text": "Nvidia",
+     "start": 13.381,
+     "end": 13.965
+    },
+    {
+     "text": "in",
+     "start": 13.975,
+     "end": 14.193
+    },
+    {
+     "text": "1993.",
+     "start": 14.203,
+     "end": 15.401
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Their mission was simple: build powerful graphics chips that could make computer games look better.",
+   "start": 15.533,
+   "end": 20.017,
+   "words": [
+    {
+     "text": "Their",
+     "start": 15.533,
+     "end": 15.642
+    },
+    {
+     "text": "mission",
+     "start": 15.652,
+     "end": 15.97
+    },
+    {
+     "text": "was",
+     "start": 15.98,
+     "end": 16.069
+    },
+    {
+     "text": "simple:",
+     "start": 16.079,
+     "end": 16.457
+    },
+    {
+     "text": "build",
+     "start": 16.557,
+     "end": 16.795
+    },
+    {
+     "text": "powerful",
+     "start": 16.805,
+     "end": 17.303
+    },
+    {
+     "text": "graphics",
+     "start": 17.313,
+     "end": 17.759
+    },
+    {
+     "text": "chips",
+     "start": 17.769,
+     "end": 18.117
+    },
+    {
+     "text": "that",
+     "start": 18.127,
+     "end": 18.247
+    },
+    {
+     "text": "could",
+     "start": 18.257,
+     "end": 18.396
+    },
+    {
+     "text": "make",
+     "start": 18.406,
+     "end": 18.685
+    },
+    {
+     "text": "computer",
+     "start": 18.694,
+     "end": 19.082
+    },
+    {
+     "text": "games",
+     "start": 19.092,
+     "end": 19.47
+    },
+    {
+     "text": "look",
+     "start": 19.48,
+     "end": 19.669
+    },
+    {
+     "text": "better.",
+     "start": 19.679,
+     "end": 20.017
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "But their first major product was a disaster.",
+   "start": 20.139,
+   "end": 22.532,
+   "words": [
+    {
+     "text": "But",
+     "start": 20.139,
+     "end": 20.257
+    },
+    {
+     "text": "their",
+     "start": 20.267,
+     "end": 20.365
+    },
+    {
+     "text": "first",
+     "start": 20.375,
+     "end": 20.76
+    },
+    {
+     "text": "major",
+     "start": 20.77,
+     "end": 21.094
+    },
+    {
+     "text": "product",
+     "start": 21.104,
+     "end": 21.557
+    },
+    {
+     "text": "was",
+     "start": 21.567,
+     "end": 21.813
+    },
+    {
+     "text": "a",
+     "start": 21.823,
+     "end": 21.872
+    },
+    {
+     "text": "disaster.",
+     "start": 21.862,
+     "end": 22.532
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "The technology failed to gain the success they needed,",
+   "start": 22.642,
+   "end": 25.169,
+   "words": [
+    {
+     "text": "The",
+     "start": 22.642,
+     "end": 22.692
+    },
+    {
+     "text": "technology",
+     "start": 22.701,
+     "end": 23.329
+    },
+    {
+     "text": "failed",
+     "start": 23.339,
+     "end": 23.756
+    },
+    {
+     "text": "to",
+     "start": 23.766,
+     "end": 23.836
+    },
+    {
+     "text": "gain",
+     "start": 23.846,
+     "end": 24.114
+    },
+    {
+     "text": "the",
+     "start": 24.124,
+     "end": 24.175
+    },
+    {
+     "text": "success",
+     "start": 24.185,
+     "end": 24.642
+    },
+    {
+     "text": "they",
+     "start": 24.652,
+     "end": 24.752
+    },
+    {
+     "text": "needed,",
+     "start": 24.762,
+     "end": 25.169
+    }
+   ]
+  },
+  {
+   "id": "l8",
+   "text": "and by 1996, Nvidia was dangerously close to bankruptcy.",
+   "start": 25.277,
+   "end": 29.587,
+   "words": [
+    {
+     "text": "and",
+     "start": 25.277,
+     "end": 25.397
+    },
+    {
+     "text": "by",
+     "start": 25.408,
+     "end": 25.527
+    },
+    {
+     "text": "1996,",
+     "start": 25.537,
+     "end": 26.757
+    },
+    {
+     "text": "Nvidia",
+     "start": 26.887,
+     "end": 27.397
+    },
+    {
+     "text": "was",
+     "start": 27.407,
+     "end": 27.647
+    },
+    {
+     "text": "dangerously",
+     "start": 27.657,
+     "end": 28.297
+    },
+    {
+     "text": "close",
+     "start": 28.307,
+     "end": 28.837
+    },
+    {
+     "text": "to",
+     "start": 28.948,
+     "end": 29.017
+    },
+    {
+     "text": "bankruptcy.",
+     "start": 29.027,
+     "end": 29.587
+    }
+   ]
+  },
+  {
+   "id": "l9",
+   "text": "Imagine that. The company that would eventually help power the world's biggest AI systems was once struggling to survive.",
+   "start": 29.695,
+   "end": 35.998,
+   "words": [
+    {
+     "text": "Imagine",
+     "start": 29.695,
+     "end": 30.066
+    },
+    {
+     "text": "that.",
+     "start": 30.076,
+     "end": 30.287
+    },
+    {
+     "text": "The",
+     "start": 30.287,
+     "end": 30.458
+    },
+    {
+     "text": "company",
+     "start": 30.458,
+     "end": 30.849
+    },
+    {
+     "text": "that",
+     "start": 30.859,
+     "end": 30.98
+    },
+    {
+     "text": "would",
+     "start": 30.99,
+     "end": 31.1
+    },
+    {
+     "text": "eventually",
+     "start": 31.109,
+     "end": 31.611
+    },
+    {
+     "text": "help",
+     "start": 31.611,
+     "end": 31.833
+    },
+    {
+     "text": "power",
+     "start": 31.833,
+     "end": 32.254
+    },
+    {
+     "text": "the",
+     "start": 32.264,
+     "end": 32.335
+    },
+    {
+     "text": "world's",
+     "start": 32.345,
+     "end": 32.716
+    },
+    {
+     "text": "biggest",
+     "start": 32.726,
+     "end": 33.208
+    },
+    {
+     "text": "AI",
+     "start": 33.218,
+     "end": 33.64
+    },
+    {
+     "text": "systems",
+     "start": 33.65,
+     "end": 34.302
+    },
+    {
+     "text": "was",
+     "start": 34.392,
+     "end": 34.552
+    },
+    {
+     "text": "once",
+     "start": 34.552,
+     "end": 34.763
+    },
+    {
+     "text": "struggling",
+     "start": 34.763,
+     "end": 35.306
+    },
+    {
+     "text": "to",
+     "start": 35.316,
+     "end": 35.435
+    },
+    {
+     "text": "survive.",
+     "start": 35.445,
+     "end": 35.998
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "text": "But Jensen refused to give up.",
+   "start": 36.1,
+   "end": 37.785,
+   "words": [
+    {
+     "text": "But",
+     "start": 36.1,
+     "end": 36.225
+    },
+    {
+     "text": "Jensen",
+     "start": 36.225,
+     "end": 36.803
+    },
+    {
+     "text": "refused",
+     "start": 36.803,
+     "end": 37.38
+    },
+    {
+     "text": "to",
+     "start": 37.38,
+     "end": 37.458
+    },
+    {
+     "text": "give",
+     "start": 37.468,
+     "end": 37.621
+    },
+    {
+     "text": "up.",
+     "start": 37.631,
+     "end": 37.785
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "text": "Instead of continuing down the wrong path, Nvidia changed direction and developed a new graphics chip called the RIVA 128.",
+   "start": 37.914,
+   "end": 44.676,
+   "words": [
+    {
+     "text": "Instead",
+     "start": 37.914,
+     "end": 38.235
+    },
+    {
+     "text": "of",
+     "start": 38.246,
+     "end": 38.323
+    },
+    {
+     "text": "continuing",
+     "start": 38.334,
+     "end": 38.897
+    },
+    {
+     "text": "down",
+     "start": 38.908,
+     "end": 39.119
+    },
+    {
+     "text": "the",
+     "start": 39.13,
+     "end": 39.196
+    },
+    {
+     "text": "wrong",
+     "start": 39.206,
+     "end": 39.505
+    },
+    {
+     "text": "path,",
+     "start": 39.516,
+     "end": 39.881
+    },
+    {
+     "text": "Nvidia",
+     "start": 39.881,
+     "end": 40.439
+    },
+    {
+     "text": "changed",
+     "start": 40.439,
+     "end": 40.997
+    },
+    {
+     "text": "direction",
+     "start": 40.997,
+     "end": 41.615
+    },
+    {
+     "text": "and",
+     "start": 41.626,
+     "end": 41.881
+    },
+    {
+     "text": "developed",
+     "start": 41.892,
+     "end": 42.356
+    },
+    {
+     "text": "a",
+     "start": 42.367,
+     "end": 42.422
+    },
+    {
+     "text": "new",
+     "start": 42.433,
+     "end": 42.632
+    },
+    {
+     "text": "graphics",
+     "start": 42.643,
+     "end": 43.173
+    },
+    {
+     "text": "chip",
+     "start": 43.184,
+     "end": 43.417
+    },
+    {
+     "text": "called",
+     "start": 43.428,
+     "end": 43.726
+    },
+    {
+     "text": "the",
+     "start": 43.737,
+     "end": 43.859
+    },
+    {
+     "text": "RIVA",
+     "start": 43.859,
+     "end": 44.367
+    },
+    {
+     "text": "128.",
+     "start": 44.367,
+     "end": 44.676
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "text": "It became a major success and gave the company another chance.",
+   "start": 44.79,
+   "end": 47.738,
+   "words": [
+    {
+     "text": "It",
+     "start": 44.79,
+     "end": 44.88
+    },
+    {
+     "text": "became",
+     "start": 44.889,
+     "end": 45.199
+    },
+    {
+     "text": "a",
+     "start": 45.209,
+     "end": 45.259
+    },
+    {
+     "text": "major",
+     "start": 45.239,
+     "end": 45.539
+    },
+    {
+     "text": "success",
+     "start": 45.549,
+     "end": 46.109
+    },
+    {
+     "text": "and",
+     "start": 46.119,
+     "end": 46.299
+    },
+    {
+     "text": "gave",
+     "start": 46.309,
+     "end": 46.468
+    },
+    {
+     "text": "the",
+     "start": 46.479,
+     "end": 46.549
+    },
+    {
+     "text": "company",
+     "start": 46.559,
+     "end": 46.949
+    },
+    {
+     "text": "another",
+     "start": 46.959,
+     "end": 47.219
+    },
+    {
+     "text": "chance.",
+     "start": 47.229,
+     "end": 47.738
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "text": "But Jensen was thinking much bigger than video games.",
+   "start": 47.867,
+   "end": 50.217,
+   "words": [
+    {
+     "text": "But",
+     "start": 47.867,
+     "end": 48.035
+    },
+    {
+     "text": "Jensen",
+     "start": 48.035,
+     "end": 48.427
+    },
+    {
+     "text": "was",
+     "start": 48.427,
+     "end": 48.565
+    },
+    {
+     "text": "thinking",
+     "start": 48.575,
+     "end": 48.86
+    },
+    {
+     "text": "much",
+     "start": 48.87,
+     "end": 49.096
+    },
+    {
+     "text": "bigger",
+     "start": 49.106,
+     "end": 49.362
+    },
+    {
+     "text": "than",
+     "start": 49.371,
+     "end": 49.519
+    },
+    {
+     "text": "video",
+     "start": 49.529,
+     "end": 49.804
+    },
+    {
+     "text": "games.",
+     "start": 49.813,
+     "end": 50.217
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "text": "In 1999, Nvidia introduced the GPU, the graphics processing unit that would eventually become essential to much more than gaming.",
+   "start": 50.34,
+   "end": 58.169,
+   "words": [
+    {
+     "text": "In",
+     "start": 50.34,
+     "end": 50.42
+    },
+    {
+     "text": "1999,",
+     "start": 50.43,
+     "end": 51.378
+    },
+    {
+     "text": "Nvidia",
+     "start": 51.378,
+     "end": 51.928
+    },
+    {
+     "text": "introduced",
+     "start": 51.928,
+     "end": 52.567
+    },
+    {
+     "text": "the",
+     "start": 52.617,
+     "end": 52.717
+    },
+    {
+     "text": "GPU,",
+     "start": 52.717,
+     "end": 53.516
+    },
+    {
+     "text": "the",
+     "start": 53.516,
+     "end": 53.566
+    },
+    {
+     "text": "graphics",
+     "start": 53.576,
+     "end": 54.035
+    },
+    {
+     "text": "processing",
+     "start": 54.045,
+     "end": 54.564
+    },
+    {
+     "text": "unit",
+     "start": 54.574,
+     "end": 54.903
+    },
+    {
+     "text": "that",
+     "start": 55.004,
+     "end": 55.094
+    },
+    {
+     "text": "would",
+     "start": 55.104,
+     "end": 55.204
+    },
+    {
+     "text": "eventually",
+     "start": 55.214,
+     "end": 55.652
+    },
+    {
+     "text": "become",
+     "start": 55.662,
+     "end": 55.973
+    },
+    {
+     "text": "essential",
+     "start": 55.983,
+     "end": 56.511
+    },
+    {
+     "text": "to",
+     "start": 56.521,
+     "end": 56.652
+    },
+    {
+     "text": "much",
+     "start": 56.662,
+     "end": 56.961
+    },
+    {
+     "text": "more",
+     "start": 56.971,
+     "end": 57.35
+    },
+    {
+     "text": "than",
+     "start": 57.451,
+     "end": 57.69
+    },
+    {
+     "text": "gaming.",
+     "start": 57.7,
+     "end": 58.169
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "text": "Then, in 2006, Jensen made the decision that would change the company's future.",
+   "start": 58.288,
+   "end": 62.521,
+   "words": [
+    {
+     "text": "Then,",
+     "start": 58.288,
+     "end": 58.648
+    },
+    {
+     "text": "in",
+     "start": 58.658,
+     "end": 58.877
+    },
+    {
+     "text": "2006,",
+     "start": 58.887,
+     "end": 59.805
+    },
+    {
+     "text": "Jensen",
+     "start": 59.805,
+     "end": 60.266
+    },
+    {
+     "text": "made",
+     "start": 60.266,
+     "end": 60.445
+    },
+    {
+     "text": "the",
+     "start": 60.445,
+     "end": 60.505
+    },
+    {
+     "text": "decision",
+     "start": 60.505,
+     "end": 60.974
+    },
+    {
+     "text": "that",
+     "start": 60.984,
+     "end": 61.104
+    },
+    {
+     "text": "would",
+     "start": 61.114,
+     "end": 61.244
+    },
+    {
+     "text": "change",
+     "start": 61.254,
+     "end": 61.613
+    },
+    {
+     "text": "the",
+     "start": 61.623,
+     "end": 61.683
+    },
+    {
+     "text": "company's",
+     "start": 61.693,
+     "end": 62.142
+    },
+    {
+     "text": "future.",
+     "start": 62.152,
+     "end": 62.521
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "text": "He introduced CUDA.",
+   "start": 62.648,
+   "end": 63.896,
+   "words": [
+    {
+     "text": "He",
+     "start": 62.648,
+     "end": 62.73
+    },
+    {
+     "text": "introduced",
+     "start": 62.739,
+     "end": 63.345
+    },
+    {
+     "text": "CUDA.",
+     "start": 63.345,
+     "end": 63.896
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "text": "It was a software platform that allowed developers to use Nvidia GPUs for general purpose computing, including scientific research.",
+   "start": 64.015,
+   "end": 71.949,
+   "words": [
+    {
+     "text": "It",
+     "start": 64.015,
+     "end": 64.095
+    },
+    {
+     "text": "was",
+     "start": 64.105,
+     "end": 64.274
+    },
+    {
+     "text": "a",
+     "start": 64.284,
+     "end": 64.423
+    },
+    {
+     "text": "software",
+     "start": 64.433,
+     "end": 64.961
+    },
+    {
+     "text": "platform",
+     "start": 64.971,
+     "end": 65.608
+    },
+    {
+     "text": "that",
+     "start": 65.688,
+     "end": 65.816
+    },
+    {
+     "text": "allowed",
+     "start": 65.816,
+     "end": 66.165
+    },
+    {
+     "text": "developers",
+     "start": 66.165,
+     "end": 66.822
+    },
+    {
+     "text": "to",
+     "start": 66.832,
+     "end": 66.932
+    },
+    {
+     "text": "use",
+     "start": 66.942,
+     "end": 67.31
+    },
+    {
+     "text": "Nvidia",
+     "start": 67.32,
+     "end": 67.788
+    },
+    {
+     "text": "GPUs",
+     "start": 67.788,
+     "end": 68.574
+    },
+    {
+     "text": "for",
+     "start": 68.574,
+     "end": 68.763
+    },
+    {
+     "text": "general",
+     "start": 68.773,
+     "end": 69.202
+    },
+    {
+     "text": "purpose",
+     "start": 69.212,
+     "end": 69.599
+    },
+    {
+     "text": "computing,",
+     "start": 69.609,
+     "end": 70.177
+    },
+    {
+     "text": "including",
+     "start": 70.276,
+     "end": 70.714
+    },
+    {
+     "text": "scientific",
+     "start": 70.724,
+     "end": 71.381
+    },
+    {
+     "text": "research.",
+     "start": 71.391,
+     "end": 71.949
+    }
+   ]
+  },
+  {
+   "id": "l18",
+   "text": "At the time, many people didn't understand how important this would become.",
+   "start": 72.075,
+   "end": 75.92,
+   "words": [
+    {
+     "text": "At",
+     "start": 72.075,
+     "end": 72.153
+    },
+    {
+     "text": "the",
+     "start": 72.163,
+     "end": 72.231
+    },
+    {
+     "text": "time,",
+     "start": 72.241,
+     "end": 72.729
+    },
+    {
+     "text": "many",
+     "start": 72.768,
+     "end": 73.041
+    },
+    {
+     "text": "people",
+     "start": 73.051,
+     "end": 73.354
+    },
+    {
+     "text": "didn't",
+     "start": 73.364,
+     "end": 73.627
+    },
+    {
+     "text": "understand",
+     "start": 73.637,
+     "end": 74.281
+    },
+    {
+     "text": "how",
+     "start": 74.29,
+     "end": 74.564
+    },
+    {
+     "text": "important",
+     "start": 74.574,
+     "end": 75.061
+    },
+    {
+     "text": "this",
+     "start": 75.071,
+     "end": 75.247
+    },
+    {
+     "text": "would",
+     "start": 75.257,
+     "end": 75.354
+    },
+    {
+     "text": "become.",
+     "start": 75.354,
+     "end": 75.92
+    }
+   ]
+  },
+  {
+   "id": "l19",
+   "text": "But Jensen was making a long term bet.",
+   "start": 76.046,
+   "end": 78.702,
+   "words": [
+    {
+     "text": "But",
+     "start": 76.046,
+     "end": 76.165
+    },
+    {
+     "text": "Jensen",
+     "start": 76.165,
+     "end": 76.626
+    },
+    {
+     "text": "was",
+     "start": 76.626,
+     "end": 76.794
+    },
+    {
+     "text": "making",
+     "start": 76.804,
+     "end": 77.216
+    },
+    {
+     "text": "a",
+     "start": 77.325,
+     "end": 77.404
+    },
+    {
+     "text": "long",
+     "start": 77.414,
+     "end": 77.836
+    },
+    {
+     "text": "term",
+     "start": 77.846,
+     "end": 78.22
+    },
+    {
+     "text": "bet.",
+     "start": 78.229,
+     "end": 78.702
+    }
+   ]
+  },
+  {
+   "id": "l20",
+   "text": "He was preparing Nvidia for a future that most people hadn't imagined yet.",
+   "start": 78.832,
+   "end": 83.75,
+   "words": [
+    {
+     "text": "He",
+     "start": 78.832,
+     "end": 78.932
+    },
+    {
+     "text": "was",
+     "start": 78.942,
+     "end": 79.191
+    },
+    {
+     "text": "preparing",
+     "start": 79.201,
+     "end": 79.818
+    },
+    {
+     "text": "Nvidia",
+     "start": 80.017,
+     "end": 80.614
+    },
+    {
+     "text": "for",
+     "start": 80.624,
+     "end": 80.943
+    },
+    {
+     "text": "a",
+     "start": 80.953,
+     "end": 81.002
+    },
+    {
+     "text": "future",
+     "start": 80.983,
+     "end": 81.53
+    },
+    {
+     "text": "that",
+     "start": 81.54,
+     "end": 81.799
+    },
+    {
+     "text": "most",
+     "start": 81.809,
+     "end": 82.217
+    },
+    {
+     "text": "people",
+     "start": 82.227,
+     "end": 82.516
+    },
+    {
+     "text": "hadn't",
+     "start": 82.526,
+     "end": 82.964
+    },
+    {
+     "text": "imagined",
+     "start": 82.974,
+     "end": 83.421
+    },
+    {
+     "text": "yet.",
+     "start": 83.421,
+     "end": 83.75
+    }
+   ]
+  },
+  {
+   "id": "l21",
+   "text": "Then came 2012.",
+   "start": 83.75,
+   "end": 85.78,
+   "words": [
+    {
+     "text": "Then",
+     "start": 83.75,
+     "end": 84.053
+    },
+    {
+     "text": "came",
+     "start": 84.063,
+     "end": 84.376
+    },
+    {
+     "text": "2012.",
+     "start": 84.386,
+     "end": 85.78
+    }
+   ]
+  },
+  {
+   "id": "l22",
+   "text": "Researchers used Nvidia GPUs to train AlexNet, a groundbreaking neural network that helped spark the modern AI boom.",
+   "start": 85.891,
+   "end": 93.272,
+   "words": [
+    {
+     "text": "Researchers",
+     "start": 85.891,
+     "end": 86.482
+    },
+    {
+     "text": "used",
+     "start": 86.492,
+     "end": 86.883
+    },
+    {
+     "text": "Nvidia",
+     "start": 86.893,
+     "end": 87.373
+    },
+    {
+     "text": "GPUs",
+     "start": 87.373,
+     "end": 88.125
+    },
+    {
+     "text": "to",
+     "start": 88.125,
+     "end": 88.175
+    },
+    {
+     "text": "train",
+     "start": 88.185,
+     "end": 88.545
+    },
+    {
+     "text": "AlexNet,",
+     "start": 88.545,
+     "end": 89.286
+    },
+    {
+     "text": "a",
+     "start": 89.286,
+     "end": 89.356
+    },
+    {
+     "text": "groundbreaking",
+     "start": 89.366,
+     "end": 90.127
+    },
+    {
+     "text": "neural",
+     "start": 90.137,
+     "end": 90.417
+    },
+    {
+     "text": "network",
+     "start": 90.427,
+     "end": 90.818
+    },
+    {
+     "text": "that",
+     "start": 90.828,
+     "end": 90.958
+    },
+    {
+     "text": "helped",
+     "start": 90.968,
+     "end": 91.239
+    },
+    {
+     "text": "spark",
+     "start": 91.249,
+     "end": 91.729
+    },
+    {
+     "text": "the",
+     "start": 91.739,
+     "end": 91.829
+    },
+    {
+     "text": "modern",
+     "start": 91.839,
+     "end": 92.31
+    },
+    {
+     "text": "AI",
+     "start": 92.32,
+     "end": 92.781
+    },
+    {
+     "text": "boom.",
+     "start": 92.791,
+     "end": 93.272
+    }
+   ]
+  },
+  {
+   "id": "l23",
+   "text": "Suddenly, the technology Nvidia had spent years developing became incredibly valuable.",
+   "start": 93.398,
+   "end": 98.608,
+   "words": [
+    {
+     "text": "Suddenly,",
+     "start": 93.398,
+     "end": 93.932
+    },
+    {
+     "text": "the",
+     "start": 93.942,
+     "end": 94.033
+    },
+    {
+     "text": "technology",
+     "start": 94.043,
+     "end": 94.799
+    },
+    {
+     "text": "Nvidia",
+     "start": 94.809,
+     "end": 95.323
+    },
+    {
+     "text": "had",
+     "start": 95.333,
+     "end": 95.525
+    },
+    {
+     "text": "spent",
+     "start": 95.535,
+     "end": 95.857
+    },
+    {
+     "text": "years",
+     "start": 95.917,
+     "end": 96.623
+    },
+    {
+     "text": "developing",
+     "start": 96.714,
+     "end": 97.217
+    },
+    {
+     "text": "became",
+     "start": 97.227,
+     "end": 97.53
+    },
+    {
+     "text": "incredibly",
+     "start": 97.54,
+     "end": 98.135
+    },
+    {
+     "text": "valuable.",
+     "start": 98.145,
+     "end": 98.608
+    }
+   ]
+  },
+  {
+   "id": "l24",
+   "text": "And when companies started racing to build artificial intelligence, they needed enormous computing power.",
+   "start": 98.73,
+   "end": 104.608,
+   "words": [
+    {
+     "text": "And",
+     "start": 98.73,
+     "end": 99.048
+    },
+    {
+     "text": "when",
+     "start": 99.048,
+     "end": 99.366
+    },
+    {
+     "text": "companies",
+     "start": 99.366,
+     "end": 99.683
+    },
+    {
+     "text": "started",
+     "start": 99.683,
+     "end": 100.005
+    },
+    {
+     "text": "racing",
+     "start": 100.015,
+     "end": 100.57
+    },
+    {
+     "text": "to",
+     "start": 100.58,
+     "end": 100.716
+    },
+    {
+     "text": "build",
+     "start": 100.725,
+     "end": 101.133
+    },
+    {
+     "text": "artificial",
+     "start": 101.133,
+     "end": 101.62
+    },
+    {
+     "text": "intelligence,",
+     "start": 101.62,
+     "end": 102.273
+    },
+    {
+     "text": "they",
+     "start": 102.525,
+     "end": 102.632
+    },
+    {
+     "text": "needed",
+     "start": 102.642,
+     "end": 103.041
+    },
+    {
+     "text": "enormous",
+     "start": 103.1,
+     "end": 103.781
+    },
+    {
+     "text": "computing",
+     "start": 103.791,
+     "end": 104.248
+    },
+    {
+     "text": "power.",
+     "start": 104.258,
+     "end": 104.608
+    }
+   ]
+  },
+  {
+   "id": "l25",
+   "text": "That's where Nvidia came in.",
+   "start": 104.732,
+   "end": 105.86,
+   "words": [
+    {
+     "text": "That's",
+     "start": 104.732,
+     "end": 104.865
+    },
+    {
+     "text": "where",
+     "start": 104.871,
+     "end": 105.005
+    },
+    {
+     "text": "Nvidia",
+     "start": 105.005,
+     "end": 105.29
+    },
+    {
+     "text": "came",
+     "start": 105.29,
+     "end": 105.575
+    },
+    {
+     "text": "in.",
+     "start": 105.575,
+     "end": 105.86
+    }
+   ]
+  },
+  {
+   "id": "l26",
+   "text": "OpenAI, Microsoft, Meta and countless other companies began investing heavily in AI infrastructure powered by Nvidia technology.",
+   "start": 105.979,
+   "end": 115.052,
+   "words": [
+    {
+     "text": "OpenAI,",
+     "start": 105.979,
+     "end": 106.458
+    },
+    {
+     "text": "Microsoft,",
+     "start": 106.458,
+     "end": 107.223
+    },
+    {
+     "text": "Meta",
+     "start": 107.223,
+     "end": 107.744
+    },
+    {
+     "text": "and",
+     "start": 107.744,
+     "end": 107.883
+    },
+    {
+     "text": "countless",
+     "start": 107.894,
+     "end": 108.426
+    },
+    {
+     "text": "other",
+     "start": 108.436,
+     "end": 108.606
+    },
+    {
+     "text": "companies",
+     "start": 108.617,
+     "end": 109.266
+    },
+    {
+     "text": "began",
+     "start": 109.553,
+     "end": 109.904
+    },
+    {
+     "text": "investing",
+     "start": 109.915,
+     "end": 110.457
+    },
+    {
+     "text": "heavily",
+     "start": 110.468,
+     "end": 111.106
+    },
+    {
+     "text": "in",
+     "start": 111.234,
+     "end": 111.435
+    },
+    {
+     "text": "AI",
+     "start": 111.617,
+     "end": 112.041
+    },
+    {
+     "text": "infrastructure",
+     "start": 112.052,
+     "end": 112.882
+    },
+    {
+     "text": "powered",
+     "start": 112.892,
+     "end": 113.318
+    },
+    {
+     "text": "by",
+     "start": 113.329,
+     "end": 113.637
+    },
+    {
+     "text": "Nvidia",
+     "start": 113.712,
+     "end": 114.265
+    },
+    {
+     "text": "technology.",
+     "start": 114.275,
+     "end": 115.052
+    }
+   ]
+  },
+  {
+   "id": "l27",
+   "text": "But here is where the story gets even more interesting.",
+   "start": 115.177,
+   "end": 117.52,
+   "words": [
+    {
+     "text": "But",
+     "start": 115.177,
+     "end": 115.276
+    },
+    {
+     "text": "here",
+     "start": 115.286,
+     "end": 115.483
+    },
+    {
+     "text": "is",
+     "start": 115.493,
+     "end": 115.602
+    },
+    {
+     "text": "where",
+     "start": 115.612,
+     "end": 115.721
+    },
+    {
+     "text": "the",
+     "start": 115.731,
+     "end": 115.8
+    },
+    {
+     "text": "story",
+     "start": 115.81,
+     "end": 116.166
+    },
+    {
+     "text": "gets",
+     "start": 116.175,
+     "end": 116.423
+    },
+    {
+     "text": "even",
+     "start": 116.433,
+     "end": 116.699
+    },
+    {
+     "text": "more",
+     "start": 116.709,
+     "end": 117.006
+    },
+    {
+     "text": "interesting.",
+     "start": 117.016,
+     "end": 117.52
+    }
+   ]
+  },
+  {
+   "id": "l28",
+   "text": "Nvidia isn't just selling chips anymore.",
+   "start": 117.6,
+   "end": 119.584,
+   "words": [
+    {
+     "text": "Nvidia",
+     "start": 117.6,
+     "end": 118.023
+    },
+    {
+     "text": "isn't",
+     "start": 118.033,
+     "end": 118.285
+    },
+    {
+     "text": "just",
+     "start": 118.295,
+     "end": 118.537
+    },
+    {
+     "text": "selling",
+     "start": 118.547,
+     "end": 118.859
+    },
+    {
+     "text": "chips",
+     "start": 118.869,
+     "end": 119.191
+    },
+    {
+     "text": "anymore.",
+     "start": 119.201,
+     "end": 119.584
+    }
+   ]
+  },
+  {
+   "id": "l29",
+   "text": "It's building entire computing systems, software platforms and networking technology designed to power the AI revolution.",
+   "start": 119.696,
+   "end": 128.235,
+   "words": [
+    {
+     "text": "It's",
+     "start": 119.696,
+     "end": 119.858
+    },
+    {
+     "text": "building",
+     "start": 119.869,
+     "end": 120.267
+    },
+    {
+     "text": "entire",
+     "start": 120.278,
+     "end": 120.936
+    },
+    {
+     "text": "computing",
+     "start": 120.947,
+     "end": 121.551
+    },
+    {
+     "text": "systems,",
+     "start": 121.562,
+     "end": 122.197
+    },
+    {
+     "text": "software",
+     "start": 122.316,
+     "end": 122.855
+    },
+    {
+     "text": "platforms",
+     "start": 122.866,
+     "end": 123.588
+    },
+    {
+     "text": "and",
+     "start": 123.599,
+     "end": 123.825
+    },
+    {
+     "text": "networking",
+     "start": 123.836,
+     "end": 124.386
+    },
+    {
+     "text": "technology",
+     "start": 124.397,
+     "end": 125.184
+    },
+    {
+     "text": "designed",
+     "start": 125.238,
+     "end": 125.938
+    },
+    {
+     "text": "to",
+     "start": 125.949,
+     "end": 126.089
+    },
+    {
+     "text": "power",
+     "start": 126.1,
+     "end": 126.693
+    },
+    {
+     "text": "the",
+     "start": 126.823,
+     "end": 127.016
+    },
+    {
+     "text": "AI",
+     "start": 127.027,
+     "end": 127.48
+    },
+    {
+     "text": "revolution.",
+     "start": 127.491,
+     "end": 128.235
+    }
+   ]
+  },
+  {
+   "id": "l30",
+   "text": "And now, competitors like AMD, Google and Amazon are working to reduce their dependence on Nvidia.",
+   "start": 128.383,
+   "end": 134.04,
+   "words": [
+    {
+     "text": "And",
+     "start": 128.383,
+     "end": 128.499
+    },
+    {
+     "text": "now,",
+     "start": 128.508,
+     "end": 128.757
+    },
+    {
+     "text": "competitors",
+     "start": 128.988,
+     "end": 129.522
+    },
+    {
+     "text": "like",
+     "start": 129.53,
+     "end": 129.779
+    },
+    {
+     "text": "AMD,",
+     "start": 129.788,
+     "end": 130.375
+    },
+    {
+     "text": "Google",
+     "start": 130.482,
+     "end": 130.874
+    },
+    {
+     "text": "and",
+     "start": 130.882,
+     "end": 131.043
+    },
+    {
+     "text": "Amazon",
+     "start": 131.051,
+     "end": 131.665
+    },
+    {
+     "text": "are",
+     "start": 131.781,
+     "end": 131.834
+    },
+    {
+     "text": "working",
+     "start": 131.843,
+     "end": 132.163
+    },
+    {
+     "text": "to",
+     "start": 132.172,
+     "end": 132.279
+    },
+    {
+     "text": "reduce",
+     "start": 132.288,
+     "end": 132.697
+    },
+    {
+     "text": "their",
+     "start": 132.706,
+     "end": 132.821
+    },
+    {
+     "text": "dependence",
+     "start": 132.83,
+     "end": 133.364
+    },
+    {
+     "text": "on",
+     "start": 133.373,
+     "end": 133.577
+    },
+    {
+     "text": "Nvidia.",
+     "start": 133.586,
+     "end": 134.04
+    }
+   ]
+  },
+  {
+   "id": "l31",
+   "text": "Because whoever controls the computing infrastructure has an enormous influence over the future of artificial intelligence.",
+   "start": 134.16,
+   "end": 141.671,
+   "words": [
+    {
+     "text": "Because",
+     "start": 134.16,
+     "end": 134.488
+    },
+    {
+     "text": "whoever",
+     "start": 134.498,
+     "end": 134.846
+    },
+    {
+     "text": "controls",
+     "start": 134.856,
+     "end": 135.612
+    },
+    {
+     "text": "the",
+     "start": 135.692,
+     "end": 135.941
+    },
+    {
+     "text": "computing",
+     "start": 135.95,
+     "end": 136.468
+    },
+    {
+     "text": "infrastructure",
+     "start": 136.478,
+     "end": 137.234
+    },
+    {
+     "text": "has",
+     "start": 137.492,
+     "end": 137.84
+    },
+    {
+     "text": "an",
+     "start": 137.85,
+     "end": 137.981
+    },
+    {
+     "text": "enormous",
+     "start": 137.991,
+     "end": 138.587
+    },
+    {
+     "text": "influence",
+     "start": 138.597,
+     "end": 139.264
+    },
+    {
+     "text": "over",
+     "start": 139.274,
+     "end": 139.522
+    },
+    {
+     "text": "the",
+     "start": 139.532,
+     "end": 139.612
+    },
+    {
+     "text": "future",
+     "start": 139.622,
+     "end": 140.189
+    },
+    {
+     "text": "of",
+     "start": 140.199,
+     "end": 140.368
+    },
+    {
+     "text": "artificial",
+     "start": 140.378,
+     "end": 140.965
+    },
+    {
+     "text": "intelligence.",
+     "start": 140.975,
+     "end": 141.671
+    }
+   ]
+  },
+  {
+   "id": "l32",
+   "text": "Think about it. Jensen Huang spent decades building technology for a future that hadn't arrived yet.",
+   "start": 141.796,
+   "end": 146.562,
+   "words": [
+    {
+     "text": "Think",
+     "start": 141.796,
+     "end": 141.944
+    },
+    {
+     "text": "about",
+     "start": 141.954,
+     "end": 142.252
+    },
+    {
+     "text": "it.",
+     "start": 142.252,
+     "end": 142.341
+    },
+    {
+     "text": "Jensen",
+     "start": 142.341,
+     "end": 142.668
+    },
+    {
+     "text": "Huang",
+     "start": 142.668,
+     "end": 142.994
+    },
+    {
+     "text": "spent",
+     "start": 142.994,
+     "end": 143.292
+    },
+    {
+     "text": "decades",
+     "start": 143.361,
+     "end": 143.897
+    },
+    {
+     "text": "building",
+     "start": 143.906,
+     "end": 144.204
+    },
+    {
+     "text": "technology",
+     "start": 144.214,
+     "end": 144.809
+    },
+    {
+     "text": "for",
+     "start": 144.819,
+     "end": 145.026
+    },
+    {
+     "text": "a",
+     "start": 145.026,
+     "end": 145.076
+    },
+    {
+     "text": "future",
+     "start": 145.036,
+     "end": 145.432
+    },
+    {
+     "text": "that",
+     "start": 145.442,
+     "end": 145.591
+    },
+    {
+     "text": "hadn't",
+     "start": 145.601,
+     "end": 145.967
+    },
+    {
+     "text": "arrived",
+     "start": 145.977,
+     "end": 146.334
+    },
+    {
+     "text": "yet.",
+     "start": 146.344,
+     "end": 146.562
+    }
+   ]
+  },
+  {
+   "id": "l33",
+   "text": "And when that future finally came, Nvidia was already there.",
+   "start": 146.688,
+   "end": 150.114,
+   "words": [
+    {
+     "text": "And",
+     "start": 146.688,
+     "end": 146.857
+    },
+    {
+     "text": "when",
+     "start": 146.867,
+     "end": 147.025
+    },
+    {
+     "text": "that",
+     "start": 147.035,
+     "end": 147.194
+    },
+    {
+     "text": "future",
+     "start": 147.204,
+     "end": 147.661
+    },
+    {
+     "text": "finally",
+     "start": 147.671,
+     "end": 148.137
+    },
+    {
+     "text": "came,",
+     "start": 148.147,
+     "end": 148.625
+    },
+    {
+     "text": "Nvidia",
+     "start": 148.625,
+     "end": 149.269
+    },
+    {
+     "text": "was",
+     "start": 149.269,
+     "end": 149.448
+    },
+    {
+     "text": "already",
+     "start": 149.458,
+     "end": 149.747
+    },
+    {
+     "text": "there.",
+     "start": 149.757,
+     "end": 150.114
+    }
+   ]
+  },
+  {
+   "id": "l34",
+   "text": "The company that nearly went bankrupt is now at the center of one of the biggest technological races in human history.",
+   "start": 150.217,
+   "end": 156.435,
+   "words": [
+    {
+     "text": "The",
+     "start": 150.217,
+     "end": 150.267
+    },
+    {
+     "text": "company",
+     "start": 150.277,
+     "end": 150.647
+    },
+    {
+     "text": "that",
+     "start": 150.657,
+     "end": 150.757
+    },
+    {
+     "text": "nearly",
+     "start": 150.766,
+     "end": 151.047
+    },
+    {
+     "text": "went",
+     "start": 151.057,
+     "end": 151.236
+    },
+    {
+     "text": "bankrupt",
+     "start": 151.246,
+     "end": 151.777
+    },
+    {
+     "text": "is",
+     "start": 151.857,
+     "end": 152.036
+    },
+    {
+     "text": "now",
+     "start": 152.046,
+     "end": 152.316
+    },
+    {
+     "text": "at",
+     "start": 152.326,
+     "end": 152.436
+    },
+    {
+     "text": "the",
+     "start": 152.446,
+     "end": 152.507
+    },
+    {
+     "text": "center",
+     "start": 152.517,
+     "end": 153.086
+    },
+    {
+     "text": "of",
+     "start": 153.096,
+     "end": 153.256
+    },
+    {
+     "text": "one",
+     "start": 153.266,
+     "end": 153.426
+    },
+    {
+     "text": "of",
+     "start": 153.436,
+     "end": 153.516
+    },
+    {
+     "text": "the",
+     "start": 153.526,
+     "end": 153.616
+    },
+    {
+     "text": "biggest",
+     "start": 153.626,
+     "end": 154.236
+    },
+    {
+     "text": "technological",
+     "start": 154.246,
+     "end": 154.945
+    },
+    {
+     "text": "races",
+     "start": 154.955,
+     "end": 155.486
+    },
+    {
+     "text": "in",
+     "start": 155.575,
+     "end": 155.655
+    },
+    {
+     "text": "human",
+     "start": 155.665,
+     "end": 155.965
+    },
+    {
+     "text": "history.",
+     "start": 155.975,
+     "end": 156.435
+    }
+   ]
+  },
+  {
+   "id": "l35",
+   "text": "And the biggest question is no longer how Nvidia became so powerful.",
+   "start": 156.562,
+   "end": 160.692,
+   "words": [
+    {
+     "text": "And",
+     "start": 156.562,
+     "end": 156.949
+    },
+    {
+     "text": "the",
+     "start": 157.078,
+     "end": 157.168
+    },
+    {
+     "text": "biggest",
+     "start": 157.178,
+     "end": 157.495
+    },
+    {
+     "text": "question",
+     "start": 157.505,
+     "end": 157.971
+    },
+    {
+     "text": "is",
+     "start": 157.981,
+     "end": 158.24
+    },
+    {
+     "text": "no",
+     "start": 158.25,
+     "end": 158.388
+    },
+    {
+     "text": "longer",
+     "start": 158.398,
+     "end": 158.796
+    },
+    {
+     "text": "how",
+     "start": 158.806,
+     "end": 159.024
+    },
+    {
+     "text": "Nvidia",
+     "start": 159.024,
+     "end": 159.48
+    },
+    {
+     "text": "became",
+     "start": 159.48,
+     "end": 159.868
+    },
+    {
+     "text": "so",
+     "start": 159.878,
+     "end": 160.156
+    },
+    {
+     "text": "powerful.",
+     "start": 160.166,
+     "end": 160.692
+    }
+   ]
+  },
+  {
+   "id": "l36",
+   "text": "It's this: can anyone actually catch up?",
+   "start": 160.816,
+   "end": 162.98,
+   "words": [
+    {
+     "text": "It's",
+     "start": 160.816,
+     "end": 160.965
+    },
+    {
+     "text": "this:",
+     "start": 160.975,
+     "end": 161.322
+    },
+    {
+     "text": "can",
+     "start": 161.322,
+     "end": 161.58
+    },
+    {
+     "text": "anyone",
+     "start": 161.58,
+     "end": 161.967
+    },
+    {
+     "text": "actually",
+     "start": 161.977,
+     "end": 162.454
+    },
+    {
+     "text": "catch",
+     "start": 162.464,
+     "end": 162.801
+    },
+    {
+     "text": "up?",
+     "start": 162.811,
+     "end": 162.98
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+Back in the 1990s, Jensen was just an engineer with a big ambition.
+He had worked as a dishwasher at Denny's restaurant when he was younger.
+Years later, he met two engineers, Chris Malachowsky and Curtis Priem,
+and together they started Nvidia in 1993.
+Their mission was simple: build powerful graphics chips that could make computer games look better.
+But their first major product was a disaster.
+The technology failed to gain the success they needed,
+and by 1996, Nvidia was dangerously close to bankruptcy.
+Imagine that. The company that would eventually help power the world's biggest AI systems was once struggling to survive.
+But Jensen refused to give up.
+Instead of continuing down the wrong path, Nvidia changed direction and developed a new graphics chip called the RIVA 128.
+It became a major success and gave the company another chance.
+But Jensen was thinking much bigger than video games.
+In 1999, Nvidia introduced the GPU, the graphics processing unit that would eventually become essential to much more than gaming.
+Then, in 2006, Jensen made the decision that would change the company's future.
+He introduced CUDA.
+It was a software platform that allowed developers to use Nvidia GPUs for general purpose computing, including scientific research.
+At the time, many people didn't understand how important this would become.
+But Jensen was making a long term bet.
+He was preparing Nvidia for a future that most people hadn't imagined yet.
+Then came 2012.
+Researchers used Nvidia GPUs to train AlexNet, a groundbreaking neural network that helped spark the modern AI boom.
+Suddenly, the technology Nvidia had spent years developing became incredibly valuable.
+And when companies started racing to build artificial intelligence, they needed enormous computing power.
+That's where Nvidia came in.
+OpenAI, Microsoft, Meta and countless other companies began investing heavily in AI infrastructure powered by Nvidia technology.
+But here is where the story gets even more interesting.
+Nvidia isn't just selling chips anymore.
+It's building entire computing systems, software platforms and networking technology designed to power the AI revolution.
+And now, competitors like AMD, Google and Amazon are working to reduce their dependence on Nvidia.
+Because whoever controls the computing infrastructure has an enormous influence over the future of artificial intelligence.
+Think about it. Jensen Huang spent decades building technology for a future that hadn't arrived yet.
+And when that future finally came, Nvidia was already there.
+The company that nearly went bankrupt is now at the center of one of the biggest technological races in human history.
+And the biggest question is no longer how Nvidia became so powerful.
+It's this: can anyone actually catch up?

@@ -14,7 +14,8 @@ d.start_utt(); d.process_raw(raw, full_utt=True); d.end_utt()
 rec = [(s.word.lower().split("(")[0], s.start_frame / 100, s.end_frame / 100) for s in d.seg() if not s.word.startswith(("<", "[")) and s.word not in ("<sil>",)]
 rec = [r for r in rec if re.match(r"[a-z']", r[0])]
 
-NUM = {"2026": ["twenty", "twenty", "six"]}
+NUM = {"2026": ["twenty", "twenty", "six"], "1990s": ["nineteen", "nineties"], "1993": ["nineteen", "ninety", "three"], "1996": ["nineteen", "ninety", "six"],
+       "1999": ["nineteen", "ninety", "nine"], "2006": ["two", "thousand", "six"], "2012": ["two", "thousand", "twelve"], "128": ["one", "twenty", "eight"]}
 lines = [l.strip() for l in open(script) if l.strip()]
 toks = []  # (line index, display word, [spoken forms])
 for li, l in enumerate(lines):
