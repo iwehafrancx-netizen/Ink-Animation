@@ -291,8 +291,8 @@ const SHOTS: Shot[] = [
 			{pos: [-8, 1.7, 5.5], look: [-3, 1.4, 0], fov: 50, t: 0},
 			{pos: [-2.6, 1.7, 4.8], look: [-1.2, 1.45, 0], fov: 50, at: 'l6@4'},
 			{pos: [1.5, 1.9, 7], look: [0.5, 1.4, 0], fov: 52, at: 'l6@7'},
-			{pos: [0, 8.5, 15], look: [0, 1, -8], fov: 55, at: 'l7@5'},
-			{pos: [6, 12, 19], look: [3, 0, -6], fov: 55, at: 'l7@13'},
+			{pos: [0, 5.6, 13], look: [0, 1, -8], fov: 58, at: 'l7@5'},
+			{pos: [7, 6.4, 15], look: [2, 0.5, -7], fov: 58, at: 'l7@13'},
 			{pos: [0, 1.75, 4.6], look: [0, 1.45, 0], fov: 48, at: 'l8@1'},
 			{pos: [0, 1.8, 4.7], look: [0, 1.5, 0], fov: 48, at: 'l9'},
 			{pos: [16.5, 2.4, 5], look: [21.5, 2.6, -1], fov: 50, at: 'l9@6'},
@@ -490,8 +490,8 @@ const SHOTS: Shot[] = [
 			{pos: [2.8, 1.8, 7.5], look: [0, 1.5, 2], fov: 48, at: 'l22'},
 			{pos: [-6, 2.5, 7], look: [0, 2, 0], fov: 50, at: 'l23@7'},
 			{pos: [-8.5, 3, -1], look: [0, 2.2, -1], fov: 50, at: 'l24@1'},
-			{pos: [-2, 3.5, -9], look: [0, 2.2, -1], fov: 50, at: 'l24@3'},
-			{pos: [7.5, 2.6, -4], look: [0, 1.8, -1], fov: 50, at: 'l24@5'},
+			{pos: [-9, 5, -12], look: [0, 3, -3], fov: 52, at: 'l24@3'},
+			{pos: [11, 3.6, -6], look: [0, 2, -1], fov: 52, at: 'l24@5'},
 			{pos: [8, 2.2, 5], look: [0, 1.6, 0], fov: 50, t: 1},
 		],
 		scene: (c) => {
@@ -518,7 +518,7 @@ const SHOTS: Shot[] = [
 							<Label id="rep" text="REPAIRS" p={[0, 2.6, 0]} w={2.4} h={0.6} bg="#ffffff" fg="#111" size={0.75} />
 						</group>
 					)}
-					{show('l24@2') && <Label id="cost" text={`$${countUp(c.f, c.at('l24@2'), c.at('l24@5'), 1000000, 90000000)}`} p={[0, 4.2, -5.8]} r={[0, Math.PI, 0]} w={4.6} h={0.9} bg="transparent" fg="#3ddc84" size={0.8} glow />}
+					{show('l24@2') && <Label id="cost" text={`$${countUp(c.f, c.at('l24@2'), c.at('l24@5'), 1000000, 90000000)}`} p={[-1.5, 5.4, -6.5]} r={[0, Math.PI + 0.6, 0]} w={3.2} h={0.6} bg="transparent" fg="#3ddc84" size={0.8} glow />}
 					{show('l24@5') && (
 						<>
 							<Label id="cool2" text="COOLING" p={[4.4, 3.2, -1]} r={[0, Math.PI / 2, 0]} w={3} h={0.75} bg="#ff5a3a" fg="#fff" size={0.75} />

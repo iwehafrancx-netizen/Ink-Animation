@@ -85,8 +85,8 @@ export const Earth: React.FC<{p?: V3; r?: number; spin?: number}> = ({p = [0, 0,
 export const SpaceLights: React.FC<{sun?: V3; i?: number}> = ({sun = [60, 25, 40], i = 3.2}) => (
 	<>
 		<color attach="background" args={['#02030a']} />
-		<ambientLight intensity={0.18} />
-		<hemisphereLight args={['#9fc4ff', '#1a1020', 0.35]} />
+		<ambientLight intensity={0.35} />
+		<hemisphereLight args={['#9fc4ff', '#1a1020', 0.6]} />
 		<directionalLight position={sun} intensity={i} color="#fff6e6" castShadow shadow-mapSize={[1024, 1024]} shadow-camera-left={-12} shadow-camera-right={12} shadow-camera-top={12} shadow-camera-bottom={-12} shadow-camera-far={300} shadow-bias={-0.0005} />
 		<Glow p={[sun[0] * 3, sun[1] * 3, sun[2] * 3]} s={60} c="#fff3c8" o={0.9} />
 	</>
