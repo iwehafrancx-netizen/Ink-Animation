@@ -9,7 +9,7 @@ import {Audio, staticFile} from 'remotion';
 import {Captions} from '../../engine/Captions';
 import {EpisodeFrame} from '../../engine/EpisodeFrame';
 import {SLook, SState} from '../../engine/draw/stickman';
-import {B, Building, Crowd, Cup, Cy, Glow, GradSky, Label, LowLights, MoneyPile, Sp, Stand, Bottle, Trees, Truck, V3, countUp, gridItems, randItems} from '../../engine/low/Kit';
+import {B, Building, StickCrowd as Crowd, Cup, Cy, Glow, GradSky, Label, LowLights, MoneyPile, Sp, Stand, Bottle, Trees, Truck, V3, countUp, gridItems, randItems} from '../../engine/low/Kit';
 import {Puppet3D} from '../../engine/real/Puppet3D';
 import {Shot, ShotCtx, ShotStack} from '../../engine/Shots';
 import {makeTimeline, Timings} from '../../engine/timeline';

@@ -443,3 +443,120 @@ export const Stand: React.FC<{p?: V3; ry?: number}> = ({p = [0, 0, 0], ry = 0}) 
 		<Cup p={[0.6, 1.05, 0.12]} />
 	</group>
 );
+
+// ---------------- crowd of REAL stickmen (instanced: cheap even for hundreds) ----------------
+const crowdFaceTex = () =>
+	tex('crowd-face', 256, 128, (c, w, h) => {
+		c.fillStyle = '#f6f4ee';
+		c.fillRect(0, 0, w, h);
+		// sphere u=0.25 is the front (+z): draw the face there
+		const fx = w * 0.25;
+		const fy = h * 0.5;
+		c.fillStyle = '#111';
+		for (const dx of [-11, 11]) {
+			c.beginPath();
+			c.ellipse(fx + dx, fy - 4, 3.2, 4.6, 0, 0, Math.PI * 2);
+			c.fill();
+		}
+		c.strokeStyle = '#111';
+		c.lineWidth = 3;
+		for (const dx of [-11, 11]) {
+			c.beginPath();
+			c.moveTo(fx + dx - 6, fy - 14);
+			c.lineTo(fx + dx + 6, fy - 15);
+			c.stroke();
+		}
+		c.beginPath();
+		c.arc(fx, fy + 4, 8, 0.2 * Math.PI, 0.8 * Math.PI);
+		c.stroke();
+	});
+
+export const StickCrowd: React.FC<{pts: {x: number; z: number; ry?: number}[]; bounce?: number; scale?: number}> = ({pts, bounce = 0.03, scale = 1}) => {
+	const f = useCurrentFrame();
+	const refs = {
+		body: useRef<THREE.InstancedMesh>(null),
+		head: useRef<THREE.InstancedMesh>(null),
+		limbs: useRef<THREE.InstancedMesh>(null),
+		shoes: useRef<THREE.InstancedMesh>(null),
+		hands: useRef<THREE.InstancedMesh>(null),
+		hair: useRef<THREE.InstancedMesh>(null),
+	};
+	const colors = useMemo(() => {
+		const a = new Float32Array(pts.length * 3);
+		const hc = new Float32Array(pts.length * 3);
+		const HAIR = ['#2a1d14', '#4a2c1a', '#7a4a24', '#1d1a16', '#c9a15a'];
+		pts.forEach((_, i) => {
+			const c = new THREE.Color(PILL_COLS[Math.floor(hash(i * 9.1) * PILL_COLS.length)]);
+			a.set([c.r, c.g, c.b], i * 3);
+			const h = new THREE.Color(HAIR[Math.floor(hash(i * 4.3) * HAIR.length)]);
+			hc.set([h.r, h.g, h.b], i * 3);
+		});
+		return {a, hc};
+	}, [pts]);
+	useLayoutEffect(() => {
+		const d = new THREE.Object3D();
+		const parent = new THREE.Object3D();
+		const set = (m: THREE.InstancedMesh | null, idx: number, x: number, y: number, z: number, rx = 0, rz = 0, sx = 1, sy = 1, sz = 1) => {
+			if (!m) return;
+			d.position.set(x, y, z);
+			d.rotation.set(rx, 0, rz);
+			d.scale.set(sx, sy, sz);
+			d.updateMatrix();
+			d.matrix.premultiply(parent.matrix);
+			m.setMatrixAt(idx, d.matrix);
+		};
+		pts.forEach((p, i) => {
+			const b = Math.abs(Math.sin(f * 0.22 + i * 1.7)) * bounce;
+			const sway = Math.sin(f * 0.07 + i) * 0.04;
+			parent.position.set(p.x, 0, p.z);
+			parent.rotation.set(0, (p.ry ?? 0) + sway, 0);
+			parent.scale.setScalar(scale);
+			parent.updateMatrix();
+			// legs (2) + arms (2) share one instanced black cylinder
+			set(refs.limbs.current, i * 4, -0.07, 0.4 + b * 0.5, 0, 0, 0.03, 1, 1, 1);
+			set(refs.limbs.current, i * 4 + 1, 0.07, 0.4 + b * 0.5, 0, 0, -0.03, 1, 1, 1);
+			const arm = Math.sin(f * 0.1 + i * 2.3) * 0.15;
+			set(refs.limbs.current, i * 4 + 2, -0.2, 0.95 + b, 0.02, arm, 0.28, 0.85, 0.85, 0.85);
+			set(refs.limbs.current, i * 4 + 3, 0.2, 0.95 + b, 0.02, -arm, -0.28, 0.85, 0.85, 0.85);
+			set(refs.shoes.current, i * 2, -0.08, 0.04, 0.05, 0, 0, 1, 0.65, 1.6);
+			set(refs.shoes.current, i * 2 + 1, 0.08, 0.04, 0.05, 0, 0, 1, 0.65, 1.6);
+			set(refs.hands.current, i * 2, -0.27, 0.72 + b, 0.03);
+			set(refs.hands.current, i * 2 + 1, 0.27, 0.72 + b, 0.03);
+			set(refs.body.current, i, 0, 1.0 + b, 0, 0, 0, 1, 1, 0.82);
+			set(refs.head.current, i, 0, 1.5 + b, 0);
+			set(refs.hair.current, i, 0, 1.56 + b, -0.02, -0.35, 0, 1, 0.75, 1);
+		});
+		Object.values(refs).forEach((r) => r.current && (r.current.instanceMatrix.needsUpdate = true));
+	});
+	const n = pts.length;
+	return (
+		<>
+			<instancedMesh ref={refs.limbs} args={[undefined, undefined, n * 4]} castShadow>
+				<cylinderGeometry args={[0.022, 0.022, 0.62, 6]} />
+				<meshStandardMaterial color="#111" roughness={0.5} />
+			</instancedMesh>
+			<instancedMesh ref={refs.shoes} args={[undefined, undefined, n * 2]} castShadow>
+				<sphereGeometry args={[0.055, 10, 8]} />
+				<meshStandardMaterial color="#111" roughness={0.4} />
+			</instancedMesh>
+			<instancedMesh ref={refs.hands} args={[undefined, undefined, n * 2]} castShadow>
+				<sphereGeometry args={[0.035, 8, 6]} />
+				<meshStandardMaterial color="#111" roughness={0.4} />
+			</instancedMesh>
+			<instancedMesh ref={refs.body} args={[undefined, undefined, n]} castShadow receiveShadow>
+				<capsuleGeometry args={[0.17, 0.32, 4, 12]} />
+				<instancedBufferAttribute attach="instanceColor" args={[colors.a, 3]} />
+				<meshStandardMaterial roughness={0.75} />
+			</instancedMesh>
+			<instancedMesh ref={refs.head} args={[undefined, undefined, n]} castShadow>
+				<sphereGeometry args={[0.2, 20, 14]} />
+				<meshStandardMaterial map={crowdFaceTex()} roughness={0.55} />
+			</instancedMesh>
+			<instancedMesh ref={refs.hair} args={[undefined, undefined, n]} castShadow>
+				<sphereGeometry args={[0.205, 16, 8, 0, Math.PI * 2, 0, 1.15]} />
+				<instancedBufferAttribute attach="instanceColor" args={[colors.hc, 3]} />
+				<meshStandardMaterial roughness={0.8} />
+			</instancedMesh>
+		</>
+	);
+};
