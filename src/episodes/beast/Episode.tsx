@@ -1538,7 +1538,7 @@ export const BeastGames: React.FC = () => (
 		>
 			<ShotStack shots={SHOTS} tl={tl} real />
 		</Preload>
-		<Captions timings={timings} size={66} stroke={12} top="86%" highlight />
+		<Captions timings={timings} size={46} stroke={8} top="86%" highlight />
 		<Audio src={staticFile('beast/voice.wav')} />
 	</EpisodeFrame>
 );

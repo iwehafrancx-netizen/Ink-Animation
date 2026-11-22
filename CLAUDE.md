@@ -6,8 +6,7 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
 
 ## Format
 - **Vertical YouTube Shorts: render new episodes at 1080x1920**, 30 fps (Shorts allow up to 3 minutes).
-- **Long-form videos (user says "long form"): landscape 1920x1080 composition**, rendered with `--scale=0.6667`
-  (720p) in parts with `out/parts/beast_render.sh`-style chunking so renders stay fast. Example: `src/episodes/beast`.
+- **Long-form videos (user says "long form"): landscape 16:9, composition 1280x720** (fast; --scale must give whole pixels), rendered in parts with `out/parts/beast_render.sh`-style chunking so renders stay fast. Example: `src/episodes/beast`.
 - Puppet extras: `held` 'ticket' | 'ball' | 'coin' | 'mic', `coins: n`, `blind`, `crouch` (0..1.6), poses 'cup' 'giveR'
   'takeL' 'mic' 'up' 'reach' 'offer' 'cheer'. Note: `faceCam` ADDS to `yaw`; to aim a body set `yaw` with `faceCam={0}`.
 - Voiceover: `python3 tools/tighten_voice.py <in> public/<ep>/voice.wav 0.18 1.12` (cuts long pauses,
