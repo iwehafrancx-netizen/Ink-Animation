@@ -3,12 +3,13 @@
  *   <FarmSet>  wheat farm in Western Australia (day / golden / sunset), optional dam.
  *   <TentSet>  army HQ tent interior lit by lanterns, opening onto the bright paddock.
  */
-import React from 'react';
+import React, {useMemo} from 'react';
 import {useCurrentFrame} from 'remotion';
 import * as THREE from 'three';
 import {hash} from '../draw/util';
 import {Box, Crate, Cyl, Dam, Farmhouse, Fence, Glow, GroundDetail, GumTree, Sky, SunLight, Terrain, TimeOfDay, TIMES, WaterTank, Wheat, Windmill} from './World';
 import {fabric, labelTex, planks, speckle, tex} from './tex';
+import {HdriEnv, PH, Scatter, WheatField, scatterItems, usePbr} from './assets';
 
 type V3 = [number, number, number];
 
@@ -21,31 +22,41 @@ export const FarmSet: React.FC<{
 	house?: boolean;
 	shadowArea?: number;
 	children?: React.ReactNode;
-}> = ({time = 'golden', focus = [0, 0, 0], clear = [], wheat = [-22, 22, -26, -1.6], dam = null, house = true, shadowArea = 22, children}) => (
-	<group>
-		<Sky time={time} />
-		<SunLight time={time} focus={focus} area={shadowArea} />
-		<Terrain time={time} dam={dam} />
-		{wheat && <Wheat area={wheat} clear={clear} color={time === 'sunset' ? '#e0a454' : '#e2bd62'} count={16000} />}
-		{dam && <Dam position={dam} />}
-		<GroundDetail center={focus} radius={16} clear={dam ? [[dam[0], dam[2], 10.5]] : []} />
-		<Fence z={-27} x0={-40} x1={40} />
-		{house && (
-			<>
-				<Farmhouse position={[22, 0, -40]} rotY={-0.35} />
-				<Windmill position={[10, 0, -46]} />
-				<WaterTank position={[31, 0, -33]} />
-			</>
-		)}
-		<GumTree position={[-16, 0, -34]} s={1.25} seed={2} />
-		<GumTree position={[-30, 0, -48]} s={1.6} seed={5} />
-		<GumTree position={[-6, 0, -62]} s={1.4} seed={9} />
-		<GumTree position={[38, 0, -55]} s={1.5} seed={13} />
-		<GumTree position={[-44, 0, -20]} s={1.3} seed={17} />
-		<GumTree position={[46, 0, -18]} s={1.4} seed={21} />
-		{children}
-	</group>
-);
+}> = ({time = 'golden', focus = [0, 0, 0], clear = [], wheat = [-22, 22, -26, -1.6], dam = null, house = true, shadowArea = 22, children}) => {
+	const keep: [number, number, number][] = [...clear, [focus[0], focus[2] + 1.5, 3.2], ...(dam ? ([[dam[0], dam[2], 10.6]] as [number, number, number][]) : [])];
+	const near = useMemo(() => [focus[0] - 9, focus[0] + 9, focus[2] - 8, focus[2] + 7] as [number, number, number, number], [focus[0], focus[2]]);
+	const grass = useMemo(() => scatterItems(150, 3, near, {clear: keep, s: [1.6, 2.6]}), [near]);
+	const stones = useMemo(() => scatterItems(18, 5, near, {clear: keep, s: [0.8, 1.6]}), [near]);
+	const bushes = useMemo(() => scatterItems(10, 7, [focus[0] - 14, focus[0] + 14, focus[2] - 22, focus[2] + 4], {clear: keep, s: [0.7, 1.2]}), [focus[0], focus[2]]);
+	const rocks = useMemo(() => scatterItems(5, 9, [focus[0] - 14, focus[0] + 14, focus[2] - 18, focus[2] + 4], {clear: keep, s: [0.5, 1.0]}), [focus[0], focus[2]]);
+	return (
+		<group>
+			<HdriEnv time={time} focus={focus} area={shadowArea} />
+			<Terrain time={time} dam={dam} />
+			{wheat && <WheatField area={wheat} clear={clear} sunset={time === 'sunset'} />}
+			{dam && <Dam position={dam} />}
+			<Scatter id="grass_medium_02" items={grass} />
+			<Scatter id="namaqualand_stones_01" items={stones} />
+			<Scatter id="wild_rooibos_bush" items={bushes} />
+			<Scatter id="namaqualand_boulder_05" items={rocks} />
+			<Fence z={-27} x0={-40} x1={40} />
+			{house && (
+				<>
+					<Farmhouse position={[22, 0, -40]} rotY={-0.35} />
+					<Windmill position={[10, 0, -46]} />
+					<WaterTank position={[31, 0, -33]} />
+				</>
+			)}
+			<PH id="island_tree_02" position={[-15, 0, -33]} scale={2.4} rotation={[0, 0.6, 0]} />
+			<PH id="searsia_burchellii" position={[-30, 0, -46]} scale={2.2} shadow={false} />
+			<PH id="island_tree_02" position={[38, 0, -52]} scale={2.6} rotation={[0, 2.2, 0]} shadow={false} />
+			<PH id="searsia_burchellii" position={[-44, 0, -18]} scale={2.0} rotation={[0, 1.4, 0]} shadow={false} />
+			<PH id="island_tree_02" position={[46, 0, -16]} scale={2.2} rotation={[0, 4.0, 0]} shadow={false} />
+			<PH id="dead_tree_trunk_02" position={[focus[0] - 6, 0, focus[2] - 5]} rotation={[0, 0.8, 0]} />
+			{children}
+		</group>
+	);
+};
 
 /** Flickering warm lantern with a real point light. */
 const Lantern: React.FC<{position: V3; seed?: number; intensity?: number}> = ({position, seed = 1, intensity = 7}) => {
@@ -53,14 +64,13 @@ const Lantern: React.FC<{position: V3; seed?: number; intensity?: number}> = ({p
 	const flick = 0.88 + Math.sin(f * 0.9 + seed) * 0.05 + Math.sin(f * 2.3 + seed * 3) * 0.04 + (hash(Math.floor(f / 2) + seed) - 0.5) * 0.06;
 	return (
 		<group position={position}>
-			<Cyl p={[0, 0, 0]} r={0.09} h={0.03} color="#2b2b2b" metal={0.6} rough={0.4} />
-			<mesh position={[0, 0.13, 0]}>
-				<cylinderGeometry args={[0.08, 0.08, 0.22, 12]} />
-				<meshStandardMaterial color="#ffd27a" emissive="#ffb347" emissiveIntensity={2.2 * flick} transparent opacity={0.9} />
+			<PH id="Lantern_01" scale={1.25} />
+			<mesh position={[0, 0.15, 0]}>
+				<sphereGeometry args={[0.035, 12, 8]} />
+				<meshBasicMaterial color="#ffd48a" toneMapped={false} />
 			</mesh>
-			<Cyl p={[0, 0.27, 0]} r={0.05} r2={0.1} h={0.08} color="#2b2b2b" metal={0.6} rough={0.4} />
-			<pointLight position={[0, 0.15, 0]} intensity={intensity * flick} distance={9} decay={1.6} color="#ffb766" />
-			<Glow position={[0, 0.14, 0]} size={1.3} color="#ffb85a" opacity={0.55 * flick} />
+			<pointLight position={[0, 0.2, 0]} intensity={intensity * flick} distance={9} decay={1.6} color="#ffb766" />
+			<Glow position={[0, 0.17, 0]} size={1.1} color="#ffb85a" opacity={0.45 * flick} />
 		</group>
 	);
 };
@@ -141,6 +151,7 @@ export const TentSet: React.FC<{children?: React.ReactNode; dayOutside?: boolean
 	const slope = Math.atan2(H - wallH, W / 2);
 	const roofLen = Math.hypot(W / 2, H - wallH);
 	const floor = planks('#8a6440', [3, 4], 7);
+	const wood = usePbr('brown_planks_09', [3, 4]);
 	return (
 		<group>
 			<color attach="background" args={['#120d08']} />
@@ -151,7 +162,7 @@ export const TentSet: React.FC<{children?: React.ReactNode; dayOutside?: boolean
 			{/* floor + rug */}
 			<mesh rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
 				<planeGeometry args={[W, D]} />
-				<meshStandardMaterial map={floor} roughness={0.85} />
+				{wood ? <meshStandardMaterial map={wood.map} normalMap={wood.normalMap} roughnessMap={wood.roughnessMap} /> : <meshStandardMaterial map={floor} roughness={0.85} />}
 			</mesh>
 			<mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.01, -0.5]} receiveShadow>
 				<planeGeometry args={[3.6, 2.6]} />
@@ -200,8 +211,13 @@ export const TentSet: React.FC<{children?: React.ReactNode; dayOutside?: boolean
 			</group>
 			{/* crates, sandbags, chalkboard, rifle rack, hanging lantern */}
 			<Crate position={[-2.4, 0, -3.2]} label="10,000" sub="ROUNDS .303" rotY={0.25} />
-			<Crate position={[-2.6, 0.7, -3.25]} rotY={0.2} s={0.9} />
-			<Crate position={[2.5, 0, -3.3]} rotY={-0.3} label="LEWIS" sub="MK I" />
+			<PH id="old_military_crate" position={[-2.45, 0.7, -3.25]} rotation={[0, 0.2, 0]} scale={1.1} />
+			<PH id="old_military_crate" position={[2.4, 0, -3.3]} rotation={[0, -0.3, 0]} scale={1.3} />
+			<PH id="old_military_crate" position={[2.45, 0.47, -3.3]} rotation={[0, -0.1, 0]} scale={1.1} />
+			<PH id="metal_jerrycan_green" position={[1.6, 0, -3.6]} rotation={[0, 0.4, 0]} scale={1.2} />
+			<PH id="Barrel_01" position={[-3.0, 0, -1.9]} scale={1.1} />
+			<PH id="ammo_box" position={[-0.6, 0.86, -1.0]} rotation={[0, 1.2, 0]} scale={1.6} />
+			<PH id="binoculars" position={[0.45, 0.86, -0.85]} rotation={[0, 0.5, 0]} scale={1.3} />
 			{Array.from({length: 7}, (_, i) => (
 				<mesh key={i} position={[-3 + (i % 4) * 0.55 + (i > 3 ? 0.27 : 0), 0.14 + (i > 3 ? 0.24 : 0), 3.9]} castShadow receiveShadow scale={[1, 0.45, 0.6]}>
 					<sphereGeometry args={[0.32, 12, 8]} />

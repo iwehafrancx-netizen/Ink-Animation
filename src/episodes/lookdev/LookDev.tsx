@@ -6,6 +6,7 @@ import {FarmSet, TentSet} from '../../engine/real/Sets';
 import {Puppet3D} from '../../engine/real/Puppet3D';
 import {SLook} from '../../engine/draw/stickman';
 import {EpisodeFrame} from '../../engine/EpisodeFrame';
+import {AssetGate} from '../../engine/real/assets';
 
 const MER: SLook = {shirt:'#857548',outfit:'officer',hair:'short',hairColor:'#4a3020',hat:'peaked',mustache:true};
 const MAC: SLook = {shirt:'#a68c5a',outfit:'army',hair:'mop',hairColor:'#7a4a24',hat:'slouch'};
@@ -44,7 +45,9 @@ export const LookDev: React.FC = () => {
 	const f = useCurrentFrame();
 	return (
 		<EpisodeFrame>
-			<Shot i={f < 7 ? 0 : f < 14 ? 1 : 2} />
+			<AssetGate>
+				<Shot i={f < 7 ? 0 : f < 14 ? 1 : 2} />
+			</AssetGate>
 		</EpisodeFrame>
 	);
 };

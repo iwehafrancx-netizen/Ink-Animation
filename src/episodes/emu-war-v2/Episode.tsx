@@ -9,6 +9,7 @@ import React from 'react';
 import {Audio, staticFile} from 'remotion';
 import {Captions} from '../../engine/Captions';
 import {EpisodeFrame} from '../../engine/EpisodeFrame';
+import {AssetGate} from '../../engine/real/assets';
 import {SLook, SState} from '../../engine/draw/stickman';
 import {EmuState} from '../../engine/draw/emu';
 import {Stick3D as Stick} from '../../engine/real/Puppet3D';
@@ -528,7 +529,9 @@ const SHOTS: Shot[] = [
 
 export const EmuWarV2: React.FC = () => (
 	<EpisodeFrame>
-		<ShotStack shots={SHOTS} tl={tl} real />
+		<AssetGate>
+			<ShotStack shots={SHOTS} tl={tl} real />
+		</AssetGate>
 		<Captions timings={timings} />
 		<Audio src={staticFile('emu-war-v2/voice.wav')} />
 	</EpisodeFrame>

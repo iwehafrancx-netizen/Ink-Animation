@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Download the free (CC0) Poly Haven assets the 3D sets use.
+
+Usage:  python3 tools/fetch_assets.py
+Saves to public/assets/ph/<asset id>/ (git-ignored: run this once on any new machine).
+All Poly Haven assets are CC0: free for any use, including monetised YouTube videos.
+"""
+import json
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "public" / "assets" / "ph"
+API = "https://api.polyhaven.com/files/"
+
+MODELS = [
+    # trees + plants
+    "island_tree_01", "island_tree_02", "searsia_burchellii", "dead_tree_trunk_02",
+    "shrub_02", "shrub_04", "wild_rooibos_bush", "grass_medium_01", "grass_medium_02",
+    # rocks
+    "namaqualand_boulder_02", "namaqualand_boulder_05", "namaqualand_stones_01",
+    # props
+    "old_military_crate", "ammo_box", "Lantern_01", "WoodenTable_01",
+    "metal_jerrycan_green", "Barrel_01", "binoculars", "WoodenChair_01",
+]
+HDRIS = {
+    # id: (lighting .hdr resolution, also download tonemapped JPG background)
+    "kloofendal_48d_partly_cloudy_puresky": "2k",
+    "qwantani_late_afternoon_puresky": "2k",
+    "belfast_sunset_puresky": "2k",
+}
+TEXTURES = {
+    "brown_mud_dry": ["Diffuse", "nor_gl", "Rough"],
+    "dirt_aerial_03": ["Diffuse", "nor_gl", "Rough"],
+    "bark_bluegum": ["Diffuse", "nor_gl", "Rough"],
+    "brown_planks_09": ["Diffuse", "nor_gl", "Rough"],
+}
+
+
+def get(url: str, dest: Path):
+    if dest.exists() and dest.stat().st_size > 0:
+        return
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dest.with_suffix(dest.suffix + ".part")
+    for attempt in range(4):
+        r = subprocess.run(["curl", "-sSL", "--fail", "-m", "600", "-o", str(tmp), url])
+        if r.returncode == 0:
+            tmp.rename(dest)
+            return
+    sys.exit(f"download failed: {url}")
+
+
+def files(asset: str) -> dict:
+    out = subprocess.run(["curl", "-sSL", "--fail", "-m", "60", API + asset], capture_output=True, check=True)
+    return json.loads(out.stdout)
+
+
+def main():
+    for m in MODELS:
+        g = files(m)["gltf"]["1k"]["gltf"]
+        d = OUT / m
+        get(g["url"], d / f"{m}.gltf")
+        for rel, info in g.get("include", {}).items():
+            get(info["url"], d / rel)
+        print("model", m)
+    for h, res in HDRIS.items():
+        f = files(h)
+        get(f["hdri"][res]["hdr"]["url"], OUT / h / f"{h}_{res}.hdr")
+        get(f["tonemapped"]["url"], OUT / h / f"{h}.jpg")
+        small = OUT / h / f"{h}_6k.jpg"  # 6K copy keeps memory low while rendering
+        if not small.exists():
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(OUT / h / f"{h}.jpg"), "-vf", "scale=6144:3072", "-q:v", "3", str(small)], check=True)
+        print("hdri", h)
+    for t, maps in TEXTURES.items():
+        f = files(t)
+        for mp in maps:
+            get(f[mp]["1k"]["jpg"]["url"], OUT / t / f"{t}_{mp}_1k.jpg")
+        print("texture", t)
+    total = sum(p.stat().st_size for p in OUT.rglob("*") if p.is_file())
+    print(f"done: {total / 1e6:.0f} MB in {OUT}")
+
+
+if __name__ == "__main__":
+    main()

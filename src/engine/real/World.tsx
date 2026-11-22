@@ -9,6 +9,7 @@ import * as THREE from 'three';
 import {mergeGeometries, mergeVertices} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import {hash} from '../draw/util';
 import {bark, cloudTex, corrugated, fbm, labelTex, planks, speckle, tex, weatherboard} from './tex';
+import {usePbr} from './assets';
 
 type V3 = [number, number, number];
 export type TimeOfDay = 'day' | 'golden' | 'sunset';
@@ -177,20 +178,23 @@ export const Terrain: React.FC<{time: TimeOfDay; road?: boolean; dam?: V3 | null
 			const n = fbm(x / 14, z / 14, 9);
 			tmp.copy(dry).lerp(green, THREE.MathUtils.smoothstep(n, 0.45, 0.75));
 			tmp.lerp(dirt, Math.max(roadK * 0.9, damK));
-			col[i * 3] = tmp.r;
-			col[i * 3 + 1] = tmp.g;
-			col[i * 3 + 2] = tmp.b;
+			col[i * 3] = Math.min(1, tmp.r * 1.55);
+			col[i * 3 + 1] = Math.min(1, tmp.g * 1.55);
+			col[i * 3 + 2] = Math.min(1, tmp.b * 1.55);
 		}
 		g.setAttribute('color', new THREE.BufferAttribute(col, 3));
 		g.computeVertexNormals();
 		return g;
 	}, [road, dam?.[0], dam?.[2]]);
 	const detail = speckle('ground', '#ffffff', 0.55, [120, 120], true);
+	const pbr = usePbr('brown_mud_dry', [110, 110]);
+	if (!pbr) return null;
 	return (
 		<mesh geometry={geo} receiveShadow>
-			<meshStandardMaterial map={detail} vertexColors roughness={1} metalness={0} />
+			<meshStandardMaterial map={pbr.map} normalMap={pbr.normalMap} normalScale={new THREE.Vector2(1.4, 1.4)} roughnessMap={pbr.roughnessMap} vertexColors roughness={1} metalness={0} />
 		</mesh>
 	);
+	void detail;
 };
 
 /** Thousands of wheat stalks swaying in the wind (2 instanced draw calls). */

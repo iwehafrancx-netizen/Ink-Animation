@@ -84,7 +84,7 @@ const Tube: React.FC<{pts: THREE.Vector3[]; r: number; color?: string; map?: THR
 	return (
 		<mesh castShadow receiveShadow>
 			<tubeGeometry args={[curve, 20, r, 8, false]} />
-			<meshStandardMaterial color={map ? '#ffffff' : color} map={map ?? null} roughness={0.8} />
+			<meshStandardMaterial color={map ? '#8a93a6' : color} map={map ?? null} roughness={0.85} envMapIntensity={0.6} />
 		</mesh>
 	);
 };
@@ -155,9 +155,9 @@ export const Emu3D: React.FC<{
 			<group position={[-0.32, 0, 0]}>
 				{legs.map((l) => (
 					<group key={l.sd}>
-						<Tube pts={[l.hip, l.joint, l.end]} r={0.035} color="#8a8274" />
+						<Tube pts={[l.hip, l.joint, l.end]} r={0.035} color="#5b544a" />
 						{[-0.35, 0, 0.35].map((a) => (
-							<Tube key={a} pts={[l.end, v(l.end.x + Math.cos(a) * 0.13, 0.015, l.end.z + Math.sin(a) * 0.13)]} r={0.018} color="#6f685e" />
+							<Tube key={a} pts={[l.end, v(l.end.x + Math.cos(a) * 0.13, 0.015, l.end.z + Math.sin(a) * 0.13)]} r={0.018} color="#4a443c" />
 						))}
 					</group>
 				))}
