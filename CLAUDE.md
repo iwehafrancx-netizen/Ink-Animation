@@ -1,0 +1,32 @@
+# Ink Animation: how this channel's videos are made (read before every new episode)
+
+The user works **from a phone only**: never ask them to use a computer. They send a voiceover
+(+ script text if they have it) in the chat; Claude does everything else and sends the finished
+MP4 back in the chat. Don't re-render finished videos unless asked: apply feedback to the NEXT one.
+
+## Format
+- **Vertical YouTube Shorts: render new episodes at 1080x1920**, 30 fps (Shorts allow up to 3 minutes).
+- Voiceover: `python3 tools/tighten_voice.py <in> public/<ep>/voice.wav 0.18 1.12` (cuts long pauses,
+  speeds up slightly, -14 LUFS). Multiple files: join them in order first.
+- Captions: `python3 tools/align_script.py public/<ep>/voice.wav src/episodes/<ep>/script.txt public/<ep>/timings.json`
+  (write the script text from the audio if the user didn't send it; ask them to confirm unclear words).
+
+## Look (from the reference channel the user wants to match)
+- 3D stickmen (Puppet3D): white 3D head with drawn face, 3D body/clothes/hair/hats/props, thick black
+  stick arms + legs, ball hands, big shoes. **Every person is a stickman** (StickCrowd for crowds).
+- Worlds: simple 3D + realistic textures where it matters (Poly Haven PBR, real models, HDRI sky),
+  soft shadows, glows. Keep renders fast: avoid million-triangle models.
+- **Hands must touch what they use**: stand characters BEHIND desks/counters (pose 'type'), drivers
+  use pose 'drive' (kart has a wheel). Never leave hands in the air on nothing.
+- **Characters act with the audio**: use `act` ('explain' | 'excited' | 'worried' | 'think' | 'ask' |
+  'proud'), swap() reactions on key words, `walkAlong()` to walk in/out. Nobody stands frozen.
+
+## Camera (very important to the user)
+- The camera shows exactly what the voice is talking about, timed to the words (`at: 'l5@3'`).
+- **Each move is ONE smooth glide** (camAt is a time-based spline: eases in at the start, out at the
+  end, no stop-and-go at middle keys). Don't add many tiny keys that make the camera creep
+  "little by little"; prefer one clear move, then a new move or a new shot.
+- Moves in all directions: orbits (`orbitKeys`), cranes up/down, sideways slides between subjects,
+  push-ins, fly-throughs, chase cams; scene changes with whip / zoom / flash / dissolve.
+- Check a preview sheet (`node tools/preview.mjs <Comp> f1,f2,...`) before the full render, and check
+  the final MP4 for black frames before sending it.
