@@ -49,8 +49,6 @@ export const FarmSet: React.FC<{
 			)}
 			<PH id="island_tree_02" position={[-15, 0, -33]} scale={2.4} rotation={[0, 0.6, 0]} />
 			<PH id="searsia_burchellii" position={[-30, 0, -46]} scale={2.2} shadow={false} />
-			<PH id="island_tree_02" position={[38, 0, -52]} scale={2.6} rotation={[0, 2.2, 0]} shadow={false} />
-			<PH id="searsia_burchellii" position={[-44, 0, -18]} scale={2.0} rotation={[0, 1.4, 0]} shadow={false} />
 			<PH id="island_tree_02" position={[46, 0, -16]} scale={2.2} rotation={[0, 4.0, 0]} shadow={false} />
 			<PH id="dead_tree_trunk_02" position={[focus[0] - 6, 0, focus[2] - 5]} rotation={[0, 0.8, 0]} />
 			{children}
