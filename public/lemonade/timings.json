@@ -1,0 +1,552 @@
+{
+ "duration": 31.766,
+ "lines": [
+  {
+   "id": "hook",
+   "text": "What if you started a lemonade stand... and took over the world?",
+   "start": 0.25,
+   "end": 3.731,
+   "words": [
+    {
+     "text": "What",
+     "start": 0.25,
+     "end": 0.451
+    },
+    {
+     "text": "if",
+     "start": 0.451,
+     "end": 0.651
+    },
+    {
+     "text": "you",
+     "start": 0.651,
+     "end": 0.852
+    },
+    {
+     "text": "started",
+     "start": 0.852,
+     "end": 1.178
+    },
+    {
+     "text": "a",
+     "start": 1.178,
+     "end": 1.378
+    },
+    {
+     "text": "lemonade",
+     "start": 1.378,
+     "end": 1.829
+    },
+    {
+     "text": "stand...",
+     "start": 1.829,
+     "end": 2.03
+    },
+    {
+     "text": "and",
+     "start": 2.53,
+     "end": 2.744
+    },
+    {
+     "text": "took",
+     "start": 2.744,
+     "end": 2.957
+    },
+    {
+     "text": "over",
+     "start": 2.957,
+     "end": 3.304
+    },
+    {
+     "text": "the",
+     "start": 3.304,
+     "end": 3.518
+    },
+    {
+     "text": "world?",
+     "start": 3.518,
+     "end": 3.731
+    }
+   ]
+  },
+  {
+   "id": "day1",
+   "text": "Day one. You sell twelve cups.",
+   "start": 4.031,
+   "end": 5.774,
+   "words": [
+    {
+     "text": "Day",
+     "start": 4.031,
+     "end": 4.322
+    },
+    {
+     "text": "one.",
+     "start": 4.322,
+     "end": 4.612
+    },
+    {
+     "text": "You",
+     "start": 4.612,
+     "end": 4.903
+    },
+    {
+     "text": "sell",
+     "start": 4.903,
+     "end": 5.193
+    },
+    {
+     "text": "twelve",
+     "start": 5.193,
+     "end": 5.484
+    },
+    {
+     "text": "cups.",
+     "start": 5.484,
+     "end": 5.774
+    }
+   ]
+  },
+  {
+   "id": "money1",
+   "text": "Twelve dollars.",
+   "start": 5.974,
+   "end": 6.969,
+   "words": [
+    {
+     "text": "Twelve",
+     "start": 5.974,
+     "end": 6.353
+    },
+    {
+     "text": "dollars.",
+     "start": 6.353,
+     "end": 6.969
+    }
+   ]
+  },
+  {
+   "id": "line",
+   "text": "By day thirty, the line goes around the block.",
+   "start": 7.319,
+   "end": 10.116,
+   "words": [
+    {
+     "text": "By",
+     "start": 7.319,
+     "end": 7.545
+    },
+    {
+     "text": "day",
+     "start": 7.545,
+     "end": 7.771
+    },
+    {
+     "text": "thirty,",
+     "start": 7.771,
+     "end": 8.139
+    },
+    {
+     "text": "the",
+     "start": 8.449,
+     "end": 8.7
+    },
+    {
+     "text": "line",
+     "start": 8.7,
+     "end": 8.952
+    },
+    {
+     "text": "goes",
+     "start": 8.952,
+     "end": 9.204
+    },
+    {
+     "text": "around",
+     "start": 9.204,
+     "end": 9.612
+    },
+    {
+     "text": "the",
+     "start": 9.612,
+     "end": 9.864
+    },
+    {
+     "text": "block.",
+     "start": 9.864,
+     "end": 10.116
+    }
+   ]
+  },
+  {
+   "id": "factory",
+   "text": "So you build a factory.",
+   "start": 10.416,
+   "end": 11.672,
+   "words": [
+    {
+     "text": "So",
+     "start": 10.416,
+     "end": 10.617
+    },
+    {
+     "text": "you",
+     "start": 10.617,
+     "end": 10.818
+    },
+    {
+     "text": "build",
+     "start": 10.818,
+     "end": 11.019
+    },
+    {
+     "text": "a",
+     "start": 11.019,
+     "end": 11.22
+    },
+    {
+     "text": "factory.",
+     "start": 11.22,
+     "end": 11.672
+    }
+   ]
+  },
+  {
+   "id": "bottles",
+   "text": "Ten thousand bottles every hour.",
+   "start": 11.872,
+   "end": 13.736,
+   "words": [
+    {
+     "text": "Ten",
+     "start": 11.872,
+     "end": 12.121
+    },
+    {
+     "text": "thousand",
+     "start": 12.121,
+     "end": 12.525
+    },
+    {
+     "text": "bottles",
+     "start": 12.525,
+     "end": 12.929
+    },
+    {
+     "text": "every",
+     "start": 12.929,
+     "end": 13.488
+    },
+    {
+     "text": "hour.",
+     "start": 13.488,
+     "end": 13.736
+    }
+   ]
+  },
+  {
+   "id": "rivals",
+   "text": "Now the big soda companies are nervous.",
+   "start": 14.086,
+   "end": 16.411,
+   "words": [
+    {
+     "text": "Now",
+     "start": 14.086,
+     "end": 14.331
+    },
+    {
+     "text": "the",
+     "start": 14.331,
+     "end": 14.576
+    },
+    {
+     "text": "big",
+     "start": 14.576,
+     "end": 14.82
+    },
+    {
+     "text": "soda",
+     "start": 14.82,
+     "end": 15.218
+    },
+    {
+     "text": "companies",
+     "start": 15.218,
+     "end": 15.769
+    },
+    {
+     "text": "are",
+     "start": 15.769,
+     "end": 16.013
+    },
+    {
+     "text": "nervous.",
+     "start": 16.013,
+     "end": 16.411
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "text": "They cut their prices in half.",
+   "start": 16.661,
+   "end": 18.359,
+   "words": [
+    {
+     "text": "They",
+     "start": 16.661,
+     "end": 16.917
+    },
+    {
+     "text": "cut",
+     "start": 16.917,
+     "end": 17.174
+    },
+    {
+     "text": "their",
+     "start": 17.174,
+     "end": 17.43
+    },
+    {
+     "text": "prices",
+     "start": 17.43,
+     "end": 17.846
+    },
+    {
+     "text": "in",
+     "start": 17.846,
+     "end": 18.102
+    },
+    {
+     "text": "half.",
+     "start": 18.102,
+     "end": 18.359
+    }
+   ]
+  },
+  {
+   "id": "smirk",
+   "text": "But you saw this coming.",
+   "start": 18.709,
+   "end": 19.983,
+   "words": [
+    {
+     "text": "But",
+     "start": 18.709,
+     "end": 18.935
+    },
+    {
+     "text": "you",
+     "start": 18.935,
+     "end": 19.162
+    },
+    {
+     "text": "saw",
+     "start": 19.162,
+     "end": 19.388
+    },
+    {
+     "text": "this",
+     "start": 19.388,
+     "end": 19.615
+    },
+    {
+     "text": "coming.",
+     "start": 19.615,
+     "end": 19.983
+    }
+   ]
+  },
+  {
+   "id": "farms",
+   "text": "You already bought every lemon farm in the country.",
+   "start": 20.283,
+   "end": 22.88,
+   "words": [
+    {
+     "text": "You",
+     "start": 20.283,
+     "end": 20.486
+    },
+    {
+     "text": "already",
+     "start": 20.486,
+     "end": 20.945
+    },
+    {
+     "text": "bought",
+     "start": 20.945,
+     "end": 21.148
+    },
+    {
+     "text": "every",
+     "start": 21.148,
+     "end": 21.607
+    },
+    {
+     "text": "lemon",
+     "start": 21.607,
+     "end": 21.938
+    },
+    {
+     "text": "farm",
+     "start": 21.938,
+     "end": 22.142
+    },
+    {
+     "text": "in",
+     "start": 22.142,
+     "end": 22.345
+    },
+    {
+     "text": "the",
+     "start": 22.345,
+     "end": 22.549
+    },
+    {
+     "text": "country.",
+     "start": 22.549,
+     "end": 22.88
+    }
+   ]
+  },
+  {
+   "id": "nolemons",
+   "text": "No lemons... no lemonade.",
+   "start": 23.18,
+   "end": 24.909,
+   "words": [
+    {
+     "text": "No",
+     "start": 23.18,
+     "end": 23.47
+    },
+    {
+     "text": "lemons...",
+     "start": 23.47,
+     "end": 23.94
+    },
+    {
+     "text": "no",
+     "start": 24.04,
+     "end": 24.308
+    },
+    {
+     "text": "lemonade.",
+     "start": 24.308,
+     "end": 24.909
+    }
+   ]
+  },
+  {
+   "id": "billion",
+   "text": "Your company is now worth one billion dollars.",
+   "start": 25.309,
+   "end": 27.997,
+   "words": [
+    {
+     "text": "Your",
+     "start": 25.309,
+     "end": 25.565
+    },
+    {
+     "text": "company",
+     "start": 25.565,
+     "end": 26.141
+    },
+    {
+     "text": "is",
+     "start": 26.141,
+     "end": 26.397
+    },
+    {
+     "text": "now",
+     "start": 26.397,
+     "end": 26.653
+    },
+    {
+     "text": "worth",
+     "start": 26.653,
+     "end": 26.909
+    },
+    {
+     "text": "one",
+     "start": 26.909,
+     "end": 27.165
+    },
+    {
+     "text": "billion",
+     "start": 27.165,
+     "end": 27.581
+    },
+    {
+     "text": "dollars.",
+     "start": 27.581,
+     "end": 27.997
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "text": "All from one cup.",
+   "start": 28.297,
+   "end": 29.341,
+   "words": [
+    {
+     "text": "All",
+     "start": 28.297,
+     "end": 28.558
+    },
+    {
+     "text": "from",
+     "start": 28.558,
+     "end": 28.819
+    },
+    {
+     "text": "one",
+     "start": 28.819,
+     "end": 29.08
+    },
+    {
+     "text": "cup.",
+     "start": 29.08,
+     "end": 29.341
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "text": "Follow for more what ifs.",
+   "start": 29.841,
+   "end": 31.266,
+   "words": [
+    {
+     "text": "Follow",
+     "start": 29.841,
+     "end": 30.252
+    },
+    {
+     "text": "for",
+     "start": 30.252,
+     "end": 30.506
+    },
+    {
+     "text": "more",
+     "start": 30.506,
+     "end": 30.759
+    },
+    {
+     "text": "what",
+     "start": 30.759,
+     "end": 31.012
+    },
+    {
+     "text": "ifs.",
+     "start": 31.012,
+     "end": 31.266
+    }
+   ]
+  }
+ ]
+}
