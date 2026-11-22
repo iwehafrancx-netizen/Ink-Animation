@@ -32,9 +32,11 @@ const SH_X = 0.165;
 const UPPER = 0.29;
 const FORE = 0.29;
 const LIMB = 0.019;
+const LEG = 0.032;
 const INK = '#111111';
 
 const POSES: Record<SPoseName, {l: V3; r: V3}> = {
+	pockets: {l: [-0.17, 0.86, 0.12], r: [0.17, 0.86, 0.12]},
 	down: {l: [-0.25, 0.8, 0.04], r: [0.25, 0.8, 0.04]},
 	hips: {l: [-0.2, 0.87, 0.07], r: [0.2, 0.87, 0.07]},
 	salute: {l: [-0.25, 0.8, 0.04], r: [0.14, 1.58, 0.21]},
@@ -514,8 +516,8 @@ export const Puppet3D: React.FC<{
 				{/* legs + shoes */}
 				{legs.map((l) => (
 					<group key={l.side}>
-						<Limb a={l.hip} j={l.joint} b={l.end} />
-						<Ball p={[l.end.x + l.side * 0.012, l.end.y - 0.012, l.end.z + 0.045]} r={0.05} scale={[1.05, 0.7, 1.9]} rough={0.35} />
+						<Limb a={l.hip} j={l.joint} b={l.end} r={LEG} />
+						<Ball p={[l.end.x + l.side * 0.012, l.end.y - 0.01, l.end.z + 0.05]} r={0.065} scale={[1.05, 0.72, 1.75]} rough={0.35} />
 					</group>
 				))}
 				{/* body */}
@@ -533,6 +535,19 @@ export const Puppet3D: React.FC<{
 					</mesh>
 					<Hair look={look} />
 					<Hat look={look} />
+					{look.glasses &&
+						[-1, 1].map((sd) => (
+							<mesh key={sd} position={[sd * 0.068, -0.006, HEAD_R * 1.02]} rotation={[0, sd * 0.27, 0]} castShadow>
+								<torusGeometry args={[0.046, 0.007, 6, 4, Math.PI * 2]} />
+								<meshStandardMaterial color="#141414" roughness={0.3} />
+							</mesh>
+						))}
+					{look.glasses && (
+						<mesh position={[0, 0.0, HEAD_R * 1.045]} rotation={[0, 0, Math.PI / 2]}>
+							<cylinderGeometry args={[0.005, 0.005, 0.045, 6]} />
+							<meshStandardMaterial color="#141414" />
+						</mesh>
+					)}
 				</group>
 				{/* held props */}
 				{held === 'gun' && (

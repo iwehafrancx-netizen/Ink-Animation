@@ -23,8 +23,12 @@ export interface ShotCtx {
 
 export interface Shot {
 	at: At;
-	/** dissolve length in frames into this shot (0 = hard cut). Default 6. */
+	/** transition length in frames into this shot (0 = hard cut). Default 6. */
 	fade?: number;
+	/** how this shot comes in: soft dissolve (default), whip pan with motion blur, zoom-through, or white flash */
+	trans?: 'dissolve' | 'whip' | 'zoom' | 'flash';
+	/** whip direction: 1 = new shot comes from the right (camera swings right), -1 from the left */
+	dir?: 1 | -1;
 	cam: CamKey[];
 	shake?: number;
 	scene: (c: ShotCtx) => React.ReactNode;
@@ -55,10 +59,53 @@ const ShotScene: React.FC<{shot: Shot; dur: number; start: number; tl: Timeline}
 	);
 };
 
-const Fade: React.FC<{frames: number; children: React.ReactNode}> = ({frames, children}) => {
+/**
+ * Wraps a shot and animates how it ENTERS (its own transition) and how it LEAVES
+ * (the next shot's transition), with cheap 2D effects: whip pans with motion blur,
+ * zoom-throughs, white flashes, dissolves.
+ */
+const Transit: React.FC<{inT: Shot['trans']; inLen: number; inDir: number; outT: Shot['trans']; outLen: number; outDir: number; dur: number; first: boolean; children: React.ReactNode}> = ({inT = 'dissolve', inLen, inDir, outT = 'dissolve', outLen, outDir, dur, first, children}) => {
 	const f = useCurrentFrame();
-	const opacity = frames > 0 ? interpolate(f, [0, frames], [0, 1], {extrapolateRight: 'clamp'}) : 1;
-	return <AbsoluteFill style={{opacity}}>{children}</AbsoluteFill>;
+	const ease = (x: number) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
+	let opacity = 1;
+	let tx = 0;
+	let scale = 1;
+	let blur = 0;
+	let flash = 0;
+	// entering
+	if (!first && inLen > 0 && f < inLen) {
+		const k = ease(f / inLen);
+		if (inT === 'whip') {
+			tx = (1 - k) * 100 * inDir;
+			blur = (1 - k) * 28;
+		} else if (inT === 'zoom') {
+			scale = 0.55 + 0.45 * k;
+			blur = (1 - k) * 18;
+			opacity = Math.min(1, f / (inLen * 0.5));
+		} else if (inT === 'flash') {
+			flash = 1 - k;
+		} else {
+			opacity = f / inLen;
+		}
+	}
+	// leaving (the next shot is coming in over the last outLen frames)
+	const ox = f - (dur - outLen);
+	if (outLen > 0 && ox > 0) {
+		const k = Math.min(1, ox / outLen);
+		if (outT === 'whip') {
+			tx = -k * k * 100 * outDir;
+			blur = Math.max(blur, k * 28);
+		} else if (outT === 'zoom') {
+			scale = 1 + k * k * 2.2;
+			blur = Math.max(blur, k * 22);
+		}
+	}
+	return (
+		<AbsoluteFill style={{opacity, overflow: 'hidden'}}>
+			<AbsoluteFill style={{transform: `translateX(${tx}%) scale(${scale})`, filter: blur > 0.3 ? `blur(${blur.toFixed(1)}px)` : undefined}}>{children}</AbsoluteFill>
+			{flash > 0 && <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 45%, #ffffff 0%, rgba(255,255,255,0.92) 40%, rgba(255,255,255,0.6) 100%)', opacity: flash}} />}
+		</AbsoluteFill>
+	);
 };
 
 export const ShotStack: React.FC<{shots: Shot[]; tl: Timeline; real?: boolean}> = ({shots, tl, real = false}) => {
@@ -69,15 +116,17 @@ export const ShotStack: React.FC<{shots: Shot[]; tl: Timeline; real?: boolean}> 
 			{shots.map((shot, i) => {
 				const start = starts[i];
 				const next = shots[i + 1];
-				const end = next ? starts[i + 1] + (next.fade ?? 6) : durationInFrames;
+				const nextLen = next ? (next.trans === 'whip' ? next.fade ?? 7 : next.trans === 'zoom' ? next.fade ?? 8 : next.trans === 'flash' ? next.fade ?? 8 : next.fade ?? 6) : 0;
+				const end = next ? starts[i + 1] + nextLen : durationInFrames;
 				const dur = end - start;
+				const inLen = i === 0 ? 0 : shot.trans === 'whip' ? shot.fade ?? 7 : shot.trans === 'zoom' ? shot.fade ?? 8 : shot.trans === 'flash' ? shot.fade ?? 8 : shot.fade ?? 6;
 				return (
 					<Sequence key={i} from={start} durationInFrames={dur} name={`Shot ${i + 1} (${String(shot.at)})`}>
-						<Fade frames={i === 0 ? 0 : shot.fade ?? 6}>
+						<Transit first={i === 0} inT={shot.trans} inLen={inLen} inDir={shot.dir ?? 1} outT={next?.trans} outLen={nextLen} outDir={next?.dir ?? 1} dur={dur}>
 							<ThreeCanvas width={width} height={height} flat={!real} shadows={real ? 'soft' : false} gl={{antialias: true, preserveDrawingBuffer: true}} camera={{fov: 42, position: [0, 1.6, 6]}}>
 								<ShotScene shot={shot} dur={dur} start={start} tl={tl} />
 							</ThreeCanvas>
-						</Fade>
+						</Transit>
 					</Sequence>
 				);
 			})}

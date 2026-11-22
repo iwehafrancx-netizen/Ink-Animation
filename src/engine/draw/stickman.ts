@@ -22,7 +22,7 @@ export type SHair = 'mop' | 'bun' | 'bald' | 'curly' | 'short';
 export type SHat = 'none' | 'slouch' | 'peaked' | 'straw' | 'helmet';
 export type SOutfit = 'army' | 'officer' | 'farmer' | 'vest' | 'tee';
 export type SHeld = 'none' | 'gun' | 'paper' | 'pitchfork' | 'pen';
-export type SPoseName = 'down' | 'hips' | 'salute' | 'wave' | 'point' | 'head' | 'hold' | 'think' | 'shrug' | 'fist' | 'present' | 'write';
+export type SPoseName = 'pockets' | 'down' | 'hips' | 'salute' | 'wave' | 'point' | 'head' | 'hold' | 'think' | 'shrug' | 'fist' | 'present' | 'write';
 export type SPose = SPoseName | {l: Vec; r: Vec};
 
 export interface SLook {
@@ -36,6 +36,8 @@ export interface SLook {
 	skin?: string; // head colour (reference uses white heads)
 	pattern?: 'none' | 'stripes' | 'quilt' | 'plaid' | 'dots';
 	accent?: string;
+	logo?: string;
+	glasses?: boolean;
 }
 
 export interface SState {
@@ -77,6 +79,7 @@ const THIGH = 205;
 const SHIN = 205;
 
 const POSES: Record<SPoseName, {l: Vec; r: Vec}> = {
+	pockets: {l: [250, 960], r: [518, 960]},
 	down: {l: [196, 1000], r: [572, 1000]},
 	hips: {l: [250, 900], r: [518, 900]},
 	salute: {l: [196, 1000], r: [470, 300]},
@@ -372,6 +375,13 @@ export function drawOutfit(ctx: Ctx, look: SLook, bp: Path2D, top: number, bot: 
 		}
 	}
 
+	if (look.logo) {
+		ctx.fillStyle = look.accent ?? '#ffffff';
+		ctx.font = `900 ${look.logo.length > 2 ? 52 : 92}px Montserrat`;
+		ctx.textAlign = 'center';
+		ctx.textBaseline = 'middle';
+		ctx.fillText(look.logo, CX, top + (bot - top) * 0.36);
+	}
 	if (flat) {
 		ctx.restore();
 		return;

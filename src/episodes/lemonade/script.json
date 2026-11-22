@@ -1,0 +1,21 @@
+{
+  "title": "What If You Took Over the World With Lemonade?",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lines": [
+    {"id": "hook", "text": "What if you started a lemonade stand... and took over the world?", "pause": 0.3},
+    {"id": "day1", "text": "Day one. You sell twelve cups.", "pause": 0.2},
+    {"id": "money1", "text": "Twelve dollars.", "pause": 0.35},
+    {"id": "line", "text": "By day thirty, the line goes around the block.", "pause": 0.3},
+    {"id": "factory", "text": "So you build a factory.", "pause": 0.2},
+    {"id": "bottles", "text": "Ten thousand bottles every hour.", "pause": 0.35},
+    {"id": "rivals", "text": "Now the big soda companies are nervous.", "pause": 0.25},
+    {"id": "price", "text": "They cut their prices in half.", "pause": 0.35},
+    {"id": "smirk", "text": "But you saw this coming.", "pause": 0.3},
+    {"id": "farms", "text": "You already bought every lemon farm in the country.", "pause": 0.3},
+    {"id": "nolemons", "text": "No lemons... no lemonade.", "pause": 0.4},
+    {"id": "billion", "text": "Your company is now worth one billion dollars.", "say": "Your company is now worth one billion dollars.", "pause": 0.3},
+    {"id": "end", "text": "All from one cup.", "pause": 0.5},
+    {"id": "cta", "text": "Follow for more what ifs.", "pause": 0.5}
+  ]
+}

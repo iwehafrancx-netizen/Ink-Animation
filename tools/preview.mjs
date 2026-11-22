@@ -16,7 +16,7 @@ fs.mkdirSync('out/preview', {recursive: true});
 const files = [];
 for (const frame of frames) {
 	const output = `out/preview/f_${String(frame).padStart(5, '0')}.png`;
-	await renderStill({serveUrl, composition, frame, output, scale: 0.4, browserExecutable, chromiumOptions: {gl: 'swangle'}});
+	await renderStill({serveUrl, composition, frame, output, scale: id === 'Lemonade' ? 0.6 : 0.4, browserExecutable, chromiumOptions: {gl: 'swangle'}});
 	files.push(output);
 	console.log('rendered', frame);
 }

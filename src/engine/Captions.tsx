@@ -41,7 +41,7 @@ export const buildChunks = (t: Timings): Chunk[] => {
 
 const isHighlight = (word: string) => /\d/.test(word);
 
-export const Captions: React.FC<{timings: Timings; top?: string; size?: number}> = ({timings, top = '61%', size = 96}) => {
+export const Captions: React.FC<{timings: Timings; top?: string; size?: number; stroke?: number; highlight?: boolean}> = ({timings, top = '61%', size = 96, stroke = 18, highlight = true}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const chunks = React.useMemo(() => buildChunks(timings), [timings]);
@@ -66,14 +66,14 @@ export const Captions: React.FC<{timings: Timings; top?: string; size?: number}>
 					fontSize: size,
 					lineHeight: 1.05,
 					color: '#ffffff',
-					WebkitTextStroke: '18px #111',
+					WebkitTextStroke: `${stroke}px #111`,
 					paintOrder: 'stroke fill',
 					textShadow: '0 8px 0 rgba(0,0,0,0.35)',
 					letterSpacing: -1,
 				}}
 			>
 				{c.text.split(' ').map((w, i) => (
-					<span key={i} style={{color: isHighlight(w) ? '#ffd23f' : '#ffffff'}}>
+					<span key={i} style={{color: highlight && isHighlight(w) ? '#ffd23f' : '#ffffff'}}>
 						{w}
 						{i < c.text.split(' ').length - 1 ? ' ' : ''}
 					</span>
