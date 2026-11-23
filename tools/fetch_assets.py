@@ -38,6 +38,9 @@ MODELS = [
     # ancient Gordium (Gordian knot episode)
     "horse_statue_01", "marble_bust_01", "antique_ceramic_vase_01", "ceramic_vase_02", "ceramic_vase_03", "brass_goblets",
     "bull_head", "brass_diya_lantern", "folding_wooden_stool", "round_wooden_table_01", "brass_pot_02", "lion_head",
+    # Han China (Cao Chong weighs the elephant)
+    "chinese_screen_panels", "chinese_armchair", "chinese_cabinet", "chinese_console_table", "chinese_tea_table",
+    "chinese_stool", "chinese_chandelier", "chinese_commode", "carved_wooden_elephant", "ceramic_vase_01",
 ]
 HDRIS = {
     # id: (lighting .hdr resolution, also download tonemapped JPG background)
@@ -70,6 +73,8 @@ TEXTURES = {
     "medieval_wall_01": ["Diffuse", "nor_gl", "Rough"],
     "clay_plaster": ["Diffuse", "nor_gl", "Rough"],
     "old_planks_02": ["Diffuse", "nor_gl", "Rough"],
+    "granite_tile": ["Diffuse", "nor_gl", "Rough"],
+    "dark_wooden_planks": ["Diffuse", "nor_gl", "Rough"],
 }
 # Earth images that ship with the open-source three.js examples (NASA Blue Marble based)
 THREE_EARTH = ["earth_atmos_2048.jpg", "earth_normal_2048.jpg", "earth_lights_2048.png", "earth_clouds_1024.png", "earth_specular_2048.jpg"]

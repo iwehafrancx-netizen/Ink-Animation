@@ -317,6 +317,40 @@ const Hat: React.FC<{look: SLook}> = ({look}) => {
 			</group>
 		);
 	}
+	if (look.hat === 'guan') {
+		// Han official's black cap: low crown + tall slanted back plate + hairpin
+		return (
+			<group position={[0, R * 0.55, -R * 0.1]}>
+				<mesh castShadow>
+					<cylinderGeometry args={[R * 0.55, R * 0.62, R * 0.45, 20]} />
+					<meshStandardMaterial color="#141414" roughness={0.5} />
+				</mesh>
+				<mesh position={[0, R * 0.45, -R * 0.15]} rotation={[-0.35, 0, 0]} castShadow>
+					<boxGeometry args={[R * 0.9, R * 0.7, R * 0.08]} />
+					<meshStandardMaterial color="#1a1a1a" roughness={0.5} />
+				</mesh>
+				<mesh position={[0, R * 0.1, 0]} rotation={[0, 0, Math.PI / 2]}>
+					<cylinderGeometry args={[R * 0.03, R * 0.03, R * 1.5, 8]} />
+					<meshStandardMaterial color="#c9a24a" metalness={0.8} roughness={0.3} />
+				</mesh>
+			</group>
+		);
+	}
+	if (look.hat === 'topknot') {
+		// a child's hair bun on top, tied with a red ribbon
+		return (
+			<group position={[0, R * 0.92, -R * 0.05]}>
+				<mesh castShadow>
+					<sphereGeometry args={[R * 0.32, 16, 12]} />
+					<meshStandardMaterial color={look.hairColor} roughness={0.8} />
+				</mesh>
+				<mesh position={[0, -R * 0.2, 0]} rotation={[Math.PI / 2, 0, 0]}>
+					<torusGeometry args={[R * 0.25, R * 0.06, 8, 20]} />
+					<meshStandardMaterial color="#c0141a" roughness={0.6} />
+				</mesh>
+			</group>
+		);
+	}
 	if (look.hat === 'greek') {
 		// bronze Greek helmet with cheek guards and a red horse-hair crest
 		return (

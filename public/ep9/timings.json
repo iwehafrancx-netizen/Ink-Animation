@@ -1,0 +1,1591 @@
+{
+ "duration": 77.749,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "About one thousand eight hundred years ago in China, a ruler named Cao Cao was given an elephant as a gift.",
+   "start": 0.04,
+   "end": 6.514,
+   "words": [
+    {
+     "text": "About",
+     "start": 0.04,
+     "end": 0.302
+    },
+    {
+     "text": "one",
+     "start": 0.311,
+     "end": 0.564
+    },
+    {
+     "text": "thousand",
+     "start": 0.573,
+     "end": 1.133
+    },
+    {
+     "text": "eight",
+     "start": 1.196,
+     "end": 1.358
+    },
+    {
+     "text": "hundred",
+     "start": 1.367,
+     "end": 1.692
+    },
+    {
+     "text": "years",
+     "start": 1.701,
+     "end": 1.981
+    },
+    {
+     "text": "ago",
+     "start": 1.99,
+     "end": 2.261
+    },
+    {
+     "text": "in",
+     "start": 2.27,
+     "end": 2.442
+    },
+    {
+     "text": "China,",
+     "start": 2.451,
+     "end": 2.911
+    },
+    {
+     "text": "a",
+     "start": 2.911,
+     "end": 3.128
+    },
+    {
+     "text": "ruler",
+     "start": 3.128,
+     "end": 3.498
+    },
+    {
+     "text": "named",
+     "start": 3.498,
+     "end": 3.828
+    },
+    {
+     "text": "Cao",
+     "start": 3.828,
+     "end": 4.157
+    },
+    {
+     "text": "Cao",
+     "start": 4.157,
+     "end": 4.564
+    },
+    {
+     "text": "was",
+     "start": 4.672,
+     "end": 4.835
+    },
+    {
+     "text": "given",
+     "start": 4.844,
+     "end": 5.133
+    },
+    {
+     "text": "an",
+     "start": 5.142,
+     "end": 5.34
+    },
+    {
+     "text": "elephant",
+     "start": 5.349,
+     "end": 5.909
+    },
+    {
+     "text": "as",
+     "start": 5.954,
+     "end": 6.108
+    },
+    {
+     "text": "a",
+     "start": 6.117,
+     "end": 6.162
+    },
+    {
+     "text": "gift.",
+     "start": 6.153,
+     "end": 6.514
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "Nobody in his court had seen one up close before, and everyone was curious about it.",
+   "start": 6.629,
+   "end": 12.037,
+   "words": [
+    {
+     "text": "Nobody",
+     "start": 6.629,
+     "end": 7.254
+    },
+    {
+     "text": "in",
+     "start": 7.265,
+     "end": 7.368
+    },
+    {
+     "text": "his",
+     "start": 7.379,
+     "end": 7.618
+    },
+    {
+     "text": "court",
+     "start": 7.629,
+     "end": 8.06
+    },
+    {
+     "text": "had",
+     "start": 8.128,
+     "end": 8.276
+    },
+    {
+     "text": "seen",
+     "start": 8.287,
+     "end": 8.64
+    },
+    {
+     "text": "one",
+     "start": 8.651,
+     "end": 8.924
+    },
+    {
+     "text": "up",
+     "start": 8.935,
+     "end": 9.129
+    },
+    {
+     "text": "close",
+     "start": 9.14,
+     "end": 9.527
+    },
+    {
+     "text": "before,",
+     "start": 9.538,
+     "end": 10.105
+    },
+    {
+     "text": "and",
+     "start": 10.151,
+     "end": 10.39
+    },
+    {
+     "text": "everyone",
+     "start": 10.401,
+     "end": 10.947
+    },
+    {
+     "text": "was",
+     "start": 10.958,
+     "end": 11.117
+    },
+    {
+     "text": "curious",
+     "start": 11.129,
+     "end": 11.629
+    },
+    {
+     "text": "about",
+     "start": 11.64,
+     "end": 11.935
+    },
+    {
+     "text": "it.",
+     "start": 11.946,
+     "end": 12.037
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Then someone asked a question: how much does it weigh?",
+   "start": 12.142,
+   "end": 14.422,
+   "words": [
+    {
+     "text": "Then",
+     "start": 12.142,
+     "end": 12.411
+    },
+    {
+     "text": "someone",
+     "start": 12.421,
+     "end": 12.7
+    },
+    {
+     "text": "asked",
+     "start": 12.71,
+     "end": 12.899
+    },
+    {
+     "text": "a",
+     "start": 12.909,
+     "end": 12.959
+    },
+    {
+     "text": "question:",
+     "start": 12.939,
+     "end": 13.297
+    },
+    {
+     "text": "how",
+     "start": 13.307,
+     "end": 13.516
+    },
+    {
+     "text": "much",
+     "start": 13.526,
+     "end": 13.766
+    },
+    {
+     "text": "does",
+     "start": 13.775,
+     "end": 13.935
+    },
+    {
+     "text": "it",
+     "start": 13.945,
+     "end": 14.004
+    },
+    {
+     "text": "weigh?",
+     "start": 14.014,
+     "end": 14.422
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "It sounded simple, but it wasn't.",
+   "start": 14.541,
+   "end": 16.087,
+   "words": [
+    {
+     "text": "It",
+     "start": 14.541,
+     "end": 14.638
+    },
+    {
+     "text": "sounded",
+     "start": 14.648,
+     "end": 15.02
+    },
+    {
+     "text": "simple,",
+     "start": 15.03,
+     "end": 15.441
+    },
+    {
+     "text": "but",
+     "start": 15.451,
+     "end": 15.539
+    },
+    {
+     "text": "it",
+     "start": 15.549,
+     "end": 15.598
+    },
+    {
+     "text": "wasn't.",
+     "start": 15.607,
+     "end": 16.087
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "There was no scale big enough for an elephant.",
+   "start": 16.207,
+   "end": 18.332,
+   "words": [
+    {
+     "text": "There",
+     "start": 16.207,
+     "end": 16.305
+    },
+    {
+     "text": "was",
+     "start": 16.315,
+     "end": 16.462
+    },
+    {
+     "text": "no",
+     "start": 16.472,
+     "end": 16.657
+    },
+    {
+     "text": "scale",
+     "start": 16.667,
+     "end": 17.157
+    },
+    {
+     "text": "big",
+     "start": 17.167,
+     "end": 17.333
+    },
+    {
+     "text": "enough",
+     "start": 17.343,
+     "end": 17.558
+    },
+    {
+     "text": "for",
+     "start": 17.568,
+     "end": 17.745
+    },
+    {
+     "text": "an",
+     "start": 17.755,
+     "end": 17.823
+    },
+    {
+     "text": "elephant.",
+     "start": 17.833,
+     "end": 18.332
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "Cutting it into pieces was out of the question.",
+   "start": 18.482,
+   "end": 20.689,
+   "words": [
+    {
+     "text": "Cutting",
+     "start": 18.482,
+     "end": 18.795
+    },
+    {
+     "text": "it",
+     "start": 18.804,
+     "end": 18.883
+    },
+    {
+     "text": "into",
+     "start": 18.892,
+     "end": 19.078
+    },
+    {
+     "text": "pieces",
+     "start": 19.088,
+     "end": 19.557
+    },
+    {
+     "text": "was",
+     "start": 19.567,
+     "end": 19.79
+    },
+    {
+     "text": "out",
+     "start": 19.859,
+     "end": 20.015
+    },
+    {
+     "text": "of",
+     "start": 20.025,
+     "end": 20.103
+    },
+    {
+     "text": "the",
+     "start": 20.113,
+     "end": 20.171
+    },
+    {
+     "text": "question.",
+     "start": 20.181,
+     "end": 20.689
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "The officials argued and came up with ideas, but none of them would work.",
+   "start": 20.814,
+   "end": 24.186,
+   "words": [
+    {
+     "text": "The",
+     "start": 20.814,
+     "end": 20.923
+    },
+    {
+     "text": "officials",
+     "start": 20.933,
+     "end": 21.361
+    },
+    {
+     "text": "argued",
+     "start": 21.371,
+     "end": 21.858
+    },
+    {
+     "text": "and",
+     "start": 22.047,
+     "end": 22.187
+    },
+    {
+     "text": "came",
+     "start": 22.197,
+     "end": 22.415
+    },
+    {
+     "text": "up",
+     "start": 22.425,
+     "end": 22.525
+    },
+    {
+     "text": "with",
+     "start": 22.534,
+     "end": 22.654
+    },
+    {
+     "text": "ideas,",
+     "start": 22.664,
+     "end": 23.112
+    },
+    {
+     "text": "but",
+     "start": 23.122,
+     "end": 23.241
+    },
+    {
+     "text": "none",
+     "start": 23.251,
+     "end": 23.44
+    },
+    {
+     "text": "of",
+     "start": 23.45,
+     "end": 23.539
+    },
+    {
+     "text": "them",
+     "start": 23.549,
+     "end": 23.759
+    },
+    {
+     "text": "would",
+     "start": 23.768,
+     "end": 23.877
+    },
+    {
+     "text": "work.",
+     "start": 23.888,
+     "end": 24.186
+    }
+   ]
+  },
+  {
+   "id": "l8",
+   "text": "Then Cao Cao's young son stepped forward.",
+   "start": 24.315,
+   "end": 26.8,
+   "words": [
+    {
+     "text": "Then",
+     "start": 24.315,
+     "end": 24.565
+    },
+    {
+     "text": "Cao",
+     "start": 24.565,
+     "end": 24.894
+    },
+    {
+     "text": "Cao's",
+     "start": 24.894,
+     "end": 25.223
+    },
+    {
+     "text": "young",
+     "start": 25.223,
+     "end": 25.483
+    },
+    {
+     "text": "son",
+     "start": 25.483,
+     "end": 25.922
+    },
+    {
+     "text": "stepped",
+     "start": 25.922,
+     "end": 26.361
+    },
+    {
+     "text": "forward.",
+     "start": 26.361,
+     "end": 26.8
+    }
+   ]
+  },
+  {
+   "id": "l9",
+   "text": "His name was Cao Chong, and he was only about six or seven years old.",
+   "start": 26.8,
+   "end": 30.626,
+   "words": [
+    {
+     "text": "His",
+     "start": 26.8,
+     "end": 26.971
+    },
+    {
+     "text": "name",
+     "start": 26.981,
+     "end": 27.192
+    },
+    {
+     "text": "was",
+     "start": 27.202,
+     "end": 27.382
+    },
+    {
+     "text": "Cao",
+     "start": 27.382,
+     "end": 27.809
+    },
+    {
+     "text": "Chong,",
+     "start": 27.809,
+     "end": 28.236
+    },
+    {
+     "text": "and",
+     "start": 28.236,
+     "end": 28.337
+    },
+    {
+     "text": "he",
+     "start": 28.347,
+     "end": 28.427
+    },
+    {
+     "text": "was",
+     "start": 28.437,
+     "end": 28.578
+    },
+    {
+     "text": "only",
+     "start": 28.588,
+     "end": 28.829
+    },
+    {
+     "text": "about",
+     "start": 28.839,
+     "end": 29.2
+    },
+    {
+     "text": "six",
+     "start": 29.321,
+     "end": 29.642
+    },
+    {
+     "text": "or",
+     "start": 29.652,
+     "end": 29.702
+    },
+    {
+     "text": "seven",
+     "start": 29.712,
+     "end": 30.044
+    },
+    {
+     "text": "years",
+     "start": 30.054,
+     "end": 30.305
+    },
+    {
+     "text": "old.",
+     "start": 30.315,
+     "end": 30.626
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "text": "He said he knew how to do it.",
+   "start": 30.729,
+   "end": 31.834,
+   "words": [
+    {
+     "text": "He",
+     "start": 30.729,
+     "end": 30.834
+    },
+    {
+     "text": "said",
+     "start": 30.834,
+     "end": 31.097
+    },
+    {
+     "text": "he",
+     "start": 31.106,
+     "end": 31.194
+    },
+    {
+     "text": "knew",
+     "start": 31.202,
+     "end": 31.352
+    },
+    {
+     "text": "how",
+     "start": 31.36,
+     "end": 31.465
+    },
+    {
+     "text": "to",
+     "start": 31.475,
+     "end": 31.527
+    },
+    {
+     "text": "do",
+     "start": 31.536,
+     "end": 31.72
+    },
+    {
+     "text": "it.",
+     "start": 31.728,
+     "end": 31.834
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "text": "First, they led the elephant onto a boat.",
+   "start": 31.971,
+   "end": 33.986,
+   "words": [
+    {
+     "text": "First,",
+     "start": 31.971,
+     "end": 32.323
+    },
+    {
+     "text": "they",
+     "start": 32.333,
+     "end": 32.431
+    },
+    {
+     "text": "led",
+     "start": 32.431,
+     "end": 32.675
+    },
+    {
+     "text": "the",
+     "start": 32.675,
+     "end": 32.774
+    },
+    {
+     "text": "elephant",
+     "start": 32.783,
+     "end": 33.223
+    },
+    {
+     "text": "onto",
+     "start": 33.282,
+     "end": 33.644
+    },
+    {
+     "text": "a",
+     "start": 33.654,
+     "end": 33.703
+    },
+    {
+     "text": "boat.",
+     "start": 33.683,
+     "end": 33.986
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "text": "The boat sank a little into the water, and he had them make a mark on the side where the water reached.",
+   "start": 34.127,
+   "end": 39.419,
+   "words": [
+    {
+     "text": "The",
+     "start": 34.127,
+     "end": 34.186
+    },
+    {
+     "text": "boat",
+     "start": 34.196,
+     "end": 34.575
+    },
+    {
+     "text": "sank",
+     "start": 34.585,
+     "end": 34.983
+    },
+    {
+     "text": "a",
+     "start": 35.142,
+     "end": 35.191
+    },
+    {
+     "text": "little",
+     "start": 35.181,
+     "end": 35.499
+    },
+    {
+     "text": "into",
+     "start": 35.509,
+     "end": 35.739
+    },
+    {
+     "text": "the",
+     "start": 35.748,
+     "end": 35.808
+    },
+    {
+     "text": "water,",
+     "start": 35.818,
+     "end": 36.296
+    },
+    {
+     "text": "and",
+     "start": 36.345,
+     "end": 36.455
+    },
+    {
+     "text": "he",
+     "start": 36.464,
+     "end": 36.584
+    },
+    {
+     "text": "had",
+     "start": 36.594,
+     "end": 36.813
+    },
+    {
+     "text": "them",
+     "start": 36.813,
+     "end": 36.893
+    },
+    {
+     "text": "make",
+     "start": 36.893,
+     "end": 37.181
+    },
+    {
+     "text": "a",
+     "start": 37.19,
+     "end": 37.241
+    },
+    {
+     "text": "mark",
+     "start": 37.22,
+     "end": 37.648
+    },
+    {
+     "text": "on",
+     "start": 37.728,
+     "end": 37.888
+    },
+    {
+     "text": "the",
+     "start": 37.898,
+     "end": 37.947
+    },
+    {
+     "text": "side",
+     "start": 37.957,
+     "end": 38.415
+    },
+    {
+     "text": "where",
+     "start": 38.425,
+     "end": 38.594
+    },
+    {
+     "text": "the",
+     "start": 38.604,
+     "end": 38.663
+    },
+    {
+     "text": "water",
+     "start": 38.673,
+     "end": 39.002
+    },
+    {
+     "text": "reached.",
+     "start": 39.012,
+     "end": 39.419
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "text": "Then they took the elephant off the boat.",
+   "start": 39.566,
+   "end": 41.055,
+   "words": [
+    {
+     "text": "Then",
+     "start": 39.566,
+     "end": 39.681
+    },
+    {
+     "text": "they",
+     "start": 39.691,
+     "end": 39.787
+    },
+    {
+     "text": "took",
+     "start": 39.797,
+     "end": 39.989
+    },
+    {
+     "text": "the",
+     "start": 39.999,
+     "end": 40.123
+    },
+    {
+     "text": "elephant",
+     "start": 40.123,
+     "end": 40.46
+    },
+    {
+     "text": "off",
+     "start": 40.46,
+     "end": 40.719
+    },
+    {
+     "text": "the",
+     "start": 40.729,
+     "end": 40.776
+    },
+    {
+     "text": "boat.",
+     "start": 40.786,
+     "end": 41.055
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "text": "Next, they loaded stones onto the same boat, one after another, until the water came up to the exact same mark.",
+   "start": 41.205,
+   "end": 47.172,
+   "words": [
+    {
+     "text": "Next,",
+     "start": 41.205,
+     "end": 41.595
+    },
+    {
+     "text": "they",
+     "start": 41.605,
+     "end": 41.712
+    },
+    {
+     "text": "loaded",
+     "start": 41.722,
+     "end": 42.054
+    },
+    {
+     "text": "stones",
+     "start": 42.064,
+     "end": 42.592
+    },
+    {
+     "text": "onto",
+     "start": 42.592,
+     "end": 42.855
+    },
+    {
+     "text": "the",
+     "start": 42.855,
+     "end": 42.923
+    },
+    {
+     "text": "same",
+     "start": 42.933,
+     "end": 43.236
+    },
+    {
+     "text": "boat,",
+     "start": 43.246,
+     "end": 43.529
+    },
+    {
+     "text": "one",
+     "start": 43.539,
+     "end": 43.832
+    },
+    {
+     "text": "after",
+     "start": 43.842,
+     "end": 44.222
+    },
+    {
+     "text": "another,",
+     "start": 44.232,
+     "end": 44.594
+    },
+    {
+     "text": "until",
+     "start": 44.701,
+     "end": 45.004
+    },
+    {
+     "text": "the",
+     "start": 45.014,
+     "end": 45.063
+    },
+    {
+     "text": "water",
+     "start": 45.073,
+     "end": 45.404
+    },
+    {
+     "text": "came",
+     "start": 45.414,
+     "end": 45.717
+    },
+    {
+     "text": "up",
+     "start": 45.727,
+     "end": 45.825
+    },
+    {
+     "text": "to",
+     "start": 45.834,
+     "end": 45.951
+    },
+    {
+     "text": "the",
+     "start": 45.961,
+     "end": 46.069
+    },
+    {
+     "text": "exact",
+     "start": 46.078,
+     "end": 46.479
+    },
+    {
+     "text": "same",
+     "start": 46.489,
+     "end": 46.889
+    },
+    {
+     "text": "mark.",
+     "start": 46.889,
+     "end": 47.172
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "text": "Now the stones weighed the same as the elephant.",
+   "start": 47.302,
+   "end": 49.784,
+   "words": [
+    {
+     "text": "Now",
+     "start": 47.302,
+     "end": 47.499
+    },
+    {
+     "text": "the",
+     "start": 47.509,
+     "end": 47.568
+    },
+    {
+     "text": "stones",
+     "start": 47.578,
+     "end": 48.07
+    },
+    {
+     "text": "weighed",
+     "start": 48.07,
+     "end": 48.444
+    },
+    {
+     "text": "the",
+     "start": 48.444,
+     "end": 48.533
+    },
+    {
+     "text": "same",
+     "start": 48.543,
+     "end": 48.927
+    },
+    {
+     "text": "as",
+     "start": 48.937,
+     "end": 49.143
+    },
+    {
+     "text": "the",
+     "start": 49.153,
+     "end": 49.271
+    },
+    {
+     "text": "elephant.",
+     "start": 49.281,
+     "end": 49.784
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "text": "And stones could be weighed a few at a time, using the scales they already had.",
+   "start": 49.933,
+   "end": 54.36,
+   "words": [
+    {
+     "text": "And",
+     "start": 49.933,
+     "end": 50.431
+    },
+    {
+     "text": "stones",
+     "start": 50.52,
+     "end": 50.938
+    },
+    {
+     "text": "could",
+     "start": 50.948,
+     "end": 51.087
+    },
+    {
+     "text": "be",
+     "start": 51.097,
+     "end": 51.207
+    },
+    {
+     "text": "weighed",
+     "start": 51.217,
+     "end": 51.525
+    },
+    {
+     "text": "a",
+     "start": 51.535,
+     "end": 51.585
+    },
+    {
+     "text": "few",
+     "start": 51.565,
+     "end": 52.002
+    },
+    {
+     "text": "at",
+     "start": 52.012,
+     "end": 52.152
+    },
+    {
+     "text": "a",
+     "start": 52.162,
+     "end": 52.211
+    },
+    {
+     "text": "time,",
+     "start": 52.211,
+     "end": 52.649
+    },
+    {
+     "text": "using",
+     "start": 52.749,
+     "end": 53.087
+    },
+    {
+     "text": "the",
+     "start": 53.097,
+     "end": 53.146
+    },
+    {
+     "text": "scales",
+     "start": 53.156,
+     "end": 53.584
+    },
+    {
+     "text": "they",
+     "start": 53.584,
+     "end": 53.803
+    },
+    {
+     "text": "already",
+     "start": 53.803,
+     "end": 54.022
+    },
+    {
+     "text": "had.",
+     "start": 54.022,
+     "end": 54.36
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "text": "The room went quiet. Then everyone agreed it was clever.",
+   "start": 54.44,
+   "end": 57.062,
+   "words": [
+    {
+     "text": "The",
+     "start": 54.44,
+     "end": 54.49
+    },
+    {
+     "text": "room",
+     "start": 54.5,
+     "end": 54.76
+    },
+    {
+     "text": "went",
+     "start": 54.76,
+     "end": 54.93
+    },
+    {
+     "text": "quiet.",
+     "start": 54.93,
+     "end": 55.371
+    },
+    {
+     "text": "Then",
+     "start": 55.431,
+     "end": 55.711
+    },
+    {
+     "text": "everyone",
+     "start": 55.721,
+     "end": 56.131
+    },
+    {
+     "text": "agreed",
+     "start": 56.141,
+     "end": 56.452
+    },
+    {
+     "text": "it",
+     "start": 56.462,
+     "end": 56.532
+    },
+    {
+     "text": "was",
+     "start": 56.542,
+     "end": 56.672
+    },
+    {
+     "text": "clever.",
+     "start": 56.682,
+     "end": 57.062
+    }
+   ]
+  },
+  {
+   "id": "l18",
+   "text": "Some historians think parts of the story may have been added over time, since it was written down long after it happened.",
+   "start": 57.19,
+   "end": 63.36,
+   "words": [
+    {
+     "text": "Some",
+     "start": 57.19,
+     "end": 57.409
+    },
+    {
+     "text": "historians",
+     "start": 57.419,
+     "end": 58.086
+    },
+    {
+     "text": "think",
+     "start": 58.096,
+     "end": 58.454
+    },
+    {
+     "text": "parts",
+     "start": 58.464,
+     "end": 58.812
+    },
+    {
+     "text": "of",
+     "start": 58.822,
+     "end": 58.892
+    },
+    {
+     "text": "the",
+     "start": 58.902,
+     "end": 59.001
+    },
+    {
+     "text": "story",
+     "start": 59.011,
+     "end": 59.459
+    },
+    {
+     "text": "may",
+     "start": 59.469,
+     "end": 59.698
+    },
+    {
+     "text": "have",
+     "start": 59.708,
+     "end": 59.838
+    },
+    {
+     "text": "been",
+     "start": 59.847,
+     "end": 59.996
+    },
+    {
+     "text": "added",
+     "start": 60.006,
+     "end": 60.455
+    },
+    {
+     "text": "over",
+     "start": 60.464,
+     "end": 60.773
+    },
+    {
+     "text": "time,",
+     "start": 60.782,
+     "end": 61.201
+    },
+    {
+     "text": "since",
+     "start": 61.21,
+     "end": 61.469
+    },
+    {
+     "text": "it",
+     "start": 61.479,
+     "end": 61.529
+    },
+    {
+     "text": "was",
+     "start": 61.539,
+     "end": 61.709
+    },
+    {
+     "text": "written",
+     "start": 61.718,
+     "end": 61.977
+    },
+    {
+     "text": "down",
+     "start": 61.987,
+     "end": 62.266
+    },
+    {
+     "text": "long",
+     "start": 62.276,
+     "end": 62.534
+    },
+    {
+     "text": "after",
+     "start": 62.544,
+     "end": 62.823
+    },
+    {
+     "text": "it",
+     "start": 62.833,
+     "end": 62.883
+    },
+    {
+     "text": "happened.",
+     "start": 62.893,
+     "end": 63.36
+    }
+   ]
+  },
+  {
+   "id": "l19",
+   "text": "Still, people have kept telling it for centuries.",
+   "start": 63.482,
+   "end": 66.34,
+   "words": [
+    {
+     "text": "Still,",
+     "start": 63.482,
+     "end": 63.968
+    },
+    {
+     "text": "people",
+     "start": 64.018,
+     "end": 64.325
+    },
+    {
+     "text": "have",
+     "start": 64.325,
+     "end": 64.425
+    },
+    {
+     "text": "kept",
+     "start": 64.425,
+     "end": 64.643
+    },
+    {
+     "text": "telling",
+     "start": 64.653,
+     "end": 64.98
+    },
+    {
+     "text": "it",
+     "start": 64.99,
+     "end": 65.139
+    },
+    {
+     "text": "for",
+     "start": 65.149,
+     "end": 65.477
+    },
+    {
+     "text": "centuries.",
+     "start": 65.487,
+     "end": 66.34
+    }
+   ]
+  },
+  {
+   "id": "l20",
+   "text": "What I like about it is how simple it is. Cao Chong didn't try to measure the elephant.",
+   "start": 66.46,
+   "end": 70.7,
+   "words": [
+    {
+     "text": "What",
+     "start": 66.46,
+     "end": 66.56
+    },
+    {
+     "text": "I",
+     "start": 66.57,
+     "end": 66.62
+    },
+    {
+     "text": "like",
+     "start": 66.62,
+     "end": 66.86
+    },
+    {
+     "text": "about",
+     "start": 66.87,
+     "end": 67.13
+    },
+    {
+     "text": "it",
+     "start": 67.14,
+     "end": 67.27
+    },
+    {
+     "text": "is",
+     "start": 67.35,
+     "end": 67.55
+    },
+    {
+     "text": "how",
+     "start": 67.56,
+     "end": 67.77
+    },
+    {
+     "text": "simple",
+     "start": 67.78,
+     "end": 68.23
+    },
+    {
+     "text": "it",
+     "start": 68.24,
+     "end": 68.31
+    },
+    {
+     "text": "is.",
+     "start": 68.32,
+     "end": 68.61
+    },
+    {
+     "text": "Cao",
+     "start": 68.61,
+     "end": 68.925
+    },
+    {
+     "text": "Chong",
+     "start": 68.925,
+     "end": 69.24
+    },
+    {
+     "text": "didn't",
+     "start": 69.24,
+     "end": 69.48
+    },
+    {
+     "text": "try",
+     "start": 69.49,
+     "end": 69.69
+    },
+    {
+     "text": "to",
+     "start": 69.7,
+     "end": 69.75
+    },
+    {
+     "text": "measure",
+     "start": 69.76,
+     "end": 70.08
+    },
+    {
+     "text": "the",
+     "start": 70.09,
+     "end": 70.23
+    },
+    {
+     "text": "elephant.",
+     "start": 70.24,
+     "end": 70.7
+    }
+   ]
+  },
+  {
+   "id": "l21",
+   "text": "He found something he could measure instead.",
+   "start": 70.76,
+   "end": 73.004,
+   "words": [
+    {
+     "text": "He",
+     "start": 70.76,
+     "end": 70.861
+    },
+    {
+     "text": "found",
+     "start": 70.871,
+     "end": 71.235
+    },
+    {
+     "text": "something",
+     "start": 71.245,
+     "end": 71.599
+    },
+    {
+     "text": "he",
+     "start": 71.609,
+     "end": 71.72
+    },
+    {
+     "text": "could",
+     "start": 71.73,
+     "end": 71.872
+    },
+    {
+     "text": "measure",
+     "start": 71.882,
+     "end": 72.357
+    },
+    {
+     "text": "instead.",
+     "start": 72.367,
+     "end": 73.004
+    }
+   ]
+  },
+  {
+   "id": "l22",
+   "text": "When a problem feels too big, ask whether there's a smaller one that gives you the same answer.",
+   "start": 73.125,
+   "end": 77.62,
+   "words": [
+    {
+     "text": "When",
+     "start": 73.125,
+     "end": 73.338
+    },
+    {
+     "text": "a",
+     "start": 73.338,
+     "end": 73.386
+    },
+    {
+     "text": "problem",
+     "start": 73.377,
+     "end": 73.755
+    },
+    {
+     "text": "feels",
+     "start": 73.764,
+     "end": 74.094
+    },
+    {
+     "text": "too",
+     "start": 74.103,
+     "end": 74.268
+    },
+    {
+     "text": "big,",
+     "start": 74.278,
+     "end": 74.578
+    },
+    {
+     "text": "ask",
+     "start": 74.588,
+     "end": 75.033
+    },
+    {
+     "text": "whether",
+     "start": 75.043,
+     "end": 75.343
+    },
+    {
+     "text": "there's",
+     "start": 75.353,
+     "end": 75.595
+    },
+    {
+     "text": "a",
+     "start": 75.605,
+     "end": 75.653
+    },
+    {
+     "text": "smaller",
+     "start": 75.634,
+     "end": 76.07
+    },
+    {
+     "text": "one",
+     "start": 76.08,
+     "end": 76.312
+    },
+    {
+     "text": "that",
+     "start": 76.312,
+     "end": 76.487
+    },
+    {
+     "text": "gives",
+     "start": 76.487,
+     "end": 76.661
+    },
+    {
+     "text": "you",
+     "start": 76.661,
+     "end": 76.748
+    },
+    {
+     "text": "the",
+     "start": 76.758,
+     "end": 76.826
+    },
+    {
+     "text": "same",
+     "start": 76.835,
+     "end": 77.126
+    },
+    {
+     "text": "answer.",
+     "start": 77.136,
+     "end": 77.62
+    }
+   ]
+  }
+ ]
+}
