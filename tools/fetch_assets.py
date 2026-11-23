@@ -28,6 +28,13 @@ MODELS = [
     "Television_01", "circuit_board", "metal_office_desk", "classic_laptop", "desk_lamp_arm_01",
     "office_notepads", "stationery_supplies", "wooden_bookshelf_worn", "potted_plant_02",
     "cardboard_box_01", "pot_enamel_01", "electric_stove", "gaming_console", "modern_arm_chair_01",
+    # 1960s school kitchen + physics lab (Mpemba episode)
+    "SchoolDesk_01", "SchoolChair_01", "standing_chalkboard_01", "painted_wooden_cabinet", "painted_wooden_shelves",
+    "painted_wooden_table", "painted_wooden_stool", "brass_pot_01", "brass_pan_01", "jug_01", "metal_jug", "ceramic_pot",
+    "carved_wooden_plate", "vintage_electric_kettle", "ceiling_fan", "vintage_telephone_wall_clock", "lemon",
+    "food_apple_01", "bananas", "chemistry_set", "bunsen_burner", "vintage_microscope", "clipboard", "round_spectacles",
+    "magnifying_glass_01", "alarm_clock_01", "book_encyclopedia_set_01", "vintage_oil_lamp", "steel_frame_shelves_01",
+    "metal_stool_01", "hanging_picture_frame_01", "mounted_fluorescent_lights", "plastic_crate_01", "metal_trash_can",
 ]
 HDRIS = {
     # id: (lighting .hdr resolution, also download tonemapped JPG background)
@@ -49,6 +56,13 @@ TEXTURES = {
     "floor_tiles_02": ["Diffuse", "nor_gl", "Rough"],
     "laminate_floor_02": ["Diffuse", "nor_gl", "Rough"],
     "dirty_carpet": ["Diffuse", "nor_gl", "Rough"],
+    "blue_plaster_weathered": ["Diffuse", "nor_gl", "Rough"],
+    "painted_plaster_wall": ["Diffuse", "nor_gl", "Rough"],
+    "concrete_floor_painted": ["Diffuse", "nor_gl", "Rough"],
+    "kitchen_wood": ["Diffuse", "nor_gl", "Rough"],
+    "old_wooden_floor_02": ["Diffuse", "nor_gl", "Rough"],
+    "beige_wall_001": ["Diffuse", "nor_gl", "Rough"],
+    "clay_roof_tiles": ["Diffuse", "nor_gl", "Rough"],
 }
 # Earth images that ship with the open-source three.js examples (NASA Blue Marble based)
 THREE_EARTH = ["earth_atmos_2048.jpg", "earth_normal_2048.jpg", "earth_lights_2048.png", "earth_clouds_1024.png", "earth_specular_2048.jpg"]
