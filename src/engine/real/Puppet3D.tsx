@@ -72,6 +72,7 @@ const ACTS: Record<NonNullable<SState['act']>, SPoseName[]> = {
 const resolve = (p?: SPose): {l: V3; r: V3} => {
 	if (p === undefined) return POSES.down;
 	if (typeof p === 'string') return POSES[p];
+	if ('l3' in p) return {l: p.l3, r: p.r3};
 	// 2D canvas targets (old API) -> rough 3D mapping
 	const m = (q: [number, number]): V3 => [(q[0] - 384) / 768, 1.75 - (q[1] / 1536) * 1.75, 0.15];
 	return {l: m(p.l), r: m(p.r)};
@@ -472,7 +473,7 @@ export const Puppet3D: React.FC<{
 		p1 = resolve(list[i % list.length]);
 		k = easeIO(Math.min(1, (tt % PER) / 9));
 	}
-	const idle = (n: number) => noise1(frame / 30 + n, seed) * 0.012;
+	const idle = (n: number) => (s.still ? 0 : noise1(frame / 30 + n, seed) * 0.012);
 	let hl = mix3(p0.l, p1.l, k);
 	let hr = mix3(p0.r, p1.r, k);
 	hl = [hl[0] + idle(1), hl[1] + lift + idle(2), hl[2] + idle(3)];
@@ -528,7 +529,7 @@ export const Puppet3D: React.FC<{
 	const nod = s.talk ? Math.sin(frame * 0.45 + seed) * 0.06 : noise1(frame / 55, seed + 5) * 0.04;
 	const tilt = (s.tilt ?? 0) + noise1(frame / 45, seed + 3) * 0.05;
 	// weight shift from foot to foot when standing
-	const sway = walking ? 0 : noise1(frame / 80, seed + 17) * 0.035;
+	const sway = walking || s.still ? 0 : noise1(frame / 80, seed + 17) * 0.035;
 	const talkBob = s.talk ? Math.abs(Math.sin(frame * 0.55)) * 0.012 : 0;
 	const sq = s.squash ?? 0;
 

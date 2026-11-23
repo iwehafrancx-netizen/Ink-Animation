@@ -23,7 +23,7 @@ export type SHat = 'none' | 'slouch' | 'peaked' | 'straw' | 'helmet';
 export type SOutfit = 'army' | 'officer' | 'farmer' | 'vest' | 'tee';
 export type SHeld = 'none' | 'gun' | 'paper' | 'pitchfork' | 'pen' | 'ticket' | 'ball' | 'coin' | 'mic';
 export type SPoseName = 'ask' | 'type' | 'drive' | 'pockets' | 'down' | 'hips' | 'salute' | 'wave' | 'point' | 'head' | 'hold' | 'think' | 'shrug' | 'fist' | 'present' | 'write' | 'cup' | 'giveR' | 'takeL' | 'mic' | 'up' | 'reach' | 'offer' | 'cheer';
-export type SPose = SPoseName | {l: Vec; r: Vec};
+export type SPose = SPoseName | {l: Vec; r: Vec} | {l3: [number, number, number]; r3: [number, number, number]};
 
 export interface SLook {
 	shirt: string; // main outfit colour
@@ -58,6 +58,8 @@ export interface SState {
 	run?: boolean;
 	held?: SHeld;
 	tilt?: number; // radians
+	/** exact hand placement: no idle hand jitter, no body sway (for gripping objects) */
+	still?: boolean;
 	/** 0..1 bend the knees (crouch down to look under things) */
 	crouch?: number;
 	/** blindfold over the eyes */
@@ -112,7 +114,7 @@ const POSES: Record<SPoseName, {l: Vec; r: Vec}> = {
 	present: {l: [130, 700], r: [640, 700]},
 	write: {l: [300, 860], r: [470, 840]},
 };
-const resolve = (p?: SPose) => (typeof p === 'object' ? p : POSES[p ?? 'down']);
+const resolve = (p?: SPose): {l: Vec; r: Vec} => (typeof p === 'object' ? ('l3' in p ? POSES.down : p) : POSES[p ?? 'down']);
 const easeIO = (t: number) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
 
 /** Smooth rubber-hose limb: quadratic curve through an IK joint. */

@@ -6,7 +6,7 @@ import React, {useMemo} from 'react';
 import {Audio, staticFile} from 'remotion';
 import {Captions} from '../../engine/Captions';
 import {EpisodeFrame} from '../../engine/EpisodeFrame';
-import {SLook, SState} from '../../engine/draw/stickman';
+import {SLook, SPose, SState} from '../../engine/draw/stickman';
 import {hash} from '../../engine/draw/util';
 import {B, Cy, Glow, Label, LowLights, Sp, StickCrowd, V3} from '../../engine/low/Kit';
 import {PB, PGround} from '../../engine/low/Space';
@@ -17,7 +17,7 @@ import {Shot, ShotCtx, ShotStack} from '../../engine/Shots';
 import {CamKey, orbitKeys} from '../../engine/three/Camera';
 import {makeTimeline, Timings} from '../../engine/timeline';
 import timingsJson from '../../../public/ep7/timings.json';
-import {Beaker, Bowl, CHALK, Cup, FRIDGE_P, Fridge, FZ_SLOTS, Kitchen, Lab, LAB_BENCH, Paper, SKY_JPG, Specks, Steam, TABLE_H, WallClock, WorkTable, boxPts} from './Props';
+import {Beaker, Bowl, CHALK, Cup, FRIDGE_P, Fridge, FZ_SLOTS, Kitchen, Lab, LAB_BENCH, Paper, SKY_JPG, Specks, Steam, TABLE_H, WallClock, WorkTable, boxPts, spoonTip, spoonTop} from './Props';
 
 const timings = timingsJson as Timings;
 const tl = makeTimeline(timings, 30);
@@ -36,6 +36,33 @@ const add = (a: V3, b: V3): V3 => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
 const hand = (pos: V3, yaw: number, scale: number, local: V3): V3 => {
 	const [x, y, z] = local.map((v) => v * scale) as V3;
 	return [pos[0] + x * Math.cos(yaw) + z * Math.sin(yaw), pos[1] + y, pos[2] - x * Math.sin(yaw) + z * Math.cos(yaw)];
+};
+/** world point -> puppet-local hand target (inverse of hand()) */
+const toLocal = (pos: V3, yaw: number, scale: number, w: V3): V3 => {
+	const dx = w[0] - pos[0];
+	const dy = w[1] - pos[1];
+	const dz = w[2] - pos[2];
+	return [(dx * Math.cos(yaw) - dz * Math.sin(yaw)) / scale, dy / scale, (dx * Math.sin(yaw) + dz * Math.cos(yaw)) / scale];
+};
+const lerp3 = (a: V3, b: V3, k: number): V3 => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
+const HAND_R = 0.056;
+const CUP_R = 0.062; // aluminium cup radius at mid height
+/** Both hands grip the OUTSIDE of the cup (surfaces touching, never inside). base = world bottom-centre of the cup. */
+const grip = (pos: V3, yaw: number, scale: number, base: V3, crouch = 0): SPose => {
+	const off = CUP_R + HAND_R * scale;
+	const sx = Math.cos(yaw);
+	const sz = -Math.sin(yaw);
+	const mid: V3 = [base[0], base[1] + 0.045, base[2]];
+	const L = toLocal(pos, yaw, scale, [mid[0] - sx * off, mid[1], mid[2] - sz * off]);
+	const R = toLocal(pos, yaw, scale, [mid[0] + sx * off, mid[1], mid[2] + sz * off]);
+	L[1] += crouch * 0.34;
+	R[1] += crouch * 0.34;
+	return {l3: L, r3: R};
+};
+/** cup held in front of the chest */
+const chestCup = (pos: V3, yaw: number, scale: number, up = 0.98, fwd = 0.36): V3 => {
+	const h = hand(pos, yaw, scale, [0, up, fwd]);
+	return [h[0], h[1] - 0.045, h[2]];
 };
 
 // ---------------- cast ----------------
@@ -60,18 +87,35 @@ const SCI: SLook[] = [
 // ---------------- kitchen layout ----------------
 const TA: V3 = [-0.3, 0, -1.2]; // table A (Erasto's)
 const TB: V3 = [-0.3, 0, 1.2];
-const E_AT: V3 = [-0.3, 0, -1.78];
+const E_AT: V3 = [-0.3, 0, -1.95];
+const KID_A_POS: V3[] = [E_AT, [-1.25, 0, -1.95], [0.65, 0, -1.95]];
+const BOWL_X = [0, -0.95, 0.95];
+const BOWL_Z = -0.42;
+const bowlW = (i: number): V3 => [TA[0] + BOWL_X[i], TABLE_H, TA[2] + BOWL_Z];
+const STIR_PH = [0, 2.1, 4.2];
+const stirA = (i: number, f: number) => f * 0.11 + STIR_PH[i];
+/** right fist around the spoon handle, left hand resting on the bowl rim */
+const stirPose = (i: number, f: number): SPose => {
+	const b = bowlW(i);
+	const a = stirA(i, f);
+	const t = spoonTip(a);
+	const u = spoonTop(a);
+	const R: V3 = [b[0] + t[0] + (u[0] - t[0]) * 0.82, b[1] + t[1] + (u[1] - t[1]) * 0.82, b[2] + t[2] + (u[2] - t[2]) * 0.82];
+	const L: V3 = [b[0] - 0.205, b[1] + 0.15, b[2] + 0.02];
+	return {l3: toLocal(KID_A_POS[i], 0, KID, L), r3: toLocal(KID_A_POS[i], 0, KID, R)};
+};
+const CUP_ON_TABLE: V3 = [TA[0] + 0.3, TABLE_H, TA[2] + BOWL_Z];
 const NAMES = ['AMINA', 'JUMA', 'NEEMA', 'BAKARI', 'ZUBERI', 'MOSI', 'IMANI', 'HALIMA', '', 'TUMAINI', 'ASHA', 'KITO'];
 const ERASTO_SLOT = 8;
 const slotW = (i: number): V3 => add(FRIDGE_P, FZ_SLOTS[i]);
 
 /** Table A with all its detail (bowls, cups, fruit, jug, recipe card). */
-const TableA: React.FC<{f: number; stir?: boolean; cupHere?: boolean}> = ({f, stir = true, cupHere = true}) => (
+const TableA: React.FC<{f: number; stirF?: number; cupHere?: boolean}> = ({f, stirF, cupHere = true}) => (
 	<WorkTable p={TA}>
-		<Bowl p={[0, 0, -0.2]} f={f} stir={stir} hot />
-		<Bowl p={[-0.95, 0, -0.2]} f={f + 30} stir={stir} />
-		<Bowl p={[0.95, 0, -0.2]} f={f + 60} stir={stir} />
-		{cupHere && <Cup p={[0.25, 0, -0.05]} f={f} hot name="ERASTO" id="ta" />}
+		{[0, 1, 2].map((i) => (
+			<Bowl key={i} p={[BOWL_X[i], 0, BOWL_Z]} f={f + i * 30} a={stirA(i, stirF ?? f)} hot={i === 0} />
+		))}
+		{cupHere && <Cup p={[0.3, 0, BOWL_Z]} f={f} hot name="ERASTO" id="ta" />}
 		<Cup p={[-0.62, 0, 0.0]} f={f} name="AMINA" id="ta" />
 		<Cup p={[0.66, 0, 0.05]} f={f} name="JUMA" id="ta" />
 		<PH id="metal_jug" position={[0.45, 0, 0.25]} />
@@ -79,7 +123,7 @@ const TableA: React.FC<{f: number; stir?: boolean; cupHere?: boolean}> = ({f, st
 		<PH id="lemon" position={[-0.38, 0.05, 0.25]} />
 		<PH id="lemon" position={[-0.31, 0.05, 0.28]} rotation={[0, 1, 0.3]} />
 		<PH id="food_apple_01" position={[-0.32, 0.02, 0.2]} />
-		<PH id="bananas" position={[-1.0, 0.03, 0.25]} rotation={[0, 0.4, 0]} />
+		<PH id="bananas" position={[-1.0, 0.04, 0.25]} rotation={[0, 0.4, 0]} />
 		<B p={[0.95, 0.002, 0.24]} r={[0, -0.2, 0]} s={[0.2, 0.004, 0.14]} c="#f6efd8" shadow={false} />
 		<Label id="recipe-card" text={'ICE CREAM\nmilk · sugar · cocoa'} p={[0.95, 0.006, 0.24]} r={[-Math.PI / 2, 0, 0.2]} w={0.19} h={0.12} bg="transparent" fg="#3a2a1a" size={0.4} font={CHALK} />
 	</WorkTable>
@@ -93,18 +137,19 @@ const TableB: React.FC<{f: number}> = ({f}) => (
 		<Cup p={[-0.2, 0, 0.1]} f={f} name="NEEMA" id="tb" />
 	</WorkTable>
 );
-const KidsA: React.FC<{state?: SState; erasto?: SState | false}> = ({state, erasto}) => (
+/** The three kids at table A, each stirring their own bowl (hands on spoon + rim). */
+const KidsA: React.FC<{f: number; erasto?: SState; erastoPose?: SPose; erastoFrom?: SPose; erastoT?: number}> = ({f, erasto, erastoPose, erastoFrom, erastoT}) => (
 	<>
-		{erasto !== false && <Puppet3D look={ERASTO} position={E_AT} scale={KID} faceCam={0.2} seed={1} state={erasto ?? {eyes: 'dot', mouth: 'smile', pose: 'type', face: 0.2}} />}
-		<Puppet3D look={KIDS[0]} position={[-1.25, 0, -1.78]} scale={KID} faceCam={0.2} seed={2} state={state ?? {eyes: 'dot', mouth: 'flat', pose: 'type', talk: true}} />
-		<Puppet3D look={KIDS[1]} position={[0.65, 0, -1.78]} scale={KID} faceCam={0.2} seed={3} state={state ?? {eyes: 'happy', mouth: 'smile', pose: 'type'}} />
+		<Puppet3D look={ERASTO} position={E_AT} scale={KID} faceCam={0} seed={1} state={{eyes: 'dot', mouth: 'smile', brows: 0.2, ...erasto, pose: erastoPose ?? stirPose(0, f), poseFrom: erastoFrom, poseT: erastoT, still: true}} />
+		<Puppet3D look={KIDS[0]} position={KID_A_POS[1]} scale={KID} faceCam={0} seed={2} state={{eyes: 'dot', mouth: 'open', pose: stirPose(1, f), talk: true, still: true}} />
+		<Puppet3D look={KIDS[1]} position={KID_A_POS[2]} scale={KID} faceCam={0} seed={3} state={{eyes: 'happy', mouth: 'smile', pose: stirPose(2, f), still: true}} />
 	</>
 );
 const KidsB: React.FC<{state?: SState}> = ({state}) => (
 	<>
-		<Puppet3D look={KIDS[2]} position={[-0.9, 0, 0.62]} scale={KID} faceCam={0.3} seed={4} state={state ?? {eyes: 'dot', mouth: 'smile', pose: 'type'}} />
-		<Puppet3D look={KIDS[3]} position={[0.3, 0, 0.62]} scale={KID} faceCam={0.3} seed={5} state={state ?? {eyes: 'happy', mouth: 'open', pose: 'type', talk: true}} />
-		<Puppet3D look={KIDS[4]} position={[1.3, 0, 0.62]} scale={KID} faceCam={0.3} seed={6} state={state ?? {eyes: 'dot', mouth: 'flat', act: 'think'}} />
+		<Puppet3D look={KIDS[2]} position={[-0.9, 0, 0.45]} scale={KID} faceCam={0.3} seed={4} state={state ?? {eyes: 'dot', mouth: 'smile', pose: 'type'}} />
+		<Puppet3D look={KIDS[3]} position={[0.3, 0, 0.45]} scale={KID} faceCam={0.3} seed={5} state={state ?? {eyes: 'happy', mouth: 'open', pose: 'type', talk: true}} />
+		<Puppet3D look={KIDS[4]} position={[1.3, 0, 0.45]} scale={KID} faceCam={0.3} seed={6} state={state ?? {eyes: 'dot', mouth: 'flat', act: 'think'}} />
 	</>
 );
 /** Freezer filled with everyone's cups. erastoFrozen: 0..1 */
@@ -230,13 +275,13 @@ const SHOTS: Shot[] = [
 	{
 		at: 'l1@3',
 		trans: 'zoom',
-		cam: [K([0.4, 1.45, 0.3], [-0.3, 1.0, -1.5], 48), K([0.0, 1.3, -0.55], [-0.3, 1.05, -1.55], 42)],
+		cam: [K([0.4, 1.5, 0.4], [-0.3, 1.1, -1.6], 48), K([0.1, 1.42, -0.15], [-0.3, 1.18, -1.65], 44)],
 		scene: (c) => (
 			<Kitchen f={c.f} board={BOARD_RECIPE}>
 				{KITCHEN_LIGHT}
 				<TableA f={c.f} />
-				<KidsA erasto={{eyes: 'dot', mouth: 'smile', brows: 0.2, pose: 'type', face: 0.1, talk: false}} />
-				{after(c, 'l1@5') && <Label id="n-erasto" text="ERASTO MPEMBA" p={[-0.3, 1.72, -1.6]} w={1.0} h={0.16} bg="#111" fg="#ffd23f" size={0.7} />}
+				<KidsA f={c.f} erasto={{eyes: 'dot', mouth: 'smile', brows: 0.2, face: 0.1}} />
+				{after(c, 'l1@5') && <Label id="n-erasto" text="ERASTO MPEMBA" p={[-0.3, 1.58, -1.75]} w={0.8} h={0.13} bg="#111" fg="#ffd23f" size={0.7} />}
 			</Kitchen>
 		),
 	},
@@ -250,7 +295,7 @@ const SHOTS: Shot[] = [
 				{KITCHEN_LIGHT}
 				<TableA f={c.f} />
 				<TableB f={c.f} />
-				<KidsA />
+				<KidsA f={c.f} />
 				<KidsB />
 				<Puppet3D look={TEACHER} position={[-2.4, 0, -3.2]} faceCam={0.7} seed={9} state={{eyes: 'dot', mouth: 'smile', act: 'explain', talk: true}} />
 				<FreezerFull f={c.f} open={0} />
@@ -284,14 +329,16 @@ const SHOTS: Shot[] = [
 					{KITCHEN_LIGHT}
 					<FreezerFull f={c.f} open={1} empty={after(c, 'l3@11') ? [] : [6, 11]} />
 					{[0, 1].map((i) => {
-						const pos: V3 = i ? [4.05, 0, -3.15] : [1.95, 0, -2.95];
+						const pos: V3 = i ? [3.9, 0, -3.12] : [2.1, 0, -3.12];
 						const yaw = i ? -Math.PI / 2 : Math.PI / 2;
-						const crouch = 0.6 * push;
-						const hp = hand(pos, yaw, KID, [0.12, 1.0 - crouch * 0.34, 0.55]);
+						const crouch = 0.45 * ease(push);
+						const cup = lerp3(chestCup(pos, yaw, KID), slotW(i ? 11 : 6), ease(push));
+						const rel = k01(c.f, c.at('l3@11'), c.at('l3@11') + 8);
+						const g = grip(pos, yaw, KID, cup, crouch);
 						return (
 							<group key={i}>
-								<Puppet3D look={KIDS[i + 1]} position={pos} yaw={yaw} faceCam={0} scale={KID} seed={20 + i} state={{eyes: 'dot', mouth: 'teeth', brows: 0.6, pose: 'reach', crouch}} />
-								{push < 1 && <Cup p={[hp[0], hp[1] - 0.04, hp[2]]} f={c.f} name={NAMES[i ? 11 : 6]} id="l3" />}
+								<Puppet3D look={KIDS[i + 1]} position={pos} yaw={yaw} faceCam={0} scale={KID} seed={20 + i} state={{eyes: 'dot', mouth: 'teeth', brows: 0.6, pose: rel > 0 ? 'down' : g, poseFrom: rel > 0 ? grip(pos, yaw, KID, slotW(i ? 11 : 6), 0.45) : undefined, poseT: rel, crouch: crouch * (1 - rel), still: true}} />
+								{push < 1 && <Cup p={cup} f={c.f} name={NAMES[i ? 11 : 6]} id="l3" />}
 							</group>
 						);
 					})}
@@ -307,14 +354,22 @@ const SHOTS: Shot[] = [
 		dir: -1,
 		cam: [K([-0.3, 1.1, 0.5], [-0.3, 1.1, -1.7], 46), K([-0.3, 1.15, -0.45], [-0.3, 1.15, -1.7], 38)],
 		scene: (c) => {
-			const take = after(c, 'l4@5');
-			const hp = hand(E_AT, 0, KID, [0.16, 1.05, 0.5]);
+			const f0 = c.at('l4@5');
+			const take = c.f >= f0;
+			const lift = ease(k01(c.f, f0 + 8, f0 + 22));
+			const cup = lerp3(CUP_ON_TABLE, chestCup(E_AT, 0, KID, 1.05, 0.38), lift);
 			return (
 				<Kitchen f={c.f} board={BOARD_RECIPE}>
 					{KITCHEN_LIGHT}
-					<TableA f={c.f} stir={false} cupHere={!take} />
-					<KidsA erasto={take ? {eyes: 'side', look: -1, mouth: 'smirk', brows: 0.7, browCock: 1, pose: 'offer', poseFrom: 'type', poseT: (c.f - c.at('l4@5')) / 6} : {eyes: 'side', look: Math.sin(c.f * 0.12), mouth: 'flat', brows: 0.5, pose: 'type', face: Math.sin(c.f * 0.1) * 0.8}} />
-					{take && <Cup p={[hp[0], hp[1] - 0.05, hp[2]]} f={c.f} hot name="ERASTO" id="l4" />}
+					<TableA f={c.f} stirF={take ? f0 : c.f} cupHere={!take} />
+					<KidsA
+						f={c.f}
+						erasto={take ? {eyes: 'side', look: -1, mouth: 'smirk', brows: 0.7, browCock: 1} : {eyes: 'side', look: Math.sin(c.f * 0.12), mouth: 'flat', brows: 0.5, face: Math.sin(c.f * 0.1) * 0.8}}
+						erastoPose={take ? grip(E_AT, 0, KID, cup) : undefined}
+						erastoFrom={take ? stirPose(0, f0) : undefined}
+						erastoT={take ? (c.f - f0) / 8 : undefined}
+					/>
+					{take && <Cup p={cup} f={c.f} hot name="ERASTO" id="l4" />}
 				</Kitchen>
 			);
 		},
@@ -327,16 +382,18 @@ const SHOTS: Shot[] = [
 		scene: (c) => {
 			const down = ease(k01(c.f, c.at('l4@9'), c.at('l4@13')));
 			const back = k01(c.f, c.at('l4@13') + 6, c.at('l4@13') + 16);
-			const pos: V3 = [2.99, 0, -2.65];
-			const crouch = 0.6 * down * (1 - back);
-			const hp = hand(pos, Math.PI, KID, [0.12, 1.0 - crouch * 0.34, 0.55]);
 			const slot = slotW(ERASTO_SLOT);
-			const cup: V3 = back > 0 ? slot : [hp[0], Math.max(slot[1], hp[1] - 0.06), hp[2]];
+			const pos: V3 = [slot[0], 0, -2.72];
+			const crouch = 0.5 * down * (1 - back);
+			const start = chestCup(pos, Math.PI, KID, 1.05, 0.36);
+			const over: V3 = [slot[0], slot[1] + 0.22, (start[2] + slot[2]) / 2];
+			const cup: V3 = down < 0.5 ? lerp3(start, over, down * 2) : lerp3(over, slot, (down - 0.5) * 2);
+			const g = grip(pos, Math.PI, KID, cup, 0.5 * down);
 			return (
 				<Kitchen f={c.f}>
 					{KITCHEN_LIGHT}
 					<FreezerFull f={c.f} open={1 - k01(c.f, c.dur - 16, c.dur - 4)} erasto="hot" erastoCup={cup} />
-					<Puppet3D look={ERASTO} position={pos} yaw={Math.PI} faceCam={0} scale={KID} seed={1} state={{eyes: 'side', mouth: 'smirk', brows: 0.5, pose: back > 0 ? 'down' : 'reach', poseFrom: 'reach', poseT: back, crouch}} />
+					<Puppet3D look={ERASTO} position={pos} yaw={Math.PI} faceCam={0} scale={KID} seed={1} state={{eyes: 'side', mouth: 'smirk', brows: 0.5, pose: back > 0 ? 'down' : g, poseFrom: back > 0 ? grip(pos, Math.PI, KID, slot, 0.5) : undefined, poseT: back, crouch, still: true}} />
 				</Kitchen>
 			);
 		},
@@ -371,33 +428,50 @@ const SHOTS: Shot[] = [
 	{
 		at: 'l7',
 		trans: 'whip',
-		cam: [K([-2.9, 1.45, -0.6], [-1.55, 1.15, -2.8], 50), K([-2.6, 1.35, -1.1], [-1.55, 1.15, -2.8], 44)],
+		cam: [K([-3.0, 1.5, -0.1], [-1.5, 1.15, -2.75], 52), K([-2.75, 1.42, -0.55], [-1.5, 1.18, -2.75], 48)],
 		scene: (c) => {
 			const ep: V3 = [-1.05, 0, -2.35];
 			const tp: V3 = [-2.1, 0, -3.2];
 			const y = faceTo(ep, tp);
-			const hp = hand(ep, y, KID, [0.16, 1.05, 0.5]);
+			const cup = chestCup(ep, y, KID, 1.08, 0.42);
 			return (
 				<Kitchen f={c.f} board={BOARD_RECIPE}>
 					{KITCHEN_LIGHT}
-					<Puppet3D look={ERASTO} position={ep} yaw={y} faceCam={0} scale={KID} seed={1} state={{eyes: 'happy', mouth: 'grin', brows: 0.3, browUp: 1, pose: 'offer', bounce: Math.abs(Math.sin(c.f * 0.3)) * 0.2}} />
-					<Cup p={[hp[0], hp[1] - 0.05, hp[2]]} f={c.f} frozen={1} name="ERASTO" id="l7" />
+					<Puppet3D look={ERASTO} position={ep} yaw={y} faceCam={0} scale={KID} seed={1} state={{eyes: 'happy', mouth: 'grin', brows: 0.3, browUp: 1, pose: grip(ep, y, KID, cup), still: true}} />
+					<Cup p={cup} f={c.f} frozen={1} name="ERASTO" id="l7" />
 					<Puppet3D look={TEACHER} position={tp} yaw={faceTo(tp, ep)} faceCam={0.3} seed={9} state={{eyes: 'dot', mouth: 'flat', brows: 0.2, pose: 'hips'}} />
 				</Kitchen>
 			);
 		},
 	},
-	// l8 "The teacher said it made no sense, and that was just Mpemba's physics."
+	// l8 "The teacher said it made no sense, and that was just Mpemba's physics." - he turns and chalks it on the board
 	{
 		at: 'l8',
 		trans: 'dissolve',
-		cam: [K([-1.5, 1.6, -0.9], [-2.0, 1.55, -3.3], 48), K([-1.7, 1.65, -1.6], [-1.9, 1.6, -3.3], 44)],
-		scene: (c) => (
-			<Kitchen f={c.f} board={after(c, 'l8@11') ? ['', '', "MPEMBA'S PHYSICS?"] : BOARD_RECIPE} boardHi={after(c, 'l8@11') ? 2 : -1}>
-				{KITCHEN_LIGHT}
-				<Puppet3D look={TEACHER} position={[-2.1, 0, -3.2]} faceCam={0.75} seed={9} state={swap(c, 'l8@7', {eyes: 'lidded', mouth: 'smirk', brows: -0.2, browCock: 1, pose: 'shrug', talk: true}, {eyes: 'lidded', mouth: 'grin', brows: 0.4, pose: 'point', talk: true})} />
-			</Kitchen>
-		),
+		cam: [K([-2.3, 1.6, -0.9], [-0.7, 1.65, -3.9], 50), K([-2.0, 1.65, -1.4], [-0.5, 1.72, -3.9], 46)],
+		scene: (c) => {
+			const w0 = c.at('l8@8');
+			const w1 = c.at('l8@12') + 6;
+			const k = ease(k01(c.f, w0, w1));
+			const X0 = -1.1;
+			const X1 = 0.3;
+			const edge = X0 + (X1 - X0) * k;
+			const turn = ease(k01(c.f, c.at('l8@7'), c.at('l8@7') + 7)) * (1 - ease(k01(c.f, w1 + 4, w1 + 12)));
+			const tp: V3 = [(c.f < w0 ? X0 : Math.min(edge, X1)) - 0.24, 0, -3.42];
+			const yaw = 0.4 + (Math.PI - 0.4) * turn;
+			const writing = c.f >= w0 && c.f < w1 + 4;
+			const chalk: V3 = [edge, 1.68 + Math.sin(c.f * 1.3) * 0.02, -3.925 + HAND_R];
+			const pose: SPose = writing ? {l3: [-0.25, 0.8, 0.04], r3: toLocal(tp, yaw, 1, chalk)} : 'shrug';
+			return (
+				<Kitchen f={c.f} board={BOARD_RECIPE.slice(0, 2)}>
+					{KITCHEN_LIGHT}
+					<Label id="mp-physics" text="MPEMBA'S PHYSICS?" p={[(X0 + X1) / 2, 1.7, -3.915]} w={1.5} h={0.3} bg="transparent" fg="#ffe36a" size={0.85} font={CHALK} />
+					{k < 1 && <B p={[edge + (X1 + 0.12 - edge) / 2, 1.7, -3.912]} s={[Math.max(0.001, X1 + 0.12 - edge), 0.32, 0.004]} c="#26372c" rough={0.95} shadow={false} />}
+					{writing && <B p={[chalk[0] - 0.01, chalk[1] - 0.02, chalk[2] - 0.035]} r={[0, 0, 0.6]} s={[0.012, 0.05, 0.012]} c="#f4f4f0" />}
+					<Puppet3D look={TEACHER} position={tp} yaw={yaw} faceCam={0} seed={9} state={{eyes: 'lidded', mouth: writing ? 'smirk' : 'grin', brows: 0.3, browCock: 1, pose, talk: !writing, still: writing}} />
+				</Kitchen>
+			);
+		},
 	},
 	// l9 "Some classmates laughed too." - slide along the laughing table
 	{
@@ -420,12 +494,12 @@ const SHOTS: Shot[] = [
 		scene: (c) => {
 			const ep: V3 = [4.4, 0, -1.7];
 			const ey = faceTo(ep, [2.6, 0, -1.0]) - 0.25;
-			const hp = hand(ep, ey, KID, [0.16, 1.05, 0.5]);
+			const cup = chestCup(ep, ey, KID, 0.98, 0.34);
 			return (
 				<Kitchen f={c.f} gold fan={false}>
 					{GOLD_LIGHT}
-					<Puppet3D look={ERASTO} position={ep} yaw={ey} faceCam={0} scale={KID} seed={1} state={{eyes: 'dot', look: 0.3, mouth: 'flat', brows: 0.9, pose: 'offer', tilt: 0.12}} />
-					<Cup p={[hp[0], hp[1] - 0.05, hp[2]]} f={c.f} frozen={0.7} name="ERASTO" id="l10" />
+					<Puppet3D look={ERASTO} position={ep} yaw={ey} faceCam={0} scale={KID} seed={1} state={{eyes: 'dot', look: 0.3, mouth: 'flat', brows: 0.9, pose: grip(ep, ey, KID, cup), tilt: 0.12, still: true}} />
+					<Cup p={cup} f={c.f} frozen={0.7} name="ERASTO" id="l10" />
 				</Kitchen>
 			);
 		},
@@ -434,7 +508,7 @@ const SHOTS: Shot[] = [
 	{
 		at: 'l11',
 		trans: 'zoom',
-		cam: [K([5, 2.2, 6], [1.5, 1.4, 0], 52), K([2.6, 1.7, 3.2], [0.6, 1.4, -1.6], 46)],
+		cam: [K([3.2, 3.0, 7.5], [0.5, 4.4, -2], 52), K([2.6, 1.7, 3.2], [0.6, 1.4, -1.6], 46)],
 		scene: (c) => {
 			const w = walkAlong([[3.5, 0, 3], [0.8, 0, -1.6]], k01(c.f, 0, c.at('l11@9')));
 			const there = after(c, 'l11@9');
@@ -491,7 +565,7 @@ const SHOTS: Shot[] = [
 		scene: (c) => (
 			<Lab f={c.f}>
 				<LowLights bg="#dfe6ea" sky="#f4f8ff" ground="#8a7a66" sun="#ffffff" sunI={1.8} sunDir={[0.3, 1, 0.8]} focus={[0, 0, -1.5]} area={6} hemiI={1.2} />
-				<Puppet3D look={OSBORNE} position={[0, 0, -2.3]} faceCam={0.3} seed={30} state={{eyes: 'dot', mouth: 'flat', brows: 0.4, pose: 'type'}} />
+				<Puppet3D look={OSBORNE} position={[0, 0, -2.42]} faceCam={0} seed={30} state={{eyes: 'dot', mouth: 'flat', brows: 0.4, pose: 'type'}} />
 				<Beaker p={[-0.25, 0.91, -1.6]} f={c.f} hot temp={90} label="HOT 90°C" id="l14h" />
 				<Beaker p={[0.25, 0.91, -1.6]} f={c.f} temp={20} label="COLD 20°C" id="l14c" />
 			</Lab>
@@ -539,6 +613,10 @@ const SHOTS: Shot[] = [
 		scene: (c) => {
 			const E: V3 = [-0.35, 0, -2.35];
 			const O: V3 = [0.4, 0, -2.6];
+			const shake = Math.sin(c.f * 0.45) * 0.03 * k01(c.f, c.at('l16@6'), c.at('l16@6') + 4);
+			const M: V3 = [0.05, 1.02 + shake, -2.2];
+			const eP: SPose = {l3: [-0.25, 0.8, 0.04], r3: toLocal(E, 0.9, 1, [M[0] - HAND_R, M[1], M[2]])};
+			const oP: SPose = {l3: [-0.25, 0.8, 0.04], r3: toLocal(O, -0.9, 1, [M[0] + HAND_R, M[1], M[2]])};
 			return (
 				<Lab f={c.f}>
 					<LowLights bg="#dfe6ea" sky="#f4f8ff" ground="#8a7a66" sun="#ffffff" sunI={1.8} sunDir={[0.3, 1, 0.8]} focus={[0, 0, -1.5]} area={6} hemiI={1.2} />
@@ -546,8 +624,8 @@ const SHOTS: Shot[] = [
 					<PH id="round_spectacles" position={[0.3, 0.915, -1.45]} rotation={[0, 0.6, 0]} />
 					<Cy p={[-0.28, 0.925, -1.5]} r={[0, 0, Math.PI / 2]} rt={0.006} h={0.14} c="#1f2f4a" metal={0.5} />
 					<Label id="desk-1969" text="1969" p={[-0.5, 1.0, -1.85]} w={0.24} h={0.16} bg="#fbf6e8" fg="#a1201a" size={0.7} border="#333" />
-					<Puppet3D look={ERASTO_OLD} position={E} yaw={0.9} faceCam={0} seed={1} state={{eyes: 'happy', mouth: 'grin', pose: 'offer'}} />
-					<Puppet3D look={OSBORNE} position={O} yaw={-0.9} faceCam={0} seed={30} state={{eyes: 'happy', mouth: 'smile', pose: 'offer'}} />
+					<Puppet3D look={ERASTO_OLD} position={E} yaw={0.9} faceCam={0} seed={1} state={{eyes: 'happy', mouth: 'grin', pose: eP, still: true}} />
+					<Puppet3D look={OSBORNE} position={O} yaw={-0.9} faceCam={0} seed={30} state={{eyes: 'happy', mouth: 'smile', pose: oP, still: true}} />
 				</Lab>
 			);
 		},
@@ -576,7 +654,7 @@ const SHOTS: Shot[] = [
 			<Lab f={c.f}>
 				<LowLights bg="#dfe6ea" sky="#f4f8ff" ground="#8a7a66" sun="#ffffff" sunI={1.8} sunDir={[0.3, 1, 0.8]} focus={[0, 0, -1.5]} area={6} hemiI={1.2} />
 				{SCI.map((lk, i) => (
-					<Puppet3D key={i} look={lk} position={[-0.8 + i * 0.8, 0, -2.35]} faceCam={0.8} seed={40 + i} state={{eyes: i === 1 ? 'wide' : 'dot', mouth: i === 0 ? 'wavy' : 'o', brows: -0.6, pose: i === 2 ? 'shrug' : 'head'}} />
+					<Puppet3D key={i} look={lk} position={[-0.8 + i * 0.8, 0, -2.45]} faceCam={0.8} seed={40 + i} state={{eyes: i === 1 ? 'wide' : 'dot', mouth: i === 0 ? 'wavy' : 'o', brows: -0.6, pose: i === 2 ? 'shrug' : 'head'}} />
 				))}
 				<Beaker p={[-0.3, 0.91, -1.6]} f={c.f} ice={0.6} label="HOT" id="l17h" />
 				<Beaker p={[0.3, 0.91, -1.6]} f={c.f} ice={0.3} label="COLD" id="l17c" />
@@ -593,7 +671,7 @@ const SHOTS: Shot[] = [
 			<Lab f={c.f}>
 				<LowLights bg="#dfe6ea" sky="#f4f8ff" ground="#8a7a66" sun="#ffffff" sunI={1.8} sunDir={[0.3, 1, 0.8]} focus={[0, 0, -1.5]} area={6} hemiI={1.2} />
 				<Beaker p={[-0.15, 0.91, -1.6]} f={c.f} hot temp={90} s={1.3} id="l18" />
-				<Puppet3D look={SCI[0]} position={[-0.9, 0, -2.3]} faceCam={0.5} seed={40} state={{eyes: 'dot', mouth: 'open', act: 'explain', talk: true}} />
+				<Puppet3D look={SCI[0]} position={[-0.9, 0, -2.42]} faceCam={0.5} seed={40} state={{eyes: 'dot', mouth: 'open', act: 'explain', talk: true}} />
 				{after(c, 'l18@5') && <Label id="l18-ev" text="EVAPORATION" p={[-0.15, 1.75, -1.6]} w={0.9} h={0.15} bg="#ff5a3a" fg="#ffffff" size={0.7} />}
 			</Lab>
 		),
@@ -647,7 +725,7 @@ const SHOTS: Shot[] = [
 			<Lab f={c.f}>
 				<LowLights bg="#dfe6ea" sky="#f4f8ff" ground="#8a7a66" sun="#ffffff" sunI={1.8} sunDir={[0.3, 1, 0.8]} focus={[0, 0, -1.5]} area={6} hemiI={1.2} />
 				{SCI.map((lk, i) => (
-					<Puppet3D key={i} look={lk} position={[-0.9 + i * 0.9, 0, -2.35]} faceCam={0.6} seed={40 + i} state={{eyes: 'lidded', mouth: 'flat', brows: 0.5, pose: i === 1 ? 'type' : 'think'}} />
+					<Puppet3D key={i} look={lk} position={[-0.9 + i * 0.9, 0, -2.45]} faceCam={0.6} seed={40 + i} state={{eyes: 'lidded', mouth: 'flat', brows: 0.5, pose: i === 1 ? 'type' : 'think'}} />
 				))}
 				<Beaker p={[-0.3, 0.91, -1.6]} f={c.f} ice={k01(c.f, 10, 50)} temp={0} label="HOT" id="l21h" />
 				<Beaker p={[0.3, 0.91, -1.6]} f={c.f} ice={k01(c.f, 10, 50)} temp={0} label="COLD" id="l21c" />

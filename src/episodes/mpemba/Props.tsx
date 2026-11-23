@@ -144,28 +144,46 @@ export const Cup: React.FC<{p: V3; f: number; frozen?: number; hot?: boolean; na
 	);
 };
 
-/** Enamel mixing bowl with milk mixture and a wooden spoon. */
-export const Bowl: React.FC<{p: V3; f: number; stir?: boolean; hot?: boolean}> = ({p, f, stir, hot}) => {
-	const a = stir ? f * 0.25 : 0.6;
+/** Spoon in a bowl at stirring angle a: tip in the milk, handle leaning out. Relative to the bowl's base centre. */
+export const spoonTip = (a: number): V3 => [Math.cos(a) * 0.05, 0.11, Math.sin(a) * 0.05];
+export const spoonTop = (a: number): V3 => [Math.cos(a) * 0.12, 0.36, Math.sin(a) * 0.12];
+const Stick: React.FC<{a: V3; b: V3; r: number; c: string}> = ({a, b, r, c}) => {
+	const d = new THREE.Vector3(b[0] - a[0], b[1] - a[1], b[2] - a[2]);
+	const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize());
+	return (
+		<mesh position={[(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2]} quaternion={q} castShadow>
+			<cylinderGeometry args={[r, r * 1.2, d.length(), 10]} />
+			<meshStandardMaterial color={c} roughness={0.7} />
+		</mesh>
+	);
+};
+/** Enamel mixing bowl resting ON the surface (base at y=0), milk inside, wooden spoon at angle a. */
+export const Bowl: React.FC<{p: V3; f: number; a?: number; hot?: boolean}> = ({p, f, a = 0.6, hot}) => {
+	const tip = spoonTip(a);
+	const top = spoonTop(a);
 	return (
 		<group position={p}>
-			<mesh position={[0, 0.07, 0]} castShadow receiveShadow>
-				<sphereGeometry args={[0.15, 28, 14, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2]} />
+			<mesh position={[0, 0.15, 0]} castShadow receiveShadow>
+				<sphereGeometry args={[0.15, 32, 16, 0, Math.PI * 2, Math.PI / 2, Math.PI / 2]} />
 				<meshStandardMaterial color="#f4f4ee" roughness={0.3} side={THREE.DoubleSide} />
 			</mesh>
-			<mesh position={[0, 0.07, 0]} rotation={[Math.PI / 2, 0, 0]}>
+			<Cy p={[0, 0.006, 0]} rt={0.06} rb={0.065} h={0.012} c="#e8e8e0" />
+			<mesh position={[0, 0.15, 0]} rotation={[Math.PI / 2, 0, 0]}>
 				<torusGeometry args={[0.15, 0.007, 8, 40]} />
 				<meshStandardMaterial color="#2a4f8a" roughness={0.3} />
 			</mesh>
-			<mesh position={[0, 0.045, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-				<circleGeometry args={[0.13, 32]} />
+			<mesh position={[0, 0.115, 0]} rotation={[-Math.PI / 2, 0, 0]} scale={[1, 1, 1]}>
+				<circleGeometry args={[0.144, 36]} />
 				<meshStandardMaterial color="#efe2c0" roughness={0.1} />
 			</mesh>
-			<group position={[Math.cos(a) * 0.06, 0.04, Math.sin(a) * 0.06]} rotation={[0.5 * Math.sin(a), a, 0.55]}>
-				<Cy p={[0, 0.14, 0]} rt={0.008} rb={0.01} h={0.26} c="#a8763e" rough={0.7} />
-				<Sp p={[0, 0, 0]} rad={0.025} sc={[1, 0.35, 1.4]} c="#a8763e" rough={0.7} />
-			</group>
-			{hot && <Steam p={[0, 0.06, 0]} f={f} n={16} h={0.55} s={0.12} o={0.3} spread={0.06} />}
+			{/* milk swirls around the spoon */}
+			<mesh position={[tip[0], 0.117, tip[2]]} rotation={[-Math.PI / 2, 0, 0]}>
+				<ringGeometry args={[0.018, 0.026, 20]} />
+				<meshStandardMaterial color="#f8f0da" roughness={0.1} />
+			</mesh>
+			<Stick a={tip} b={top} r={0.008} c="#a8763e" />
+			<Sp p={[tip[0], tip[1] - 0.005, tip[2]]} rad={0.024} sc={[1.2, 0.4, 1.2]} c="#a8763e" rough={0.7} />
+			{hot && <Steam p={[0, 0.12, 0]} f={f} n={16} h={0.55} s={0.12} o={0.3} spread={0.06} />}
 		</group>
 	);
 };
@@ -394,10 +412,10 @@ export const Kitchen: React.FC<{f: number; children?: React.ReactNode; board?: s
 );
 
 /** Long work table (scaled for kids) with a cloth runner. */
-export const TABLE_H = 0.96 * 0.88;
+export const TABLE_H = 0.96 * 0.818; // kid hands (pose 'type', scale 0.85) rest exactly on this top
 export const WorkTable: React.FC<{p: V3; ry?: number; children?: React.ReactNode}> = ({p, ry = 0, children}) => (
 	<group position={p} rotation={[0, ry, 0]}>
-		<PH id="painted_wooden_table" scale={[1, 0.88, 1]} />
+		<PH id="painted_wooden_table" scale={[1, 0.818, 1]} />
 		<B p={[0, TABLE_H + 0.003, 0]} s={[2.0, 0.004, 0.42]} c="#d8e8f0" rough={0.9} shadow={false} />
 		{Array.from({length: 9}, (_, i) => (
 			<B key={i} p={[-0.9 + i * 0.225, TABLE_H + 0.006, 0]} s={[0.02, 0.003, 0.42]} c="#6a8fc0" shadow={false} />
