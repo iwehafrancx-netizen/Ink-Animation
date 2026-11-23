@@ -1,0 +1,1399 @@
+{
+ "duration": 76.793,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "In 1963, a boy named Erasto Mpemba was making ice cream in his school cooking class in Tanzania.",
+   "start": 0.04,
+   "end": 7.065,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.04,
+     "end": 0.13
+    },
+    {
+     "text": "1963,",
+     "start": 0.14,
+     "end": 1.363
+    },
+    {
+     "text": "a",
+     "start": 1.363,
+     "end": 1.453
+    },
+    {
+     "text": "boy",
+     "start": 1.453,
+     "end": 1.824
+    },
+    {
+     "text": "named",
+     "start": 1.834,
+     "end": 2.235
+    },
+    {
+     "text": "Erasto",
+     "start": 2.235,
+     "end": 3.001
+    },
+    {
+     "text": "Mpemba",
+     "start": 3.001,
+     "end": 3.768
+    },
+    {
+     "text": "was",
+     "start": 3.768,
+     "end": 3.918
+    },
+    {
+     "text": "making",
+     "start": 3.928,
+     "end": 4.289
+    },
+    {
+     "text": "ice",
+     "start": 4.299,
+     "end": 4.539
+    },
+    {
+     "text": "cream",
+     "start": 4.55,
+     "end": 4.84
+    },
+    {
+     "text": "in",
+     "start": 4.85,
+     "end": 4.99
+    },
+    {
+     "text": "his",
+     "start": 5.0,
+     "end": 5.141
+    },
+    {
+     "text": "school",
+     "start": 5.151,
+     "end": 5.481
+    },
+    {
+     "text": "cooking",
+     "start": 5.491,
+     "end": 5.792
+    },
+    {
+     "text": "class",
+     "start": 5.802,
+     "end": 6.203
+    },
+    {
+     "text": "in",
+     "start": 6.213,
+     "end": 6.373
+    },
+    {
+     "text": "Tanzania.",
+     "start": 6.383,
+     "end": 7.065
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "The recipe said to let the milk mixture cool down before putting it in the freezer.",
+   "start": 7.189,
+   "end": 11.162,
+   "words": [
+    {
+     "text": "The",
+     "start": 7.189,
+     "end": 7.238
+    },
+    {
+     "text": "recipe",
+     "start": 7.248,
+     "end": 7.696
+    },
+    {
+     "text": "said",
+     "start": 7.706,
+     "end": 8.015
+    },
+    {
+     "text": "to",
+     "start": 8.025,
+     "end": 8.115
+    },
+    {
+     "text": "let",
+     "start": 8.125,
+     "end": 8.304
+    },
+    {
+     "text": "the",
+     "start": 8.314,
+     "end": 8.374
+    },
+    {
+     "text": "milk",
+     "start": 8.384,
+     "end": 8.702
+    },
+    {
+     "text": "mixture",
+     "start": 8.712,
+     "end": 9.1
+    },
+    {
+     "text": "cool",
+     "start": 9.11,
+     "end": 9.39
+    },
+    {
+     "text": "down",
+     "start": 9.4,
+     "end": 9.758
+    },
+    {
+     "text": "before",
+     "start": 9.768,
+     "end": 10.116
+    },
+    {
+     "text": "putting",
+     "start": 10.126,
+     "end": 10.425
+    },
+    {
+     "text": "it",
+     "start": 10.435,
+     "end": 10.504
+    },
+    {
+     "text": "in",
+     "start": 10.514,
+     "end": 10.614
+    },
+    {
+     "text": "the",
+     "start": 10.624,
+     "end": 10.684
+    },
+    {
+     "text": "freezer.",
+     "start": 10.694,
+     "end": 11.162
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "But the freezer was almost full, and other students were grabbing the space.",
+   "start": 11.285,
+   "end": 15.107,
+   "words": [
+    {
+     "text": "But",
+     "start": 11.285,
+     "end": 11.479
+    },
+    {
+     "text": "the",
+     "start": 11.479,
+     "end": 11.528
+    },
+    {
+     "text": "freezer",
+     "start": 11.537,
+     "end": 11.983
+    },
+    {
+     "text": "was",
+     "start": 11.993,
+     "end": 12.206
+    },
+    {
+     "text": "almost",
+     "start": 12.216,
+     "end": 12.662
+    },
+    {
+     "text": "full,",
+     "start": 12.672,
+     "end": 13.022
+    },
+    {
+     "text": "and",
+     "start": 13.148,
+     "end": 13.302
+    },
+    {
+     "text": "other",
+     "start": 13.312,
+     "end": 13.506
+    },
+    {
+     "text": "students",
+     "start": 13.516,
+     "end": 13.914
+    },
+    {
+     "text": "were",
+     "start": 13.924,
+     "end": 14.03
+    },
+    {
+     "text": "grabbing",
+     "start": 14.04,
+     "end": 14.516
+    },
+    {
+     "text": "the",
+     "start": 14.525,
+     "end": 14.583
+    },
+    {
+     "text": "space.",
+     "start": 14.592,
+     "end": 15.107
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "So Erasto did something he wasn't supposed to. He put his mixture in while it was still hot.",
+   "start": 15.227,
+   "end": 19.629,
+   "words": [
+    {
+     "text": "So",
+     "start": 15.227,
+     "end": 15.397
+    },
+    {
+     "text": "Erasto",
+     "start": 15.397,
+     "end": 15.749
+    },
+    {
+     "text": "did",
+     "start": 15.749,
+     "end": 16.1
+    },
+    {
+     "text": "something",
+     "start": 16.1,
+     "end": 16.531
+    },
+    {
+     "text": "he",
+     "start": 16.541,
+     "end": 16.691
+    },
+    {
+     "text": "wasn't",
+     "start": 16.701,
+     "end": 16.992
+    },
+    {
+     "text": "supposed",
+     "start": 17.002,
+     "end": 17.394
+    },
+    {
+     "text": "to.",
+     "start": 17.404,
+     "end": 17.564
+    },
+    {
+     "text": "He",
+     "start": 17.564,
+     "end": 17.734
+    },
+    {
+     "text": "put",
+     "start": 17.734,
+     "end": 17.915
+    },
+    {
+     "text": "his",
+     "start": 17.915,
+     "end": 18.055
+    },
+    {
+     "text": "mixture",
+     "start": 18.055,
+     "end": 18.446
+    },
+    {
+     "text": "in",
+     "start": 18.456,
+     "end": 18.636
+    },
+    {
+     "text": "while",
+     "start": 18.636,
+     "end": 18.802
+    },
+    {
+     "text": "it",
+     "start": 18.802,
+     "end": 18.968
+    },
+    {
+     "text": "was",
+     "start": 18.968,
+     "end": 19.078
+    },
+    {
+     "text": "still",
+     "start": 19.088,
+     "end": 19.319
+    },
+    {
+     "text": "hot.",
+     "start": 19.329,
+     "end": 19.629
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Then something strange happened.",
+   "start": 19.752,
+   "end": 22.01,
+   "words": [
+    {
+     "text": "Then",
+     "start": 19.752,
+     "end": 20.227
+    },
+    {
+     "text": "something",
+     "start": 20.356,
+     "end": 21.0
+    },
+    {
+     "text": "strange",
+     "start": 21.119,
+     "end": 21.634
+    },
+    {
+     "text": "happened.",
+     "start": 21.644,
+     "end": 22.01
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "His hot mixture froze first, before everyone else's cold ones.",
+   "start": 22.07,
+   "end": 25.851,
+   "words": [
+    {
+     "text": "His",
+     "start": 22.07,
+     "end": 22.257
+    },
+    {
+     "text": "hot",
+     "start": 22.257,
+     "end": 22.682
+    },
+    {
+     "text": "mixture",
+     "start": 22.682,
+     "end": 23.107
+    },
+    {
+     "text": "froze",
+     "start": 23.107,
+     "end": 23.885
+    },
+    {
+     "text": "first,",
+     "start": 23.885,
+     "end": 23.968
+    },
+    {
+     "text": "before",
+     "start": 23.968,
+     "end": 24.362
+    },
+    {
+     "text": "everyone",
+     "start": 24.404,
+     "end": 24.808
+    },
+    {
+     "text": "else's",
+     "start": 24.808,
+     "end": 25.156
+    },
+    {
+     "text": "cold",
+     "start": 25.156,
+     "end": 25.503
+    },
+    {
+     "text": "ones.",
+     "start": 25.503,
+     "end": 25.851
+    }
+   ]
+  },
+  {
+   "id": "l7",
+   "text": "He told his teacher.",
+   "start": 25.975,
+   "end": 26.826,
+   "words": [
+    {
+     "text": "He",
+     "start": 25.975,
+     "end": 26.231
+    },
+    {
+     "text": "told",
+     "start": 26.231,
+     "end": 26.383
+    },
+    {
+     "text": "his",
+     "start": 26.391,
+     "end": 26.505
+    },
+    {
+     "text": "teacher.",
+     "start": 26.513,
+     "end": 26.826
+    }
+   ]
+  },
+  {
+   "id": "l8",
+   "text": "The teacher said it made no sense, and that was just Mpemba's physics.",
+   "start": 26.974,
+   "end": 30.794,
+   "words": [
+    {
+     "text": "The",
+     "start": 26.974,
+     "end": 27.034
+    },
+    {
+     "text": "teacher",
+     "start": 27.044,
+     "end": 27.412
+    },
+    {
+     "text": "said",
+     "start": 27.422,
+     "end": 27.651
+    },
+    {
+     "text": "it",
+     "start": 27.661,
+     "end": 27.731
+    },
+    {
+     "text": "made",
+     "start": 27.741,
+     "end": 28.019
+    },
+    {
+     "text": "no",
+     "start": 28.029,
+     "end": 28.287
+    },
+    {
+     "text": "sense,",
+     "start": 28.297,
+     "end": 28.894
+    },
+    {
+     "text": "and",
+     "start": 28.974,
+     "end": 29.123
+    },
+    {
+     "text": "that",
+     "start": 29.133,
+     "end": 29.302
+    },
+    {
+     "text": "was",
+     "start": 29.313,
+     "end": 29.66
+    },
+    {
+     "text": "just",
+     "start": 29.66,
+     "end": 29.958
+    },
+    {
+     "text": "Mpemba's",
+     "start": 29.958,
+     "end": 30.257
+    },
+    {
+     "text": "physics.",
+     "start": 30.257,
+     "end": 30.794
+    }
+   ]
+  },
+  {
+   "id": "l9",
+   "text": "Some classmates laughed too.",
+   "start": 30.915,
+   "end": 32.286,
+   "words": [
+    {
+     "text": "Some",
+     "start": 30.915,
+     "end": 31.116
+    },
+    {
+     "text": "classmates",
+     "start": 31.125,
+     "end": 31.622
+    },
+    {
+     "text": "laughed",
+     "start": 31.622,
+     "end": 31.955
+    },
+    {
+     "text": "too.",
+     "start": 31.955,
+     "end": 32.286
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "text": "But Erasto couldn't let it go.",
+   "start": 32.416,
+   "end": 33.847,
+   "words": [
+    {
+     "text": "But",
+     "start": 32.416,
+     "end": 32.743
+    },
+    {
+     "text": "Erasto",
+     "start": 32.743,
+     "end": 33.068
+    },
+    {
+     "text": "couldn't",
+     "start": 33.068,
+     "end": 33.341
+    },
+    {
+     "text": "let",
+     "start": 33.35,
+     "end": 33.509
+    },
+    {
+     "text": "it",
+     "start": 33.519,
+     "end": 33.594
+    },
+    {
+     "text": "go.",
+     "start": 33.604,
+     "end": 33.847
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "text": "Years later, a physics professor named Dennis Osborne visited his school.",
+   "start": 33.957,
+   "end": 38.212,
+   "words": [
+    {
+     "text": "Years",
+     "start": 33.957,
+     "end": 34.314
+    },
+    {
+     "text": "later,",
+     "start": 34.324,
+     "end": 34.731
+    },
+    {
+     "text": "a",
+     "start": 34.791,
+     "end": 34.84
+    },
+    {
+     "text": "physics",
+     "start": 34.84,
+     "end": 35.227
+    },
+    {
+     "text": "professor",
+     "start": 35.237,
+     "end": 35.713
+    },
+    {
+     "text": "named",
+     "start": 35.723,
+     "end": 35.98
+    },
+    {
+     "text": "Dennis",
+     "start": 35.99,
+     "end": 36.398
+    },
+    {
+     "text": "Osborne",
+     "start": 36.408,
+     "end": 37.042
+    },
+    {
+     "text": "visited",
+     "start": 37.191,
+     "end": 37.607
+    },
+    {
+     "text": "his",
+     "start": 37.617,
+     "end": 37.825
+    },
+    {
+     "text": "school.",
+     "start": 37.835,
+     "end": 38.212
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "text": "Erasto asked him the same question.",
+   "start": 38.337,
+   "end": 40.06,
+   "words": [
+    {
+     "text": "Erasto",
+     "start": 38.337,
+     "end": 38.955
+    },
+    {
+     "text": "asked",
+     "start": 38.955,
+     "end": 39.226
+    },
+    {
+     "text": "him",
+     "start": 39.226,
+     "end": 39.32
+    },
+    {
+     "text": "the",
+     "start": 39.32,
+     "end": 39.367
+    },
+    {
+     "text": "same",
+     "start": 39.376,
+     "end": 39.629
+    },
+    {
+     "text": "question.",
+     "start": 39.639,
+     "end": 40.06
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "text": "Osborne didn't laugh.",
+   "start": 40.06,
+   "end": 41.29,
+   "words": [
+    {
+     "text": "Osborne",
+     "start": 40.06,
+     "end": 40.635
+    },
+    {
+     "text": "didn't",
+     "start": 40.635,
+     "end": 40.867
+    },
+    {
+     "text": "laugh.",
+     "start": 40.877,
+     "end": 41.29
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "text": "He went back to his lab and tried it.",
+   "start": 41.397,
+   "end": 42.77,
+   "words": [
+    {
+     "text": "He",
+     "start": 41.397,
+     "end": 41.456
+    },
+    {
+     "text": "went",
+     "start": 41.466,
+     "end": 41.631
+    },
+    {
+     "text": "back",
+     "start": 41.641,
+     "end": 41.816
+    },
+    {
+     "text": "to",
+     "start": 41.826,
+     "end": 41.904
+    },
+    {
+     "text": "his",
+     "start": 41.913,
+     "end": 42.011
+    },
+    {
+     "text": "lab",
+     "start": 42.02,
+     "end": 42.254
+    },
+    {
+     "text": "and",
+     "start": 42.264,
+     "end": 42.342
+    },
+    {
+     "text": "tried",
+     "start": 42.351,
+     "end": 42.692
+    },
+    {
+     "text": "it.",
+     "start": 42.692,
+     "end": 42.77
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "text": "In some of his tests, the hot water froze first too.",
+   "start": 42.77,
+   "end": 45.87,
+   "words": [
+    {
+     "text": "In",
+     "start": 42.77,
+     "end": 42.89
+    },
+    {
+     "text": "some",
+     "start": 42.9,
+     "end": 43.11
+    },
+    {
+     "text": "of",
+     "start": 43.12,
+     "end": 43.18
+    },
+    {
+     "text": "his",
+     "start": 43.19,
+     "end": 43.38
+    },
+    {
+     "text": "tests,",
+     "start": 43.39,
+     "end": 43.89
+    },
+    {
+     "text": "the",
+     "start": 43.9,
+     "end": 44.03
+    },
+    {
+     "text": "hot",
+     "start": 44.04,
+     "end": 44.25
+    },
+    {
+     "text": "water",
+     "start": 44.26,
+     "end": 44.51
+    },
+    {
+     "text": "froze",
+     "start": 44.52,
+     "end": 44.93
+    },
+    {
+     "text": "first",
+     "start": 44.94,
+     "end": 45.28
+    },
+    {
+     "text": "too.",
+     "start": 45.28,
+     "end": 45.87
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "text": "In 1969, the two of them wrote a paper about it together. Today it's called the Mpemba effect.",
+   "start": 45.87,
+   "end": 51.002,
+   "words": [
+    {
+     "text": "In",
+     "start": 45.87,
+     "end": 45.988
+    },
+    {
+     "text": "1969,",
+     "start": 45.998,
+     "end": 47.19
+    },
+    {
+     "text": "the",
+     "start": 47.2,
+     "end": 47.279
+    },
+    {
+     "text": "two",
+     "start": 47.288,
+     "end": 47.476
+    },
+    {
+     "text": "of",
+     "start": 47.485,
+     "end": 47.554
+    },
+    {
+     "text": "them",
+     "start": 47.564,
+     "end": 47.712
+    },
+    {
+     "text": "wrote",
+     "start": 47.722,
+     "end": 47.919
+    },
+    {
+     "text": "a",
+     "start": 47.929,
+     "end": 47.978
+    },
+    {
+     "text": "paper",
+     "start": 47.968,
+     "end": 48.313
+    },
+    {
+     "text": "about",
+     "start": 48.323,
+     "end": 48.549
+    },
+    {
+     "text": "it",
+     "start": 48.559,
+     "end": 48.628
+    },
+    {
+     "text": "together.",
+     "start": 48.638,
+     "end": 48.983
+    },
+    {
+     "text": "Today",
+     "start": 48.993,
+     "end": 49.278
+    },
+    {
+     "text": "it's",
+     "start": 49.288,
+     "end": 49.406
+    },
+    {
+     "text": "called",
+     "start": 49.416,
+     "end": 49.672
+    },
+    {
+     "text": "the",
+     "start": 49.682,
+     "end": 49.82
+    },
+    {
+     "text": "Mpemba",
+     "start": 49.82,
+     "end": 50.411
+    },
+    {
+     "text": "effect.",
+     "start": 50.411,
+     "end": 51.002
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "text": "Here's the funny part: nobody has fully explained it.",
+   "start": 51.106,
+   "end": 54.047,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 51.106,
+     "end": 51.332
+    },
+    {
+     "text": "the",
+     "start": 51.341,
+     "end": 51.41
+    },
+    {
+     "text": "funny",
+     "start": 51.42,
+     "end": 51.675
+    },
+    {
+     "text": "part:",
+     "start": 51.685,
+     "end": 51.978
+    },
+    {
+     "text": "nobody",
+     "start": 52.048,
+     "end": 52.636
+    },
+    {
+     "text": "has",
+     "start": 52.645,
+     "end": 52.89
+    },
+    {
+     "text": "fully",
+     "start": 52.9,
+     "end": 53.391
+    },
+    {
+     "text": "explained",
+     "start": 53.401,
+     "end": 53.92
+    },
+    {
+     "text": "it.",
+     "start": 53.93,
+     "end": 54.047
+    }
+   ]
+  },
+  {
+   "id": "l18",
+   "text": "Some scientists think it's about evaporation.",
+   "start": 54.19,
+   "end": 56.89,
+   "words": [
+    {
+     "text": "Some",
+     "start": 54.19,
+     "end": 54.448
+    },
+    {
+     "text": "scientists",
+     "start": 54.458,
+     "end": 55.173
+    },
+    {
+     "text": "think",
+     "start": 55.183,
+     "end": 55.51
+    },
+    {
+     "text": "it's",
+     "start": 55.52,
+     "end": 55.748
+    },
+    {
+     "text": "about",
+     "start": 55.758,
+     "end": 56.066
+    },
+    {
+     "text": "evaporation.",
+     "start": 56.076,
+     "end": 56.89
+    }
+   ]
+  },
+  {
+   "id": "l19",
+   "text": "Hot water loses some of itself as steam, so there's less water left to freeze.",
+   "start": 57.17,
+   "end": 61.84,
+   "words": [
+    {
+     "text": "Hot",
+     "start": 57.17,
+     "end": 57.43
+    },
+    {
+     "text": "water",
+     "start": 57.44,
+     "end": 57.84
+    },
+    {
+     "text": "loses",
+     "start": 57.85,
+     "end": 58.37
+    },
+    {
+     "text": "some",
+     "start": 58.38,
+     "end": 58.64
+    },
+    {
+     "text": "of",
+     "start": 58.65,
+     "end": 58.72
+    },
+    {
+     "text": "itself",
+     "start": 58.73,
+     "end": 59.15
+    },
+    {
+     "text": "as",
+     "start": 59.16,
+     "end": 59.32
+    },
+    {
+     "text": "steam,",
+     "start": 59.33,
+     "end": 59.84
+    },
+    {
+     "text": "so",
+     "start": 59.88,
+     "end": 60.06
+    },
+    {
+     "text": "there's",
+     "start": 60.07,
+     "end": 60.27
+    },
+    {
+     "text": "less",
+     "start": 60.28,
+     "end": 60.58
+    },
+    {
+     "text": "water",
+     "start": 60.59,
+     "end": 60.95
+    },
+    {
+     "text": "left",
+     "start": 60.96,
+     "end": 61.23
+    },
+    {
+     "text": "to",
+     "start": 61.24,
+     "end": 61.31
+    },
+    {
+     "text": "freeze.",
+     "start": 61.32,
+     "end": 61.84
+    }
+   ]
+  },
+  {
+   "id": "l20",
+   "text": "Others think it's about gases dissolved in the water, or about how the water moves inside the container.",
+   "start": 62.11,
+   "end": 67.786,
+   "words": [
+    {
+     "text": "Others",
+     "start": 62.11,
+     "end": 62.449
+    },
+    {
+     "text": "think",
+     "start": 62.459,
+     "end": 62.728
+    },
+    {
+     "text": "it's",
+     "start": 62.768,
+     "end": 62.928
+    },
+    {
+     "text": "about",
+     "start": 62.938,
+     "end": 63.217
+    },
+    {
+     "text": "gases",
+     "start": 63.217,
+     "end": 63.776
+    },
+    {
+     "text": "dissolved",
+     "start": 63.776,
+     "end": 64.245
+    },
+    {
+     "text": "in",
+     "start": 64.255,
+     "end": 64.355
+    },
+    {
+     "text": "the",
+     "start": 64.355,
+     "end": 64.404
+    },
+    {
+     "text": "water,",
+     "start": 64.364,
+     "end": 64.813
+    },
+    {
+     "text": "or",
+     "start": 64.823,
+     "end": 65.133
+    },
+    {
+     "text": "about",
+     "start": 65.143,
+     "end": 65.432
+    },
+    {
+     "text": "how",
+     "start": 65.442,
+     "end": 65.651
+    },
+    {
+     "text": "the",
+     "start": 65.661,
+     "end": 65.721
+    },
+    {
+     "text": "water",
+     "start": 65.731,
+     "end": 66.07
+    },
+    {
+     "text": "moves",
+     "start": 66.08,
+     "end": 66.629
+    },
+    {
+     "text": "inside",
+     "start": 66.679,
+     "end": 67.168
+    },
+    {
+     "text": "the",
+     "start": 67.178,
+     "end": 67.237
+    },
+    {
+     "text": "container.",
+     "start": 67.247,
+     "end": 67.786
+    }
+   ]
+  },
+  {
+   "id": "l21",
+   "text": "And some very careful experiments don't find the effect at all.",
+   "start": 67.915,
+   "end": 71.532,
+   "words": [
+    {
+     "text": "And",
+     "start": 67.915,
+     "end": 68.066
+    },
+    {
+     "text": "some",
+     "start": 68.076,
+     "end": 68.265
+    },
+    {
+     "text": "very",
+     "start": 68.275,
+     "end": 68.565
+    },
+    {
+     "text": "careful",
+     "start": 68.575,
+     "end": 69.005
+    },
+    {
+     "text": "experiments",
+     "start": 69.015,
+     "end": 69.724
+    },
+    {
+     "text": "don't",
+     "start": 69.823,
+     "end": 70.073
+    },
+    {
+     "text": "find",
+     "start": 70.083,
+     "end": 70.454
+    },
+    {
+     "text": "the",
+     "start": 70.454,
+     "end": 70.503
+    },
+    {
+     "text": "effect",
+     "start": 70.464,
+     "end": 71.063
+    },
+    {
+     "text": "at",
+     "start": 71.133,
+     "end": 71.272
+    },
+    {
+     "text": "all.",
+     "start": 71.282,
+     "end": 71.532
+    }
+   ]
+  },
+  {
+   "id": "l22",
+   "text": "So the question is still open, after all these years.",
+   "start": 71.659,
+   "end": 74.581,
+   "words": [
+    {
+     "text": "So",
+     "start": 71.659,
+     "end": 71.828
+    },
+    {
+     "text": "the",
+     "start": 71.838,
+     "end": 71.888
+    },
+    {
+     "text": "question",
+     "start": 71.898,
+     "end": 72.297
+    },
+    {
+     "text": "is",
+     "start": 72.307,
+     "end": 72.377
+    },
+    {
+     "text": "still",
+     "start": 72.387,
+     "end": 72.656
+    },
+    {
+     "text": "open,",
+     "start": 72.666,
+     "end": 73.076
+    },
+    {
+     "text": "after",
+     "start": 73.175,
+     "end": 73.534
+    },
+    {
+     "text": "all",
+     "start": 73.544,
+     "end": 73.833
+    },
+    {
+     "text": "these",
+     "start": 73.843,
+     "end": 74.073
+    },
+    {
+     "text": "years.",
+     "start": 74.083,
+     "end": 74.581
+    }
+   ]
+  },
+  {
+   "id": "l23",
+   "text": "You know, that might just be some quantum physics.",
+   "start": 74.702,
+   "end": 76.73,
+   "words": [
+    {
+     "text": "You",
+     "start": 74.702,
+     "end": 74.752
+    },
+    {
+     "text": "know,",
+     "start": 74.762,
+     "end": 74.921
+    },
+    {
+     "text": "that",
+     "start": 74.931,
+     "end": 75.08
+    },
+    {
+     "text": "might",
+     "start": 75.09,
+     "end": 75.269
+    },
+    {
+     "text": "just",
+     "start": 75.279,
+     "end": 75.468
+    },
+    {
+     "text": "be",
+     "start": 75.477,
+     "end": 75.627
+    },
+    {
+     "text": "some",
+     "start": 75.637,
+     "end": 75.806
+    },
+    {
+     "text": "quantum",
+     "start": 75.815,
+     "end": 76.173
+    },
+    {
+     "text": "physics.",
+     "start": 76.183,
+     "end": 76.73
+    }
+   ]
+  }
+ ]
+}
