@@ -8,6 +8,7 @@ import {AI_SPACE_FRAMES, AISpace} from './episodes/ai-space/Episode';
 import {NVIDIA_FRAMES, Nvidia} from './episodes/nvidia/Episode';
 import {BEAST_FRAMES, BeastGames} from './episodes/beast/Episode';
 import {MPEMBA_FRAMES, Mpemba} from './episodes/mpemba/Episode';
+import {GORDIAN_FRAMES, GordianKnot} from './episodes/gordian/Episode';
 
 export const RemotionRoot: React.FC = () => (
 	<>
@@ -16,6 +17,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="EmuWarV2" component={EmuWarV2} durationInFrames={EMU_V2_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Lemonade" component={Lemonade} durationInFrames={LEMONADE_FRAMES} fps={30} width={720} height={1280} />
 		<Composition id="AISpace" component={AISpace} durationInFrames={AI_SPACE_FRAMES} fps={30} width={720} height={1280} />
+		<Composition id="GordianKnot" component={GordianKnot} durationInFrames={GORDIAN_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Mpemba" component={Mpemba} durationInFrames={MPEMBA_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="BeastGames" component={BeastGames} durationInFrames={BEAST_FRAMES} fps={30} width={1280} height={720} />
 		<Composition id="Nvidia" component={Nvidia} durationInFrames={NVIDIA_FRAMES} fps={30} width={720} height={1280} />

@@ -317,6 +317,31 @@ const Hat: React.FC<{look: SLook}> = ({look}) => {
 			</group>
 		);
 	}
+	if (look.hat === 'greek') {
+		// bronze Greek helmet with cheek guards and a red horse-hair crest
+		return (
+			<group position={[0, R * 0.12, 0]}>
+				<mesh castShadow>
+					<sphereGeometry args={[R * 1.1, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.55]} />
+					<meshStandardMaterial color="#b0843a" roughness={0.35} metalness={0.85} />
+				</mesh>
+				{[-1, 1].map((sd) => (
+					<mesh key={sd} position={[sd * R * 0.78, -R * 0.35, R * 0.45]} rotation={[0.1, sd * 0.5, 0]} castShadow>
+						<boxGeometry args={[R * 0.12, R * 0.55, R * 0.45]} />
+						<meshStandardMaterial color="#a67a32" roughness={0.35} metalness={0.85} />
+					</mesh>
+				))}
+				<mesh position={[0, R * 1.18, -R * 0.05]} castShadow>
+					<boxGeometry args={[R * 0.16, R * 0.45, R * 1.7]} />
+					<meshStandardMaterial color="#b3201a" roughness={0.9} />
+				</mesh>
+				<mesh position={[0, R * 0.95, 0]}>
+					<boxGeometry args={[R * 0.1, R * 0.2, R * 0.9]} />
+					<meshStandardMaterial color="#8a6a2a" roughness={0.4} metalness={0.8} />
+				</mesh>
+			</group>
+		);
+	}
 	// helmet
 	return (
 		<group position={[0, R * 0.25, 0]}>

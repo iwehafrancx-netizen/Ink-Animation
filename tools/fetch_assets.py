@@ -35,6 +35,9 @@ MODELS = [
     "food_apple_01", "bananas", "chemistry_set", "bunsen_burner", "vintage_microscope", "clipboard", "round_spectacles",
     "magnifying_glass_01", "alarm_clock_01", "book_encyclopedia_set_01", "vintage_oil_lamp", "steel_frame_shelves_01",
     "metal_stool_01", "hanging_picture_frame_01", "mounted_fluorescent_lights", "plastic_crate_01", "metal_trash_can",
+    # ancient Gordium (Gordian knot episode)
+    "horse_statue_01", "marble_bust_01", "antique_ceramic_vase_01", "ceramic_vase_02", "ceramic_vase_03", "brass_goblets",
+    "bull_head", "brass_diya_lantern", "folding_wooden_stool", "round_wooden_table_01", "brass_pot_02", "lion_head",
 ]
 HDRIS = {
     # id: (lighting .hdr resolution, also download tonemapped JPG background)
@@ -63,6 +66,10 @@ TEXTURES = {
     "old_wooden_floor_02": ["Diffuse", "nor_gl", "Rough"],
     "beige_wall_001": ["Diffuse", "nor_gl", "Rough"],
     "clay_roof_tiles": ["Diffuse", "nor_gl", "Rough"],
+    "cobblestone_floor_04": ["Diffuse", "nor_gl", "Rough"],
+    "medieval_wall_01": ["Diffuse", "nor_gl", "Rough"],
+    "clay_plaster": ["Diffuse", "nor_gl", "Rough"],
+    "old_planks_02": ["Diffuse", "nor_gl", "Rough"],
 }
 # Earth images that ship with the open-source three.js examples (NASA Blue Marble based)
 THREE_EARTH = ["earth_atmos_2048.jpg", "earth_normal_2048.jpg", "earth_lights_2048.png", "earth_clouds_1024.png", "earth_specular_2048.jpg"]
