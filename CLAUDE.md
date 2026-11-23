@@ -28,6 +28,12 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
 - Every frame looks like a real, lived-in place: real Poly Haven models (furniture, tools, food, glassware),
   PBR walls/floors, a photo sky behind windows, plus tiny details: frost (`Specks`), steam (`Steam`), dust in
   sunbeams (`SunBeam`), chalk writing, labels in the local language, names on objects, true historical facts.
+- **Contact must be exact** (user feedback): hands grip the OUTSIDE of objects, surfaces touching, never inside or
+  merged. Use 3D hand targets: `pose: {l3, r3}` + `still: true`, computed with `grip()` / `toLocal()` in
+  `src/episodes/mpemba/Episode.tsx` (hand radius 0.056*scale + object radius). Bodies stand behind tables (not in them),
+  objects rest ON surfaces (base at the top of the surface), each kid holds their own spoon, handshakes = palms touching.
+- **When something changes on screen (writing on a board, a label, an object freezing), the camera must have it in
+  frame at that moment**, e.g. the teacher writes "MPEMBA'S PHYSICS?" and the camera sees board + teacher.
 - Build containers hollow (walls + floor) so cameras can look inside; never cover openings with planes.
 - Vertical frames are narrow: keep 2-3 m from the subject; check every shot on a preview sheet first.
 - Render fast: `out/mparts/run.sh` style = 4 separate render processes, `--concurrency=1`, small chunks
