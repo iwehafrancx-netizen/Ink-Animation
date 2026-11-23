@@ -24,6 +24,15 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
 - **Characters act with the audio**: use `act` ('explain' | 'excited' | 'worried' | 'think' | 'ask' |
   'proud'), swap() reactions on key words, `walkAlong()` to walk in/out. Nobody stands frozen.
 
+## Detail standard (the user approved this format with the Mpemba Short: `src/episodes/mpemba`)
+- Every frame looks like a real, lived-in place: real Poly Haven models (furniture, tools, food, glassware),
+  PBR walls/floors, a photo sky behind windows, plus tiny details: frost (`Specks`), steam (`Steam`), dust in
+  sunbeams (`SunBeam`), chalk writing, labels in the local language, names on objects, true historical facts.
+- Build containers hollow (walls + floor) so cameras can look inside; never cover openings with planes.
+- Vertical frames are narrow: keep 2-3 m from the subject; check every shot on a preview sheet first.
+- Render fast: `out/mparts/run.sh` style = 4 separate render processes, `--concurrency=1`, small chunks
+  (one browser per CPU core; more tabs in one process does NOT go faster and too many processes run out of memory).
+
 ## Camera (very important to the user)
 - The camera shows exactly what the voice is talking about, timed to the words (`at: 'l5@3'`).
 - **Each move is ONE smooth glide** (camAt is a time-based spline: eases in at the start, out at the
