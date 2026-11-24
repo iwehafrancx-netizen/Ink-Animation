@@ -12,6 +12,10 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   sfx/music synthesized in tools/micro_sound.py and mixed under the voice).
 - Objects are the actors (googly eyes allowed), no stickmen unless asked. Diorama camera: slow push-ins, big
   pull-back reveals, 'zoom' fly-through cuts. Keep each phrase short; the camera shows the object being named.
+- **Accuracy (user feedback): objects must look like the real thing, with real curves, not boxes.** Use real models drawn
+  in ink (`InkModel id=...`, Poly Haven, glass becomes inked glass) and curved shapes: `IRBox` (rounded), `ILathe` (bottles,
+  bulbs), `ITube` (wires, coils, drips). Split the script into its ideas and give each idea its own exact picture.
+  Example: `src/episodes/bulb`. Check that labels and props fit inside the narrow vertical frame on the preview sheet.
 - Older styles (3D stickmen, voxel) stay in the repo for when the user asks for them.
 
 ## Format
