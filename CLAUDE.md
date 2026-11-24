@@ -4,6 +4,16 @@ The user works **from a phone only**: never ask them to use a computer. They sen
 (+ script text if they have it) in the chat; Claude does everything else and sends the finished
 MP4 back in the chat. Don't re-render finished videos unless asked: apply feedback to the NEXT one.
 
+## CURRENT STYLE (Nov 2026): "ink explainer" (user's reference channel: hand-drawn-looking 3D object explainers)
+- Engine: `src/engine/ink/Ink.tsx` (IBox/ICyl/ISphere/ITorus/Ink = flat painted colour + dark pen outline + edge
+  lines; `HatchCatcher` floors/walls show shadows as diagonal pen HATCHING; `InkLights`, `PaintedSky`) and
+  `src/engine/ink/InkCaption.tsx` (lowercase heavy captions at the TOP, letter-by-letter wipe; red = problem,
+  blue = numbers; `InkFrame` = no vignette). Example: `src/episodes/microwave` (narration via tools/make_voice.py,
+  sfx/music synthesized in tools/micro_sound.py and mixed under the voice).
+- Objects are the actors (googly eyes allowed), no stickmen unless asked. Diorama camera: slow push-ins, big
+  pull-back reveals, 'zoom' fly-through cuts. Keep each phrase short; the camera shows the object being named.
+- Older styles (3D stickmen, voxel) stay in the repo for when the user asks for them.
+
 ## Format
 - **Vertical YouTube Shorts: render new episodes at 1080x1920**, 30 fps (Shorts allow up to 3 minutes).
 - **Long-form videos (user says "long form"): landscape 16:9, composition 1280x720** (fast; --scale must give whole pixels), rendered in parts with `out/parts/beast_render.sh`-style chunking so renders stay fast. Example: `src/episodes/beast`.
