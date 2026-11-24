@@ -1,0 +1,164 @@
+{
+  "title": "How Does a Toilet Actually Flush?",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flush_toilet",
+    "https://en.wikipedia.org/wiki/Trap_(plumbing)",
+    "https://en.wikipedia.org/wiki/Alexander_Cumming",
+    "https://en.wikipedia.org/wiki/Dual_flush_toilet",
+    "https://en.wikipedia.org/wiki/Siphon"
+  ],
+  "lines": [
+    {
+      "id": "t1",
+      "text": "You press this handle, and in about three seconds, everything is gone.",
+      "pause": 0.3
+    },
+    {
+      "id": "t2",
+      "text": "No pump. No motor. No electricity. Just water, gravity, and one clever bend.",
+      "pause": 0.3
+    },
+    {
+      "id": "t3",
+      "text": "Let's open it up.",
+      "pause": 0.3
+    },
+    {
+      "id": "t4",
+      "text": "Inside the tank, the handle is connected to a chain.",
+      "pause": 0.3
+    },
+    {
+      "id": "t5",
+      "text": "The chain lifts a rubber flap at the bottom, called the flapper.",
+      "pause": 0.3
+    },
+    {
+      "id": "t6",
+      "text": "And about six litres of water fall into the bowl, all at once.",
+      "pause": 0.3
+    },
+    {
+      "id": "t7",
+      "text": "It pours out of little holes hidden under the rim, so it washes the whole bowl.",
+      "pause": 0.3
+    },
+    {
+      "id": "t8",
+      "text": "And a jet near the bottom pushes water straight towards the drain.",
+      "pause": 0.3
+    },
+    {
+      "id": "t9",
+      "text": "But the real trick is behind the bowl. A hidden pipe, bent like an S.",
+      "pause": 0.3
+    },
+    {
+      "id": "t10",
+      "text": "Normally, the water in the bowl sits exactly as high as the top of that bend.",
+      "pause": 0.3
+    },
+    {
+      "id": "t11",
+      "text": "Add a little water, and it just spills over. Nothing happens.",
+      "pause": 0.3
+    },
+    {
+      "id": "t12",
+      "text": "That's why a cup of water won't flush a toilet.",
+      "pause": 0.3
+    },
+    {
+      "id": "t13",
+      "text": "But add a lot of water, fast, and the whole bend fills up.",
+      "pause": 0.3
+    },
+    {
+      "id": "t14",
+      "text": "Now the pipe is full, and a full pipe becomes a siphon.",
+      "pause": 0.3
+    },
+    {
+      "id": "t15",
+      "text": "The water falling down the pipe pulls the rest of the bowl along with it.",
+      "pause": 0.3
+    },
+    {
+      "id": "t16",
+      "text": "It's the same trick people use to empty a fish tank with a hose.",
+      "pause": 0.3
+    },
+    {
+      "id": "t17",
+      "text": "That loud gurgle at the end? That's air getting into the pipe and breaking the siphon.",
+      "pause": 0.3
+    },
+    {
+      "id": "t18",
+      "text": "In fact, pour a whole bucket of water in quickly, and the toilet flushes with no tank at all.",
+      "pause": 0.3
+    },
+    {
+      "id": "t19",
+      "text": "Now the refill. The flapper drops back down and seals the tank.",
+      "pause": 0.3
+    },
+    {
+      "id": "t20",
+      "text": "A float sinks down with the water.",
+      "pause": 0.3
+    },
+    {
+      "id": "t21",
+      "text": "When the float drops, it opens a valve, and fresh water rushes back into the tank.",
+      "pause": 0.3
+    },
+    {
+      "id": "t22",
+      "text": "A small tube sends some of it into the bowl, so water always sits in the bend.",
+      "pause": 0.3
+    },
+    {
+      "id": "t23",
+      "text": "And that little pool is important. It's a seal.",
+      "pause": 0.3
+    },
+    {
+      "id": "t24",
+      "text": "It blocks the smelly sewer gas from coming up the pipe into your house.",
+      "pause": 0.3
+    },
+    {
+      "id": "t25",
+      "text": "As the tank fills, the float rises, and when it's high enough, it shuts the valve.",
+      "pause": 0.3
+    },
+    {
+      "id": "t26",
+      "text": "And this tall tube is the overflow. If the valve ever fails, the water goes into the bowl, not onto your floor.",
+      "pause": 0.3
+    },
+    {
+      "id": "t27",
+      "text": "Old toilets used thirteen litres or more on every flush. Today's use about six, or less.",
+      "pause": 0.3
+    },
+    {
+      "id": "t28",
+      "text": "And two-button toilets let you choose a small flush or a big one.",
+      "pause": 0.3
+    },
+    {
+      "id": "t29",
+      "text": "The S-bend that makes all of this work was patented by Alexander Cumming, in 1775.",
+      "pause": 0.3
+    },
+    {
+      "id": "t30",
+      "text": "Two hundred and fifty years later, we still flush the exact same way.",
+      "pause": 0.3
+    }
+  ]
+}

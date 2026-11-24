@@ -102,19 +102,42 @@ export interface InkProps {
 	opacity?: number;
 	emissive?: string;
 	ei?: number;
+	/** x-ray: 0 = solid, 1 = see-through glass with pen outline (to show what is inside) */
+	ghost?: number;
+	/** draw both sides (open containers: buckets, cups) */
+	double?: boolean;
 	children?: React.ReactNode;
 }
+/** see-through 'x-ray' material: clear body, pen-dark silhouette rim, tinted with the object's colour */
+const ghostMat = (tint: string) =>
+	new THREE.ShaderMaterial({
+		uniforms: {tint: {value: new THREE.Color(tint)}, ink: {value: new THREE.Color(INK)}, a: {value: 1}},
+		vertexShader: `varying vec3 vN; varying vec3 vV; void main(){ vec4 mv = modelViewMatrix*vec4(position,1.0); vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }`,
+		fragmentShader: `uniform vec3 tint; uniform vec3 ink; uniform float a; varying vec3 vN; varying vec3 vV; void main(){ float r = 1.0-abs(dot(normalize(vN),normalize(vV))); float k = smoothstep(0.7,0.86,r); vec3 c = mix(tint, ink, k); gl_FragColor = vec4(c, a*(0.12 + k*0.85)); }`,
+		transparent: true,
+		depthWrite: false,
+		side: THREE.DoubleSide,
+	});
 /** Any geometry drawn in the ink style. */
-export const Ink: React.FC<InkProps & {geo: THREE.BufferGeometry}> = ({geo, p, r, sc, c = '#cccccc', ol = 0.35, edge = 28, edges = true, lineW = 2.2, paint = true, rep = [1, 1], shadow = true, opacity, emissive, ei = 0, children}) => (
-	<group position={p} rotation={r} scale={sc as number}>
-		<mesh geometry={geo} castShadow={shadow}>
-			<meshLambertMaterial color={c} map={paint ? paintTex(rep) : null} transparent={opacity !== undefined} opacity={opacity ?? 1} depthWrite={opacity === undefined || opacity > 0.6} emissive={emissive ?? '#000000'} emissiveIntensity={ei} />
-		</mesh>
-		{ol > 0 && opacity === undefined && <mesh geometry={geo} material={getHull(ol, INK)} />}
-		{edges && <EdgeLines geo={geo} angle={edge} width={lineW} />}
-		{children}
-	</group>
-);
+export const Ink: React.FC<InkProps & {geo: THREE.BufferGeometry}> = ({geo, p, r, sc, c = '#cccccc', ol = 0.35, edge = 28, edges = true, lineW = 2.2, paint = true, rep = [1, 1], shadow = true, opacity, emissive, ei = 0, ghost = 0, double = false, children}) => {
+	const gm = useMemo(() => ghostMat(c), []);
+	gm.uniforms.a.value = ghost;
+	gm.uniforms.tint.value.set(c);
+	const op = ghost > 0 ? (opacity ?? 1) * (1 - ghost) : opacity;
+	return (
+		<group position={p} rotation={r} scale={sc as number}>
+			{(op === undefined || op > 0.01) && (
+				<mesh geometry={geo} castShadow={shadow && ghost < 0.5}>
+					<meshLambertMaterial side={double ? THREE.DoubleSide : THREE.FrontSide} color={c} map={paint ? paintTex(rep) : null} transparent={op !== undefined} opacity={op ?? 1} depthWrite={op === undefined || op > 0.6} emissive={emissive ?? '#000000'} emissiveIntensity={ei} />
+				</mesh>
+			)}
+			{ghost > 0 && <mesh geometry={geo} material={gm} renderOrder={3} />}
+			{ol > 0 && op === undefined && <mesh geometry={geo} material={getHull(ol, INK)} />}
+			{edges && ghost < 0.99 && <EdgeLines geo={geo} angle={edge} width={lineW} />}
+			{children}
+		</group>
+	);
+};
 
 const geoCache = new Map<string, THREE.BufferGeometry>();
 const G = (k: string, make: () => THREE.BufferGeometry) => {
@@ -152,12 +175,12 @@ export const hatchMaterial = (spacing = 9, color = INK, opacity = 0.55) => {
 	return m;
 };
 /** A flat painted surface (floor / wall / table top) that catches hatched shadows. */
-export const HatchCatcher: React.FC<{p?: V3; r?: V3; size: [number, number]; c: string; rep?: [number, number]; spacing?: number; lines?: boolean}> = ({p, r, size, c, rep = [2, 2], spacing = 9, lines = false}) => {
+export const HatchCatcher: React.FC<{p?: V3; r?: V3; size: [number, number]; c: string; rep?: [number, number]; spacing?: number; lines?: boolean; map?: THREE.Texture}> = ({p, r, size, c, rep = [2, 2], spacing = 9, lines = false, map}) => {
 	const geo = useMemo(() => new THREE.PlaneGeometry(size[0], size[1]), [size[0], size[1]]);
 	return (
 		<group position={p} rotation={r}>
 			<mesh geometry={geo}>
-				<meshLambertMaterial color={c} map={paintTex(rep, `${rep}`)} />
+				<meshLambertMaterial color={c} map={map ?? paintTex(rep, `${rep}`)} />
 			</mesh>
 			<mesh geometry={geo} position={[0, 0, 0.002]} receiveShadow material={hatchMaterial(spacing)} />
 			{lines && <EdgeLines geo={geo} width={2} />}
@@ -317,4 +340,22 @@ export const ITube: React.FC<InkProps & {pts: V3[]; rad?: number}> = ({pts, rad 
 	const geo = useMemo(() => new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((q) => new THREE.Vector3(...q))), Math.max(8, pts.length * 4), rad, 8, false), [JSON.stringify(pts), rad]);
 	useLayoutEffect(() => () => geo.dispose(), [geo]);
 	return <Ink geo={geo} edges={false} {...pr} />;
+};
+
+/** fat 3D arrow from a to b (shaft + cone head), drawn in ink */
+export const Arrow: React.FC<{a: V3; b: V3; c?: string; rad?: number; head?: number}> = ({a, b, c = '#b6e23a', rad = 0.012, head}) => {
+	const A = new THREE.Vector3(...a);
+	const B = new THREE.Vector3(...b);
+	const d = B.clone().sub(A);
+	const len = d.length();
+	if (len < 1e-4) return null;
+	const h = head ?? Math.min(len * 0.45, rad * 5);
+	const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize());
+	const e = new THREE.Euler().setFromQuaternion(q);
+	return (
+		<group position={a} rotation={[e.x, e.y, e.z]}>
+			<ICyl p={[0, (len - h) / 2, 0]} rt={rad} h={len - h} c={c} ol={0.35} edges={false} />
+			<ICyl p={[0, len - h / 2, 0]} rt={0.0001} rb={rad * 2.4} h={h} c={c} ol={0.35} edges={false} />
+		</group>
+	);
 };
