@@ -11,6 +11,7 @@ import {MPEMBA_FRAMES, Mpemba} from './episodes/mpemba/Episode';
 import {GORDIAN_FRAMES, GordianKnot} from './episodes/gordian/Episode';
 import {ELEPHANT_FRAMES, CaoChong} from './episodes/elephant/Episode';
 import {TinyValley, VOXEL_FRAMES} from './episodes/voxel/Voxel';
+import {INKTEST_FRAMES, InkTest} from './episodes/inktest/InkTest';
 
 export const RemotionRoot: React.FC = () => (
 	<>
@@ -19,6 +20,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="EmuWarV2" component={EmuWarV2} durationInFrames={EMU_V2_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Lemonade" component={Lemonade} durationInFrames={LEMONADE_FRAMES} fps={30} width={720} height={1280} />
 		<Composition id="AISpace" component={AISpace} durationInFrames={AI_SPACE_FRAMES} fps={30} width={720} height={1280} />
+		<Composition id="InkTest" component={InkTest} durationInFrames={INKTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="TinyValley" component={TinyValley} durationInFrames={VOXEL_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="CaoChong" component={CaoChong} durationInFrames={ELEPHANT_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="GordianKnot" component={GordianKnot} durationInFrames={GORDIAN_FRAMES} fps={30} width={1080} height={1920} />
