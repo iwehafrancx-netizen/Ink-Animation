@@ -1,0 +1,26 @@
+{
+  "title": "How Does a Microwave Actually Heat Your Food?",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "sources": [
+    "https://en.wikipedia.org/wiki/Microwave_oven",
+    "https://en.wikipedia.org/wiki/Dielectric_heating",
+    "https://physics.stackexchange.com/questions/measuring-speed-of-light-with-microwave-chocolate"
+  ],
+  "lines": [
+    {"id": "m1", "text": "Your microwave doesn't heat food from the outside in.", "pause": 0.3},
+    {"id": "m2", "text": "Inside, a little tube called a magnetron makes invisible waves.", "pause": 0.25},
+    {"id": "m3", "text": "They bounce around the metal box, flipping direction about 2.5 billion times every second.", "say": "They bounce around the metal box, flipping direction about two and a half billion times every second.", "pause": 0.3},
+    {"id": "m4", "text": "Now, your food is full of tiny water molecules.", "pause": 0.2},
+    {"id": "m5", "text": "Each one has a plus end and a minus end, so it tries to line up with the wave.", "pause": 0.2},
+    {"id": "m6", "text": "Flip. Flip. Flip. Billions of times.", "pause": 0.25},
+    {"id": "m7", "text": "All that jiggling bumps into the neighbours, and that's heat.", "pause": 0.3},
+    {"id": "m8", "text": "Your plate has almost no water, so it barely warms up.", "pause": 0.3},
+    {"id": "m9", "text": "But the waves don't spread evenly. They make hot spots and cold spots.", "pause": 0.2},
+    {"id": "m10", "text": "That's why the plate spins, to drag your food through the hot spots.", "pause": 0.3},
+    {"id": "m11", "text": "Take the plate out, and warm a chocolate bar. The melted spots are about six centimetres apart.", "pause": 0.25},
+    {"id": "m12", "text": "That gap is half a wave, and with it you can work out the speed of light.", "pause": 0.3},
+    {"id": "m13", "text": "And metal? The waves shove its electrons so hard, they jump as sparks.", "pause": 0.3},
+    {"id": "m14", "text": "So stir your soup, skip the fork, and thank the water.", "pause": 0.2}
+  ]
+}

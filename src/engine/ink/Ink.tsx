@@ -178,8 +178,8 @@ export const InkLights: React.FC<{sun?: V3; focus?: V3; area?: number; bg?: stri
 		<>
 			<color attach="background" args={[bg]} />
 			<primitive object={target} />
-			<hemisphereLight args={['#ffffff', '#d8d0c0', 1.5]} />
-			<ambientLight intensity={0.55} />
+			<hemisphereLight args={['#ffffff', '#d8d0c0', 1.15]} />
+			<ambientLight intensity={0.4} />
 			<directionalLight
 				position={[focus[0] + sun[0], focus[1] + sun[1], focus[2] + sun[2]]}
 				target={target}
