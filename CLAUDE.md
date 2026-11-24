@@ -16,6 +16,17 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   in ink (`InkModel id=...`, Poly Haven, glass becomes inked glass) and curved shapes: `IRBox` (rounded), `ILathe` (bottles,
   bulbs), `ITube` (wires, coils, drips). Split the script into its ideas and give each idea its own exact picture.
   Example: `src/episodes/bulb`. Check that labels and props fit inside the narrow vertical frame on the preview sheet.
+- **Workflow now (user request, Nov 24): Claude WRITES the script** (short lines, true facts, ~150-175 words = ~1 min),
+  saves it as `src/episodes/<ep>/script.txt`, the user records the voiceover and sends it, then Claude builds the video.
+- Reference-channel techniques to use (studied 6 of @shirusekaii's Shorts): one world that the whole video lives in
+  (a workbench, a street); the named part FLASHES lime-green for a moment when the voice names it; big arrows show
+  motion/force (red = problem, e.g. "too heavy"); exploded views (parts lift apart in layers); comparison objects
+  (plane, tank) for "harder than X"; "thousands" = a pile of tiny pieces pouring out; cut-aways into hidden parts;
+  last shot loops back to the first shot.
+- **Do better than his glitches**: nothing passes through anything (bins through arms, trash through cage bars, arrows
+  through walls); nothing floats (everything rests on a surface with a contact shadow); grabbers really hold their
+  object; crisp clean textures (no smeared blurry paint); captions always dark on a light area, never grey on grey;
+  cut-aways show where we are (no shots into an empty grey void).
 - Older styles (3D stickmen, voxel) stay in the repo for when the user asks for them.
 
 ## Format
