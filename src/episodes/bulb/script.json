@@ -1,0 +1,22 @@
+{
+  "title": "How Does a Light Bulb Make Light?",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "sources": ["https://en.wikipedia.org/wiki/Incandescent_light_bulb", "https://en.wikipedia.org/wiki/LED_lamp", "https://www.energy.gov/energysaver/led-lighting"],
+  "lines": [
+    {"id": "b1", "text": "Flip the switch, and a tiny wire in this bulb gets hotter than lava.", "pause": 0.3},
+    {"id": "b2", "text": "That wire is the filament. It's made of tungsten, coiled up, and thinner than a hair.", "pause": 0.3},
+    {"id": "b3", "text": "Electricity has to squeeze through it, and the wire resists.", "pause": 0.2},
+    {"id": "b4", "text": "That struggle turns into heat. About 2,500 degrees.", "say": "That struggle turns into heat. About two thousand five hundred degrees.", "pause": 0.3},
+    {"id": "b5", "text": "Lava is only about 1,200.", "say": "Lava is only about twelve hundred.", "pause": 0.25},
+    {"id": "b6", "text": "At that temperature, the wire glows white hot. That glow is your light.", "pause": 0.3},
+    {"id": "b7", "text": "So why doesn't it burn up? There's no oxygen inside.", "pause": 0.2},
+    {"id": "b8", "text": "The glass is filled with a gas like argon, which won't let it burn.", "pause": 0.3},
+    {"id": "b9", "text": "Here's the catch. Only about 5 percent of the energy becomes light.", "say": "Here's the catch. Only about five percent of the energy becomes light.", "pause": 0.2},
+    {"id": "b10", "text": "The other 95 percent is heat. That's why old bulbs were too hot to touch.", "say": "The other ninety-five percent is heat. That's why old bulbs were too hot to touch.", "pause": 0.3},
+    {"id": "b11", "text": "An LED bulb skips the hot wire.", "pause": 0.2},
+    {"id": "b12", "text": "Electrons drop across a tiny chip and give off light directly.", "pause": 0.25},
+    {"id": "b13", "text": "Same brightness, for less than a sixth of the power.", "pause": 0.3},
+    {"id": "b14", "text": "So the old bulb was really a heater that happened to glow.", "pause": 0.2}
+  ]
+}

@@ -236,3 +236,85 @@ export const PaintedSky: React.FC<{p?: V3; w?: number; h?: number}> = ({p = [0, 
 		</mesh>
 	);
 };
+
+// ---------------- real models redrawn in ink + curved primitives ----------------
+import {loadGLTF, useAsset} from '../real/assets';
+/** box with rounded edges: a subdivided box whose vertices are pushed onto the rounded surface (clean normals) */
+const roundedBox = (sz: V3, rad: number) => {
+	const g = new THREE.BoxGeometry(sz[0], sz[1], sz[2], 8, 8, 8);
+	const pos = g.attributes.position as THREE.BufferAttribute;
+	const nor = g.attributes.normal as THREE.BufferAttribute;
+	const inner = new THREE.Vector3(sz[0] / 2 - rad, sz[1] / 2 - rad, sz[2] / 2 - rad);
+	const v = new THREE.Vector3();
+	const c = new THREE.Vector3();
+	for (let i = 0; i < pos.count; i++) {
+		v.fromBufferAttribute(pos, i);
+		// spread grid lines towards the edges so the curve gets enough vertices
+		c.set(Math.max(-inner.x, Math.min(inner.x, v.x)), Math.max(-inner.y, Math.min(inner.y, v.y)), Math.max(-inner.z, Math.min(inner.z, v.z)));
+		const d = v.clone().sub(c);
+		if (d.lengthSq() < 1e-12) d.fromBufferAttribute(nor, i);
+		d.normalize();
+		pos.setXYZ(i, c.x + d.x * rad, c.y + d.y * rad, c.z + d.z * rad);
+		nor.setXYZ(i, d.x, d.y, d.z);
+	}
+	return g;
+};
+
+/** clear glass drawn like ink: almost transparent in the middle, dark pen rim at the silhouette */
+const glassInk = (tint = '#dff1fb') =>
+	new THREE.ShaderMaterial({
+		uniforms: {tint: {value: new THREE.Color(tint)}, ink: {value: new THREE.Color(INK)}},
+		vertexShader: `varying vec3 vN; varying vec3 vV; void main(){ vec4 mv = modelViewMatrix*vec4(position,1.0); vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }`,
+		fragmentShader: `uniform vec3 tint; uniform vec3 ink; varying vec3 vN; varying vec3 vV; void main(){ float r = 1.0-abs(dot(normalize(vN),normalize(vV))); float k = smoothstep(0.72,0.86,r); float hi = smoothstep(0.35,0.3,r)*smoothstep(0.2,0.25,r)*0.25; vec3 c = mix(tint, ink, k); gl_FragColor = vec4(mix(c, vec3(1.0), hi), 0.16 + k*0.8 + hi); }`,
+		transparent: true,
+		depthWrite: false,
+		side: THREE.DoubleSide,
+	});
+
+/** A real (Poly Haven) model drawn in the ink style: flat Lambert colour from its own texture, pen outline, inked glass. */
+export const InkModel: React.FC<{id: string; p?: V3; r?: V3; s?: number; ol?: number; tint?: string; glassTint?: string; hideGlass?: boolean}> = ({id, p, r, s = 1, ol = 0.3, tint, glassTint, hideGlass}) => {
+	const src = useAsset(`gltf:${id}`, () => loadGLTF(id));
+	const obj = useMemo(() => {
+		if (!src) return null;
+		const root = (src as THREE.Object3D).clone(true);
+		const meshes: THREE.Mesh[] = [];
+		root.traverse((o) => {
+			if ((o as THREE.Mesh).isMesh) meshes.push(o as THREE.Mesh);
+		});
+		for (const m of meshes) {
+			const old = (Array.isArray(m.material) ? m.material[0] : m.material) as THREE.MeshStandardMaterial;
+			const glass = /glass/i.test(old.name) || ((old as THREE.MeshPhysicalMaterial).transmission ?? 0) > 0.2;
+			if (glass) {
+				m.material = glassInk(glassTint);
+				m.visible = !hideGlass;
+				m.castShadow = false;
+				m.renderOrder = 2;
+				continue;
+			}
+			m.material = new THREE.MeshLambertMaterial({map: old.map ?? null, color: tint ? new THREE.Color(tint) : old.color ?? new THREE.Color('#ffffff')});
+			m.castShadow = true;
+			if (ol > 0) {
+				const h = new THREE.Mesh(m.geometry, getHull(ol, INK));
+				m.add(h);
+			}
+		}
+		return root;
+	}, [src, ol, tint, glassTint, hideGlass]);
+	if (!obj) return null;
+	return <primitive object={obj} position={p} rotation={r} scale={s} />;
+};
+
+/** rounded box (soft corners) */
+export const IRBox: React.FC<InkProps & {s: V3; rad?: number}> = ({s, rad = 0.03, ...pr}) => (
+	<Ink geo={G(`rb${s}|${rad}`, () => roundedBox(s, Math.min(rad, Math.min(...s) / 2 - 1e-4)))} edge={60} ol={0.25} {...pr} />
+);
+/** surface of revolution from a profile [radius, y][] (bottles, glass, bulbs) */
+export const ILathe: React.FC<InkProps & {pts: [number, number][]; seg?: number}> = ({pts, seg = 40, ...pr}) => (
+	<Ink geo={G(`la${pts.join(';')}|${seg}`, () => new THREE.LatheGeometry(pts.map(([x, y]) => new THREE.Vector2(x, y)), seg))} edge={70} {...pr} />
+);
+/** a bent tube along a smooth curve through pts (wires, hair, coils, pipes) */
+export const ITube: React.FC<InkProps & {pts: V3[]; rad?: number}> = ({pts, rad = 0.02, ...pr}) => {
+	const geo = useMemo(() => new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((q) => new THREE.Vector3(...q))), Math.max(8, pts.length * 4), rad, 8, false), [JSON.stringify(pts), rad]);
+	useLayoutEffect(() => () => geo.dispose(), [geo]);
+	return <Ink geo={geo} edges={false} {...pr} />;
+};

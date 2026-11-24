@@ -13,6 +13,7 @@ import {ELEPHANT_FRAMES, CaoChong} from './episodes/elephant/Episode';
 import {TinyValley, VOXEL_FRAMES} from './episodes/voxel/Voxel';
 import {INKTEST_FRAMES, InkTest} from './episodes/inktest/InkTest';
 import {MICRO_FRAMES, Microwave60} from './episodes/microwave/Micro';
+import {BULB_FRAMES, LightBulb} from './episodes/bulb/Bulb';
 
 export const RemotionRoot: React.FC = () => (
 	<>
@@ -22,6 +23,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="Lemonade" component={Lemonade} durationInFrames={LEMONADE_FRAMES} fps={30} width={720} height={1280} />
 		<Composition id="AISpace" component={AISpace} durationInFrames={AI_SPACE_FRAMES} fps={30} width={720} height={1280} />
 		<Composition id="Microwave" component={Microwave60} durationInFrames={MICRO_FRAMES} fps={30} width={1080} height={1920} />
+		<Composition id="Bulb" component={LightBulb} durationInFrames={BULB_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="InkTest" component={InkTest} durationInFrames={INKTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="TinyValley" component={TinyValley} durationInFrames={VOXEL_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="CaoChong" component={CaoChong} durationInFrames={ELEPHANT_FRAMES} fps={30} width={1080} height={1920} />

@@ -41,6 +41,8 @@ MODELS = [
     # Han China (Cao Chong weighs the elephant)
     "chinese_screen_panels", "chinese_armchair", "chinese_cabinet", "chinese_console_table", "chinese_tea_table",
     "chinese_stool", "chinese_chandelier", "chinese_commode", "carved_wooden_elephant", "ceramic_vase_01",
+    # light bulb explainer
+    "lightbulb_01", "lightbulb_led", "pull_chain_light_socket", "hanging_industrial_lamp", "modern_ceiling_lamp_01",
 ]
 HDRIS = {
     # id: (lighting .hdr resolution, also download tonemapped JPG background)

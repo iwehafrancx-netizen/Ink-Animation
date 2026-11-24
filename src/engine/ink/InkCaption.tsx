@@ -22,7 +22,7 @@ export const InkCaptions: React.FC<{caps: Cap[]; top?: number}> = ({caps, top = 
 	const frame = useCurrentFrame();
 	const {fps, width, height} = useVideoConfig();
 	const t = frame / fps;
-	const live = caps.filter((c) => t >= c.t0 && t < c.t1 + 0.2);
+	const live = caps.filter((c) => t >= c.t0 && (t < c.t1 || (t < c.t1 + 0.2 && !caps.some((o) => o !== c && (o.row ?? 0) === (c.row ?? 0) && t >= o.t0 && t < o.t1))));
 	return (
 		<AbsoluteFill style={{pointerEvents: 'none'}}>
 			{live.map((c, ci) => {

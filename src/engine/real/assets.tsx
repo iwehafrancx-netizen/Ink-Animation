@@ -25,7 +25,7 @@ const once = <T,>(key: string, make: () => Promise<T>): Promise<T> => {
 	if (!cache.has(key)) cache.set(key, make().then((v) => (done.set(key, v), v)));
 	return cache.get(key) as Promise<T>;
 };
-function useAsset<T>(key: string, make: () => Promise<T>): T | null {
+export function useAsset<T>(key: string, make: () => Promise<T>): T | null {
 	const [val, setVal] = useState<T | null>(() => (done.get(key) as T) ?? null);
 	const [handle] = useState(() => (done.has(key) ? null : delayRender(`asset ${key}`, {timeoutInMilliseconds: 240000})));
 	useLayoutEffect(() => {
@@ -44,7 +44,7 @@ function useAsset<T>(key: string, make: () => Promise<T>): T | null {
 }
 
 const gltfUrl = (id: string) => staticFile(`assets/ph/${id}/${id}.gltf`);
-const loadGLTF = (id: string) =>
+export const loadGLTF = (id: string) =>
 	once(`gltf:${id}`, () => new GLTFLoader().loadAsync(gltfUrl(id)).then((g) => {
 		g.scene.traverse((o) => {
 			const m = o as THREE.Mesh;
