@@ -37,6 +37,14 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   (e.g. "Stick a big fan on top of a pole. The wind pushes it, and it spins. Congratulations, you've made a spinning fan.
   But spinning isn't electricity..."). A "Let's build X" opener is fine sometimes, but not most of the time.
   The user approved the turbine script as is: don't change it.
+- **Assembly feedback (user, Nov 25, turbine v2):** nothing is "already there". Every part ARRIVES (snappy fly-in with a
+  little overshoot) and is FASTENED on screen with real tiny details even if the voice doesn't mention them: zip ties
+  wrapping, bolts screwing in + a ratchet wrench (Poly Haven `ratchet_wrench`), U-bolts, couplings sliding onto shafts,
+  plugs clicking in, a crane lifting sections. Parts must be physically possible (e.g. build the tower BESIDE the pole,
+  then lift the head across; never slide parts through other parts). Draw everything accurately/cleanly (user liked the
+  smooth white rotor, disliked the crude wooden fan). Highlight (lime flash) whatever is named. Camera + cuts FAST:
+  short shots (2-4 s), quick moves, the camera jumps to what the voice names immediately. Ink outlines are thinner now
+  (hull factor 0.0058, edge lines 1.4 px) - keep them thin. Example: `src/episodes/turbine`.
 - Older styles (3D stickmen, voxel) stay in the repo for when the user asks for them.
 
 ## Format

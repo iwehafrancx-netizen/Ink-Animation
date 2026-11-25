@@ -56,7 +56,7 @@ export const paintTex = (rep: [number, number] = [1, 1], key = 'a') =>
 const hullMat = (thick: number, color: string) =>
 	new THREE.ShaderMaterial({
 		uniforms: {thick: {value: thick}, col: {value: new THREE.Color(color)}},
-		vertexShader: `uniform float thick; void main(){ vec4 mv = modelViewMatrix * vec4(position,1.0); vec3 n = normalize(normalMatrix*normal); mv.xyz += n * thick * (-mv.z) * 0.01; gl_Position = projectionMatrix * mv; }`,
+		vertexShader: `uniform float thick; void main(){ vec4 mv = modelViewMatrix * vec4(position,1.0); vec3 n = normalize(normalMatrix*normal); mv.xyz += n * thick * (-mv.z) * 0.0058; gl_Position = projectionMatrix * mv; }`,
 		fragmentShader: `uniform vec3 col; void main(){ gl_FragColor = vec4(col,1.0); }`,
 		side: THREE.BackSide,
 	});
@@ -68,7 +68,7 @@ const getHull = (thick: number, color: string) => {
 };
 
 /** Pen lines along the hard edges of a geometry (fat lines, width in pixels at 1080p). */
-const EdgeLines: React.FC<{geo: THREE.BufferGeometry; angle?: number; width?: number; color?: string}> = ({geo, angle = 28, width = 2.2, color = INK}) => {
+const EdgeLines: React.FC<{geo: THREE.BufferGeometry; angle?: number; width?: number; color?: string}> = ({geo, angle = 28, width = 1.4, color = INK}) => {
 	const {size} = useThree();
 	const obj = useMemo(() => {
 		const eg = new THREE.EdgesGeometry(geo, angle);
@@ -119,7 +119,7 @@ const ghostMat = (tint: string) =>
 		side: THREE.DoubleSide,
 	});
 /** Any geometry drawn in the ink style. */
-export const Ink: React.FC<InkProps & {geo: THREE.BufferGeometry}> = ({geo, p, r, sc, c = '#cccccc', ol = 0.35, edge = 28, edges = true, lineW = 2.2, paint = true, rep = [1, 1], shadow = true, opacity, emissive, ei = 0, ghost = 0, double = false, children}) => {
+export const Ink: React.FC<InkProps & {geo: THREE.BufferGeometry}> = ({geo, p, r, sc, c = '#cccccc', ol = 0.35, edge = 28, edges = true, lineW = 1.4, paint = true, rep = [1, 1], shadow = true, opacity, emissive, ei = 0, ghost = 0, double = false, children}) => {
 	const gm = useMemo(() => ghostMat(c), []);
 	gm.uniforms.a.value = ghost;
 	gm.uniforms.tint.value.set(c);

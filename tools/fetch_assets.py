@@ -22,6 +22,7 @@ MODELS = [
     # rocks
     "namaqualand_boulder_02", "namaqualand_boulder_05", "namaqualand_stones_01",
     # props
+    "ratchet_wrench", "metal_toolbox",
     "old_military_crate", "ammo_box", "Lantern_01", "WoodenTable_01",
     "metal_jerrycan_green", "Barrel_01", "binoculars", "WoodenChair_01",
     # tech / office / diner (Nvidia episode)

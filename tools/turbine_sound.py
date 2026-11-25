@@ -64,9 +64,42 @@ for i in range(14):
 # generator/gear whir (rises when the gearbox goes in)
 x = tt(st('l10') - st('l3', 18)); f = np.where(x < st('l5', 15) - st('l3', 18), 90, 90 + np.minimum(1, (x - (st('l5', 15) - st('l3', 18))) / 1.0) * 220)
 add(np.sin(2*np.pi*np.cumsum(f)/SR) * env(len(x)/SR, 0.5, 0.8) * 0.05, st('l3', 18))
-# parts snapping in
-for at in [st('l3', 3), st('l5', 3) + 0.8, st('l7', 5), st('l8', 20), st('l9', 3), st('l9', 11), st('l9', 18), st('l11', 5), st('l12', 9), st('l14', 2), st('l14', 22), st('l16', 3), st('l18', 3)]:
-    build(at)
+# ---- assembly sounds: every part that arrives makes a noise ----
+def zip_(t0, g=0.25):   # zip tie pulled tight: fast clicks
+    for k in range(9):
+        x = tt(0.012); add(rng.standard_normal(len(x)) * np.exp(-x/0.003) * g, t0 + k * 0.022)
+def ratchet(t0, d=0.5, g=0.22):
+    for k in range(int(d / 0.045)):
+        x = tt(0.015); add((rng.standard_normal(len(x)) * 0.6 + np.sin(2*np.pi*3200*x)) * np.exp(-x/0.004) * g, t0 + k * 0.045)
+def clang(t0, g=0.5):
+    x = tt(1.0); add((np.sin(2*np.pi*420*x) + 0.6*np.sin(2*np.pi*1130*x) + 0.4*np.sin(2*np.pi*2210*x)) * np.exp(-x/0.25) * g * 0.5, t0); clunk(t0, g)
+def slide(t0, d=0.35, g=0.12):
+    x = tt(d); add(smooth(rng.standard_normal(len(x)), 6) * env(d, 0.05, 0.1) * g, t0)
+def winch(a, b, g=0.06):
+    x = tt(b - a); add((np.sin(2*np.pi*(140 + 30*np.sin(x))*x) + 0.4*np.sin(2*np.pi*280*x)) * env(b - a, 0.2, 0.2) * g, a)
+build(st('l1') + 0.3, 0.5)
+build(st('l1', 2) + 0.38, 0.5)
+for i in range(3): zip_(st('l1', 4) + i * 0.25)
+build(st('l2', 6) + 0.1, 0.3); click(st('l2', 6) + 0.55, 0.45)
+x = tt(0.35); add(np.sin(2*np.pi*140*x) * env(0.35, 0.02, 0.1) * 0.18, st('l2', 9))  # "no" buzz
+build(st('l3') + 0.3, 0.4); click(st('l3') + 0.5, 0.3); click(st('l3') + 0.63, 0.3)
+clunk(st('l3', 5) + 0.38, 0.7); click(st('l3', 6) + 0.4, 0.35); ratchet(st('l3', 6) + 0.35, 0.55)
+click(st('l3', 15) + 0.4, 0.45)
+ratchet(st('l5'), 0.3); slide(st('l5', 1)); clunk(st('l5', 2) + 0.35, 0.7); ratchet(st('l5', 3) + 0.3, 0.6)
+for i in range(4): slide(st('l7') + i * 0.08, 0.25, 0.1)
+for i in range(4): build(st('l7', 4) + i * 0.1 + 0.3, 0.35)
+for at in [st('l8', 20), st('l9', 3) + 0.3, st('l9', 11), st('l9', 18) + 0.3]: build(at, 0.35)
+winch(st('l11') - 0.3, st('l11', 13) + 0.3, 0.05)
+for w in [3, 5, 8]: clang(st('l11', w), 0.5)
+winch(st('l11', 10), st('l11', 13), 0.08); clang(st('l11', 13), 0.4)
+clunk(st('l12', 6) + 0.35, 0.5); click(st('l12', 6) + 0.4, 0.3)
+build(st('l12', 9) + 0.2, 0.35); ratchet(st('l12', 9) + 0.2, 0.25)
+build(st('l12', 14), 0.35); x = tt(1.6); add(np.sin(2*np.pi*90*x) * env(1.6, 0.2, 0.3) * 0.05, st('l12', 16))
+for i in range(3): click(st('l14', 2) + 0.28 + i * 0.08, 0.3)
+clunk(st('l14', 21) + 0.28, 0.5); ratchet(st('l14', 21) + 0.3, 0.3)
+ratchet(st('l16', 3), 0.4)
+for k in range(3): clang(st('l16', 17) - 0.3 + k * 0.15, 0.25)
+build(st('l18') + 0.1, 0.4); clunk(st('l18', 2) + 0.25, 0.7); click(st('l18', 2) + 0.6, 0.4); click(st('l18', 2) + 0.75, 0.4)
 # gate creak + bang
 x = tt(0.8); add(np.sin(2*np.pi*(300 + 200*x)*x + 4*np.sin(2*np.pi*17*x)) * env(0.8, 0.05, 0.3) * 0.12, st('l6', 15) - 0.6); clunk(st('l6', 15) + 0.2, 0.5)
 # airplane fly-by
