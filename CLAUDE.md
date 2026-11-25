@@ -33,6 +33,10 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   complete machine exists, end with a scale reveal + "Congratulations, you've built a ___". Every fix must be the true
   engineering reason. The object is built up on screen in ONE world, so each new part is added to the same model.
   Example script: `src/episodes/turbine/script.txt`.
+  **Openings (user, Nov 25): most videos should START DIRECT** with the first build action, no intro line
+  (e.g. "Stick a big fan on top of a pole. The wind pushes it, and it spins. Congratulations, you've made a spinning fan.
+  But spinning isn't electricity..."). A "Let's build X" opener is fine sometimes, but not most of the time.
+  The user approved the turbine script as is: don't change it.
 - Older styles (3D stickmen, voxel) stay in the repo for when the user asks for them.
 
 ## Format
