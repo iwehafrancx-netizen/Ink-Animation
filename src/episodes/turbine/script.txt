@@ -1,0 +1,22 @@
+Let's build a wind turbine.
+Wind is free energy, so stick a big fan on top of a pole. The wind pushes it, and it spins.
+Congratulations, you've made a spinning fan. But spinning isn't electricity.
+So connect the shaft to a generator. Inside, magnets spin past coils of copper wire, and that pushes electricity through the wire.
+But there's a problem. Your blades only turn about fifteen times a minute. A generator wants over a thousand.
+So add a gearbox. Big gears turning small gears, until the generator spins about a hundred times faster.
+Next problem. Flat blades waste most of the wind. They just get pushed, like a door.
+So shape them like airplane wings. Air flowing over the curve creates lift, and lift pulls the blade around, faster and stronger.
+But the tip of a blade moves much faster than the part near the middle. So give each blade a twist, so every part meets the wind at the right angle.
+How many blades? More blades means more weight and more cost. Two blades shake when the head turns. Three is smooth and balanced.
+Next problem. Near the ground, the wind is slow and bumpy. Trees and buildings get in the way.
+So put it on a tall tower. The higher you go, the stronger and steadier the wind.
+But the wind keeps changing direction. So add a wind vane on top, and motors that turn the whole head to face the wind.
+Then a storm hits. Too much wind could tear the blades apart.
+So put motors at the root of each blade, to twist them and let the wind slip past. And add a big brake, to stop it completely.
+Now your turbine is the tallest thing around, and it gets hit by lightning.
+So hide metal catchers in the blade tips, with a cable running all the way down into the ground.
+Last problem. The electricity from your generator isn't ready for the power lines.
+So add a transformer to boost the voltage, and send it down the tower, into the grid.
+Now make it huge. The biggest turbines have blades longer than a football field.
+And one turn of those giant blades makes enough electricity to power a home for a whole day.
+Congratulations. You've built a wind turbine.

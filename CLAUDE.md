@@ -27,6 +27,12 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   through walls); nothing floats (everything rests on a surface with a contact shadow); grabbers really hold their
   object; crisp clean textures (no smeared blurry paint); captions always dark on a light area, never grey on grey;
   cut-aways show where we are (no shots into an empty grey void).
+- **"Build it from scratch" format (user request, Nov 25; like the trash-truck reference):** teach the viewer to build the
+  object step by step. Start with the simplest version ("stick a fan on a pole"), then: PROBLEM (shown in red: shaking,
+  breaking, red arrow, red caption) -> FIX (the new part appears and flashes lime, then works). Repeat until the real,
+  complete machine exists, end with a scale reveal + "Congratulations, you've built a ___". Every fix must be the true
+  engineering reason. The object is built up on screen in ONE world, so each new part is added to the same model.
+  Example script: `src/episodes/turbine/script.txt`.
 - Older styles (3D stickmen, voxel) stay in the repo for when the user asks for them.
 
 ## Format
