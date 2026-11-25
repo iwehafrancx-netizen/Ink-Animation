@@ -72,8 +72,10 @@ export const CameraRig: React.FC<{keys: CamKey[]; dur: number; shake?: number; c
 	const sy = (shake ? Math.cos(frame * 3.1) * shake : 0) + hy;
 	camera.position.set(pose.pos[0] + sx, pose.pos[1] + sy, pose.pos[2]);
 	camera.fov = pose.fov;
-	camera.near = 0.05;
-	camera.far = 400;
+	// near plane follows the shot distance so huge pull-backs keep crisp depth, close-ups keep 5 cm
+	const dist = Math.hypot(pose.pos[0] - pose.look[0], pose.pos[1] - pose.look[1], pose.pos[2] - pose.look[2]);
+	camera.near = Math.min(3, Math.max(0.05, dist * 0.008));
+	camera.far = Math.max(2400, Math.min(4000, dist * 10));
 	camera.updateProjectionMatrix();
 	camera.lookAt(pose.look[0] + sx, pose.look[1] + sy, pose.look[2]);
 	return <CamCtx.Provider value={pose}>{children}</CamCtx.Provider>;

@@ -34,7 +34,7 @@ export const InkCaptions: React.FC<{caps: Cap[]; top?: number}> = ({caps, top = 
 						key={ci + c.text}
 						style={{
 							position: 'absolute',
-							top: height * top + (c.row ?? 0) * size * 1.15,
+							top: height * top + (c.row ?? 0) * 0.092 * width * 1.12,
 							left: 0,
 							right: 0,
 							textAlign: 'center',

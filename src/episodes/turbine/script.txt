@@ -1,5 +1,4 @@
-Let's build a wind turbine.
-Wind is free energy, so stick a big fan on top of a pole. The wind pushes it, and it spins.
+Stick a big fan on top of a pole. The wind pushes it, and it spins.
 Congratulations, you've made a spinning fan. But spinning isn't electricity.
 So connect the shaft to a generator. Inside, magnets spin past coils of copper wire, and that pushes electricity through the wire.
 But there's a problem. Your blades only turn about fifteen times a minute. A generator wants over a thousand.
