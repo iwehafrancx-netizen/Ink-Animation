@@ -127,7 +127,7 @@ export const Ink: React.FC<InkProps & {geo: THREE.BufferGeometry}> = ({geo, p, r
 	return (
 		<group position={p} rotation={r} scale={sc as number}>
 			{(op === undefined || op > 0.01) && (
-				<mesh geometry={geo} castShadow={shadow && ghost < 0.5}>
+				<mesh key={op === undefined ? 'solid' : 'see'} geometry={geo} castShadow={shadow && ghost < 0.5}>
 					<meshLambertMaterial side={double ? THREE.DoubleSide : THREE.FrontSide} color={c} map={paint ? paintTex(rep) : null} transparent={op !== undefined} opacity={op ?? 1} depthWrite={op === undefined || op > 0.6} emissive={emissive ?? '#000000'} emissiveIntensity={ei} />
 				</mesh>
 			)}
