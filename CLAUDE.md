@@ -45,6 +45,9 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   smooth white rotor, disliked the crude wooden fan). Highlight (lime flash) whatever is named. Camera + cuts FAST:
   short shots (2-4 s), quick moves, the camera jumps to what the voice names immediately. Ink outlines are thinner now
   (hull factor 0.0058, edge lines 1.4 px) - keep them thin. Example: `src/episodes/turbine`.
+- **With EVERY finished video (user, Nov 25):** also give (1) a YouTube Shorts TITLE, (2) a DESCRIPTION with fitting
+  hashtags (#shorts first), and (3) a TABLE of next-topic suggestions (topic + its direct opening line) so the user can
+  pick the next one. When the user picks, write the ~2 min script (starts direct, true facts) into `src/episodes/<ep>/script.txt`.
 - Older styles (3D stickmen, voxel) stay in the repo for when the user asks for them.
 
 ## Format

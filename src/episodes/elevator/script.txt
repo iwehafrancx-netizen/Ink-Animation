@@ -1,0 +1,23 @@
+Hang a box from a rope. Run the rope over a wheel at the top, and pull.
+Congratulations, you've built a lift. But it's heavy. Really heavy.
+So hang a counterweight on the other end. It weighs as much as the box, plus about half a full load of people.
+Now you only have to lift the difference.
+So put a motor at the top, turning a grooved wheel. Steel ropes sit in the grooves, and friction pulls them along.
+But one rope is risky. So use several. Together, they're many times stronger than they need to be.
+Next problem. The car swings and bangs into the walls.
+So bolt steel rails up both sides of the shaft, and let the car slide along them.
+Now, what if the ropes snap?
+In 1854, a man named Elisha Otis stood on a lift in front of a crowd in New York, and had the rope cut.
+It dropped, then stopped. His safety brake had grabbed the rails.
+Today, a second loop of rope runs up to a speed governor at the top.
+If the car ever goes too fast, the governor grabs that rope, and steel wedges clamp onto the rails.
+And if the power goes out? The motor's brakes are held open by electricity. Lose power, and springs slam them shut.
+At the very bottom, add big springs, just in case.
+Next problem: people. So add doors, on the car and on every floor.
+The car won't move until every door is shut and locked.
+And a beam of light across the doorway stops the doors from closing on you.
+Last problem. Stopping exactly level with the floor.
+So add sensors in the shaft that tell the car where it is, down to a few millimetres.
+Now make it fast. The quickest elevators climb about twenty metres every second.
+That's about six floors, every single second.
+Congratulations. You've built an elevator.
