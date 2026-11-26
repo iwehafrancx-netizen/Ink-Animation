@@ -33,7 +33,7 @@ const hull = (thick: number) => {
 	if (!hullMats.has(thick)) {
 		const m = new THREE.MeshBasicMaterial({color: INK, side: THREE.BackSide});
 		m.onBeforeCompile = (sh) => {
-			sh.vertexShader = sh.vertexShader.replace('#include <project_vertex>', `transformed += normalize(objectNormal) * ${thick.toFixed(4)};\n#include <project_vertex>`);
+			sh.vertexShader = sh.vertexShader.replace('#include <project_vertex>', `transformed += normalize(normal) * ${thick.toFixed(4)};\n#include <project_vertex>`);
 		};
 		m.customProgramCacheKey = () => `blockhull${thick}`;
 		hullMats.set(thick, m);
