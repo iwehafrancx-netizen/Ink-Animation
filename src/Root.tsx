@@ -19,6 +19,7 @@ import {TURBINE_FRAMES, WindTurbine} from './episodes/turbine/Turbine';
 import {HUMAN_FRAMES, HumanTest} from './episodes/human/Human';
 import {ACTING_FRAMES, ActingTest} from './episodes/acting/Acting';
 import {BlockDuel, DUEL_FRAMES} from './episodes/duel/Duel';
+import {PHONECAM_FRAMES, PhoneCamera} from './episodes/phonecam/PhoneCam';
 
 export const RemotionRoot: React.FC = () => (
 	<>
@@ -34,6 +35,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="Human" component={HumanTest} durationInFrames={HUMAN_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Acting" component={ActingTest} durationInFrames={ACTING_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Duel" component={BlockDuel} durationInFrames={DUEL_FRAMES} fps={30} width={1080} height={1920} />
+		<Composition id="PhoneCam" component={PhoneCamera} durationInFrames={PHONECAM_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="InkTest" component={InkTest} durationInFrames={INKTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="TinyValley" component={TinyValley} durationInFrames={VOXEL_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="CaoChong" component={CaoChong} durationInFrames={ELEPHANT_FRAMES} fps={30} width={1080} height={1920} />
