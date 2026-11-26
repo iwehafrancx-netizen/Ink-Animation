@@ -1,0 +1,42 @@
+{
+  "title": "Acting test",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": [
+    {
+      "id": "a1",
+      "text": "Hey! Over here!",
+      "pause": 0.45
+    },
+    {
+      "id": "a2",
+      "text": "See this big red button?",
+      "pause": 0.45
+    },
+    {
+      "id": "a3",
+      "text": "I have no idea what it does.",
+      "pause": 0.45
+    },
+    {
+      "id": "a4",
+      "text": "Should I press it?",
+      "pause": 0.45
+    },
+    {
+      "id": "a5",
+      "text": "Okay. Here goes.",
+      "pause": 0.45
+    },
+    {
+      "id": "a6",
+      "text": "Wait... nothing happened?",
+      "pause": 0.45
+    },
+    {
+      "id": "a7",
+      "text": "Oh well. See you next time!",
+      "pause": 0.45
+    }
+  ]
+}
