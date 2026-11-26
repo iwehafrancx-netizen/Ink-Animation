@@ -1,0 +1,22 @@
+Take a dark box, and poke a tiny hole in one side.
+Light from outside squeezes through the hole and paints a picture on the back wall. Upside down.
+Congratulations, you've built a camera. But the picture is dim, and blurry.
+Make the hole bigger, and it gets brighter, but even blurrier.
+So put a lens in the hole. The curved glass bends the light, so every point of the scene lands on one sharp point.
+But the picture vanishes the moment the light changes. You need to catch it.
+Old cameras used film. Yours uses a sensor.
+So replace the back wall with a chip covered in millions of tiny light buckets, called pixels.
+Each one turns the light that hits it into a little bit of electricity. More light, more charge.
+Next problem. Pixels only measure brightness. Your photo is black and white.
+So cover them with tiny red, green and blue filters. Twice as many green, because your eyes are most sensitive to green.
+Then the phone's processor fills in the missing colours for every pixel.
+Now, focus. Close things and far things need the lens at different distances.
+So wrap a coil of wire around the lens, and put magnets next to it. Send electricity through the coil, and the lens slides back and forth.
+But your hands shake. So add a gyroscope that feels every wobble, and motors that shift the lens, or the sensor, the other way.
+Sensors can also see infrared light, which makes colours look wrong. So add a thin filter that blocks it.
+One lens also bends colours unevenly. So stack six or seven odd-shaped lenses, each one fixing the mistakes of the last.
+Then, every time you press the shutter, the phone takes several pictures in a split second, and blends them into one.
+Now shrink it all down.
+The sensor ends up smaller than your thumbnail, and each pixel is about fifty times narrower than a human hair.
+Clip it onto your phone's main board with a tiny ribbon cable, and tuck it behind the glass.
+Congratulations. You've built a phone camera.
