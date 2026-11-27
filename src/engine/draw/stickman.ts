@@ -21,7 +21,7 @@ export type SMouth = 'flat' | 'smile' | 'smirk' | 'grin' | 'teeth' | 'open' | 's
 export type SHair = 'mop' | 'bun' | 'bald' | 'curly' | 'short';
 export type SHat = 'none' | 'slouch' | 'peaked' | 'straw' | 'helmet' | 'greek' | 'guan' | 'topknot';
 export type SOutfit = 'army' | 'officer' | 'farmer' | 'vest' | 'tee';
-export type SHeld = 'none' | 'gun' | 'paper' | 'pitchfork' | 'pen' | 'ticket' | 'ball' | 'coin' | 'mic';
+export type SHeld = 'none' | 'gun' | 'paper' | 'pitchfork' | 'pen' | 'ticket' | 'ball' | 'coin' | 'mic' | 'cup' | 'spoon' | 'clipboard';
 export type SPoseName = 'ask' | 'type' | 'drive' | 'pockets' | 'down' | 'hips' | 'salute' | 'wave' | 'point' | 'head' | 'hold' | 'think' | 'shrug' | 'fist' | 'present' | 'write' | 'cup' | 'giveR' | 'takeL' | 'mic' | 'up' | 'reach' | 'offer' | 'cheer';
 export type SPose = SPoseName | {l: Vec; r: Vec} | {l3: [number, number, number]; r3: [number, number, number]};
 
@@ -75,6 +75,8 @@ export interface SState {
 	smoke?: number; // gun smoke 0..2
 	shake?: number; // tremble amount 0..1
 	flash?: number; // muzzle flash 0..1
+	/** what is in the held cup: hot (steam), cold, or frozen (frost) */
+	cup?: 'hot' | 'cold' | 'ice';
 }
 
 const CX = 384;
@@ -215,6 +217,8 @@ export function drawStickman(ctx: Ctx, look: SLook, s: SState, frame: number, se
 	// held items behind hands
 	if (s.held === 'gun') drawGun(ctx, handL, handR, s.smoke ?? 0, s.flash ?? 0, frame);
 	if (s.held === 'pitchfork') drawPitchfork(ctx, handR);
+	if (s.held === 'cup') drawCup(ctx, handR, s.cup ?? 'cold', frame);
+	if (s.held === 'clipboard') drawClipboard(ctx, handL);
 
 	// ---------- head (on top of the body) ----------
 	const hx = CX + (s.face ?? 0) * 10;
@@ -242,6 +246,16 @@ export function drawStickman(ctx: Ctx, look: SLook, s: SState, frame: number, se
 		ctx.fill();
 	}
 	if (s.held === 'paper') drawPaper(ctx, handR);
+	if (s.held === 'spoon') {
+		ctx.strokeStyle = '#8d949c';
+		ctx.lineWidth = 10;
+		ctx.beginPath();
+		ctx.moveTo(handR[0] - 6, handR[1] - 10);
+		ctx.lineTo(handR[0] + 10, handR[1] + 90);
+		ctx.stroke();
+		ellipse(ctx, handR[0] + 12, handR[1] + 104, 16, 24, 0.1);
+		inkFill(ctx, '#b9bfc6', 6);
+	}
 	if (s.held === 'pen') {
 		ctx.strokeStyle = '#2b2b2b';
 		ctx.lineWidth = 9;
@@ -881,6 +895,85 @@ function drawPaper(ctx: Ctx, hand: Vec) {
 		ctx.beginPath();
 		ctx.moveTo(-48, 34 + i * 28);
 		ctx.lineTo(58 - (i % 2) * 34, 34 + i * 28);
+		ctx.stroke();
+	}
+	ctx.restore();
+}
+
+/** aluminium school cup gripped on its LEFT side by the hand (hand ball overlaps the cup wall) */
+function drawCup(ctx: Ctx, hand: Vec, fill: 'hot' | 'cold' | 'ice', frame: number) {
+	const x = hand[0] + 50;
+	const y = hand[1] + 10;
+	ctx.save();
+	// body: slightly tapered
+	ctx.beginPath();
+	ctx.moveTo(x - 52, y - 70);
+	ctx.lineTo(x + 52, y - 70);
+	ctx.lineTo(x + 44, y + 62);
+	ctx.quadraticCurveTo(x, y + 72, x - 44, y + 62);
+	ctx.closePath();
+	inkFill(ctx, fill === 'ice' ? '#dfeef6' : '#c9ced4', 8);
+	// shine
+	ctx.fillStyle = 'rgba(255,255,255,0.55)';
+	ctx.fillRect(x + 20, y - 58, 12, 104);
+	// rim
+	ellipse(ctx, x, y - 70, 52, 13);
+	inkFill(ctx, fill === 'hot' ? '#f3e6c8' : fill === 'ice' ? '#ffffff' : '#efe3c2', 7);
+	if (fill === 'ice') {
+		ctx.fillStyle = '#ffffff';
+		for (let i = 0; i < 9; i++) {
+			const a = i * 0.7;
+			ctx.fillRect(x - 40 + ((i * 23) % 80), y - 50 + ((i * 37) % 100), 7, 7);
+			void a;
+		}
+		ctx.strokeStyle = '#9fd0ea';
+		ctx.lineWidth = 5;
+		ctx.beginPath();
+		ctx.moveTo(x - 30, y - 76);
+		ctx.lineTo(x - 16, y - 88);
+		ctx.lineTo(x - 2, y - 76);
+		ctx.moveTo(x + 10, y - 76);
+		ctx.lineTo(x + 22, y - 90);
+		ctx.lineTo(x + 34, y - 76);
+		ctx.stroke();
+	}
+	if (fill === 'hot') {
+		ctx.strokeStyle = 'rgba(255,255,255,0.95)';
+		ctx.lineWidth = 9;
+		for (let k = 0; k < 3; k++) {
+			const ph = frame * 0.18 + k * 2.1;
+			const bx = x - 26 + k * 26;
+			ctx.beginPath();
+			for (let j = 0; j <= 8; j++) {
+				const yy = y - 90 - j * 16;
+				const xx = bx + Math.sin(ph + j * 0.7) * 10;
+				if (j === 0) ctx.moveTo(xx, yy);
+				else ctx.lineTo(xx, yy);
+			}
+			ctx.stroke();
+		}
+		ctx.strokeStyle = INK;
+		ctx.lineWidth = 3;
+	}
+	ctx.restore();
+}
+
+function drawClipboard(ctx: Ctx, hand: Vec) {
+	ctx.save();
+	ctx.translate(hand[0] + 50, hand[1] - 90);
+	ctx.rotate(-0.12);
+	roundRect(ctx, -60, 0, 120, 160, 8);
+	inkFill(ctx, '#a8784a', 8);
+	roundRect(ctx, -48, 14, 96, 136, 4);
+	inkFill(ctx, '#ffffff', 6);
+	roundRect(ctx, -22, -8, 44, 20, 6);
+	inkFill(ctx, '#8d949c', 6);
+	ctx.strokeStyle = '#9a9384';
+	ctx.lineWidth = 6;
+	for (let i = 0; i < 4; i++) {
+		ctx.beginPath();
+		ctx.moveTo(-36, 40 + i * 26);
+		ctx.lineTo(36 - (i % 2) * 20, 40 + i * 26);
 		ctx.stroke();
 	}
 	ctx.restore();

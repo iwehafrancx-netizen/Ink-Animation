@@ -48,6 +48,11 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
 - **With EVERY finished video (user, Nov 25):** also give (1) a YouTube Shorts TITLE, (2) a DESCRIPTION with fitting
   hashtags (#shorts first), and (3) a TABLE of next-topic suggestions (topic + its direct opening line) so the user can
   pick the next one. When the user picks, write the ~2 min script (starts direct, true facts) into `src/episodes/<ep>/script.txt`.
+- **Story videos with people (user, Nov 27): 3D ink world + 2D stickmen** (`Stick` billboard from
+  `src/engine/real/Actors.tsx`, drawn by `drawStickman` with eyes/brows/mouth/talk/blink/walk/poses). Props held by
+  people are drawn in 2D inside the stickman (`held: 'cup' | 'spoon' | 'clipboard' | 'pen'...`), so hands never
+  miss a 3D object. Keep every camera ~3 m+ from people (full body + room), never let a person block the subject.
+  Example: `src/episodes/mpembaink`.
 - Older styles (3D stickmen, voxel) stay in the repo for when the user asks for them.
 
 ## Format
