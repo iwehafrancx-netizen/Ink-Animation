@@ -1,0 +1,22 @@
+Take a switch. On means one. Off means zero.
+Congratulations, you've built a computer. But it can't do anything yet.
+A switch you flip with your finger is far too slow. So make one that's flipped by electricity instead.
+That's a transistor. A small voltage on one side lets current flow through the other.
+Now connect them. Put two in a row, and current only gets through if both are on. That's an AND gate.
+Put them side by side, and either one will do. That's an OR gate.
+Wire a handful of gates together the right way, and they can add two numbers.
+Loop a few gates back into each other, and they can remember a one or a zero. That's memory.
+Next problem. Everything has to happen in the right order. So add a clock that ticks billions of times every second, and moves everything forward in step.
+Now, size. Early computers used glass vacuum tubes as switches. One of them, ENIAC, used about seventeen thousand, filled a whole room, and weighed twenty-seven tonnes.
+So make your switches out of silicon, which comes from ordinary sand.
+Melt it, purify it, and grow it into one giant crystal. Then slice it into thin, shiny discs called wafers.
+Add tiny traces of other elements, so some areas carry current easily, and others don't.
+But how do you draw billions of switches? You can't carve them by hand.
+So coat the wafer in a chemical that reacts to light, and shine light through a stencil. The pattern gets printed, like a photograph.
+The smallest parts need extreme ultraviolet light, made by blasting tiny drops of tin with a laser, fifty thousand times a second.
+Etch away the pattern, add another layer, and repeat, again and again.
+Then stack more than a dozen layers of tiny copper wires on top, to connect everything together.
+A single speck of dust can ruin a chip, so the factory is kept far cleaner than a hospital operating room.
+Finally, cut the wafer into hundreds of chips. Seal each one in a package, with tiny metal pads that connect it to the board.
+Each transistor is thousands of times thinner than a human hair. And a chip the size of your fingernail holds tens of billions of them.
+Congratulations. You've built a computer chip.
