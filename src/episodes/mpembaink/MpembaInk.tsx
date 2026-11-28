@@ -14,7 +14,7 @@ import {Glow, Label} from '../../engine/low/Kit';
 import {Stick} from '../../engine/real/Actors';
 import {tex} from '../../engine/real/tex';
 import {Shot, ShotCtx, ShotStack} from '../../engine/Shots';
-import {CamKey} from '../../engine/three/Camera';
+import {CamKey, orbitKeys} from '../../engine/three/Camera';
 import {makeTimeline, Timings} from '../../engine/timeline';
 import timingsJson from '../../../public/ep7/timings.json';
 
@@ -244,6 +244,22 @@ const Classroom: React.FC<{t: number; ext?: boolean}> = ({t, ext}) => {
 					</group>
 				</group>
 			)}
+			{/* ceiling: planks, beams and two hanging bulbs */}
+			<mesh position={[0, ROOM.h, 0]} rotation={[Math.PI / 2, 0, 0]}>
+				<planeGeometry args={[8, 6]} />
+				<meshLambertMaterial map={planks()} side={THREE.DoubleSide} />
+			</mesh>
+			{[-2, 0, 2].map((x) => (
+				<IRBox key={x} p={[x, ROOM.h - 0.08, 0]} s={[0.14, 0.16, 6]} rad={0.01} c="#8a5a34" shadow={false} />
+			))}
+			{[-1.0, 1.8].map((x) => (
+				<group key={x} position={[x, 0, -0.6]}>
+					<ITube pts={[[0, ROOM.h, 0], [0, 2.55, 0]]} rad={0.008} c="#2a2622" ol={0} />
+					<ILathe p={[0, 2.42, 0]} pts={[[0.0, 0.13], [0.03, 0.13], [0.16, 0.0], [0.155, 0.0]]} c="#3a5a4a" double paint={false} shadow={false} />
+					<ISphere p={[0, 2.43, 0]} rad={0.045} c="#fff6d8" emissive="#fff0b0" ei={0.8} ol={0.2} paint={false} />
+					<Glow p={[0, 2.38, 0]} s={0.45} c="#fff0c0" o={0.45} />
+				</group>
+			))}
 			{/* tables, bowls, a charcoal stove */}
 			<Table p={TA} t={t} bowls />
 			{t < sec('l11') && <group position={[1.7, 0, -2.6]}>
@@ -345,7 +361,7 @@ const Freezer: React.FC<{p: V3; open: number; t: number; erasto?: 'none' | 'hot'
 				{label && <Label id={`mi-fl-${label}`} text={label} p={[-FW / 2, FH - 0.2, 0.086]} w={0.28} h={0.05} bg="transparent" fg="#2a3a5a" size={0.7} />}
 			</group>
 			{/* cold mist when open */}
-			{open > 0.3 && [0, 1, 2].map((i) => <ISphere key={i} p={[-0.2 + i * 0.2, 0.3 + Math.sin(t * 2 + i) * 0.05, FD / 2 + 0.15 + ((t * 0.3 + i * 0.3) % 1) * 0.3]} rad={0.08} c="#eef6fa" ol={0.15} paint={false} />)}
+			{open > 0.3 && [0, 1, 2].map((i) => <ISphere key={i} p={[-0.2 + i * 0.2, 0.3 + Math.sin(t * 2 + i) * 0.05, FD / 2 + 0.15 + ((t * 0.3 + i * 0.3) % 1) * 0.3]} rad={0.09} c="#eef6fa" opacity={0.45} paint={false} />)}
 		</group>
 	);
 };
@@ -356,6 +372,17 @@ const BENCH_H = 0.92;
 const Lab: React.FC<{t: number}> = ({t}) => (
 	<group position={LAB}>
 		<HatchCatcher r={[-Math.PI / 2, 0, 0]} p={[0, 0.006, 0]} size={[9, 7]} c="#ffffff" map={plain('labfloor', '#cfd6dc', 0.03)} />
+		<Wall p={[4.5, 1.6, 0]} r={[0, -Math.PI / 2, 0]} s={[7, 3.2]} c="#e8eef0" />
+		<mesh position={[0, 3.2, 0.25]} rotation={[Math.PI / 2, 0, 0]}>
+			<planeGeometry args={[9, 7.5]} />
+			<meshLambertMaterial map={plain('labceil', '#f2f4f5', 0.02)} side={THREE.DoubleSide} />
+		</mesh>
+		{[-1.2, 1.2].map((x) => (
+			<group key={x} position={[x, 3.12, -1.2]}>
+				<IRBox s={[1.3, 0.06, 0.18]} rad={0.02} c="#ffffff" paint={false} shadow={false} />
+				<IRBox p={[0, -0.04, 0]} s={[1.2, 0.03, 0.1]} rad={0.012} c="#fffbe8" emissive="#fff8d8" ei={0.7} paint={false} edges={false} />
+			</group>
+		))}
 		<Wall p={[0, 1.6, -3]} s={[9, 3.2]} c="#e8eef0" />
 		<Wall p={[-4.5, 1.6, 0]} r={[0, Math.PI / 2, 0]} s={[7, 3.2]} c="#e8eef0" />
 		{/* window */}
@@ -500,8 +527,11 @@ const ClassPeople: React.FC<{t: number}> = ({t}) => {
 		browUp: t > sec('l6@3') && t < sec('l7') ? 1 : 0,
 		face: sneaky ? (Math.sin((t - sec('l4')) * 5) > 0 ? -0.8 : 0.8) : t > sec('l7') && t < sec('l10') ? -0.6 : 0,
 		talk: t > sec('l7') && t < sec('l7$'),
+		act: stir ? 'stir' : t > sec('l7') && t < sec('l8') ? 'explain' : undefined,
 		still: hasCup,
 	};
+	if (t > sec('l4@8') + 0.2 && t < T.put + 0.6) eState.face = 0.9;
+	if (t > sec('l6@3') && t < sec('l7')) eState.bounce = Math.max(0, Math.sin((t - sec('l6@3')) * 6)) * 0.25;
 	// teacher at the board
 	const tPose = poses(t, [
 		[0, 'down'],
@@ -520,8 +550,10 @@ const ClassPeople: React.FC<{t: number}> = ({t}) => {
 		tPose.pose = {l: [196, 1000], r: [590 + u * 260, line ? 600 : 470]};
 		tPose.poseFrom = undefined;
 	}
+	const tTalk = (t > sec('l2') && t < sec('l2$')) || (t > sec('l8') && t < sec('l8$'));
 	const tState: SState = {
 		...tPose,
+		act: tTalk && !writing && !(t > sec('l2@4') && t < sec('l2@12')) && !(t > sec('l8@12') && t < sec('l9')) ? 'explain' : undefined,
 		held: writing ? 'pen' : 'none',
 		eyes: t > sec('l8') && t < sec('l9') ? 'lidded' : 'dot',
 		mouth: t > sec('l8') && t < sec('l9') ? 'frown' : (t > sec('l9') && t < sec('l10')) || t > sec('l23') ? 'smirk' : 'smile',
@@ -529,7 +561,7 @@ const ClassPeople: React.FC<{t: number}> = ({t}) => {
 		browCock: t > sec('l23') ? 1 : 0,
 		talk: (t > sec('l2') && t < sec('l2$')) || (t > sec('l8') && t < sec('l8$')),
 		tilt: t > sec('l8@4') && t < sec('l8@7') ? Math.sin(t * 9) * 0.12 : 0,
-		face: writing ? 0.7 : 0.3,
+		face: writing ? 0.8 : t > sec('l2@14') && t < sec('l3') ? 0.9 : t > sec('l7') && t < sec('l8@8') ? 0.6 : 0.25,
 	};
 	const teacherPos: V3 = [TEACH_X, 0, -2.4];
 	return (
@@ -540,7 +572,7 @@ const ClassPeople: React.FC<{t: number}> = ({t}) => {
 					{ewalk ? <P look={ERASTO} at={ewalk[0]} to={ewalk[1]} walk={[ewalk[2], ewalk[3]]} t={t} seed={1} s={eState} /> : <P look={ERASTO} at={ep} t={t} seed={1} s={eState} />}
 					{/* table A kids */}
 					{[[TA[0] - 0.75, 0], [TA[0] + 0.75, 1]].map(([x, i]) => (
-						<P key={i} look={KIDS[i]} at={[x, 0, TA[2] - 0.62]} t={t} seed={3 + i} s={{...(laugh ? {} : poses(t, [[0, STIR]])), held: stir ? 'spoon' : 'none', eyes: laugh ? 'happy' : 'dot', mouth: laugh ? 'grin' : stir ? 'flat' : 'smile', talk: laugh, bounce: laugh ? Math.abs(Math.sin(t * 9 + i)) * 0.35 : 0, face: laugh ? -0.7 : i ? -0.3 : 0.3, pose: laugh ? (i ? 'hips' : 'point') : STIR}} />
+						<P key={i} look={KIDS[i]} at={[x, 0, TA[2] - 0.62]} t={t} seed={3 + i} s={{held: stir ? 'spoon' : 'none', act: laugh ? 'laugh' : stir ? 'stir' : undefined, pose: laugh ? 'hips' : 'type', eyes: laugh ? 'happy' : t > sec('l6@3') && t < sec('l7') ? 'wide' : 'dot', mouth: laugh ? 'grin' : stir ? 'flat' : t > sec('l6@3') && t < sec('l7') ? 'o' : 'smile', talk: laugh, bounce: laugh ? Math.abs(Math.sin(t * 9 + i)) * 0.35 : 0, lean: laugh ? Math.sin(t * 9 + i) * 0.05 : 0, face: laugh ? -0.8 : t > sec('l4') && t < sec('l9') ? 0.9 : i ? -0.3 : 0.3}} />
 					))}
 					{/* other students rush in through the door with their cups, fill the freezer, and leave */}
 					{[0, 1].map((i) => {
@@ -559,10 +591,10 @@ const ClassPeople: React.FC<{t: number}> = ({t}) => {
 			) : (
 				<>
 					{/* years later: physics class; Osborne visits */}
-					<P look={OSBORNE} at={[ROOM.x1 + 0.6, 0, 1.1]} to={[1.3, 0, -1.5]} walk={[sec('l11@3'), sec('l11@9')]} t={t} h={ADULT_H} seed={30} s={{...poses(t, [[0, 'down'], [sec('l12'), 'hips'], [sec('l13'), 'think']]), held: 'clipboard', eyes: 'dot', mouth: t > sec('l13') ? 'flat' : 'smile', brows: t > sec('l13') ? 0.3 : 0, talk: false, face: -0.6}} />
-					<P look={ERASTO_OLD} at={[-0.3, 0, -1.6]} t={t} h={KID_H * 1.08} seed={1} s={{...poses(t, [[0, 'down'], [sec('l12'), 'up'], [sec('l12$') + 0.3, 'ask']]), eyes: 'dot', mouth: t > sec('l12') ? 'smile' : 'flat', talk: t > sec('l12') && t < sec('l12$'), face: 0.6, brows: t > sec('l12') ? -0.3 : 0}} />
+					<P look={OSBORNE} at={[ROOM.x1 + 0.6, 0, 1.1]} to={[1.3, 0, -1.5]} walk={[sec('l11@3'), sec('l11@9')]} t={t} h={ADULT_H} seed={30} s={{...poses(t, [[0, 'down'], [sec('l12'), 'down'], [sec('l13'), 'down']]), act: t > sec('l13') ? 'think' : t > sec('l12') ? 'write' : undefined, held: t > sec('l13') ? 'none' : 'clipboard', eyes: 'dot', mouth: t > sec('l13') ? 'flat' : 'smile', brows: t > sec('l13') ? 0.3 : 0, talk: false, face: t > sec('l11@9') ? -0.8 : -0.6}} />
+					<P look={ERASTO_OLD} at={[-0.3, 0, -1.6]} t={t} h={KID_H * 1.08} seed={1} s={{...poses(t, [[0, 'down'], [sec('l12'), 'up'], [sec('l12@2'), 'up']]), act: t > sec('l12@2') && t < sec('l13') ? 'ask' : undefined, eyes: 'dot', mouth: t > sec('l12') ? 'smile' : 'flat', talk: t > sec('l12') && t < sec('l12$'), face: t > sec('l11@8') ? 0.85 : 0.2, brows: t > sec('l12') ? -0.3 : 0}} />
 					{[[-1.3, 0], [-2.2, 2]].map(([x, i]) => (
-						<P key={i} look={KIDS[i]} at={[x, 0, -1.55]} t={t} h={KID_H * 1.05} seed={11 + i} s={{eyes: 'dot', mouth: 'flat', face: 0.5, pose: 'pockets'}} />
+						<P key={i} look={KIDS[i]} at={[x, 0, -1.55]} t={t} h={KID_H * 1.05} seed={11 + i} s={{eyes: 'dot', mouth: t > sec('l12') ? 'smirk' : 'flat', face: t > sec('l11@8') ? 0.9 : 0.3, pose: 'pockets'}} />
 					))}
 				</>
 			)}
@@ -576,16 +608,16 @@ const LabPeople: React.FC<{t: number}> = ({t}) => {
 		const surprised = t > sec('l15@8');
 		return (
 			<group>
-				<P look={OSBORNE} at={L(1.4, -1.95)} t={t} h={ADULT_H} seed={30} s={{...poses(t, [[0, 'down'], [sec('l14@4'), 'point'], [sec('l15@8'), 'head'], [sec('l16'), 'present']]), held: t < sec('l15@8') ? 'clipboard' : 'none', eyes: surprised && t < sec('l16') ? 'wide' : 'dot', mouth: surprised && t < sec('l16') ? 'o' : t > sec('l16') ? 'grin' : 'flat', browUp: surprised && t < sec('l16') ? 1 : 0, face: -0.5}} />
-				{t > sec('l16') && <P look={ERASTO_OLD} at={L(-0.8, -1.95)} to={L(-0.25, -1.95)} walk={[sec('l16'), sec('l16@3')]} t={t} h={KID_H * 1.08} seed={1} s={{pose: 'present', eyes: 'happy', mouth: 'grin', face: 0.5}} />}
+				<P look={OSBORNE} at={L(1.4, -1.95)} t={t} h={ADULT_H} seed={30} s={{...poses(t, [[0, 'down'], [sec('l14@4'), 'point'], [sec('l15'), 'down'], [sec('l15@8'), 'head'], [sec('l16'), 'down']]), act: t > sec('l15') && t < sec('l15@8') ? 'write' : t > sec('l16@2') ? 'explain' : undefined, talk: t > sec('l16@2') && t < sec('l16@11'), held: t < sec('l15@8') ? 'clipboard' : 'none', eyes: surprised && t < sec('l16') ? 'wide' : 'dot', mouth: surprised && t < sec('l16') ? 'o' : t > sec('l16') ? 'grin' : 'flat', browUp: surprised && t < sec('l16') ? 1 : 0, face: -0.5}} />
+				{t > sec('l16') && <P look={ERASTO_OLD} at={L(-0.8, -1.95)} to={L(-0.25, -1.95)} walk={[sec('l16'), sec('l16@3')]} t={t} h={KID_H * 1.08} seed={1} s={{pose: 'present', act: t > sec('l16@12') ? 'clap' : undefined, eyes: 'happy', mouth: 'grin', face: 0.7}} />}
 			</group>
 		);
 	}
 	const shrug = t > sec('l21@4');
 	return (
 		<group>
-			<P look={SCI[0]} at={L(-0.8, -2.0)} t={t} h={ADULT_H} seed={41} s={{...poses(t, [[0, 'head'], [sec('l18'), 'present'], [sec('l20'), 'point'], [sec('l21@4'), 'shrug']]), eyes: t < sec('l18') ? 'lidded' : 'dot', mouth: t < sec('l18') ? 'wavy' : shrug ? 'frown' : 'smile', talk: t > sec('l18') && t < sec('l20$'), brows: t < sec('l18') ? -0.5 : 0, face: 0.4}} />
-			<P look={SCI[1]} at={L(0.8, -2.0)} t={t} h={ADULT_H * 0.96} seed={42} s={{...poses(t, [[0, 'think'], [sec('l20'), 'present'], [sec('l21@4'), 'shrug']]), eyes: 'dot', mouth: shrug ? 'frown' : 'flat', talk: t > sec('l20') && t < sec('l20$'), browCock: t < sec('l20') ? 1 : 0, face: -0.4}} />
+			<P look={SCI[0]} at={L(-0.8, -2.0)} t={t} h={ADULT_H} seed={41} s={{...poses(t, [[0, 'head'], [sec('l18'), 'point'], [sec('l20'), 'point'], [sec('l21@4'), 'shrug']]), act: t > sec('l18@4') && t < sec('l21@4') ? 'explain' : undefined, eyes: t < sec('l18') ? 'lidded' : 'dot', mouth: t < sec('l18') ? 'wavy' : shrug ? 'frown' : 'smile', talk: t > sec('l18') && t < sec('l20$'), brows: t < sec('l18') ? -0.5 : 0, face: 0.4}} />
+			<P look={SCI[1]} at={L(0.8, -2.0)} t={t} h={ADULT_H * 0.96} seed={42} s={{...poses(t, [[0, 'think'], [sec('l20'), 'present'], [sec('l21@4'), 'shrug']]), act: t < sec('l18') ? 'think' : t > sec('l20') && t < sec('l21@4') ? 'explain' : undefined, eyes: 'dot', mouth: shrug ? 'frown' : 'flat', talk: t > sec('l20') && t < sec('l20$'), browCock: t < sec('l20') ? 1 : 0, face: -0.4}} />
 		</group>
 	);
 };
@@ -662,52 +694,44 @@ const S = (at: string | number, L: Look, cam: CamKey[], trans?: Shot['trans']): 
 const EXT: Look = {where: 'ext'};
 const CLS: Look = {where: 'class'};
 const LB: Look = {where: 'lab'};
+const O = (at: string, L: Look, c: V3, r: number, h: number, a0: number, a1: number, until: string, fov = 42, trans?: Shot['trans']): Shot =>
+	S(at, L, orbitKeys(c, r, h, a0, a1, sec(at), sec(until), 2, fov, c[1]), trans);
+const X = LAB[0];
 const SHOTS: Shot[] = [
-	// 1963, Magamba school in the Usambara hills -> towards the classroom
+	// 1963, Magamba school in the Usambara hills
 	S(0, EXT, [K([10, 5, 15], [0, 1.6, 2], 42), K([5.5, 2.6, 10.5], [0, 1.5, 2.5], 40, 'l1@8')]),
-	S('l1@8', CLS, [K([1.8, 1.75, 3.0], [0.1, 1.0, -1.0], 42), K([1.1, 1.6, 2.5], [0.1, 1.0, -1.0], 40)], 'zoom'),
-	// the recipe on the board (teacher points), then the freezer
-	S('l2', CLS, [K([-0.6, 1.7, 2.0], [-1.6, 1.45, -2.6], 42), K([-0.7, 1.65, 1.6], [-1.6, 1.5, -2.7], 40, 'l2@12'), K([1.2, 1.5, 1.2], [3.0, 0.95, -2.55], 42)], 'dissolve'),
-	// freezer almost full; students rush in
-	S('l3', CLS, [K([3.0, 1.25, 0.2], [3.0, 0.9, -2.5], 40), K([0.6, 1.6, 2.6], [2.2, 0.9, -1.6], 44, 'l3@7')], 'whip'),
-	// Erasto looks around... takes his HOT mixture to the freezer
-	S('l4', CLS, [K([0.8, 1.5, 2.2], [0.1, 1.0, -1.1], 42), K([0.6, 1.45, 1.9], [0.1, 1.0, -1.1], 40)], 'zoom'),
-	S('l4@8', CLS, [K([0.4, 1.5, 1.8], [2.3, 1.0, -1.9], 44), K([0.6, 1.45, 1.6], [2.4, 1.0, -2.0], 42)], 'whip'),
-	S('l4@11', CLS, [K([3.15, 1.45, -0.5], [3.1, 1.25, -2.55], 40), K([3.1, 1.42, -0.7], [3.1, 1.25, -2.55], 38)], 'zoom'),
-	// door shuts; time passes; something strange
-	S('l5', CLS, [K([0.9, 1.6, 1.6], [2.0, 1.3, -2.5], 44), K([1.3, 1.5, 1.0], [2.3, 1.3, -2.5], 42)], 'dissolve'),
-	// his hot one froze first
-	S('l6', CLS, [K([3.15, 1.45, -0.5], [3.1, 1.2, -2.55], 40), K([3.12, 1.42, -0.7], [3.1, 1.22, -2.55], 38, 'l6@5')], 'whip'),
-	S('l6@6', CLS, [K([0.4, 1.5, 1.8], [2.3, 1.0, -1.9], 42), K([0.5, 1.45, 1.6], [2.3, 1.0, -1.9], 40)], 'zoom'),
-	// he tells the teacher; "Mpemba's physics"
-	S('l7', CLS, [K([1.2, 1.7, 2.2], [0.0, 1.2, -1.8], 44), K([-2.9, 1.6, 1.0], [-1.6, 1.25, -2.2], 42, 'l7$')], 'whip'),
-	S('l8@7', CLS, [K([-1.95, 1.55, 1.7], [-1.95, 1.35, -2.6], 40), K([-1.95, 1.52, 1.5], [-1.95, 1.35, -2.6], 40)], 'zoom'),
-	// classmates laugh
-	S('l9', CLS, [K([0.2, 1.65, 2.6], [-0.5, 1.0, -1.5], 44), K([0.6, 1.65, 2.8], [-0.3, 1.0, -1.4], 46)], 'whip'),
-	// Erasto can't let it go
-	S('l10', CLS, [K([-3.0, 1.5, 1.0], [-1.5, 1.05, -2.05], 40), K([-2.9, 1.47, 0.8], [-1.5, 1.05, -2.05], 40)], 'zoom'),
+	O('l1@8', CLS, [0.1, 1.0, -1.0], 4.1, 2.45, 0.55, 0.15, 'l2', 48, 'zoom'),
+	O('l2', CLS, [-1.95, 1.35, -2.4], 4, 2.35, -0.25, 0.15, 'l2@14', 48, 'dissolve'),
+	O('l2@14', CLS, [3.0, 1.0, -2.5], 3.9, 2.25, -0.5, -0.3, 'l3', 48, 'whip'),
+	O('l3', CLS, [3.0, 1.0, -2.5], 3, 2.05, 0.0, -0.25, 'l3@7', 40, 'zoom'),
+	O('l3@7', CLS, [2.4, 1.0, -1.4], 4.1, 2.45, -0.7, -0.35, 'l4', 48, 'whip'),
+	O('l4', CLS, [0.1, 1.0, -1.2], 3.7, 2.3, 0.3, -0.1, 'l4@8', 48, 'zoom'),
+	O('l4@8', CLS, [2.5, 1.0, -2.0], 3.9, 2.3, -0.55, -0.3, 'l4@11', 48, 'whip'),
+	O('l4@11', CLS, [3.1, 1.2, -2.55], 2.3, 1.85, 0.12, -0.08, 'l5', 40, 'zoom'),
+	O('l5', CLS, [2.2, 1.5, -2.5], 4.1, 2.35, -0.35, 0.0, 'l6', 48, 'dissolve'),
+	O('l6', CLS, [3.1, 1.2, -2.55], 2.3, 1.85, -0.1, 0.1, 'l6@6', 40, 'whip'),
+	O('l6@6', CLS, [2.2, 1.1, -1.75], 3.7, 2.2, -0.4, -0.6, 'l7', 48, 'zoom'),
+	O('l7', CLS, [0.3, 1.1, -1.9], 4.3, 2.5, 0.3, -0.2, 'l8', 48, 'whip'),
+	O('l8', CLS, [-1.9, 1.3, -2.3], 4.1, 2.3, 0.3, 0.0, 'l8@9', 48, 'zoom'),
+	O('l9', CLS, [-0.5, 1.0, -1.6], 4.3, 2.5, -0.3, 0.15, 'l10', 48, 'whip'),
+	O('l10', CLS, [-1.5, 1.05, -2.05], 3.7, 2.2, -0.45, -0.25, 'l11', 48, 'zoom'),
 	// years later: Osborne visits
-	S('l11', CLS, [K([1.6, 1.7, 3.6], [3.2, 1.1, 0.6], 46), K([0.9, 1.6, 2.8], [0.8, 1.1, -1.4], 44, 'l11$')], 'dissolve'),
-	S('l12', CLS, [K([0.5, 1.6, 3.1], [0.5, 1.2, -1.6], 44), K([0.5, 1.55, 2.9], [0.5, 1.2, -1.6], 44)], 'whip'),
-	S('l13', CLS, [K([2.8, 1.7, 2.1], [1.3, 1.3, -1.5], 42), K([2.7, 1.65, 1.9], [1.3, 1.3, -1.5], 40)], 'zoom'),
+	O('l11', CLS, [2.5, 1.2, -0.2], 3.8, 2.5, -1.2, -0.75, 'l12', 48, 'dissolve'),
+	O('l12', CLS, [0.5, 1.2, -1.6], 4.3, 2.4, 0.15, -0.15, 'l13', 48, 'whip'),
+	O('l13', CLS, [1.3, 1.3, -1.5], 3.9, 2.4, 0.45, 0.2, 'l14', 48, 'zoom'),
 	// Osborne's lab
-	S('l14', LB, [K([LAB[0] + 0.2, 2.0, 2.8], [LAB[0] + 0.9, 1.1, -1.6], 46), K([LAB[0] + 1.2, 1.7, 1.2], [LAB[0] + 2.2, 1.1, -2.2], 42)], 'flash'),
-	S('l15', LB, [K([LAB[0] + 2.45, 1.2, -0.95], [LAB[0] + 2.4, 0.95, -2.45], 38), K([LAB[0] + 2.45, 1.18, -1.1], [LAB[0] + 2.4, 0.95, -2.45], 36)], 'zoom'),
-	S('l15@8', LB, [K([LAB[0] + 0.4, 1.7, 1.3], [LAB[0] + 1.5, 1.3, -2.0], 42), K([LAB[0] + 0.5, 1.65, 1.1], [LAB[0] + 1.5, 1.3, -2.0], 40)], 'whip'),
-	// 1969: the paper "Cool?"
-	S('l16', LB, [K([LAB[0] + 0.55, 1.8, 3.2], [LAB[0] + 0.55, 1.2, -1.8], 44), K([LAB[0] - 0.1, 1.75, 0.0], [LAB[0] - 0.1, BENCH_H, -1.15], 40, 'l16@9'), K([LAB[0] - 0.1, 1.7, -0.25], [LAB[0] - 0.1, BENCH_H, -1.15], 38)], 'dissolve'),
-	// nobody has fully explained it
-	S('l17', LB, [K([LAB[0], 1.9, 3.3], [LAB[0], 1.5, -1.6], 44), K([LAB[0], 1.85, 3.0], [LAB[0], 1.5, -1.6], 44)], 'whip'),
-	// evaporation
-	S('l18', LB, [K([LAB[0] - 0.2, 1.6, 1.9], [LAB[0] - 0.2, 1.2, -1.3], 42), K([LAB[0] - 0.3, 1.45, 0.9], [LAB[0] - 0.3, 1.12, -1.2], 40, 'l19@8'), K([LAB[0] - 0.3, 1.42, 0.8], [LAB[0] - 0.3, 1.1, -1.2], 40)], 'zoom'),
-	// gases / water moving
-	S('l20', LB, [K([LAB[0] + 0.3, 1.45, 0.85], [LAB[0] + 0.3, 1.1, -1.2], 40), K([LAB[0] - 0.3, 1.45, 0.85], [LAB[0] - 0.3, 1.1, -1.2], 40, 'l20@10')], 'whip'),
-	// careful experiments: no effect
-	S('l21', LB, [K([LAB[0], 1.8, 2.9], [LAB[0], 1.35, -1.5], 44), K([LAB[0], 1.75, 2.6], [LAB[0], 1.35, -1.5], 44)], 'dissolve'),
-	// still open
-	S('l22', LB, [K([LAB[0], 1.75, 1.6], [LAB[0], 1.6, -1.6], 42), K([LAB[0], 2.3, 3.8], [LAB[0], 1.6, -1.6], 46)], 'dissolve'),
+	O('l14', LB, [X + 1.2, 1.1, -1.8], 4.3, 2.5, -0.3, 0.15, 'l15', 48, 'flash'),
+	O('l15', LB, [X + 2.4, 0.95, -2.45], 1.8, 1.6, 0.1, -0.1, 'l15@8', 38, 'zoom'),
+	O('l15@8', LB, [X + 1.4, 1.3, -1.95], 3.9, 2.3, -0.35, -0.1, 'l16', 48, 'whip'),
+	O('l16', LB, [X + 0.55, 1.2, -1.9], 4.5, 2.5, 0.2, -0.1, 'l16@9', 48, 'dissolve'),
+	O('l16@9', LB, [X - 0.1, BENCH_H, -1.15], 1.3, 1.95, 0.3, 0.0, 'l17', 40, 'zoom'),
+	O('l17', LB, [X, 1.4, -1.7], 4.5, 2.6, -0.25, 0.25, 'l18', 48, 'whip'),
+	O('l18', LB, [X - 0.3, 1.15, -1.2], 3.3, 2.1, 0.3, 0.05, 'l20', 40, 'zoom'),
+	O('l20', LB, [X, 1.1, -1.2], 3.1, 2.0, -0.3, 0.3, 'l21', 40, 'whip'),
+	O('l21', LB, [X, 1.3, -1.5], 4.1, 2.4, 0.2, -0.2, 'l22', 48, 'dissolve'),
+	O('l22', LB, [X, 1.5, -1.6], 3.9, 2.35, -0.2, 0.3, 'l23', 48, 'dissolve'),
 	// quantum physics?
-	S('l23', CLS, [K([-1.9, 1.55, 1.7], [-1.9, 1.35, -2.4], 40), K([-1.9, 1.52, 1.4], [-1.9, 1.35, -2.4], 40)], 'flash'),
+	O('l23', CLS, [-1.9, 1.3, -2.4], 4, 2.2, -0.2, 0.05, 'l23$', 48, 'flash'),
 ];
 const CAPS: Cap[] = [
 	{t0: 0.2, t1: sec('l1@5'), text: '1963', color: 'blue', big: true},

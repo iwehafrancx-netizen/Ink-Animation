@@ -50,7 +50,7 @@ export interface SState {
 	look?: number; // pupils only
 	talk?: boolean;
 	/** automatic acting: cycles natural gestures that fit the mood (overrides pose) */
-	act?: 'explain' | 'excited' | 'worried' | 'think' | 'ask' | 'proud';
+	act?: 'explain' | 'excited' | 'worried' | 'think' | 'ask' | 'proud' | 'laugh' | 'stir' | 'write' | 'clap';
 	pose?: SPose;
 	poseFrom?: SPose;
 	poseT?: number;
@@ -187,15 +187,22 @@ export function drawStickman(ctx: Ctx, look: SLook, s: SState, frame: number, se
 		const {joint} = ik(hip, foot, THIGH, SHIN, side > 0 ? -1 : 1);
 		hose(ctx, hip, joint, foot);
 		// shoe: small black oval, toe points outward/forward
-		ellipse(ctx, foot[0] + side * 22, foot[1] + 4, 40, 19, side * 0.12);
+		const toe = Math.abs(s.face ?? 0) > 0.4 ? Math.sign(s.face ?? 0) : side;
+		ellipse(ctx, foot[0] + toe * 22 + (s.face ?? 0) * 14, foot[1] + 4, 40, 19, toe * 0.12);
 		ctx.fillStyle = INK;
 		ctx.fill();
 	}
 
 	// ---------- arms behind body? no: drawn after body so hands read ----------
-	const p1 = resolve(s.pose);
-	const p0 = s.poseFrom ? resolve(s.poseFrom) : p1;
-	const k = s.poseFrom ? easeIO(clamp(s.poseT ?? 1, 0, 1)) : 1;
+	let p1 = resolve(s.pose);
+	let p0 = s.poseFrom ? resolve(s.poseFrom) : p1;
+	let k = s.poseFrom ? easeIO(clamp(s.poseT ?? 1, 0, 1)) : 1;
+	if (s.act) {
+		const g = actPose(s.act, frame, seed);
+		p0 = k < 1 ? {l: [lerp(p0.l[0], p1.l[0], k), lerp(p0.l[1], p1.l[1], k)], r: [lerp(p0.r[0], p1.r[0], k), lerp(p0.r[1], p1.r[1], k)]} : g;
+		p1 = g;
+		k = s.poseT !== undefined ? easeIO(clamp(s.poseT, 0, 1)) : 1;
+	}
 	const swing = walking ? Math.sin(wp) * 70 * stride : 0;
 	const idle = (n: number) => noise1(frame / 30 + n, seed) * 6;
 	const handL: Vec = [lerp(p0.l[0], p1.l[0], k) + idle(1), lerp(p0.l[1], p1.l[1], k) + dy + idle(2) + breathe * 0.5];
@@ -204,11 +211,26 @@ export function drawStickman(ctx: Ctx, look: SLook, s: SState, frame: number, se
 		handL[0] += swing;
 		handR[0] -= swing;
 	}
-	const shL: Vec = [CX - BODY_W / 2 + 22, bodyTop + 120];
-	const shR: Vec = [CX + BODY_W / 2 - 22, bodyTop + 120];
+	const turn = clamp(s.face ?? 0, -1, 1);
+	const shL: Vec = [CX - BODY_W / 2 + 22 + turn * 40 + Math.max(0, turn) * 30, bodyTop + 120];
+	const shR: Vec = [CX + BODY_W / 2 - 22 + turn * 40 + Math.min(0, turn) * 30, bodyTop + 120];
+	handL[0] += turn * 60;
+	handR[0] += turn * 60;
 
+	const drawArm = (sh: Vec, hand: Vec, side: number) => {
+		const a1 = ik(sh, hand, UPPER, LOWER, 1);
+		const a2 = ik(sh, hand, UPPER, LOWER, -1);
+		const {joint, end} = side * (a1.joint[0] - CX) >= side * (a2.joint[0] - CX) ? a1 : a2;
+		hose(ctx, sh, joint, end);
+		ellipse(ctx, end[0], end[1], 20, 20);
+		ctx.fillStyle = INK;
+		ctx.fill();
+	};
+	const farSide = turn > 0.45 ? -1 : turn < -0.45 ? 1 : 0;
+	if (farSide === -1) drawArm(shL, handL, -1);
+	if (farSide === 1) drawArm(shR, handR, 1);
 	// ---------- body ----------
-	const bp = bodyPath(bodyTop, bodyBot, BODY_W);
+	const bp = bodyPath(bodyTop, bodyBot, BODY_W * (1 - Math.abs(turn) * 0.1));
 	drawOutfit(ctx, look, bp, bodyTop, bodyBot);
 	ctx.strokeStyle = INK;
 	ctx.lineWidth = 11;
@@ -232,19 +254,9 @@ export function drawStickman(ctx: Ctx, look: SLook, s: SState, frame: number, se
 	ctx.restore();
 
 	// arms are drawn last so hands can touch the face, hat or chin (as in the reference)
-	for (const [sh, hand, side] of [
-		[shL, handL, -1],
-		[shR, handR, 1],
-	] as [Vec, Vec, number][]) {
-		// elbows always bend OUTWARD (away from the body), like the reference
-		const a1 = ik(sh, hand, UPPER, LOWER, 1);
-		const a2 = ik(sh, hand, UPPER, LOWER, -1);
-		const {joint, end} = side * (a1.joint[0] - CX) >= side * (a2.joint[0] - CX) ? a1 : a2;
-		hose(ctx, sh, joint, end);
-		ellipse(ctx, end[0], end[1], 20, 20);
-		ctx.fillStyle = INK;
-		ctx.fill();
-	}
+	// elbows always bend OUTWARD (away from the body), like the reference
+	if (farSide !== -1) drawArm(shL, handL, -1);
+	if (farSide !== 1) drawArm(shR, handR, 1);
 	if (s.held === 'paper') drawPaper(ctx, handR);
 	if (s.held === 'spoon') {
 		ctx.strokeStyle = '#8d949c';
@@ -474,7 +486,7 @@ function drawHead(ctx: Ctx, look: SLook, s: SState, hx: number, hy: number, fram
 		ctx.stroke();
 	}
 
-	drawFace(ctx, look, s, hx + face * R * 0.32, hy, frame, seed);
+	drawFace(ctx, look, s, hx + face * R * 0.5, hy, frame, seed);
 	if (look.hat !== 'none') drawHatTop(ctx, look, hx, hy, face);
 
 	// sweat drop
@@ -524,7 +536,7 @@ function drawHair(ctx: Ctx, look: SLook, hx: number, hy: number, face: number) {
 		ctx.lineTo(hx + R + 10, hy - R - 10);
 		ctx.lineTo(hx + R + 10, hy - R * 0.05);
 		// fringe edge sweeps across the forehead, shifted by face direction
-		ctx.quadraticCurveTo(hx + R * 0.6 + face * 30, hy - R * depth + 40, hx + face * 60, hy - R * depth);
+		ctx.quadraticCurveTo(hx + R * 0.6 + face * 50, hy - R * depth + 40, hx + face * 90, hy - R * depth);
 		ctx.quadraticCurveTo(hx - R * 0.6 + face * 30, hy - R * depth - 30, hx - R - 10, hy - R * 0.05);
 		ctx.closePath();
 		ctx.fill();
@@ -613,8 +625,8 @@ function drawHatTop(ctx: Ctx, look: SLook, hx: number, hy: number, face: number)
 export function drawFace(ctx: Ctx, look: SLook, s: SState, fx: number, hy: number, frame: number, seed: number) {
 	const R = HEAD_R;
 	const eyeY = hy - R * 0.02;
-	const dx = R * 0.32;
-	const lookX = (s.look ?? s.face ?? 0) * 8;
+	const dx = R * 0.32 * (1 - Math.abs(s.face ?? 0) * 0.3);
+	const lookX = (s.look ?? s.face ?? 0) * 10;
 	let eyes: SEyes = s.eyes ?? 'dot';
 	// natural blink every few seconds
 	const blinkT = (frame + Math.floor(hash(seed) * 90)) % 110;
@@ -977,4 +989,41 @@ function drawClipboard(ctx: Ctx, hand: Vec) {
 		ctx.stroke();
 	}
 	ctx.restore();
+}
+
+/** animated hand targets for the acting modes (canvas coords) */
+function actPose(act: NonNullable<SState['act']>, frame: number, seed: number): {l: Vec; r: Vec} {
+	const a = frame * 0.16 + seed;
+	const n = (k: number) => noise1(frame / 18 + k, seed);
+	switch (act) {
+		case 'explain': {
+			// open-hand talking gestures, alternating hands, at chest height
+			const beat = Math.sin(a * 0.9);
+			return {l: [230 - 30 * Math.max(0, -beat) + n(1) * 20, 820 - 90 * Math.max(0, -beat) + n(2) * 20], r: [540 + 40 * Math.max(0, beat) + n(3) * 20, 820 - 130 * Math.max(0, beat) + n(4) * 20]};
+		}
+		case 'ask':
+			return {l: [200 + n(1) * 10, 980], r: [600 + Math.sin(a) * 20, 330 + Math.sin(a * 2) * 25]};
+		case 'excited':
+			return {l: [160 + Math.sin(a * 1.4) * 30, 330 + Math.abs(Math.sin(a * 1.4)) * 70], r: [608 - Math.sin(a * 1.4) * 30, 330 + Math.abs(Math.cos(a * 1.4)) * 70]};
+		case 'laugh':
+			// one hand holds the belly, the other slaps the air / points
+			return {l: [320 + n(1) * 12, 900 + Math.abs(Math.sin(a * 1.6)) * 30], r: [620 + Math.sin(a * 1.6) * 30, 700 - Math.abs(Math.sin(a * 1.6)) * 60]};
+		case 'think':
+			return {l: [340, 830], r: [430 + Math.sin(a * 1.5) * 8, 560 + Math.abs(Math.sin(a * 1.5)) * 14]};
+		case 'worried':
+			return {l: [330 + n(1) * 10, 560 + n(2) * 10], r: [440 + n(3) * 10, 560 + n(4) * 10]};
+		case 'stir':
+			// right hand turns the spoon in circles, left hand steadies the bowl
+			return {l: [300 + n(1) * 6, 900], r: [440 + Math.cos(a * 1.8) * 34, 880 + Math.sin(a * 1.8) * 12]};
+		case 'write':
+			// left hand holds the clipboard, right hand writes in little strokes
+			return {l: [300, 760], r: [420 + ((frame % 24) / 24) * 60, 700 + Math.floor((frame % 72) / 24) * 22 + Math.sin(frame * 1.3) * 5]};
+		case 'clap': {
+			const c = Math.abs(Math.sin(a * 2.2));
+			return {l: [384 - 30 - c * 70, 700], r: [384 + 30 + c * 70, 700]};
+		}
+		case 'proud':
+		default:
+			return {l: [250, 900], r: [518, 900]};
+	}
 }

@@ -68,6 +68,10 @@ const ACTS: Record<NonNullable<SState['act']>, SPoseName[]> = {
 	think: ['think', 'hips', 'think', 'point'],
 	ask: ['ask', 'shrug', 'present', 'ask', 'point'],
 	proud: ['hips', 'fist', 'present', 'hips', 'wave'],
+	laugh: ['hips', 'point', 'hips'],
+	stir: ['type', 'type'],
+	write: ['write', 'write'],
+	clap: ['cup', 'present', 'cup'],
 };
 const resolve = (p?: SPose): {l: V3; r: V3} => {
 	if (p === undefined) return POSES.down;
