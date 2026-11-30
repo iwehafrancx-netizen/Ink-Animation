@@ -53,6 +53,13 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   people are drawn in 2D inside the stickman (`held: 'cup' | 'spoon' | 'clipboard' | 'pen'...`), so hands never
   miss a 3D object. Keep every camera ~3 m+ from people (full body + room), never let a person block the subject.
   Example: `src/episodes/mpembaink`.
+  **Realism checklist (user, Nov 30)** - check every scene like real life before rendering: hands touch what they use
+  (stirring hand INSIDE the bowl: kid stands at the table edge, bowl at the edge in front of him, other hand on the rim);
+  rooms have ceilings/roofs (never sky above a classroom); an object is never in two places (a cup taken out of the
+  freezer leaves the freezer); things put somewhere appear there; nobody walks through signs/walls/tables; writing goes
+  in free space; boards/props match the time period of the scene. Turning in 2D = face, brows, hair, shoulders, arms
+  and feet slide to that side (`face` -1..1); hands act with `act` ('explain','stir','write','laugh','think','ask','clap').
+  Cameras: high (2.2-2.5 m), gently circling each scene (`orbitKeys`), ~3.5-4.5 m from people, fov ~48.
 - Older styles (3D stickmen, voxel) stay in the repo for when the user asks for them.
 
 ## Format
