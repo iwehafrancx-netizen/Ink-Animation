@@ -82,7 +82,7 @@ const TA: V3 = [0.1, 0, -0.6];
 const BOARD: V3 = [-1.2, 1.6, -2.96];
 const FRZ: V3 = [3.0, 0, -2.55];
 const TEACH_X = -2.45;
-const CHALK_X0 = -2.15;
+const CHALK_X0 = -1.92;
 const plain = (key: string, col: string, dots = 0.03) =>
 	tex(`mi-${key}`, 128, 128, (c, W, H) => {
 		c.fillStyle = col;
@@ -147,13 +147,13 @@ const Outside: React.FC = () => (
 );
 const Wall: React.FC<{p: V3; r?: V3; s: [number, number]; c?: string}> = ({p, r, s, c = '#efe6d2'}) => <HatchCatcher p={p} r={r} size={s} c="#ffffff" map={plain(`wall${c}`, c, 0.025)} />;
 const BoardText = (t: number): string[] => {
-	if (t < sec('l11')) return ['ICE CREAM  (Form 3)', '1. Boil milk + sugar', '2. LET IT COOL DOWN!', '3. Then into the freezer'];
+	if (t < sec('l11') || t > sec('l23')) return ['ICE CREAM  (Form 3)', '1. Boil milk + sugar', '2. LET IT COOL DOWN!', '3. Then into the freezer'];
 	return ['PHYSICS  (Form 6)', 'Heat & temperature', 'Q = m c ΔT', 'Guest: Dr. D. Osborne'];
 };
 const Classroom: React.FC<{t: number; ext?: boolean}> = ({t, ext}) => {
 	const lines = BoardText(t);
-	const chalk = k01(t, sec('l8@9'), sec('l8@12') + 0.3);
-	const physicsQ = t > sec('l8@9') && t < sec('l11');
+	const chalk = t > sec('l23') ? 1 : k01(t, sec('l8@9'), sec('l8@12') + 0.3);
+	const physicsQ = (t > sec('l8@9') && t < sec('l11')) || t > sec('l23');
 	const quantum = t > sec('l23@6');
 	return (
 		<group>
@@ -169,16 +169,16 @@ const Classroom: React.FC<{t: number; ext?: boolean}> = ({t, ext}) => {
 			))}
 			{physicsQ &&
 				[
-					['MPEMBA\'S', 1.36, Math.min(1, chalk * 2)],
-					['PHYSICS?', 1.13, Math.max(0, chalk * 2 - 1)],
+					['MPEMBA\'S', 1.25, Math.min(1, chalk * 2)],
+					['PHYSICS?', 1.07, Math.max(0, chalk * 2 - 1)],
 				].map(([txt, y, k]) =>
 					(k as number) > 0.01 ? (
-						<group key={txt as string} position={[CHALK_X0 + 0.275 * (k as number), y as number, BOARD[2] + 0.035]} scale={[k as number, 1, 1]}>
-							<Label id={`mi-mp-${txt}`} text={txt as string} w={0.55} h={0.2} bg="transparent" fg="#ffffff" size={1} />
+						<group key={txt as string} position={[CHALK_X0 + 0.22 * (k as number), y as number, BOARD[2] + 0.035]} scale={[k as number, 1, 1]}>
+							<Label id={`mi-mp-${txt}`} text={txt as string} w={0.44} h={0.17} bg="transparent" fg="#ffffff" size={1} />
 						</group>
 					) : null,
 				)}
-			{quantum && <Label id="mi-qu" text="QUANTUM?!" p={[CHALK_X0 + 0.25, 1.1, BOARD[2] + 0.035]} w={0.5} h={0.15} bg="transparent" fg="#ffd23f" size={0.8} />}
+			{quantum && <Label id="mi-qu" text="QUANTUM?!" p={[-0.75, 1.16, BOARD[2] + 0.035]} w={0.55} h={0.17} bg="transparent" fg="#ffd23f" size={0.9} />}
 			{/* wall clock (spins during the time-lapse) */}
 			<group position={[1.4, 2.4, ROOM.z0 + 0.03]}>
 				<ICyl r={[Math.PI / 2, 0, 0]} rt={0.2} h={0.04} c="#ffffff" paint={false} />
@@ -293,13 +293,12 @@ const Table: React.FC<{p: V3; t: number; bowls?: boolean}> = ({p, t, bowls}) => 
 		<IRBox p={[0, TABLE_H - 0.025, 0]} s={[2.2, 0.05, 0.8]} rad={0.01} c="#c99a62" />
 		{[-1.02, 1.02].map((x) => [-0.34, 0.34].map((z) => <IRBox key={`${x}${z}`} p={[x, (TABLE_H - 0.05) / 2, z]} s={[0.06, TABLE_H - 0.05, 0.06]} rad={0.01} c="#8a5a34" />))}
 		{bowls &&
-			[-0.7, 0, 0.7].map((x, i) => (
-				<group key={x} position={[x, TABLE_H, 0.08]}>
+			[-0.75, 0, 0.75].map((x, i) => (
+				<group key={x} position={[x, TABLE_H, -0.27]}>
 					<ILathe pts={[[0, 0], [0.1, 0], [0.16, 0.09], [0.165, 0.1], [0.155, 0.1]]} c="#e8eef4" double paint={false} />
 					<ICyl p={[0, 0.075, 0]} rt={0.135} h={0.004} c="#f3e6c8" ol={0} edges={false} />
-					<group rotation={[0, t * 3 + i * 2, 0]}>
-						<ITube pts={[[0.06, 0.07, 0], [0.09, 0.2, 0], [0.12, 0.3, 0]]} rad={0.008} c="#9aa2aa" ol={0.2} />
-					</group>
+					{t < sec('l4') && <ITorus p={[0, 0.079, 0]} r={[Math.PI / 2, 0, t * 4 + i]} R={0.07} t={0.004} arc={4.2} c="#e8d8b0" ol={0} />}
+					{t >= sec('l4') && <ITube pts={[[-0.03, 0.06, 0.02], [0.08, 0.1, 0.05], [0.2, 0.15, 0.08]]} rad={0.008} c="#9aa2aa" ol={0.2} />}
 				</group>
 			))}
 	</group>
@@ -321,7 +320,7 @@ const Cup3: React.FC<{p: V3; fill: CupFill; t: number; s?: number}> = ({p, fill,
 		{fill === 'hot' && <Steam p={[0, 0.13, 0]} t={t} s={0.5} />}
 	</group>
 );
-const Freezer: React.FC<{p: V3; open: number; t: number; erasto?: 'none' | 'hot' | 'ice'; slideIn?: number; frozen?: number; label?: string; children?: React.ReactNode; cups?: boolean}> = ({p, open, t, erasto = 'none', slideIn = 1, frozen = 0, label, children, cups = true}) => {
+const Freezer: React.FC<{p: V3; open: number; t: number; erasto?: 'none' | 'hot' | 'ice'; slideIn?: number; frozen?: number; label?: string; children?: React.ReactNode; cups?: boolean; placed?: number[]}> = ({p, open, t, erasto = 'none', slideIn = 1, frozen = 0, label, children, cups = true, placed = []}) => {
 	const W = '#f4f1e8';
 	return (
 		<group position={p}>
@@ -349,7 +348,10 @@ const Freezer: React.FC<{p: V3; open: number; t: number; erasto?: 'none' | 'hot'
 							const z = lerp(0.6, 0.02, ease(slideIn));
 							return <Cup3 key={`${si}${ci}`} p={[x, y, z]} fill={frozen > 0.5 ? 'ice' : erasto === 'ice' ? 'ice' : 'hot'} t={t} />;
 						}
-						return <Cup3 key={`${si}${ci}`} p={[x, y, 0.02 + (ci % 2) * 0.03]} fill="liquid" t={t} />;
+						const late = si === 1 && ci < placed.length ? placed[ci] : -1;
+						if (late >= 0 && t < late) return null;
+						const zIn = late >= 0 ? lerp(0.35, 0, ease(k01(t, late, late + 0.35))) : 0;
+						return <Cup3 key={`${si}${ci}`} p={[x, y, 0.02 + (ci % 2) * 0.03 + zIn]} fill="liquid" t={t} />;
 					}),
 				)}
 			{children}
@@ -404,6 +406,13 @@ const Lab: React.FC<{t: number}> = ({t}) => (
 		{/* bench */}
 		<IRBox p={[0, BENCH_H - 0.03, -1.3]} s={[3.2, 0.06, 0.9]} rad={0.02} c="#3a3f46" paint={false} />
 		<IRBox p={[0, (BENCH_H - 0.06) / 2, -1.3]} s={[3.1, BENCH_H - 0.06, 0.8]} rad={0.02} c="#d8dde2" paint={false} />
+		{[-1.15, -0.39, 0.39, 1.15].map((x) => (
+			<group key={x} position={[x, (BENCH_H - 0.06) / 2 + 0.02, -0.895]}>
+				<IRBox s={[0.7, BENCH_H - 0.2, 0.02]} rad={0.01} c="#e8ecef" paint={false} />
+				<IRBox p={[x < 0 ? 0.27 : -0.27, 0.22, 0.02]} s={[0.03, 0.14, 0.025]} rad={0.01} c="#8d949c" />
+			</group>
+		))}
+		<IRBox p={[0, 0.04, -0.9]} s={[3.1, 0.08, 0.04]} rad={0.01} c="#3a3f46" paint={false} edges={false} />
 		<Freezer p={[2.4, 0, -2.45]} open={t > sec('l14@4') && t < sec('l16') ? 1 : 0} t={t} cups={false} label="LAB" />
 	</group>
 );
@@ -493,7 +502,7 @@ const ClassPeople: React.FC<{t: number}> = ({t}) => {
 	const stir = t < sec('l4');
 	const sneaky = t > sec('l4') && t < sec('l4@8');
 	// Erasto's path: table -> freezer -> teacher -> back
-	const eAt: V3 = [TA[0], 0, TA[2] - 0.62];
+	const eAt: V3 = [TA[0], 0, TA[2] - 0.55];
 	const eFrz: V3 = [FRZ[0] - 0.8, 0, FRZ[2] + 0.75];
 	const eTeach: V3 = [-1.5, 0, -2.05];
 	let ep: V3 = eAt;
@@ -547,7 +556,7 @@ const ClassPeople: React.FC<{t: number}> = ({t}) => {
 		const ch = k01(t, sec('l8@9'), sec('l8@12') + 0.3);
 		const line = ch < 0.5 ? 0 : 1;
 		const u = line ? ch * 2 - 1 : ch * 2;
-		tPose.pose = {l: [196, 1000], r: [590 + u * 260, line ? 600 : 470]};
+		tPose.pose = {l: [196, 1000], r: [600 + u * 270, line ? 820 : 700]};
 		tPose.poseFrom = undefined;
 	}
 	const tTalk = (t > sec('l2') && t < sec('l2$')) || (t > sec('l8') && t < sec('l8$'));
@@ -563,7 +572,7 @@ const ClassPeople: React.FC<{t: number}> = ({t}) => {
 		tilt: t > sec('l8@4') && t < sec('l8@7') ? Math.sin(t * 9) * 0.12 : 0,
 		face: writing ? 0.8 : t > sec('l2@14') && t < sec('l3') ? 0.9 : t > sec('l7') && t < sec('l8@8') ? 0.6 : 0.25,
 	};
-	const teacherPos: V3 = [TEACH_X, 0, -2.4];
+	const teacherPos: V3 = [t > sec('l9') && t < sec('l23') ? TEACH_X : lerp(TEACH_X, TEACH_X + 0.22, ease(k01(t, sec('l8@7'), sec('l8@9')))), 0, -2.4];
 	return (
 		<group>
 			{young ? (
@@ -572,19 +581,19 @@ const ClassPeople: React.FC<{t: number}> = ({t}) => {
 					{ewalk ? <P look={ERASTO} at={ewalk[0]} to={ewalk[1]} walk={[ewalk[2], ewalk[3]]} t={t} seed={1} s={eState} /> : <P look={ERASTO} at={ep} t={t} seed={1} s={eState} />}
 					{/* table A kids */}
 					{[[TA[0] - 0.75, 0], [TA[0] + 0.75, 1]].map(([x, i]) => (
-						<P key={i} look={KIDS[i]} at={[x, 0, TA[2] - 0.62]} t={t} seed={3 + i} s={{held: stir ? 'spoon' : 'none', act: laugh ? 'laugh' : stir ? 'stir' : undefined, pose: laugh ? 'hips' : 'type', eyes: laugh ? 'happy' : t > sec('l6@3') && t < sec('l7') ? 'wide' : 'dot', mouth: laugh ? 'grin' : stir ? 'flat' : t > sec('l6@3') && t < sec('l7') ? 'o' : 'smile', talk: laugh, bounce: laugh ? Math.abs(Math.sin(t * 9 + i)) * 0.35 : 0, lean: laugh ? Math.sin(t * 9 + i) * 0.05 : 0, face: laugh ? -0.8 : t > sec('l4') && t < sec('l9') ? 0.9 : i ? -0.3 : 0.3}} />
+						<P key={i} look={KIDS[i]} at={[x, 0, TA[2] - 0.55]} t={t} seed={3 + i} s={{held: stir ? 'spoon' : 'none', act: laugh ? 'laugh' : stir ? 'stir' : undefined, pose: laugh ? 'hips' : 'type', eyes: laugh ? 'happy' : t > sec('l6@3') && t < sec('l7') ? 'wide' : 'dot', mouth: laugh ? 'grin' : stir ? 'flat' : t > sec('l6@3') && t < sec('l7') ? 'o' : 'smile', talk: laugh, bounce: laugh ? Math.abs(Math.sin(t * 9 + i)) * 0.35 : 0, lean: laugh ? Math.sin(t * 9 + i) * 0.05 : 0, face: laugh ? -0.8 : t > sec('l4') && t < sec('l9') ? 0.9 : i ? -0.3 : 0.3}} />
 					))}
 					{/* other students rush in through the door with their cups, fill the freezer, and leave */}
 					{[0, 1].map((i) => {
 						const door: V3 = [ROOM.x1 + 0.5, 0, 1.1 + i * 0.3];
-						const spot: V3 = [FRZ[0] - 0.25 - i * 0.6, 0, FRZ[2] + 1.0 + i * 0.25];
+						const spot: V3 = [FRZ[0] - 0.3 - i * 0.55, 0, FRZ[2] + 0.72 + i * 0.2];
 						const tIn0 = sec('l3@5') - 1.2 + i * 0.3;
 						const tIn1 = sec('l3@9') + i * 0.3;
 						const tOut0 = sec('l4@2') + i * 0.2;
 						const tOut1 = sec('l4@8') + i * 0.2;
 						if (t < tIn0 || t > tOut1) return null;
 						const leaving = t > tOut0;
-						const hold = t < sec('l3@11') + i * 0.2;
+						const hold = t < sec('l3@11') + i * 0.2 - 0.05;
 						return <P key={i} look={KIDS[2 + i]} at={leaving ? spot : door} to={leaving ? door : spot} walk={leaving ? [tOut0, tOut1] : [tIn0, tIn1]} t={t} seed={5 + i} s={{held: hold ? 'cup' : 'none', cup: 'cold', pose: hold ? (t > sec('l3@9') ? CUP_OUT : CUP_POSE) : 'down', eyes: 'dot', mouth: 'smile', face: -0.5}} />;
 					})}
 				</>
@@ -648,7 +657,7 @@ const LabProps: React.FC<{t: number}> = ({t}) => {
 		<group>
 			<Beaker p={B(-0.3)} t={t} level={lvl} steam={evap || swirl} swirl={swirl} therm={careful ? (sameIce > 0.9 ? '0°C' : '90°C') : '90°C'} label="HOT" ice={sameIce} s={1.2} />
 			<Beaker p={B(0.3)} t={t} bubbles={gas} therm={careful ? (sameIce > 0.9 ? '0°C' : '25°C') : '25°C'} label="COLD" ice={sameIce} s={1.2} />
-			{evap && t > sec('l19@8') && <Arrow a={[LAB[0] - 0.55, BENCH_H + 0.32, -1.0]} b={[LAB[0] - 0.55, BENCH_H + 0.12, -1.0]} c="#e0262a" rad={0.012} />}
+			{evap && t > sec('l19@8') && <Arrow a={[LAB[0] - 0.49, BENCH_H + 0.3, -1.2]} b={[LAB[0] - 0.49, BENCH_H + 0.2, -1.2]} c="#e0262a" rad={0.01} />}
 			{careful && (
 				<group position={[LAB[0], BENCH_H, -1.25]}>
 					<ICyl p={[0, 0.06, 0]} r={[Math.PI / 2, 0, 0]} rt={0.06} h={0.03} c="#e0b23a" />
@@ -665,18 +674,18 @@ const Scene: React.FC<{c: ShotCtx; t0: number; L: Look}> = ({c, t0, L}) => {
 	const where = L.where;
 	const fOpen = freezerOpen(t);
 	const slide = ease(k01(t, T.slide - 0.2, T.slide + 0.6));
-	const erasto: 'none' | 'hot' | 'ice' = t < T.slide - 0.2 ? 'none' : t < T.frozen ? 'hot' : 'ice';
+	const erasto: 'none' | 'hot' | 'ice' = t < T.slide - 0.2 || t > sec('l6@6') ? 'none' : t < T.frozen ? 'hot' : 'ice';
 	return (
 		<group>
 			<InkLights focus={where === 'lab' ? [LAB[0], 1, -1] : [0, 1, 0]} area={where === 'ext' ? 14 : 5} sun={[-6, 9, 5]} bg="#bfe0f4" sunI={1.05} />
 			<Outside />
 			<Classroom t={t} ext={where === 'ext'} />
-			{where !== 'lab' && <Freezer p={FRZ} open={fOpen} t={t} erasto={erasto} slideIn={slide} frozen={t > T.frozen ? 1 : 0} label="KELVIN" />}
+			{where !== 'lab' && <Freezer p={FRZ} open={fOpen} t={t} erasto={erasto} slideIn={slide} frozen={t > T.frozen ? 1 : 0} label="KELVIN" placed={[sec('l3@11'), sec('l3@11') + 0.2]} />}
 			{where !== 'lab' && <ClassPeople t={t} />}
 			{where === 'ext' && (
 				<group>
-					{[[-1.5, 6.5, 0], [0.8, 7.2, 1]].map(([x, z, i]) => (
-						<P key={i} look={KIDS[i]} at={[x, 0, z]} to={[x + 2.5, 0, z - 2.2]} walk={[0.2, 4]} t={t} seed={20 + i} s={{eyes: 'dot', mouth: 'smile'}} />
+					{[[-3.2, 8.2, 0], [5.6, 8.6, 1]].map(([x, z, i]) => (
+						<P key={i} look={KIDS[i]} at={[x, 0, z]} to={[i ? 5.2 : -0.6, 0, i ? 4.4 : 6.2]} walk={[0.2, 4]} t={t} seed={20 + i} s={{eyes: 'dot', mouth: 'smile'}} />
 					))}
 				</group>
 			)}
@@ -716,7 +725,8 @@ const SHOTS: Shot[] = [
 	O('l9', CLS, [-0.5, 1.0, -1.6], 4.3, 2.5, -0.3, 0.15, 'l10', 48, 'whip'),
 	O('l10', CLS, [-1.5, 1.05, -2.05], 3.7, 2.2, -0.45, -0.25, 'l11', 48, 'zoom'),
 	// years later: Osborne visits
-	O('l11', CLS, [2.5, 1.2, -0.2], 3.8, 2.5, -1.2, -0.75, 'l12', 48, 'dissolve'),
+	O('l11', CLS, [-1.0, 1.15, -1.6], 4.2, 2.4, -0.15, 0.15, 'l11@3', 48, 'dissolve'),
+	S('l11@3', CLS, [K([-0.9, 2.3, 2.5], [3.4, 1.0, 0.3], 48), K([-0.6, 2.25, 2.4], [1.9, 1.05, -0.9], 48, 'l12')], 'whip'),
 	O('l12', CLS, [0.5, 1.2, -1.6], 4.3, 2.4, 0.15, -0.15, 'l13', 48, 'whip'),
 	O('l13', CLS, [1.3, 1.3, -1.5], 3.9, 2.4, 0.45, 0.2, 'l14', 48, 'zoom'),
 	// Osborne's lab
@@ -724,11 +734,11 @@ const SHOTS: Shot[] = [
 	O('l15', LB, [X + 2.4, 0.95, -2.45], 1.8, 1.6, 0.1, -0.1, 'l15@8', 38, 'zoom'),
 	O('l15@8', LB, [X + 1.4, 1.3, -1.95], 3.9, 2.3, -0.35, -0.1, 'l16', 48, 'whip'),
 	O('l16', LB, [X + 0.55, 1.2, -1.9], 4.5, 2.5, 0.2, -0.1, 'l16@9', 48, 'dissolve'),
-	O('l16@9', LB, [X - 0.1, BENCH_H, -1.15], 1.3, 1.95, 0.3, 0.0, 'l17', 40, 'zoom'),
-	O('l17', LB, [X, 1.4, -1.7], 4.5, 2.6, -0.25, 0.25, 'l18', 48, 'whip'),
-	O('l18', LB, [X - 0.3, 1.15, -1.2], 3.3, 2.1, 0.3, 0.05, 'l20', 40, 'zoom'),
-	O('l20', LB, [X, 1.1, -1.2], 3.1, 2.0, -0.3, 0.3, 'l21', 40, 'whip'),
-	O('l21', LB, [X, 1.3, -1.5], 4.1, 2.4, 0.2, -0.2, 'l22', 48, 'dissolve'),
+	O('l16@9', LB, [X - 0.15, 1.25, -1.35], 2.0, 1.95, 0.3, 0.0, 'l17', 44, 'zoom'),
+	O('l17', LB, [X, 1.5, -1.7], 4.5, 2.2, -0.25, 0.25, 'l18', 48, 'whip'),
+	O('l18', LB, [X - 0.3, 1.3, -1.4], 3.3, 1.85, 0.3, 0.05, 'l20', 40, 'zoom'),
+	O('l20', LB, [X, 1.3, -1.4], 3.1, 1.8, -0.3, 0.3, 'l21', 40, 'whip'),
+	O('l21', LB, [X, 1.45, -1.6], 4.1, 2.1, 0.2, -0.2, 'l22', 48, 'dissolve'),
 	O('l22', LB, [X, 1.5, -1.6], 3.9, 2.35, -0.2, 0.3, 'l23', 48, 'dissolve'),
 	// quantum physics?
 	O('l23', CLS, [-1.9, 1.3, -2.4], 4, 2.2, -0.2, 0.05, 'l23$', 48, 'flash'),

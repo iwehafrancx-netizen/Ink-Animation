@@ -1014,7 +1014,7 @@ function actPose(act: NonNullable<SState['act']>, frame: number, seed: number): 
 			return {l: [330 + n(1) * 10, 560 + n(2) * 10], r: [440 + n(3) * 10, 560 + n(4) * 10]};
 		case 'stir':
 			// right hand turns the spoon in circles, left hand steadies the bowl
-			return {l: [300 + n(1) * 6, 900], r: [440 + Math.cos(a * 1.8) * 34, 880 + Math.sin(a * 1.8) * 12]};
+			return {l: [250 + n(1) * 4, 815], r: [405 + Math.cos(a * 1.8) * 28, 760 + Math.sin(a * 1.8) * 9]};
 		case 'write':
 			// left hand holds the clipboard, right hand writes in little strokes
 			return {l: [300, 760], r: [420 + ((frame % 24) / 24) * 60, 700 + Math.floor((frame % 72) / 24) * 22 + Math.sin(frame * 1.3) * 5]};
