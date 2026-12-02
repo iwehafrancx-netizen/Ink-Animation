@@ -1,0 +1,127 @@
+{
+ "title": "Everyone Has a Number (Part 1)",
+ "voice": "am_puck",
+ "speed": 1.15,
+ "lines": [
+  {
+   "id": "a1",
+   "text": "In this world, everyone has a number above their head.",
+   "pause": 0.1
+  },
+  {
+   "id": "a2",
+   "text": "It counts the days you have left.",
+   "pause": 0.2
+  },
+  {
+   "id": "a2b",
+   "text": "When it hits zero, you die. Nobody has ever beaten it.",
+   "pause": 0.25
+  },
+  {
+   "id": "a3",
+   "text": "My dad's says twelve thousand. My mom's says sixteen thousand.",
+   "pause": 0.15
+  },
+  {
+   "id": "a4",
+   "text": "Old Mr. Hale next door has three.",
+   "pause": 0.2
+  },
+  {
+   "id": "a5",
+   "text": "Mine has always said one.",
+   "pause": 0.25
+  },
+  {
+   "id": "a6",
+   "text": "Doctors couldn't explain it. Kids at school called me One Day Leo.",
+   "pause": 0.15
+  },
+  {
+   "id": "a7",
+   "text": "My parents threw me a party every single day, just in case.",
+   "pause": 0.15
+  },
+  {
+   "id": "a8",
+   "text": "Every night I went to sleep scared. Every morning, it still said one.",
+   "pause": 0.2
+  },
+  {
+   "id": "a8b",
+   "text": "I said goodbye to my family every single night.",
+   "pause": 0.2
+  },
+  {
+   "id": "a9",
+   "text": "Until my thirteenth birthday.",
+   "pause": 0.2
+  },
+  {
+   "id": "a10",
+   "text": "I walked outside, and it hit ZERO.",
+   "pause": 0.25
+  },
+  {
+   "id": "a11",
+   "text": "The whole street went quiet.",
+   "pause": 0.1
+  },
+  {
+   "id": "a12",
+   "text": "A car stopped in the middle of the road. My mom dropped her coffee.",
+   "pause": 0.15
+  },
+  {
+   "id": "a13",
+   "text": "Mr. Hale just stared at me and whispered, it's never wrong.",
+   "pause": 0.25
+  },
+  {
+   "id": "a14",
+   "text": "I sat on the porch all day, waiting for something to happen.",
+   "pause": 0.15
+  },
+  {
+   "id": "a14b",
+   "text": "Mom held my hand. Dad kept checking the clock.",
+   "pause": 0.2
+  },
+  {
+   "id": "a15",
+   "text": "Nothing did.",
+   "pause": 0.3
+  },
+  {
+   "id": "a16",
+   "text": "Then, at midnight, my number moved.",
+   "pause": 0.2
+  },
+  {
+   "id": "a17",
+   "text": "Not down. UP.",
+   "pause": 0.15
+  },
+  {
+   "id": "a18",
+   "text": "One. Two. Three. And it kept going.",
+   "pause": 0.3
+  },
+  {
+   "id": "a18b",
+   "text": "Ten. Fifty. A hundred. Faster and faster.",
+   "pause": 0.3
+  },
+  {
+   "id": "a19",
+   "text": "And across the street, Mr. Hale's number dropped to zero.",
+   "pause": 0.4
+  },
+  {
+   "id": "a20",
+   "text": "So whose days am I taking?",
+   "pause": 0.5
+  }
+ ]
+}
