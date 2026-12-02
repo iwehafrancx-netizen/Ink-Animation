@@ -1,0 +1,11 @@
+{
+ "title": "Roblox-look character test",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lines": [
+  {"id": "n1", "text": "In this town, everyone has a number above their head.", "pause": 0.35},
+  {"id": "m1", "text": "Leo? Why are you just standing out here?", "voice": "af_heart", "speed": 1.0, "pause": 0.3},
+  {"id": "l1", "text": "Mom... my number just moved.", "voice": "am_puck", "speed": 1.0, "pause": 0.3},
+  {"id": "m2", "text": "What? Let me see!", "voice": "af_heart", "speed": 1.05, "pause": 0.8}
+ ]
+}

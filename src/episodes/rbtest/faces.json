@@ -1,0 +1,5 @@
+{
+ "leo": {"neutral": "smile", "talk": "smile", "smile": "Joyful Smile", "shock": "Shocked", "scared": "Tiger Chase Fear Face", "sad": "Sad", "worried": "Nervous", "creepy": "Up To Something"},
+ "mom": {"neutral": "Smiling Girl", "talk": "Smiling Girl", "smile": "Happy Girl Face", "shock": "Anime Surprise", "worried": "Concerned", "cry": "Woebegone"},
+ "sis": {"neutral": "Rosey Smile", "talk": "Rosey Smile", "smile": "Super Super Happy Face", "shock": "Surprise!", "sleep": "-_-"}
+}

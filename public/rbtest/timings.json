@@ -1,0 +1,172 @@
+{
+ "duration": 9.592,
+ "lines": [
+  {
+   "id": "n1",
+   "text": "In this town, everyone has a number above their head.",
+   "start": 0.25,
+   "end": 3.349,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.25,
+     "end": 0.497
+    },
+    {
+     "text": "this",
+     "start": 0.497,
+     "end": 0.743
+    },
+    {
+     "text": "town,",
+     "start": 0.743,
+     "end": 0.99
+    },
+    {
+     "text": "everyone",
+     "start": 1.35,
+     "end": 1.823
+    },
+    {
+     "text": "has",
+     "start": 1.823,
+     "end": 2.034
+    },
+    {
+     "text": "a",
+     "start": 2.034,
+     "end": 2.244
+    },
+    {
+     "text": "number",
+     "start": 2.244,
+     "end": 2.586
+    },
+    {
+     "text": "above",
+     "start": 2.586,
+     "end": 2.928
+    },
+    {
+     "text": "their",
+     "start": 2.928,
+     "end": 3.139
+    },
+    {
+     "text": "head.",
+     "start": 3.139,
+     "end": 3.349
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "text": "Leo? Why are you just standing out here?",
+   "start": 3.699,
+   "end": 5.689,
+   "words": [
+    {
+     "text": "Leo?",
+     "start": 3.699,
+     "end": 4.139
+    },
+    {
+     "text": "Why",
+     "start": 4.299,
+     "end": 4.481
+    },
+    {
+     "text": "are",
+     "start": 4.481,
+     "end": 4.664
+    },
+    {
+     "text": "you",
+     "start": 4.664,
+     "end": 4.846
+    },
+    {
+     "text": "just",
+     "start": 4.846,
+     "end": 5.028
+    },
+    {
+     "text": "standing",
+     "start": 5.028,
+     "end": 5.325
+    },
+    {
+     "text": "out",
+     "start": 5.325,
+     "end": 5.507
+    },
+    {
+     "text": "here?",
+     "start": 5.507,
+     "end": 5.689
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "text": "Mom... my number just moved.",
+   "start": 5.989,
+   "end": 7.49,
+   "words": [
+    {
+     "text": "Mom...",
+     "start": 5.989,
+     "end": 6.204
+    },
+    {
+     "text": "my",
+     "start": 6.204,
+     "end": 6.449
+    },
+    {
+     "text": "number",
+     "start": 6.449,
+     "end": 6.847
+    },
+    {
+     "text": "just",
+     "start": 6.847,
+     "end": 7.092
+    },
+    {
+     "text": "moved.",
+     "start": 7.092,
+     "end": 7.49
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "text": "What? Let me see!",
+   "start": 7.79,
+   "end": 8.792,
+   "words": [
+    {
+     "text": "What?",
+     "start": 7.79,
+     "end": 8.04
+    },
+    {
+     "text": "Let",
+     "start": 8.04,
+     "end": 8.291
+    },
+    {
+     "text": "me",
+     "start": 8.291,
+     "end": 8.541
+    },
+    {
+     "text": "see!",
+     "start": 8.541,
+     "end": 8.792
+    }
+   ]
+  }
+ ]
+}
