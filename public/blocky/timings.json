@@ -1,0 +1,253 @@
+{
+ "duration": 10.679,
+ "lines": [
+  {
+   "id": "b1",
+   "text": "In this world, everyone has a number above their head.",
+   "start": 0.25,
+   "end": 2.702,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.25,
+     "end": 0.437
+    },
+    {
+     "text": "this",
+     "start": 0.437,
+     "end": 0.623
+    },
+    {
+     "text": "world,",
+     "start": 0.623,
+     "end": 0.81
+    },
+    {
+     "text": "everyone",
+     "start": 0.93,
+     "end": 1.35
+    },
+    {
+     "text": "has",
+     "start": 1.35,
+     "end": 1.536
+    },
+    {
+     "text": "a",
+     "start": 1.536,
+     "end": 1.723
+    },
+    {
+     "text": "number",
+     "start": 1.723,
+     "end": 2.026
+    },
+    {
+     "text": "above",
+     "start": 2.026,
+     "end": 2.329
+    },
+    {
+     "text": "their",
+     "start": 2.329,
+     "end": 2.515
+    },
+    {
+     "text": "head.",
+     "start": 2.515,
+     "end": 2.702
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "It counts the days you have left.",
+   "start": 2.802,
+   "end": 4.097,
+   "words": [
+    {
+     "text": "It",
+     "start": 2.802,
+     "end": 2.987
+    },
+    {
+     "text": "counts",
+     "start": 2.987,
+     "end": 3.172
+    },
+    {
+     "text": "the",
+     "start": 3.172,
+     "end": 3.357
+    },
+    {
+     "text": "days",
+     "start": 3.357,
+     "end": 3.542
+    },
+    {
+     "text": "you",
+     "start": 3.542,
+     "end": 3.727
+    },
+    {
+     "text": "have",
+     "start": 3.727,
+     "end": 3.912
+    },
+    {
+     "text": "left.",
+     "start": 3.912,
+     "end": 4.097
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "Mine just hit ZERO.",
+   "start": 4.247,
+   "end": 5.275,
+   "words": [
+    {
+     "text": "Mine",
+     "start": 4.247,
+     "end": 4.469
+    },
+    {
+     "text": "just",
+     "start": 4.469,
+     "end": 4.692
+    },
+    {
+     "text": "hit",
+     "start": 4.692,
+     "end": 4.914
+    },
+    {
+     "text": "ZERO.",
+     "start": 4.914,
+     "end": 5.275
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "The whole street went quiet.",
+   "start": 5.475,
+   "end": 6.623,
+   "words": [
+    {
+     "text": "The",
+     "start": 5.475,
+     "end": 5.679
+    },
+    {
+     "text": "whole",
+     "start": 5.679,
+     "end": 6.011
+    },
+    {
+     "text": "street",
+     "start": 6.011,
+     "end": 6.215
+    },
+    {
+     "text": "went",
+     "start": 6.215,
+     "end": 6.419
+    },
+    {
+     "text": "quiet.",
+     "start": 6.419,
+     "end": 6.623
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "text": "My mom started crying.",
+   "start": 6.723,
+   "end": 7.82,
+   "words": [
+    {
+     "text": "My",
+     "start": 6.723,
+     "end": 6.96
+    },
+    {
+     "text": "mom",
+     "start": 6.96,
+     "end": 7.197
+    },
+    {
+     "text": "started",
+     "start": 7.197,
+     "end": 7.583
+    },
+    {
+     "text": "crying.",
+     "start": 7.583,
+     "end": 7.82
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "text": "But I'm still here... and my number started going UP.",
+   "start": 8.02,
+   "end": 10.379,
+   "words": [
+    {
+     "text": "But",
+     "start": 8.02,
+     "end": 8.216
+    },
+    {
+     "text": "I'm",
+     "start": 8.216,
+     "end": 8.413
+    },
+    {
+     "text": "still",
+     "start": 8.413,
+     "end": 8.61
+    },
+    {
+     "text": "here...",
+     "start": 8.61,
+     "end": 8.806
+    },
+    {
+     "text": "and",
+     "start": 8.806,
+     "end": 9.023
+    },
+    {
+     "text": "my",
+     "start": 9.023,
+     "end": 9.24
+    },
+    {
+     "text": "number",
+     "start": 9.24,
+     "end": 9.593
+    },
+    {
+     "text": "started",
+     "start": 9.593,
+     "end": 9.945
+    },
+    {
+     "text": "going",
+     "start": 9.945,
+     "end": 10.162
+    },
+    {
+     "text": "UP.",
+     "start": 10.162,
+     "end": 10.379
+    }
+   ]
+  }
+ ]
+}

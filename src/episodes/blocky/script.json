@@ -1,0 +1,13 @@
+{
+  "title": "The Number Above My Head (test clip)",
+  "voice": "am_puck",
+  "speed": 1.18,
+  "lines": [
+    {"id": "b1", "text": "In this world, everyone has a number above their head.", "pause": 0.1},
+    {"id": "b2", "text": "It counts the days you have left.", "pause": 0.15},
+    {"id": "b3", "text": "Mine just hit ZERO.", "pause": 0.2},
+    {"id": "b4", "text": "The whole street went quiet.", "pause": 0.1},
+    {"id": "b5", "text": "My mom started crying.", "pause": 0.2},
+    {"id": "b6", "text": "But I'm still here... and my number started going UP.", "pause": 0.3}
+  ]
+}
