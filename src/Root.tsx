@@ -20,6 +20,7 @@ import {HUMAN_FRAMES, HumanTest} from './episodes/human/Human';
 import {ACTING_FRAMES, ActingTest} from './episodes/acting/Acting';
 import {BlockDuel, DUEL_FRAMES} from './episodes/duel/Duel';
 import {PHONECAM_FRAMES, PhoneCamera} from './episodes/phonecam/PhoneCam';
+import {NUMBERS_FRAMES, Numbers} from './episodes/numbers/Numbers';
 import {AVTEST_FRAMES, AvatarTest} from './episodes/inkstory/AvatarTest';
 import {INKSTORY_FRAMES, InkStory} from './episodes/inkstory/InkStory';
 import {BLOCKY_FRAMES, BlockyTest} from './episodes/blocky/Blocky';
@@ -51,5 +52,6 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="Blocky" component={BlockyTest} durationInFrames={BLOCKY_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="InkStory" component={InkStory} durationInFrames={INKSTORY_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="AvatarTest" component={AvatarTest} durationInFrames={AVTEST_FRAMES} fps={30} width={1080} height={1920} />
+		<Composition id="Numbers" component={Numbers} durationInFrames={NUMBERS_FRAMES} fps={30} width={1080} height={1920} />
 	</>
 );

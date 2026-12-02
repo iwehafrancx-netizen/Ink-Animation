@@ -513,13 +513,13 @@ export const Person: React.FC<PersonP> = (p) => {
 };
 
 // ---------------------------------------------------------------- lights + sky for day / evening / night
-type Tod = 'day' | 'evening' | 'night';
+export type Tod = 'day' | 'evening' | 'night';
 const SKY = {
 	day: ['#7fb2e6', '#cfe4f3', '#eef1ea'],
 	evening: ['#5a6fb0', '#f0a070', '#f7d6a0'],
 	night: ['#0c1430', '#1f2d58', '#2e3b66'],
 };
-const skyTex = (tod: Tod) =>
+export const skyTex = (tod: Tod) =>
 	tex(`ist-sky-${tod}`, 1024, 512, (c, W, H) => {
 		const [a, b, d] = SKY[tod];
 		const g = c.createLinearGradient(0, 0, 0, H);
@@ -632,7 +632,7 @@ const clockTex = () =>
 		}
 	});
 /** A wall clock; minutes = minutes after 11:00 */
-const WallClock: React.FC<{p: V3; r?: V3; minutes: number}> = ({p, r, minutes}) => {
+export const WallClock: React.FC<{p: V3; r?: V3; minutes: number}> = ({p, r, minutes}) => {
 	const ma = (minutes / 60) * Math.PI * 2;
 	const ha = ((11 + minutes / 60) / 12) * Math.PI * 2;
 	return (
@@ -644,7 +644,7 @@ const WallClock: React.FC<{p: V3; r?: V3; minutes: number}> = ({p, r, minutes}) 
 		</group>
 	);
 };
-const House: React.FC<{x: number; z: number; i: number; tod: Tod; porchLight?: boolean; clock?: number}> = ({x, z, i, tod, porchLight, clock}) => {
+export const House: React.FC<{x: number; z: number; i: number; tod: Tod; porchLight?: boolean; clock?: number}> = ({x, z, i, tod, porchLight, clock}) => {
 	const side = Math.sign(x);
 	const col = HOUSE_COLS[i % HOUSE_COLS.length];
 	const roof = ROOF_COLS[i % 4];
@@ -700,20 +700,20 @@ const House: React.FC<{x: number; z: number; i: number; tod: Tod; porchLight?: b
 			{porchLight && tod !== 'day' && (
 				<>
 					<ISphere p={[0, 3.28, D / 2 + 1.1]} rad={0.12} c="#ffe7a8" emissive="#ffd37a" ei={1} paint={false} />
-					<pointLight position={[0, 3.0, D / 2 + 1.3]} color="#ffcf8a" intensity={tod === 'night' ? 4 : 2} distance={9} decay={1.6} />
+					<pointLight position={[0, 3.0, D / 2 + 1.3]} color="#ffe6c4" intensity={tod === 'night' ? 2.2 : 1.5} distance={8} decay={1.8} />
 				</>
 			)}
 		</group>
 	);
 };
-const Tree: React.FC<{p: V3; s?: number; seed: number}> = ({p, s = 1, seed}) => (
+export const Tree: React.FC<{p: V3; s?: number; seed: number}> = ({p, s = 1, seed}) => (
 	<group position={p} scale={s}>
 		<ICyl p={[0, 1.1, 0]} rt={0.14} rb={0.22} h={2.2} c="#8a6236" />
 		<ISphere p={[0, 2.7, 0]} rad={1.15} c={['#6fae4a', '#79b852', '#64a444'][seed % 3]} />
 		<ISphere p={[0.6 * (hash(seed) - 0.5) * 2, 2.3, 0.5]} rad={0.75} c="#7dbb55" />
 	</group>
 );
-const Lamp: React.FC<{p: V3; side: number; tod: Tod}> = ({p, side, tod}) => (
+export const Lamp: React.FC<{p: V3; side: number; tod: Tod}> = ({p, side, tod}) => (
 	<group position={p}>
 		<ICyl p={[0, 2.4, 0]} rt={0.06} h={4.8} c="#9aa4ad" edges={false} />
 		<IBox p={[-side * 0.6, 4.78, 0]} s={[1.3, 0.08, 0.08]} c="#9aa4ad" />
@@ -723,7 +723,7 @@ const Lamp: React.FC<{p: V3; side: number; tod: Tod}> = ({p, side, tod}) => (
 
 const ZMIN = -70;
 const ZMAX = 40;
-const Street: React.FC<{tod: Tod; t: number}> = ({tod, t}) => {
+export const Street: React.FC<{tod: Tod; t: number; clock?: number; extra?: React.ReactNode}> = ({tod, t, clock, extra}) => {
 	const len = ZMAX - ZMIN;
 	const zc = (ZMIN + ZMAX) / 2;
 	return (
@@ -758,7 +758,8 @@ const Street: React.FC<{tod: Tod; t: number}> = ({tod, t}) => {
 				</group>
 			))}
 			{/* Leo's house (right) and Mr. Hale's house (left), facing each other */}
-			<House x={13.5} z={0} i={3} tod={tod} porchLight clock={t > S('a14b') ? 52 + (t - S('a14b')) * 0.8 : 20} />
+			<House x={13.5} z={0} i={3} tod={tod} porchLight clock={clock ?? (t > S('a14b') ? 52 + (t - S('a14b')) * 0.8 : 20)} />
+			{extra}
 			<House x={-13.5} z={0} i={4} tod={tod} porchLight />
 			{/* Leo's mailbox + Hale's rocking chair */}
 			<group position={[6.2, 0, 2.6]}>
@@ -887,7 +888,7 @@ const Party: React.FC<{t: number; thirteen?: boolean}> = ({t, thirteen}) => (
 		{thirteen && <Decal p={[-0.36, 0.86, 0]} r={[0, -Math.PI / 2, 0]} s={[0.4, 0.12]} t={bannerTex('13 TODAY')} />}
 	</group>
 );
-const bannerTex = (s: string) =>
+export const bannerTex = (s: string) =>
 	decal(`banner-${s}`, 512, 128, (c, W, H) => {
 		const cols = ['#e05a5a', '#f2c040', '#4a8ae0', '#5ab870'];
 		c.fillStyle = '#fbf6ea';
@@ -1020,7 +1021,7 @@ const World: React.FC<{t: number; focus: V3; area?: number; crowdNums?: boolean}
 };
 
 // ---------------------------------------------------------------- other places
-const Room: React.FC<{tod: Tod; wall: string; floor: string; w?: number; d?: number; win?: boolean; children?: React.ReactNode; focus: V3}> = ({tod, wall, floor, w = 5, d = 4.4, win = true, children, focus}) => (
+export const Room: React.FC<{tod: Tod; wall: string; floor: string; w?: number; d?: number; win?: boolean; children?: React.ReactNode; focus: V3}> = ({tod, wall, floor, w = 5, d = 4.4, win = true, children, focus}) => (
 	<>
 		<Lights tod={tod === 'night' ? 'night' : 'day'} focus={focus} area={4} />
 		{tod === 'night' && <pointLight position={[0.4, 2.4, 0.4]} color="#ffcf8a" intensity={4} distance={7} decay={1.5} />}
@@ -1085,7 +1086,7 @@ const Bedroom: React.FC<{t: number; tod: Tod; mode: 'lying' | 'sitting' | 'bye'}
 		)}
 	</Room>
 );
-const posterTex = () =>
+export const posterTex = () =>
 	decal('poster', 256, 340, (c, W, H) => {
 		c.fillStyle = '#20304e';
 		c.fillRect(0, 0, W, H);
@@ -1102,7 +1103,7 @@ const posterTex = () =>
 		c.lineWidth = 8;
 		c.strokeRect(4, 4, W - 8, H - 8);
 	});
-const chartTex = () =>
+export const chartTex = () =>
 	decal('chart', 200, 300, (c, W, H) => {
 		c.fillStyle = '#fbfaf4';
 		c.fillRect(0, 0, W, H);
@@ -1129,7 +1130,7 @@ const Clinic: React.FC<{t: number}> = ({t}) => (
 	</Room>
 );
 const ILatheJar: React.FC = () => <ICyl p={[-1.8, 1.12, -1.9]} rt={0.09} h={0.22} c="#bfe2f0" />;
-const lockerTex = () =>
+export const lockerTex = () =>
 	decal('locker', 128, 256, (c, W, H) => {
 		c.clearRect(0, 0, W, H);
 		c.strokeStyle = INK;
@@ -1166,7 +1167,7 @@ const School: React.FC<{t: number}> = ({t}) => {
 		</Room>
 	);
 };
-const ripTex = () =>
+export const ripTex = () =>
 	decal('rip', 128, 192, (c, W, H) => {
 		c.clearRect(0, 0, W, H);
 		c.fillStyle = INK;
@@ -1178,7 +1179,7 @@ const ripTex = () =>
 		c.fillStyle = '#b03a2e';
 		c.fillText('0', W / 2, 150);
 	});
-const Graveyard: React.FC = () => (
+export const Graveyard: React.FC = () => (
 	<>
 		<Lights tod="day" focus={[0, 0, -3]} area={10} />
 		<SkyDome tod="day" />

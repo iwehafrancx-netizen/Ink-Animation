@@ -25,6 +25,8 @@ export interface AvLook {
 	glasses?: boolean;
 	mustache?: boolean;
 	blush?: boolean;
+	/** face set id: picture faces (see numbers/faces.json); without it the drawn faces are used */
+	fs?: string;
 }
 export type AvArms = 'down' | 'face' | 'hands' | 'up' | 'point' | 'scratch' | 'wave' | 'mug' | 'hold' | 'hip';
 export interface AvatarP {
@@ -33,7 +35,7 @@ export interface AvatarP {
 	yaw?: number;
 	walk?: number;
 	walkAmp?: number;
-	face?: Face;
+	face?: Face | string;
 	headYaw?: number;
 	headPitch?: number;
 	arms?: AvArms;
@@ -46,6 +48,12 @@ export interface AvatarP {
 	numScale?: number;
 	seed?: number;
 	partyHat?: string;
+	/** mouth moves (swap between the two talking faces) */
+	talking?: boolean;
+	/** 0..1 falls over backwards (1 = lying on the back) */
+	fall?: number;
+	/** overall size (kids ~0.75) */
+	size?: number;
 	children?: React.ReactNode;
 }
 
@@ -75,6 +83,22 @@ const FaceSticker: React.FC<{face: Face; mustache?: boolean}> = ({face, mustache
 		<meshLambertMaterial map={faceTex(face, mustache)} transparent side={THREE.FrontSide} polygonOffset polygonOffsetFactor={-2} />
 	</mesh>
 );
+/** picture faces: preloaded textures (see FaceBank) */
+export const FACE_TEX = new Map<string, THREE.Texture>();
+export const FACE_SETS: {sets: Record<string, Record<string, string>>; files: Record<string, {slug: string; aspect: number}>} = {sets: {}, files: {}};
+const picGeo = new Map<number, THREE.BufferGeometry>();
+const PicFace: React.FC<{name: string}> = ({name}) => {
+	const t = FACE_TEX.get(name);
+	const info = FACE_SETS.files[name];
+	if (!t || !info) return null;
+	const a = info.aspect;
+	if (!picGeo.has(a)) picGeo.set(a, new THREE.CylinderGeometry(HR + 0.003, HR + 0.003, 0.4 * a, 24, 1, true, -0.8, 1.6));
+	return (
+		<mesh geometry={picGeo.get(a)} position={[0, 0.005 + (a - 1) * 0.05, 0]}>
+			<meshLambertMaterial map={t} transparent alphaTest={0.02} polygonOffset polygonOffsetFactor={-2} />
+		</mesh>
+	);
+};
 const blushTex = () =>
 	tex('av-blush', 256, 128, (c, W, H) => {
 		c.clearRect(0, 0, W, H);
@@ -163,7 +187,7 @@ const Hair: React.FC<{L: AvLook}> = ({L}) => {
 					<Shell yf={0.135} yb={-0.2} c={c} />
 					<Shell yf={0.2} yb={-0.12} c={c} off={0.05} />
 					{[-0.19, -0.125, -0.06, 0.005, 0.07, 0.135, 0.2].map((x, i) => (
-						<Strand key={i} p={[x, 0.17, 0.235]} dir={[x * 0.8 + (i % 2 ? 0.1 : -0.04), -1, 0.4]} len={0.09 + (i % 3) * 0.025} w={0.045} c={c} />
+						<Strand key={i} p={[x, 0.17, 0.235]} dir={[x * 0.8 + (i % 2 ? 0.1 : -0.04), -1, 0.4]} len={0.06 + (i % 3) * 0.02} w={0.042} c={c} />
 					))}
 					{[-1, 1].map((sd) => (
 						<Strand key={sd} p={[sd * 0.24, 0.08, 0.06]} dir={[sd * 0.15, -1, 0.05]} len={0.2} w={0.06} c={c} />
@@ -353,8 +377,12 @@ export const Avatar: React.FC<AvatarP> = (p) => {
 	const sw = Math.sin(p.walk ?? 0) * 0.7 * amp;
 	const bob = Math.abs(Math.cos(p.walk ?? 0)) * 0.035 * amp + Math.sin(p.t * 2.1 + (p.seed ?? 0)) * 0.004;
 	const blink = (p.t + (p.seed ?? 0) * 1.7) % 3.4 < 0.11;
-	const fc = p.face ?? 'neutral';
-	const face: Face = blink && (fc === 'neutral' || fc === 'smile' || fc === 'worried') ? 'blink' : fc;
+	let fc = String(p.face ?? 'neutral');
+	const set = L.fs ? FACE_SETS.sets[L.fs] : undefined;
+	if (set && fc === 'laugh' && Math.floor(p.t / 0.16) % 2) fc = 'laugh2';
+	if (set && p.talking && fc === 'whisper' && Math.floor(p.t / 0.13) % 2) fc = 'whisper2';
+	const pic = set ? set[fc] ?? set.neutral : undefined;
+	const face = (blink && (fc === 'neutral' || fc === 'smile' || fc === 'worried') ? 'blink' : fc) as Face;
 	let la: V3 = [sw, 0, -0.04];
 	let ra: V3 = [-sw, 0, 0.04];
 	const A = p.arms ?? 'down';
@@ -419,13 +447,13 @@ export const Avatar: React.FC<AvatarP> = (p) => {
 			{/* head */}
 			<group position={[0, AV_HEAD_Y, 0]} rotation={[p.headPitch ?? 0, p.headYaw ?? 0, 0]}>
 				<ILathe pts={headPts} seg={40} c={L.skin} {...NP} />
-				<FaceSticker face={face} mustache={L.mustache} />
-				{L.blush && face !== 'shock' && (
+				{pic ? <PicFace name={pic} /> : <FaceSticker face={face} mustache={L.mustache} />}
+				{!pic && L.blush && face !== 'shock' && (
 					<mesh geometry={blushGeo} position={[0, -0.06, 0]}>
 						<meshLambertMaterial map={blushTex()} transparent polygonOffset polygonOffsetFactor={-1} />
 					</mesh>
 				)}
-				{L.glasses && (
+				{!pic && L.glasses && (
 					<group position={[0, 0.025, 0]}>
 						{[-1, 1].map((sd) => (
 							<ITorus key={sd} p={[sd * 0.066, 0, 0.268]} r={[0, sd * 0.27, 0]} R={0.047} t={0.0055} c="#3a3330" ol={0} {...NP} />
@@ -441,14 +469,20 @@ export const Avatar: React.FC<AvatarP> = (p) => {
 	);
 	return (
 		<group position={[p.pos[0], p.pos[1] + bob, p.pos[2]]} rotation={[0, p.yaw ?? 0, 0]}>
-			{p.lying ? (
-				<group position={[0, 0.17, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-					{body}
-				</group>
-			) : (
-				body
-			)}
-			{p.num && <NumberTag text={p.num} col={p.numCol ?? '#ffffff'} p={p.lying ? [0, 0.85, -AV_HEAD_Y] : [0, AV_HEAD_Y + 0.62 + sitDrop, 0]} glow={p.numGlow} scale={p.numScale} />}
+			<group scale={p.size ?? 1}>
+				{p.lying ? (
+					<group position={[0, 0.17, 0]} rotation={[-Math.PI / 2, 0, 0]}>
+						{body}
+					</group>
+				) : p.fall ? (
+					<group position={[0, 0.17 * p.fall, 0]} rotation={[(-Math.PI / 2) * p.fall, 0, 0]}>
+						{body}
+					</group>
+				) : (
+					body
+				)}
+			</group>
+			{p.num && <NumberTag text={p.num} col={p.numCol ?? '#ffffff'} p={p.lying || (p.fall ?? 0) > 0.5 ? [0, 0.85, -AV_HEAD_Y] : [0, (AV_HEAD_Y + 0.62 + sitDrop) * (p.size ?? 1), 0]} glow={p.numGlow} scale={p.numScale} />}
 		</group>
 	);
 };

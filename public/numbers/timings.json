@@ -1,0 +1,2228 @@
+{
+ "duration": 114.108,
+ "lines": [
+  {
+   "id": "b1",
+   "text": "In this world, everyone is born with a number above their head.",
+   "start": 0.25,
+   "end": 3.518,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.25,
+     "end": 0.47
+    },
+    {
+     "text": "this",
+     "start": 0.47,
+     "end": 0.69
+    },
+    {
+     "text": "world,",
+     "start": 0.69,
+     "end": 0.91
+    },
+    {
+     "text": "everyone",
+     "start": 1.02,
+     "end": 1.509
+    },
+    {
+     "text": "is",
+     "start": 1.509,
+     "end": 1.726
+    },
+    {
+     "text": "born",
+     "start": 1.726,
+     "end": 1.943
+    },
+    {
+     "text": "with",
+     "start": 1.943,
+     "end": 2.16
+    },
+    {
+     "text": "a",
+     "start": 2.16,
+     "end": 2.377
+    },
+    {
+     "text": "number",
+     "start": 2.377,
+     "end": 2.73
+    },
+    {
+     "text": "above",
+     "start": 2.73,
+     "end": 3.083
+    },
+    {
+     "text": "their",
+     "start": 3.083,
+     "end": 3.3
+    },
+    {
+     "text": "head.",
+     "start": 3.3,
+     "end": 3.518
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "It counts the days you have left.",
+   "start": 3.738,
+   "end": 5.119,
+   "words": [
+    {
+     "text": "It",
+     "start": 3.738,
+     "end": 3.935
+    },
+    {
+     "text": "counts",
+     "start": 3.935,
+     "end": 4.132
+    },
+    {
+     "text": "the",
+     "start": 4.132,
+     "end": 4.33
+    },
+    {
+     "text": "days",
+     "start": 4.33,
+     "end": 4.527
+    },
+    {
+     "text": "you",
+     "start": 4.527,
+     "end": 4.724
+    },
+    {
+     "text": "have",
+     "start": 4.724,
+     "end": 4.922
+    },
+    {
+     "text": "left.",
+     "start": 4.922,
+     "end": 5.119
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "When it hits zero, you die. No one has ever beaten it.",
+   "start": 5.339,
+   "end": 7.962,
+   "words": [
+    {
+     "text": "When",
+     "start": 5.339,
+     "end": 5.618
+    },
+    {
+     "text": "it",
+     "start": 5.618,
+     "end": 5.897
+    },
+    {
+     "text": "hits",
+     "start": 5.897,
+     "end": 6.176
+    },
+    {
+     "text": "zero,",
+     "start": 6.176,
+     "end": 6.629
+    },
+    {
+     "text": "you",
+     "start": 6.729,
+     "end": 6.646
+    },
+    {
+     "text": "die.",
+     "start": 6.646,
+     "end": 6.563
+    },
+    {
+     "text": "No",
+     "start": 6.563,
+     "end": 6.756
+    },
+    {
+     "text": "one",
+     "start": 6.756,
+     "end": 6.949
+    },
+    {
+     "text": "has",
+     "start": 6.949,
+     "end": 7.142
+    },
+    {
+     "text": "ever",
+     "start": 7.142,
+     "end": 7.455
+    },
+    {
+     "text": "beaten",
+     "start": 7.455,
+     "end": 7.769
+    },
+    {
+     "text": "it.",
+     "start": 7.769,
+     "end": 7.962
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "Most people have thousands of days. Some only have a few.",
+   "start": 8.262,
+   "end": 11.26,
+   "words": [
+    {
+     "text": "Most",
+     "start": 8.262,
+     "end": 8.615
+    },
+    {
+     "text": "people",
+     "start": 8.615,
+     "end": 9.189
+    },
+    {
+     "text": "have",
+     "start": 9.189,
+     "end": 9.542
+    },
+    {
+     "text": "thousands",
+     "start": 9.542,
+     "end": 10.116
+    },
+    {
+     "text": "of",
+     "start": 10.116,
+     "end": 10.469
+    },
+    {
+     "text": "days.",
+     "start": 10.469,
+     "end": 10.822
+    },
+    {
+     "text": "Some",
+     "start": 10.902,
+     "end": 10.965
+    },
+    {
+     "text": "only",
+     "start": 10.965,
+     "end": 11.069
+    },
+    {
+     "text": "have",
+     "start": 11.069,
+     "end": 11.132
+    },
+    {
+     "text": "a",
+     "start": 11.132,
+     "end": 11.196
+    },
+    {
+     "text": "few.",
+     "start": 11.196,
+     "end": 11.259
+    }
+   ]
+  },
+  {
+   "id": "b4b",
+   "text": "Here, kids learn to read numbers before they learn to read words.",
+   "start": 11.48,
+   "end": 14.677,
+   "words": [
+    {
+     "text": "Here,",
+     "start": 11.48,
+     "end": 11.81
+    },
+    {
+     "text": "kids",
+     "start": 11.89,
+     "end": 12.117
+    },
+    {
+     "text": "learn",
+     "start": 12.117,
+     "end": 12.345
+    },
+    {
+     "text": "to",
+     "start": 12.345,
+     "end": 12.572
+    },
+    {
+     "text": "read",
+     "start": 12.572,
+     "end": 12.8
+    },
+    {
+     "text": "numbers",
+     "start": 12.8,
+     "end": 13.17
+    },
+    {
+     "text": "before",
+     "start": 13.17,
+     "end": 13.539
+    },
+    {
+     "text": "they",
+     "start": 13.539,
+     "end": 13.767
+    },
+    {
+     "text": "learn",
+     "start": 13.767,
+     "end": 13.995
+    },
+    {
+     "text": "to",
+     "start": 13.995,
+     "end": 14.222
+    },
+    {
+     "text": "read",
+     "start": 14.222,
+     "end": 14.45
+    },
+    {
+     "text": "words.",
+     "start": 14.45,
+     "end": 14.677
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "text": "My dad's says twelve thousand. My mom's says sixteen thousand.",
+   "start": 14.897,
+   "end": 18.372,
+   "words": [
+    {
+     "text": "My",
+     "start": 14.897,
+     "end": 15.167
+    },
+    {
+     "text": "dad's",
+     "start": 15.167,
+     "end": 15.438
+    },
+    {
+     "text": "says",
+     "start": 15.438,
+     "end": 15.708
+    },
+    {
+     "text": "twelve",
+     "start": 15.708,
+     "end": 15.978
+    },
+    {
+     "text": "thousand.",
+     "start": 15.978,
+     "end": 16.417
+    },
+    {
+     "text": "My",
+     "start": 16.597,
+     "end": 16.881
+    },
+    {
+     "text": "mom's",
+     "start": 16.881,
+     "end": 17.165
+    },
+    {
+     "text": "says",
+     "start": 17.165,
+     "end": 17.449
+    },
+    {
+     "text": "sixteen",
+     "start": 17.449,
+     "end": 17.91
+    },
+    {
+     "text": "thousand.",
+     "start": 17.91,
+     "end": 18.372
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "text": "Old Mr. Hale across the street has three.",
+   "start": 18.592,
+   "end": 20.734,
+   "words": [
+    {
+     "text": "Old",
+     "start": 18.592,
+     "end": 18.806
+    },
+    {
+     "text": "Mr.",
+     "start": 18.806,
+     "end": 19.02
+    },
+    {
+     "text": "Hale",
+     "start": 19.02,
+     "end": 19.404
+    },
+    {
+     "text": "across",
+     "start": 19.404,
+     "end": 19.788
+    },
+    {
+     "text": "the",
+     "start": 19.788,
+     "end": 20.025
+    },
+    {
+     "text": "street",
+     "start": 20.025,
+     "end": 20.261
+    },
+    {
+     "text": "has",
+     "start": 20.261,
+     "end": 20.497
+    },
+    {
+     "text": "three.",
+     "start": 20.497,
+     "end": 20.734
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "text": "And mine? Mine has always said one.",
+   "start": 20.954,
+   "end": 22.659,
+   "words": [
+    {
+     "text": "And",
+     "start": 20.954,
+     "end": 21.167
+    },
+    {
+     "text": "mine?",
+     "start": 21.167,
+     "end": 21.38
+    },
+    {
+     "text": "Mine",
+     "start": 21.38,
+     "end": 21.607
+    },
+    {
+     "text": "has",
+     "start": 21.607,
+     "end": 21.835
+    },
+    {
+     "text": "always",
+     "start": 21.835,
+     "end": 22.204
+    },
+    {
+     "text": "said",
+     "start": 22.204,
+     "end": 22.431
+    },
+    {
+     "text": "one.",
+     "start": 22.431,
+     "end": 22.659
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "text": "One day left. Every single day of my life.",
+   "start": 22.959,
+   "end": 25.345,
+   "words": [
+    {
+     "text": "One",
+     "start": 22.959,
+     "end": 23.175
+    },
+    {
+     "text": "day",
+     "start": 23.175,
+     "end": 23.392
+    },
+    {
+     "text": "left.",
+     "start": 23.392,
+     "end": 23.609
+    },
+    {
+     "text": "Every",
+     "start": 23.679,
+     "end": 24.155
+    },
+    {
+     "text": "single",
+     "start": 24.155,
+     "end": 24.499
+    },
+    {
+     "text": "day",
+     "start": 24.499,
+     "end": 24.71
+    },
+    {
+     "text": "of",
+     "start": 24.71,
+     "end": 24.922
+    },
+    {
+     "text": "my",
+     "start": 24.922,
+     "end": 25.133
+    },
+    {
+     "text": "life.",
+     "start": 25.133,
+     "end": 25.345
+    }
+   ]
+  },
+  {
+   "id": "b8b",
+   "text": "Every birthday, every holiday, every hug felt like the last one.",
+   "start": 25.565,
+   "end": 29.008,
+   "words": [
+    {
+     "text": "Every",
+     "start": 25.565,
+     "end": 26.029
+    },
+    {
+     "text": "birthday,",
+     "start": 26.029,
+     "end": 26.365
+    },
+    {
+     "text": "every",
+     "start": 26.435,
+     "end": 26.845
+    },
+    {
+     "text": "holiday,",
+     "start": 26.845,
+     "end": 27.255
+    },
+    {
+     "text": "every",
+     "start": 27.395,
+     "end": 27.835
+    },
+    {
+     "text": "hug",
+     "start": 27.835,
+     "end": 28.031
+    },
+    {
+     "text": "felt",
+     "start": 28.031,
+     "end": 28.226
+    },
+    {
+     "text": "like",
+     "start": 28.226,
+     "end": 28.422
+    },
+    {
+     "text": "the",
+     "start": 28.422,
+     "end": 28.617
+    },
+    {
+     "text": "last",
+     "start": 28.617,
+     "end": 28.813
+    },
+    {
+     "text": "one.",
+     "start": 28.813,
+     "end": 29.008
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "text": "Doctors ran every test they had. Nobody could explain it.",
+   "start": 29.228,
+   "end": 32.252,
+   "words": [
+    {
+     "text": "Doctors",
+     "start": 29.228,
+     "end": 29.581
+    },
+    {
+     "text": "ran",
+     "start": 29.581,
+     "end": 29.798
+    },
+    {
+     "text": "every",
+     "start": 29.798,
+     "end": 30.287
+    },
+    {
+     "text": "test",
+     "start": 30.287,
+     "end": 30.504
+    },
+    {
+     "text": "they",
+     "start": 30.504,
+     "end": 30.721
+    },
+    {
+     "text": "had.",
+     "start": 30.721,
+     "end": 30.938
+    },
+    {
+     "text": "Nobody",
+     "start": 31.048,
+     "end": 31.509
+    },
+    {
+     "text": "could",
+     "start": 31.509,
+     "end": 31.714
+    },
+    {
+     "text": "explain",
+     "start": 31.714,
+     "end": 32.047
+    },
+    {
+     "text": "it.",
+     "start": 32.047,
+     "end": 32.252
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "text": "At school, they called me One Day Leo. Some kids even made bets on when I would drop.",
+   "start": 32.472,
+   "end": 37.262,
+   "words": [
+    {
+     "text": "At",
+     "start": 32.472,
+     "end": 32.712
+    },
+    {
+     "text": "school,",
+     "start": 32.712,
+     "end": 32.951
+    },
+    {
+     "text": "they",
+     "start": 32.951,
+     "end": 33.19
+    },
+    {
+     "text": "called",
+     "start": 33.19,
+     "end": 33.578
+    },
+    {
+     "text": "me",
+     "start": 33.578,
+     "end": 33.816
+    },
+    {
+     "text": "One",
+     "start": 33.816,
+     "end": 34.055
+    },
+    {
+     "text": "Day",
+     "start": 34.055,
+     "end": 34.294
+    },
+    {
+     "text": "Leo.",
+     "start": 34.294,
+     "end": 34.532
+    },
+    {
+     "text": "Some",
+     "start": 34.682,
+     "end": 34.925
+    },
+    {
+     "text": "kids",
+     "start": 34.925,
+     "end": 35.168
+    },
+    {
+     "text": "even",
+     "start": 35.168,
+     "end": 35.563
+    },
+    {
+     "text": "made",
+     "start": 35.563,
+     "end": 35.805
+    },
+    {
+     "text": "bets",
+     "start": 35.805,
+     "end": 36.048
+    },
+    {
+     "text": "on",
+     "start": 36.048,
+     "end": 36.291
+    },
+    {
+     "text": "when",
+     "start": 36.291,
+     "end": 36.534
+    },
+    {
+     "text": "I",
+     "start": 36.534,
+     "end": 36.777
+    },
+    {
+     "text": "would",
+     "start": 36.777,
+     "end": 37.02
+    },
+    {
+     "text": "drop.",
+     "start": 37.02,
+     "end": 37.262
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "text": "My parents threw me a party every single day, just in case.",
+   "start": 37.482,
+   "end": 40.824,
+   "words": [
+    {
+     "text": "My",
+     "start": 37.482,
+     "end": 37.677
+    },
+    {
+     "text": "parents",
+     "start": 37.677,
+     "end": 37.993
+    },
+    {
+     "text": "threw",
+     "start": 37.993,
+     "end": 38.188
+    },
+    {
+     "text": "me",
+     "start": 38.188,
+     "end": 38.383
+    },
+    {
+     "text": "a",
+     "start": 38.383,
+     "end": 38.577
+    },
+    {
+     "text": "party",
+     "start": 38.577,
+     "end": 38.893
+    },
+    {
+     "text": "every",
+     "start": 38.893,
+     "end": 39.331
+    },
+    {
+     "text": "single",
+     "start": 39.331,
+     "end": 39.648
+    },
+    {
+     "text": "day,",
+     "start": 39.648,
+     "end": 39.842
+    },
+    {
+     "text": "just",
+     "start": 39.952,
+     "end": 40.243
+    },
+    {
+     "text": "in",
+     "start": 40.243,
+     "end": 40.533
+    },
+    {
+     "text": "case.",
+     "start": 40.533,
+     "end": 40.824
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "text": "Every night, I said goodbye to my family, and I meant it.",
+   "start": 41.044,
+   "end": 43.883,
+   "words": [
+    {
+     "text": "Every",
+     "start": 41.044,
+     "end": 41.535
+    },
+    {
+     "text": "night,",
+     "start": 41.535,
+     "end": 41.754
+    },
+    {
+     "text": "I",
+     "start": 41.754,
+     "end": 41.943
+    },
+    {
+     "text": "said",
+     "start": 41.943,
+     "end": 42.131
+    },
+    {
+     "text": "goodbye",
+     "start": 42.131,
+     "end": 42.32
+    },
+    {
+     "text": "to",
+     "start": 42.32,
+     "end": 42.509
+    },
+    {
+     "text": "my",
+     "start": 42.509,
+     "end": 42.698
+    },
+    {
+     "text": "family,",
+     "start": 42.698,
+     "end": 43.124
+    },
+    {
+     "text": "and",
+     "start": 43.274,
+     "end": 43.426
+    },
+    {
+     "text": "I",
+     "start": 43.426,
+     "end": 43.578
+    },
+    {
+     "text": "meant",
+     "start": 43.578,
+     "end": 43.731
+    },
+    {
+     "text": "it.",
+     "start": 43.731,
+     "end": 43.883
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "text": "And every morning, I woke up, and it still said one.",
+   "start": 44.103,
+   "end": 46.459,
+   "words": [
+    {
+     "text": "And",
+     "start": 44.103,
+     "end": 44.339
+    },
+    {
+     "text": "every",
+     "start": 44.339,
+     "end": 44.87
+    },
+    {
+     "text": "morning,",
+     "start": 44.87,
+     "end": 45.253
+    },
+    {
+     "text": "I",
+     "start": 45.323,
+     "end": 45.421
+    },
+    {
+     "text": "woke",
+     "start": 45.421,
+     "end": 45.519
+    },
+    {
+     "text": "up,",
+     "start": 45.519,
+     "end": 45.617
+    },
+    {
+     "text": "and",
+     "start": 45.617,
+     "end": 45.786
+    },
+    {
+     "text": "it",
+     "start": 45.786,
+     "end": 45.954
+    },
+    {
+     "text": "still",
+     "start": 45.954,
+     "end": 46.122
+    },
+    {
+     "text": "said",
+     "start": 46.122,
+     "end": 46.29
+    },
+    {
+     "text": "one.",
+     "start": 46.29,
+     "end": 46.459
+    }
+   ]
+  },
+  {
+   "id": "b13b",
+   "text": "Thirteen years. Almost five thousand mornings. Always one.",
+   "start": 46.679,
+   "end": 49.784,
+   "words": [
+    {
+     "text": "Thirteen",
+     "start": 46.679,
+     "end": 47.122
+    },
+    {
+     "text": "years.",
+     "start": 47.122,
+     "end": 47.395
+    },
+    {
+     "text": "Almost",
+     "start": 47.395,
+     "end": 47.817
+    },
+    {
+     "text": "five",
+     "start": 47.817,
+     "end": 48.076
+    },
+    {
+     "text": "thousand",
+     "start": 48.076,
+     "end": 48.497
+    },
+    {
+     "text": "mornings.",
+     "start": 48.497,
+     "end": 48.919
+    },
+    {
+     "text": "Always",
+     "start": 49.029,
+     "end": 49.496
+    },
+    {
+     "text": "one.",
+     "start": 49.496,
+     "end": 49.784
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "text": "Until my thirteenth birthday.",
+   "start": 50.084,
+   "end": 51.5,
+   "words": [
+    {
+     "text": "Until",
+     "start": 50.084,
+     "end": 50.476
+    },
+    {
+     "text": "my",
+     "start": 50.476,
+     "end": 50.717
+    },
+    {
+     "text": "thirteenth",
+     "start": 50.717,
+     "end": 51.108
+    },
+    {
+     "text": "birthday.",
+     "start": 51.108,
+     "end": 51.5
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "text": "Mom made my favorite cake. Dad lit thirteen candles.",
+   "start": 51.8,
+   "end": 54.718,
+   "words": [
+    {
+     "text": "Mom",
+     "start": 51.8,
+     "end": 52.019
+    },
+    {
+     "text": "made",
+     "start": 52.019,
+     "end": 52.239
+    },
+    {
+     "text": "my",
+     "start": 52.239,
+     "end": 52.458
+    },
+    {
+     "text": "favorite",
+     "start": 52.458,
+     "end": 52.951
+    },
+    {
+     "text": "cake.",
+     "start": 52.951,
+     "end": 53.17
+    },
+    {
+     "text": "Dad",
+     "start": 53.32,
+     "end": 53.586
+    },
+    {
+     "text": "lit",
+     "start": 53.586,
+     "end": 53.853
+    },
+    {
+     "text": "thirteen",
+     "start": 53.853,
+     "end": 54.285
+    },
+    {
+     "text": "candles.",
+     "start": 54.285,
+     "end": 54.718
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "text": "I blew them out, and walked outside.",
+   "start": 54.938,
+   "end": 56.608,
+   "words": [
+    {
+     "text": "I",
+     "start": 54.938,
+     "end": 55.161
+    },
+    {
+     "text": "blew",
+     "start": 55.161,
+     "end": 55.383
+    },
+    {
+     "text": "them",
+     "start": 55.383,
+     "end": 55.606
+    },
+    {
+     "text": "out,",
+     "start": 55.606,
+     "end": 55.828
+    },
+    {
+     "text": "and",
+     "start": 55.908,
+     "end": 56.073
+    },
+    {
+     "text": "walked",
+     "start": 56.073,
+     "end": 56.341
+    },
+    {
+     "text": "outside.",
+     "start": 56.341,
+     "end": 56.608
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "text": "And my number hit ZERO.",
+   "start": 56.828,
+   "end": 58.054,
+   "words": [
+    {
+     "text": "And",
+     "start": 56.828,
+     "end": 57.024
+    },
+    {
+     "text": "my",
+     "start": 57.024,
+     "end": 57.22
+    },
+    {
+     "text": "number",
+     "start": 57.22,
+     "end": 57.539
+    },
+    {
+     "text": "hit",
+     "start": 57.539,
+     "end": 57.735
+    },
+    {
+     "text": "ZERO.",
+     "start": 57.735,
+     "end": 58.054
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "text": "The whole street went quiet.",
+   "start": 58.454,
+   "end": 59.688,
+   "words": [
+    {
+     "text": "The",
+     "start": 58.454,
+     "end": 58.673
+    },
+    {
+     "text": "whole",
+     "start": 58.673,
+     "end": 59.03
+    },
+    {
+     "text": "street",
+     "start": 59.03,
+     "end": 59.249
+    },
+    {
+     "text": "went",
+     "start": 59.249,
+     "end": 59.469
+    },
+    {
+     "text": "quiet.",
+     "start": 59.469,
+     "end": 59.688
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "text": "A car stopped in the middle of the road. Neighbors came out of their houses just to look at me.",
+   "start": 59.908,
+   "end": 64.601,
+   "words": [
+    {
+     "text": "A",
+     "start": 59.908,
+     "end": 60.091
+    },
+    {
+     "text": "car",
+     "start": 60.091,
+     "end": 60.273
+    },
+    {
+     "text": "stopped",
+     "start": 60.273,
+     "end": 60.569
+    },
+    {
+     "text": "in",
+     "start": 60.569,
+     "end": 60.752
+    },
+    {
+     "text": "the",
+     "start": 60.752,
+     "end": 60.934
+    },
+    {
+     "text": "middle",
+     "start": 60.934,
+     "end": 61.231
+    },
+    {
+     "text": "of",
+     "start": 61.231,
+     "end": 61.413
+    },
+    {
+     "text": "the",
+     "start": 61.413,
+     "end": 61.596
+    },
+    {
+     "text": "road.",
+     "start": 61.596,
+     "end": 61.778
+    },
+    {
+     "text": "Neighbors",
+     "start": 62.008,
+     "end": 62.352
+    },
+    {
+     "text": "came",
+     "start": 62.352,
+     "end": 62.564
+    },
+    {
+     "text": "out",
+     "start": 62.564,
+     "end": 62.775
+    },
+    {
+     "text": "of",
+     "start": 62.775,
+     "end": 62.987
+    },
+    {
+     "text": "their",
+     "start": 62.987,
+     "end": 63.199
+    },
+    {
+     "text": "houses",
+     "start": 63.199,
+     "end": 63.543
+    },
+    {
+     "text": "just",
+     "start": 63.543,
+     "end": 63.754
+    },
+    {
+     "text": "to",
+     "start": 63.754,
+     "end": 63.966
+    },
+    {
+     "text": "look",
+     "start": 63.966,
+     "end": 64.178
+    },
+    {
+     "text": "at",
+     "start": 64.178,
+     "end": 64.389
+    },
+    {
+     "text": "me.",
+     "start": 64.389,
+     "end": 64.601
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "text": "My mom dropped her coffee. My dad just held me.",
+   "start": 64.821,
+   "end": 67.384,
+   "words": [
+    {
+     "text": "My",
+     "start": 64.821,
+     "end": 65.05
+    },
+    {
+     "text": "mom",
+     "start": 65.05,
+     "end": 65.28
+    },
+    {
+     "text": "dropped",
+     "start": 65.28,
+     "end": 65.653
+    },
+    {
+     "text": "her",
+     "start": 65.653,
+     "end": 65.882
+    },
+    {
+     "text": "coffee.",
+     "start": 65.882,
+     "end": 66.111
+    },
+    {
+     "text": "My",
+     "start": 66.201,
+     "end": 66.438
+    },
+    {
+     "text": "dad",
+     "start": 66.438,
+     "end": 66.674
+    },
+    {
+     "text": "just",
+     "start": 66.674,
+     "end": 66.911
+    },
+    {
+     "text": "held",
+     "start": 66.911,
+     "end": 67.147
+    },
+    {
+     "text": "me.",
+     "start": 67.147,
+     "end": 67.384
+    }
+   ]
+  },
+  {
+   "id": "b20b",
+   "text": "Everyone was just waiting for me to fall down.",
+   "start": 67.604,
+   "end": 69.971,
+   "words": [
+    {
+     "text": "Everyone",
+     "start": 67.604,
+     "end": 68.094
+    },
+    {
+     "text": "was",
+     "start": 68.094,
+     "end": 68.311
+    },
+    {
+     "text": "just",
+     "start": 68.311,
+     "end": 68.529
+    },
+    {
+     "text": "waiting",
+     "start": 68.529,
+     "end": 68.883
+    },
+    {
+     "text": "for",
+     "start": 68.883,
+     "end": 69.1
+    },
+    {
+     "text": "me",
+     "start": 69.1,
+     "end": 69.318
+    },
+    {
+     "text": "to",
+     "start": 69.318,
+     "end": 69.536
+    },
+    {
+     "text": "fall",
+     "start": 69.536,
+     "end": 69.754
+    },
+    {
+     "text": "down.",
+     "start": 69.754,
+     "end": 69.971
+    }
+   ]
+  },
+  {
+   "id": "b21",
+   "text": "Mr. Hale stared at me from his porch, and whispered, it's never wrong.",
+   "start": 70.191,
+   "end": 73.6,
+   "words": [
+    {
+     "text": "Mr.",
+     "start": 70.191,
+     "end": 70.381
+    },
+    {
+     "text": "Hale",
+     "start": 70.381,
+     "end": 70.773
+    },
+    {
+     "text": "stared",
+     "start": 70.773,
+     "end": 71.165
+    },
+    {
+     "text": "at",
+     "start": 71.165,
+     "end": 71.406
+    },
+    {
+     "text": "me",
+     "start": 71.406,
+     "end": 71.647
+    },
+    {
+     "text": "from",
+     "start": 71.647,
+     "end": 71.889
+    },
+    {
+     "text": "his",
+     "start": 71.889,
+     "end": 72.13
+    },
+    {
+     "text": "porch,",
+     "start": 72.13,
+     "end": 72.371
+    },
+    {
+     "text": "and",
+     "start": 72.441,
+     "end": 72.565
+    },
+    {
+     "text": "whispered,",
+     "start": 72.565,
+     "end": 72.843
+    },
+    {
+     "text": "it's",
+     "start": 72.843,
+     "end": 73.052
+    },
+    {
+     "text": "never",
+     "start": 73.052,
+     "end": 73.391
+    },
+    {
+     "text": "wrong.",
+     "start": 73.391,
+     "end": 73.6
+    }
+   ]
+  },
+  {
+   "id": "b22",
+   "text": "So I sat on the porch, and I waited.",
+   "start": 73.82,
+   "end": 75.51,
+   "words": [
+    {
+     "text": "So",
+     "start": 73.82,
+     "end": 73.989
+    },
+    {
+     "text": "I",
+     "start": 73.989,
+     "end": 74.158
+    },
+    {
+     "text": "sat",
+     "start": 74.158,
+     "end": 74.327
+    },
+    {
+     "text": "on",
+     "start": 74.327,
+     "end": 74.496
+    },
+    {
+     "text": "the",
+     "start": 74.496,
+     "end": 74.665
+    },
+    {
+     "text": "porch,",
+     "start": 74.665,
+     "end": 74.834
+    },
+    {
+     "text": "and",
+     "start": 74.834,
+     "end": 75.021
+    },
+    {
+     "text": "I",
+     "start": 75.021,
+     "end": 75.207
+    },
+    {
+     "text": "waited.",
+     "start": 75.207,
+     "end": 75.51
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "text": "Morning turned into afternoon. Mom held my hand. Dad kept checking the clock.",
+   "start": 75.73,
+   "end": 80.114,
+   "words": [
+    {
+     "text": "Morning",
+     "start": 75.73,
+     "end": 76.079
+    },
+    {
+     "text": "turned",
+     "start": 76.079,
+     "end": 76.428
+    },
+    {
+     "text": "into",
+     "start": 76.428,
+     "end": 76.777
+    },
+    {
+     "text": "afternoon.",
+     "start": 76.777,
+     "end": 77.26
+    },
+    {
+     "text": "Mom",
+     "start": 77.45,
+     "end": 77.748
+    },
+    {
+     "text": "held",
+     "start": 77.748,
+     "end": 78.045
+    },
+    {
+     "text": "my",
+     "start": 78.045,
+     "end": 78.343
+    },
+    {
+     "text": "hand.",
+     "start": 78.343,
+     "end": 78.64
+    },
+    {
+     "text": "Dad",
+     "start": 78.72,
+     "end": 78.968
+    },
+    {
+     "text": "kept",
+     "start": 78.968,
+     "end": 79.216
+    },
+    {
+     "text": "checking",
+     "start": 79.216,
+     "end": 79.618
+    },
+    {
+     "text": "the",
+     "start": 79.618,
+     "end": 79.866
+    },
+    {
+     "text": "clock.",
+     "start": 79.866,
+     "end": 80.114
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "text": "Afternoon turned into night. Nothing happened.",
+   "start": 80.334,
+   "end": 82.619,
+   "words": [
+    {
+     "text": "Afternoon",
+     "start": 80.334,
+     "end": 80.732
+    },
+    {
+     "text": "turned",
+     "start": 80.732,
+     "end": 81.019
+    },
+    {
+     "text": "into",
+     "start": 81.019,
+     "end": 81.307
+    },
+    {
+     "text": "night.",
+     "start": 81.307,
+     "end": 81.484
+    },
+    {
+     "text": "Nothing",
+     "start": 81.684,
+     "end": 82.076
+    },
+    {
+     "text": "happened.",
+     "start": 82.076,
+     "end": 82.619
+    }
+   ]
+  },
+  {
+   "id": "b25",
+   "text": "Then, at exactly midnight, my number moved.",
+   "start": 83.019,
+   "end": 85.14,
+   "words": [
+    {
+     "text": "Then,",
+     "start": 83.019,
+     "end": 83.195
+    },
+    {
+     "text": "at",
+     "start": 83.195,
+     "end": 83.379
+    },
+    {
+     "text": "exactly",
+     "start": 83.379,
+     "end": 83.791
+    },
+    {
+     "text": "midnight,",
+     "start": 83.791,
+     "end": 84.089
+    },
+    {
+     "text": "my",
+     "start": 84.189,
+     "end": 84.412
+    },
+    {
+     "text": "number",
+     "start": 84.412,
+     "end": 84.776
+    },
+    {
+     "text": "moved.",
+     "start": 84.776,
+     "end": 85.14
+    }
+   ]
+  },
+  {
+   "id": "b26",
+   "text": "Not down. UP.",
+   "start": 85.36,
+   "end": 86.285,
+   "words": [
+    {
+     "text": "Not",
+     "start": 85.36,
+     "end": 85.668
+    },
+    {
+     "text": "down.",
+     "start": 85.668,
+     "end": 85.977
+    },
+    {
+     "text": "UP.",
+     "start": 85.977,
+     "end": 86.285
+    }
+   ]
+  },
+  {
+   "id": "b27",
+   "text": "One. Two. Three. And it kept going.",
+   "start": 86.535,
+   "end": 88.163,
+   "words": [
+    {
+     "text": "One.",
+     "start": 86.535,
+     "end": 86.768
+    },
+    {
+     "text": "Two.",
+     "start": 86.768,
+     "end": 87.0
+    },
+    {
+     "text": "Three.",
+     "start": 87.0,
+     "end": 87.585
+    },
+    {
+     "text": "And",
+     "start": 87.655,
+     "end": 87.782
+    },
+    {
+     "text": "it",
+     "start": 87.782,
+     "end": 87.909
+    },
+    {
+     "text": "kept",
+     "start": 87.909,
+     "end": 88.036
+    },
+    {
+     "text": "going.",
+     "start": 88.036,
+     "end": 88.163
+    }
+   ]
+  },
+  {
+   "id": "b28",
+   "text": "Ten. Fifty. A hundred. Faster and faster.",
+   "start": 88.383,
+   "end": 90.607,
+   "words": [
+    {
+     "text": "Ten.",
+     "start": 88.383,
+     "end": 88.585
+    },
+    {
+     "text": "Fifty.",
+     "start": 88.585,
+     "end": 89.453
+    },
+    {
+     "text": "A",
+     "start": 89.593,
+     "end": 89.594
+    },
+    {
+     "text": "hundred.",
+     "start": 89.594,
+     "end": 89.596
+    },
+    {
+     "text": "Faster",
+     "start": 89.596,
+     "end": 89.983
+    },
+    {
+     "text": "and",
+     "start": 89.983,
+     "end": 90.221
+    },
+    {
+     "text": "faster.",
+     "start": 90.221,
+     "end": 90.607
+    }
+   ]
+  },
+  {
+   "id": "b29",
+   "text": "My parents ran outside. Nobody had ever seen a number go up.",
+   "start": 90.827,
+   "end": 94.148,
+   "words": [
+    {
+     "text": "My",
+     "start": 90.827,
+     "end": 91.071
+    },
+    {
+     "text": "parents",
+     "start": 91.071,
+     "end": 91.467
+    },
+    {
+     "text": "ran",
+     "start": 91.467,
+     "end": 91.711
+    },
+    {
+     "text": "outside.",
+     "start": 91.711,
+     "end": 92.107
+    },
+    {
+     "text": "Nobody",
+     "start": 92.297,
+     "end": 92.694
+    },
+    {
+     "text": "had",
+     "start": 92.694,
+     "end": 92.87
+    },
+    {
+     "text": "ever",
+     "start": 92.87,
+     "end": 93.157
+    },
+    {
+     "text": "seen",
+     "start": 93.157,
+     "end": 93.333
+    },
+    {
+     "text": "a",
+     "start": 93.333,
+     "end": 93.509
+    },
+    {
+     "text": "number",
+     "start": 93.509,
+     "end": 93.796
+    },
+    {
+     "text": "go",
+     "start": 93.796,
+     "end": 93.972
+    },
+    {
+     "text": "up.",
+     "start": 93.972,
+     "end": 94.148
+    }
+   ]
+  },
+  {
+   "id": "b29b",
+   "text": "Mom grabbed my face. Dad was shaking.",
+   "start": 94.368,
+   "end": 96.431,
+   "words": [
+    {
+     "text": "Mom",
+     "start": 94.368,
+     "end": 94.6
+    },
+    {
+     "text": "grabbed",
+     "start": 94.6,
+     "end": 94.975
+    },
+    {
+     "text": "my",
+     "start": 94.975,
+     "end": 95.207
+    },
+    {
+     "text": "face.",
+     "start": 95.207,
+     "end": 95.438
+    },
+    {
+     "text": "Dad",
+     "start": 95.528,
+     "end": 95.777
+    },
+    {
+     "text": "was",
+     "start": 95.777,
+     "end": 96.026
+    },
+    {
+     "text": "shaking.",
+     "start": 96.026,
+     "end": 96.431
+    }
+   ]
+  },
+  {
+   "id": "b30",
+   "text": "Then we heard a scream from across the street.",
+   "start": 96.651,
+   "end": 98.458,
+   "words": [
+    {
+     "text": "Then",
+     "start": 96.651,
+     "end": 96.839
+    },
+    {
+     "text": "we",
+     "start": 96.839,
+     "end": 97.026
+    },
+    {
+     "text": "heard",
+     "start": 97.026,
+     "end": 97.214
+    },
+    {
+     "text": "a",
+     "start": 97.214,
+     "end": 97.402
+    },
+    {
+     "text": "scream",
+     "start": 97.402,
+     "end": 97.59
+    },
+    {
+     "text": "from",
+     "start": 97.59,
+     "end": 97.778
+    },
+    {
+     "text": "across",
+     "start": 97.778,
+     "end": 98.083
+    },
+    {
+     "text": "the",
+     "start": 98.083,
+     "end": 98.271
+    },
+    {
+     "text": "street.",
+     "start": 98.271,
+     "end": 98.458
+    }
+   ]
+  },
+  {
+   "id": "b31",
+   "text": "Mr. Hale's number was dropping. Two. One. Zero.",
+   "start": 98.758,
+   "end": 101.406,
+   "words": [
+    {
+     "text": "Mr.",
+     "start": 98.758,
+     "end": 98.979
+    },
+    {
+     "text": "Hale's",
+     "start": 98.979,
+     "end": 99.336
+    },
+    {
+     "text": "number",
+     "start": 99.336,
+     "end": 99.692
+    },
+    {
+     "text": "was",
+     "start": 99.692,
+     "end": 99.912
+    },
+    {
+     "text": "dropping.",
+     "start": 99.912,
+     "end": 100.268
+    },
+    {
+     "text": "Two.",
+     "start": 100.358,
+     "end": 100.744
+    },
+    {
+     "text": "One.",
+     "start": 100.744,
+     "end": 100.965
+    },
+    {
+     "text": "Zero.",
+     "start": 100.965,
+     "end": 101.406
+    }
+   ]
+  },
+  {
+   "id": "b32",
+   "text": "And the second his hit zero, mine stopped.",
+   "start": 101.806,
+   "end": 103.895,
+   "words": [
+    {
+     "text": "And",
+     "start": 101.806,
+     "end": 102.016
+    },
+    {
+     "text": "the",
+     "start": 102.016,
+     "end": 102.225
+    },
+    {
+     "text": "second",
+     "start": 102.225,
+     "end": 102.566
+    },
+    {
+     "text": "his",
+     "start": 102.566,
+     "end": 102.775
+    },
+    {
+     "text": "hit",
+     "start": 102.775,
+     "end": 102.985
+    },
+    {
+     "text": "zero,",
+     "start": 102.985,
+     "end": 103.325
+    },
+    {
+     "text": "mine",
+     "start": 103.325,
+     "end": 103.542
+    },
+    {
+     "text": "stopped.",
+     "start": 103.542,
+     "end": 103.895
+    }
+   ]
+  },
+  {
+   "id": "b32b",
+   "text": "The whole street was staring at me again.",
+   "start": 104.115,
+   "end": 105.864,
+   "words": [
+    {
+     "text": "The",
+     "start": 104.115,
+     "end": 104.292
+    },
+    {
+     "text": "whole",
+     "start": 104.292,
+     "end": 104.58
+    },
+    {
+     "text": "street",
+     "start": 104.58,
+     "end": 104.757
+    },
+    {
+     "text": "was",
+     "start": 104.757,
+     "end": 104.934
+    },
+    {
+     "text": "staring",
+     "start": 104.934,
+     "end": 105.222
+    },
+    {
+     "text": "at",
+     "start": 105.222,
+     "end": 105.399
+    },
+    {
+     "text": "me",
+     "start": 105.399,
+     "end": 105.576
+    },
+    {
+     "text": "again.",
+     "start": 105.576,
+     "end": 105.864
+    }
+   ]
+  },
+  {
+   "id": "b33",
+   "text": "Three thousand, six hundred and fifty. Ten whole years.",
+   "start": 106.164,
+   "end": 109.044,
+   "words": [
+    {
+     "text": "Three",
+     "start": 106.164,
+     "end": 106.633
+    },
+    {
+     "text": "thousand,",
+     "start": 106.633,
+     "end": 107.394
+    },
+    {
+     "text": "six",
+     "start": 107.484,
+     "end": 107.564
+    },
+    {
+     "text": "hundred",
+     "start": 107.564,
+     "end": 107.694
+    },
+    {
+     "text": "and",
+     "start": 107.694,
+     "end": 107.774
+    },
+    {
+     "text": "fifty.",
+     "start": 107.774,
+     "end": 107.904
+    },
+    {
+     "text": "Ten",
+     "start": 108.054,
+     "end": 108.327
+    },
+    {
+     "text": "whole",
+     "start": 108.327,
+     "end": 108.771
+    },
+    {
+     "text": "years.",
+     "start": 108.771,
+     "end": 109.044
+    }
+   ]
+  },
+  {
+   "id": "b34",
+   "text": "So whose days am I taking? And who is next?",
+   "start": 109.394,
+   "end": 111.707,
+   "words": [
+    {
+     "text": "So",
+     "start": 109.394,
+     "end": 109.694
+    },
+    {
+     "text": "whose",
+     "start": 109.694,
+     "end": 109.994
+    },
+    {
+     "text": "days",
+     "start": 109.994,
+     "end": 110.295
+    },
+    {
+     "text": "am",
+     "start": 110.295,
+     "end": 110.595
+    },
+    {
+     "text": "I",
+     "start": 110.595,
+     "end": 110.895
+    },
+    {
+     "text": "taking?",
+     "start": 110.895,
+     "end": 111.384
+    },
+    {
+     "text": "And",
+     "start": 111.454,
+     "end": 111.517
+    },
+    {
+     "text": "who",
+     "start": 111.517,
+     "end": 111.58
+    },
+    {
+     "text": "is",
+     "start": 111.58,
+     "end": 111.644
+    },
+    {
+     "text": "next?",
+     "start": 111.644,
+     "end": 111.707
+    }
+   ]
+  },
+  {
+   "id": "b35",
+   "text": "Part two is coming.",
+   "start": 112.307,
+   "end": 113.308,
+   "words": [
+    {
+     "text": "Part",
+     "start": 112.307,
+     "end": 112.524
+    },
+    {
+     "text": "two",
+     "start": 112.524,
+     "end": 112.74
+    },
+    {
+     "text": "is",
+     "start": 112.74,
+     "end": 112.956
+    },
+    {
+     "text": "coming.",
+     "start": 112.956,
+     "end": 113.308
+    }
+   ]
+  }
+ ]
+}

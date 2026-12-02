@@ -1,0 +1,213 @@
+{
+ "title": "Everyone Has a Number (Part 1, 2 min)",
+ "voice": "am_puck",
+ "speed": 1.04,
+ "lines": [
+  {
+   "id": "b1",
+   "text": "In this world, everyone is born with a number above their head.",
+   "pause": 0.22
+  },
+  {
+   "id": "b2",
+   "text": "It counts the days you have left.",
+   "pause": 0.22
+  },
+  {
+   "id": "b3",
+   "text": "When it hits zero, you die. No one has ever beaten it.",
+   "pause": 0.3
+  },
+  {
+   "id": "b4",
+   "text": "Most people have thousands of days. Some only have a few.",
+   "pause": 0.22
+  },
+  {
+   "id": "b4b",
+   "text": "Here, kids learn to read numbers before they learn to read words.",
+   "pause": 0.22
+  },
+  {
+   "id": "b5",
+   "text": "My dad's says twelve thousand. My mom's says sixteen thousand.",
+   "pause": 0.22
+  },
+  {
+   "id": "b6",
+   "text": "Old Mr. Hale across the street has three.",
+   "pause": 0.22
+  },
+  {
+   "id": "b7",
+   "text": "And mine? Mine has always said one.",
+   "pause": 0.3
+  },
+  {
+   "id": "b8",
+   "text": "One day left. Every single day of my life.",
+   "pause": 0.22
+  },
+  {
+   "id": "b8b",
+   "text": "Every birthday, every holiday, every hug felt like the last one.",
+   "pause": 0.22
+  },
+  {
+   "id": "b9",
+   "text": "Doctors ran every test they had. Nobody could explain it.",
+   "pause": 0.22
+  },
+  {
+   "id": "b10",
+   "text": "At school, they called me One Day Leo. Some kids even made bets on when I would drop.",
+   "pause": 0.22
+  },
+  {
+   "id": "b11",
+   "text": "My parents threw me a party every single day, just in case.",
+   "pause": 0.22
+  },
+  {
+   "id": "b12",
+   "text": "Every night, I said goodbye to my family, and I meant it.",
+   "pause": 0.22
+  },
+  {
+   "id": "b13",
+   "text": "And every morning, I woke up, and it still said one.",
+   "pause": 0.22
+  },
+  {
+   "id": "b13b",
+   "text": "Thirteen years. Almost five thousand mornings. Always one.",
+   "pause": 0.3
+  },
+  {
+   "id": "b14",
+   "text": "Until my thirteenth birthday.",
+   "pause": 0.3
+  },
+  {
+   "id": "b15",
+   "text": "Mom made my favorite cake. Dad lit thirteen candles.",
+   "pause": 0.22
+  },
+  {
+   "id": "b16",
+   "text": "I blew them out, and walked outside.",
+   "pause": 0.22
+  },
+  {
+   "id": "b17",
+   "text": "And my number hit ZERO.",
+   "pause": 0.4
+  },
+  {
+   "id": "b18",
+   "text": "The whole street went quiet.",
+   "pause": 0.22
+  },
+  {
+   "id": "b19",
+   "text": "A car stopped in the middle of the road. Neighbors came out of their houses just to look at me.",
+   "pause": 0.22
+  },
+  {
+   "id": "b20",
+   "text": "My mom dropped her coffee. My dad just held me.",
+   "pause": 0.22
+  },
+  {
+   "id": "b20b",
+   "text": "Everyone was just waiting for me to fall down.",
+   "pause": 0.22
+  },
+  {
+   "id": "b21",
+   "text": "Mr. Hale stared at me from his porch, and whispered, it's never wrong.",
+   "pause": 0.22
+  },
+  {
+   "id": "b22",
+   "text": "So I sat on the porch, and I waited.",
+   "pause": 0.22
+  },
+  {
+   "id": "b23",
+   "text": "Morning turned into afternoon. Mom held my hand. Dad kept checking the clock.",
+   "pause": 0.22
+  },
+  {
+   "id": "b24",
+   "text": "Afternoon turned into night. Nothing happened.",
+   "pause": 0.4
+  },
+  {
+   "id": "b25",
+   "text": "Then, at exactly midnight, my number moved.",
+   "pause": 0.22
+  },
+  {
+   "id": "b26",
+   "text": "Not down. UP.",
+   "pause": 0.25
+  },
+  {
+   "id": "b27",
+   "text": "One. Two. Three. And it kept going.",
+   "pause": 0.22
+  },
+  {
+   "id": "b28",
+   "text": "Ten. Fifty. A hundred. Faster and faster.",
+   "pause": 0.22
+  },
+  {
+   "id": "b29",
+   "text": "My parents ran outside. Nobody had ever seen a number go up.",
+   "pause": 0.22
+  },
+  {
+   "id": "b29b",
+   "text": "Mom grabbed my face. Dad was shaking.",
+   "pause": 0.22
+  },
+  {
+   "id": "b30",
+   "text": "Then we heard a scream from across the street.",
+   "pause": 0.3
+  },
+  {
+   "id": "b31",
+   "text": "Mr. Hale's number was dropping. Two. One. Zero.",
+   "pause": 0.4
+  },
+  {
+   "id": "b32",
+   "text": "And the second his hit zero, mine stopped.",
+   "pause": 0.22
+  },
+  {
+   "id": "b32b",
+   "text": "The whole street was staring at me again.",
+   "pause": 0.3
+  },
+  {
+   "id": "b33",
+   "text": "Three thousand, six hundred and fifty. Ten whole years.",
+   "pause": 0.35,
+   "say": "Three thousand, six hundred and fifty. Ten whole years."
+  },
+  {
+   "id": "b34",
+   "text": "So whose days am I taking? And who is next?",
+   "pause": 0.6
+  },
+  {
+   "id": "b35",
+   "text": "Part two is coming.",
+   "pause": 0.8
+  }
+ ]
+}
