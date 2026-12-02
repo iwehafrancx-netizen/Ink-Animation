@@ -29,7 +29,7 @@ const fmt = (n: number) => Math.floor(n).toLocaleString('en-US');
 
 // ---------------------------------------------------------------- decals (flat pictures drawn with a pen)
 const decal = (key: string, w: number, h: number, draw: (c: CanvasRenderingContext2D, W: number, H: number) => void) => tex(`ist-${key}`, w, h, draw);
-const Decal: React.FC<{p: V3; r?: V3; s: [number, number]; t: THREE.Texture; basic?: boolean}> = ({p, r, s, t, basic}) => (
+export const Decal: React.FC<{p: V3; r?: V3; s: [number, number]; t: THREE.Texture; basic?: boolean}> = ({p, r, s, t, basic}) => (
 	<mesh position={p} rotation={r} scale={[s[0], s[1], 1]}>
 		<planeGeometry args={[1, 1]} />
 		{basic ? <meshBasicMaterial map={t} transparent toneMapped={false} /> : <meshLambertMaterial map={t} transparent polygonOffset polygonOffsetFactor={-2} />}
@@ -37,7 +37,7 @@ const Decal: React.FC<{p: V3; r?: V3; s: [number, number]; t: THREE.Texture; bas
 );
 
 export type Face = 'neutral' | 'smile' | 'sad' | 'shock' | 'cry' | 'creepy' | 'worried' | 'blink' | 'laugh' | 'confused' | 'whisper' | 'sleep';
-const faceTex = (f: Face, mustache = false) =>
+export const faceTex = (f: Face, mustache = false) =>
 	decal(`face-${f}-${mustache}`, 256, 256, (c, W) => {
 		c.clearRect(0, 0, W, W);
 		c.lineCap = 'round';
@@ -316,7 +316,7 @@ const glowTex = () =>
 		c.fillStyle = g;
 		c.fillRect(0, 0, W, W);
 	});
-const NumberTag: React.FC<{text: string; col: string; p: V3; glow?: number; scale?: number}> = ({text, col, p, glow = 0, scale = 1}) => (
+export const NumberTag: React.FC<{text: string; col: string; p: V3; glow?: number; scale?: number}> = ({text, col, p, glow = 0, scale = 1}) => (
 	<group position={p}>
 		{glow > 0 && (
 			<sprite scale={[1.5 * scale, 1.5 * scale, 1]}>
@@ -558,13 +558,13 @@ const skyTex = (tod: Tod) =>
 			c.fill();
 		}
 	});
-const SkyDome: React.FC<{tod: Tod}> = ({tod}) => (
+export const SkyDome: React.FC<{tod: Tod}> = ({tod}) => (
 	<mesh scale={260} rotation={[0, 0.6, 0]}>
 		<sphereGeometry args={[1, 32, 16]} />
 		<meshBasicMaterial map={skyTex(tod)} side={THREE.BackSide} fog={false} toneMapped={false} />
 	</mesh>
 );
-const Lights: React.FC<{tod: Tod; focus: V3; area?: number}> = ({tod, focus, area = 9}) => {
+export const Lights: React.FC<{tod: Tod; focus: V3; area?: number}> = ({tod, focus, area = 9}) => {
 	const {gl} = useThree();
 	const target = useMemo(() => new THREE.Object3D(), []);
 	useLayoutEffect(() => {
