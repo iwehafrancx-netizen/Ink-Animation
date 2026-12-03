@@ -311,11 +311,13 @@ KITCHEN.lilyGrandma = addLife(KITCHEN.lilyGrandma, END, {pool: EAT, mode: 'eat',
 KITCHEN.mayorSam = addLife(KITCHEN.mayorSam, END, {pool: EAT, mode: 'eat', only: [W('n19@3', 'n19@11'), W('n20@6', 'l02')], seed: 'msEat'});
 const ALL = {STREET, ROOM, SCHOOL, MAYOR_ROOM, KITCHEN};
 const EXTRA = /^(w|lg|b|bg|nb)\d/;
+/** only people just passing through / in the background may be left out of a shot (never the group a shot is about) */
+const PASSERBY = /^(w|bg)\d/;
 const CALM: LifeAct[] = STAND.filter((x) => typeof x.pose !== 'string' || ['chinScratch', 'cross', 'hipsIK', 'thinkIK', 'talkR', 'talkL'].includes(x.pose)).map((x) => ({...x, face: undefined}));
 const CALM_SIT: LifeAct[] = SITTING.filter((x) => x.face !== 'laugh').map((x) => ({...x, face: undefined}));
 // LIFE (user, Dec 3): every person on screen is always doing something, even when the voice talks about someone else.
 // Scripted story keys win; addLife fills only the quiet gaps. Lying sleepers and the scripted heroes are left alone.
-const NO_LIFE = new Set(['ROOM.sam', 'ROOM.mayorSam', 'MAYOR_ROOM.samMayor', 'MAYOR_ROOM.mayor', 'MAYOR_ROOM.mayorPast', 'STREET.samMayor', 'STREET.bg2', 'STREET.bg3', 'STREET.bg4']);
+const NO_LIFE = new Set(['ROOM.sam', 'ROOM.mayorSam', 'MAYOR_ROOM.samMayor', 'MAYOR_ROOM.mayor', 'MAYOR_ROOM.mayorPast', 'STREET.samMayor', 'STREET.bg2', 'STREET.bg3', 'STREET.bg4', 'STREET.chefSam', 'STREET.grandmaSam', 'STREET.docSam']);
 for (const [place, cast] of Object.entries(ALL) as [string, Record<string, Act>][]) {
 	for (const [id, a] of Object.entries(cast)) {
 		if (NO_LIFE.has(`${place}.${id}`)) continue;
@@ -375,7 +377,7 @@ const blockersOf = (place: Place, stations: Station[], win: [number, number]) =>
 	for (let t = win[0]; t < win[1]; t += 0.2) {
 		const cam = droneAt(stations, t);
 		for (const [id, a] of Object.entries(ALL[place])) {
-			if (!EXTRA.test(id) || out.has(id)) continue;
+			if (!PASSERBY.test(id) || out.has(id)) continue;
 			const st = actorState(a, t);
 			if (st.visible && blocksLens(cam, st.pos, STUD * (a.size ?? 1) * 4.6)) out.add(id);
 		}
@@ -389,7 +391,7 @@ const Cast: React.FC<{place: Place; t: number; hide?: string[]; cam?: CamPose; b
 			if (hide.includes(id)) return null;
 			const st = actorState(a, t);
 			if (!st.visible) return null;
-			if (blockers?.has(id) || (cam && EXTRA.test(id) && blocksLens(cam, st.pos, STUD * (a.size ?? 1) * 4.6))) return null;
+			if (blockers?.has(id)) return null;
 			const P = POSES[place][id];
 			return (
 				<RigAvatar
@@ -587,7 +589,8 @@ const STREET_5 = [
 	st('n22', H('sam', 'n22@2', 0.05), yE + 0.55, 6, 3.0, {fov: 52}),
 	st('n22@9', H('chefSam', 'n22@10', 0), yE + 0.45, 6, 3.0, {fly: 0.7}),
 	st('n22@11', H('grandmaSam', 'n22@12', 0), yE + 0.4, 6, 3.0, {fly: 0.6}),
-	st('n22@13', H('docSam', 'n22@15', 0), yE + 0.35, 6, 2.8, {fly: 0.6}),
+	st('n22@13', H('docSam', 'n22@15', 0), yE + 0.35, 6, 2.8, {fly: 0.6, drift: 0}),
+	st('n22@18', H('docSam', 'n22@18', -0.2), yE + 0.3, 8, 3.4, {fly: 0.5, drift: 0}),
 ];
 const STREET_6 = [
 	st('n24', H('sam', 'n24@1', 0.05), yE + 0.6, 6, 2.9, {fov: 52}),
@@ -625,7 +628,7 @@ const MAYOR_1 = [
 	st('n14@13', [1.2, 2.0, -3.17], -0.35, 4, 2.2, {cut: true}),
 	st('n14@24', [1.2, 2.0, -3.17], -0.3, 2, 1.3, {fly: 0.6, creep: 0}),
 	st('n15', MR('samMayor', 'n15@2', 0), 0.25, 6, 2.6, {fly: 0.9}),
-	st('n15@9', [0.8, 1.3, -1.5], 0.45, 18, 4.2, {fly: 1.2}),
+	st('n15@9', MR('samMayor', 'n15@10', -0.1), 0.3, 14, 3.4, {fly: 1.0}),
 	st('n16', MR('samMayor', 'n16@1', 0), 0.0, 6, 2.2, {fly: 1.0}),
 	st('n16@10', MR('mayorPast', 'n16@11', 0), 0.3, 8, 2.4, {cut: true, creep: 0.12}),
 	st('n17', MR('samMayor', 'n17', 0), 0.1, 6, 2.3, {cut: true}),
