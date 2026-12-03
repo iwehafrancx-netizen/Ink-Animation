@@ -24,6 +24,9 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   music-box notes. Recipe: `tools/town1_sound_real.py`.
 - After EVERY finished video send a list of next stories (title + opening line); when the user picks one, write the
   COMPLETE story (any length) and make it.
+- **Dec 3 study (read before every episode): `docs/in_this_town_study.md`.** User: bodies must BEND (elbows, knees, waist,
+  head turns), the camera MOVES between people (orbit, swing round to someone behind, fly up/down between heights, slide,
+  pull back) instead of cutting; cuts only sometimes; tiny details. Voice A for every episode.
 - Never let walkers/props cross the camera; check that faces are seen from the front (no backs of heads) on a preview sheet.
 
 ## OLDER STYLE (Nov 2026): "ink explainer" (user's reference channel: hand-drawn-looking 3D object explainers)
