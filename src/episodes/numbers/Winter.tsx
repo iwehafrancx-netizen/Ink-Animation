@@ -22,7 +22,7 @@ export const LEO_DOOR: V3 = [LEO_FRONT - 0.3, 0.36, 0];
 export const LEO_STEP: V3 = [LEO_FRONT - 1.05, 0.2, 0];
 
 // ---------------------------------------------------------------- textures
-const noise = (c: CanvasRenderingContext2D, W: number, H: number, n: number, a: number, col: string) => {
+export const noise = (c: CanvasRenderingContext2D, W: number, H: number, n: number, a: number, col: string) => {
 	c.fillStyle = col;
 	for (let i = 0; i < n; i++) {
 		c.globalAlpha = Math.random() * a;
@@ -58,7 +58,7 @@ const roadTex = (rep: [number, number]) =>
 		c.fillStyle = '#e8d36a';
 		for (let y = 0; y < H; y += 128) c.fillRect(W / 2 - 5, y + 20, 10, 70);
 	}, rep);
-const sidingTex = (col: string, rep: [number, number]) =>
+export const sidingTex = (col: string, rep: [number, number]) =>
 	ctex(`siding${col}`, 256, 256, (c, W, H) => {
 		c.fillStyle = col;
 		c.fillRect(0, 0, W, H);
@@ -72,7 +72,7 @@ const sidingTex = (col: string, rep: [number, number]) =>
 		}
 		noise(c, W, H, 1500, 0.12, '#000');
 	}, rep);
-const shingleTex = (rep: [number, number]) =>
+export const shingleTex = (rep: [number, number]) =>
 	ctex('shingle', 256, 256, (c, W, H) => {
 		c.fillStyle = '#6d3b33';
 		c.fillRect(0, 0, W, H);
@@ -82,7 +82,7 @@ const shingleTex = (rep: [number, number]) =>
 				c.fillRect(x + 1, y + 1, 30, 22);
 			}
 	}, rep);
-const plankTex = (key: string, base: string, rep: [number, number]) =>
+export const plankTex = (key: string, base: string, rep: [number, number]) =>
 	ctex(`plank${key}`, 256, 256, (c, W, H) => {
 		c.fillStyle = base;
 		c.fillRect(0, 0, W, H);
@@ -95,7 +95,7 @@ const plankTex = (key: string, base: string, rep: [number, number]) =>
 			}
 		}
 	}, rep);
-const wallpaper = (key: string, a: string, b: string, rep: [number, number]) =>
+export const wallpaper = (key: string, a: string, b: string, rep: [number, number]) =>
 	ctex(`wp${key}`, 128, 128, (c, W, H) => {
 		c.fillStyle = a;
 		c.fillRect(0, 0, W, H);
@@ -103,7 +103,7 @@ const wallpaper = (key: string, a: string, b: string, rep: [number, number]) =>
 		for (let x = 0; x < W; x += 32) c.fillRect(x, 0, 12, H);
 		noise(c, W, H, 400, 0.08, '#000');
 	}, rep);
-const tm = (key: string, t: THREE.Texture, rough = 0.85) => mat(`tm${key}`, () => new THREE.MeshStandardMaterial({map: t, roughness: rough}));
+export const tm = (key: string, t: THREE.Texture, rough = 0.85) => mat(`tm${key}`, () => new THREE.MeshStandardMaterial({map: t, roughness: rough}));
 
 // ---------------------------------------------------------------- pieces
 export const Smoke: React.FC<{p: V3; t: number}> = ({p, t}) => (
@@ -135,7 +135,7 @@ const Lights: React.FC<{from: V3; to: V3; n: number; t: number}> = ({from, to, n
 		})}
 	</>
 );
-const Window: React.FC<{p: V3; w?: number; h?: number; night: number}> = ({p, w = 1.3, h = 1.4, night}) => {
+export const Window: React.FC<{p: V3; w?: number; h?: number; night: number}> = ({p, w = 1.3, h = 1.4, night}) => {
 	const warm = new THREE.Color('#ffd28a').multiplyScalar(0.6 + night * 1.3).toArray() as [number, number, number];
 	return (
 		<group position={p}>
@@ -368,7 +368,7 @@ export const WinterStreet: React.FC<{t: number; night: number; leoDoor?: number;
 );
 
 // ---------------------------------------------------------------- interiors (film sets, open towards +z)
-const Room: React.FC<{w: number; d: number; h: number; wall: THREE.Material; floor: THREE.Material; closed?: boolean; children?: React.ReactNode}> = ({w, d, h, wall, floor, closed, children}) => (
+export const Room: React.FC<{w: number; d: number; h: number; wall: THREE.Material; floor: THREE.Material; closed?: boolean; children?: React.ReactNode}> = ({w, d, h, wall, floor, closed, children}) => (
 	<group>
 		<B p={[0, -0.05, 0]} s={[w + 6, 0.1, d + 6]} m={floor} round={0.005} />
 		<B p={[0, h / 2, -d / 2]} s={[w, h, 0.2]} m={wall} round={0.005} />
@@ -439,7 +439,7 @@ export const Fireplace: React.FC<{p: V3; t: number}> = ({p, t}) => (
 		</mesh>
 	</group>
 );
-const Frame: React.FC<{p: V3; col: string; w?: number; h?: number}> = ({p, col, w = 0.7, h = 0.55}) => (
+export const Frame: React.FC<{p: V3; col: string; w?: number; h?: number}> = ({p, col, w = 0.7, h = 0.55}) => (
 	<group position={p}>
 		<B p={[0, 0, 0]} s={[w, h, 0.05]} m={std('#6a4428', 0.6)} />
 		<mesh position={[0, 0, 0.03]} material={std(col, 0.8)}>

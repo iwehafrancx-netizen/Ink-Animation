@@ -26,6 +26,7 @@ import {RBTEST2_FRAMES, RbTest2} from './episodes/rbtest2/RbTest2';
 import {RIGTEST_FRAMES, RigTest} from './episodes/rigtest/RigTest';
 import {MODELTEST_FRAMES, ModelTest} from './episodes/modeltest/ModelTest';
 import {NUMBERS_FRAMES, Numbers} from './episodes/numbers/Numbers';
+import {SWAP_FRAMES, Swap} from './episodes/swap/Swap';
 import {RBTEST_FRAMES, RbTest} from './episodes/rbtest/RbTest';
 import {AVTEST_FRAMES, AvatarTest} from './episodes/inkstory/AvatarTest';
 import {INKSTORY_FRAMES, InkStory} from './episodes/inkstory/InkStory';
@@ -59,6 +60,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="InkStory" component={InkStory} durationInFrames={INKSTORY_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="AvatarTest" component={AvatarTest} durationInFrames={AVTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Numbers" component={Numbers} durationInFrames={NUMBERS_FRAMES} fps={30} width={1080} height={1920} />
+		<Composition id="Swap" component={Swap} durationInFrames={SWAP_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="RbTest" component={RbTest} durationInFrames={RBTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="RbTest2" component={RbTest2} durationInFrames={RBTEST2_FRAMES} fps={30} width={1080} height={1920} />
 t	<Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1080} height={1920} />

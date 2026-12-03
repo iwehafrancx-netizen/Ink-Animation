@@ -131,7 +131,7 @@ const STREET: Record<string, Act> = {
 	mom: {
 		avatar: 'mom', fs: 'mom', start: M_YARD, yaw0: toRoadE + 0.1, num: fixed('16,212'), lines: ['m01', 'm02'],
 		vis: [STREET_A, W('m01', 'n14'), W('m02', 'n17')],
-		moves: [tp('m01', L_DOOR), mv('m01', 'm01@4', [8.4, G, -0.5], true), tp('m02', [9.25, 0.36, -0.4])],
+		moves: [tp('m01', L_DOOR), mv('m01', 'm01@4', [8.4, G, -0.5], true), tp('m02', [8.75, 0.36, -0.5])],
 		turns: [tn('n03@9', toRoadE + 0.5), tn('n04@3', toRoadW), tn('m01@4', yawTo([8.4, G, -0.5], L_OUT)), tn('m02', toRoadE + 0.3)],
 		keys: [k(0, 'idle'), k('n03@9', 'hipsIK'), k('n03@12', 'idle'), k('m01', 'holdOne'), k('m01@4', 'reach'), k('n13@1', 'shock', 'pop'), k('n13@4', 'cheeks'), k('m02', 'mouthCover', 'pop'), k('m02@1', 'point', 'pop')],
 		faces: [f(0, 'smile'), f('n04', 'neutral'), f('m01', 'scared'), f('n13', 'cry'), f('m02', 'shock')],
@@ -155,7 +155,7 @@ const STREET: Record<string, Act> = {
 	rosa: {avatar: 'rosa', fs: 'crowd', start: [4.3, 0.12, 9], yaw0: PI, num: fixed('2'), vis: [STREET_A], moves: [mv(0, 'n02@12', [4.3, 0.12, 3.4]), mv('n02@14', 'n07', [4.3, 0.12, 16])], turns: [tn('n02@14', 0)], keys: [k(0, 'idle'), k('n02@7', 'sad')], faces: [f(0, 'sad')]},
 	tess: {avatar: 'tess', fs: 'crowd', start: [-4.4, 0.12, 14], yaw0: PI, num: fixed('31,870'), vis: [STREET_A], moves: [mv(0, 'n07', [-4.4, 0.12, -6])], keys: [k(0, 'idle')], faces: [f(0, 'neutral')]},
 	nb1: {avatar: 'fogg', fs: 'crowd', start: [-9.5, 0.36, -17], yaw0: PI / 2, num: fixed('7,233'), vis: [W('n12@14', 'n14')], moves: [mv('n12@14', 'n12@18', [-6.8, G, -15])], turns: [tn('n12@19', yawTo([-6.8, G, -15], L_OUT))], keys: [k(0, 'idle'), k('n12@20', 'shock', 'pop')], faces: [f(0, 'shock')]},
-	nb2: {avatar: 'grandma', fs: 'crowd', start: [9.5, 0.36, -17], yaw0: -PI / 2, num: fixed('1,402'), vis: [W('n12@14', 'n14'), W('n21', END)], moves: [mv('n12@15', 'n12@19', [7.0, G, -14.5]), tp('n21', [5.0, 0.12, -8.0])], turns: [tn('n12@19', yawTo([7.0, G, -14.5], L_OUT)), tn('n21', 0.3)], keys: [k(0, 'idle'), k('n12@21', 'mouthCover', 'pop'), k('n21', 'idle'), k('n21@17', 'wave')], faces: [f(0, 'shock'), f('n21', 'sad')]},
+	nb2: {avatar: 'grandma', fs: 'crowd', start: [9.5, 0.36, -17], yaw0: -PI / 2, num: fixed('1,402'), vis: [W('n12@14', 'n14'), W('n21', END)], moves: [mv('n12@15', 'n12@19', [7.0, G, -14.5]), tp('n21', [-4.4, 0.12, -9.0])], turns: [tn('n12@19', yawTo([7.0, G, -14.5], L_OUT)), tn('n21', 1.1)], keys: [k(0, 'idle'), k('n12@21', 'mouthCover', 'pop'), k('n21', 'idle'), k('n21@17', 'wave')], faces: [f(0, 'shock'), f('n21', 'sad')]},
 	nb3: {avatar: 'pizza_guy', fs: 'crowd', start: [-9.5, 0.36, 17], yaw0: PI / 2, num: fixed('14,950'), vis: [W('n12@14', 'n14')], moves: [mv('n12@14', 'n12@18', [-7.0, G, 14.5])], turns: [tn('n12@19', yawTo([-7.0, G, 14.5], L_OUT))], keys: [k(0, 'idle'), k('n12@20', 'sad')], faces: [f(0, 'sad')]},
 };
 
@@ -421,10 +421,10 @@ const STREET_4 = [
 	st('l01', H('leo', 'l01@1', 0), -1.44, 6, 2.5, {fly: 0.8}),
 	st('h03', H('hale', 'h03', 0), yW - 0.5, 4, 3.0, {fly: 1.0, lift: 0.5}),
 	st('h03@8', H('hale', 'h03@8', 0), yW + 0.2, 10, 3.4, {fly: 3.0, drift: 2}),
-	st('h04', H('leo', 'h04@2', 0), -1.4, 6, 2.4, {fly: 1.0}),
+	st('h04', H('leo', 'h04@2', -0.1), -0.75, -8, 2.3, {cut: true}),
 	st('n19', H('hale', 'n19', 0.55), yW + 0.9, 2, 2.2, {fly: 0.8}),
 	st('n19@6', H('hale', 'n19@6', 0), yW + 0.15, 6, 1.7, {fly: 1.4, creep: 0.12}),
-	st('n20', H('leo', 'n20', 0.45), -1.3, 2, 2.0, {fly: 1.2}),
+	st('n20', H('leo', 'n20', -0.05), -0.55, 1, 2.6, {cut: true, fov: 48}),
 	st('n20@9', [-9.6, 1.2, 0.6], 0.9, 30, 7.5, {fly: 1.8}),
 ];
 const WALK_END: Station[] = Array.from({length: 8}, (_, i) => {
