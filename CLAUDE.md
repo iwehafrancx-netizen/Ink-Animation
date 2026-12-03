@@ -17,6 +17,10 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   camera always drifting, punch on beats, shake only on screams. Captions: small bold 1-3 words lower third, key word yellow.
 - Story format: "In this town/world, ..." rule in line 1, "You see," explains it, kid hero who is the odd one out,
   "Until one day...", twist that uses the rule cleverly, ~100-150 s, dialogue lines get their own voices (mouths move).
+- Voice (user, Dec 3): the "tiny" fast narrator like the hits: make with Kokoro, then `asetrate=sr*1.35,atempo=1.08`
+  (pitch ~+5 semitones, ~4.2 words/s) and scale every timing by 1/(1.35*1.08). Example: `public/town1`.
+- After EVERY finished video send a list of next stories (title + opening line); when the user picks one, write the
+  COMPLETE story (any length) and make it.
 - Never let walkers/props cross the camera; check that faces are seen from the front (no backs of heads) on a preview sheet.
 
 ## OLDER STYLE (Nov 2026): "ink explainer" (user's reference channel: hand-drawn-looking 3D object explainers)

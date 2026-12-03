@@ -1,2236 +1,2236 @@
 {
- "duration": 136.953,
+ "duration": 93.932,
  "lines": [
   {
    "id": "n01",
    "text": "In this town, everyone is born with a number above their head.",
-   "start": 0.25,
-   "end": 3.812,
+   "start": 0.171,
+   "end": 2.615,
    "words": [
     {
      "text": "In",
-     "start": 0.25,
-     "end": 0.346
+     "start": 0.171,
+     "end": 0.237
     },
     {
      "text": "this",
-     "start": 0.356,
-     "end": 0.548
+     "start": 0.244,
+     "end": 0.376
     },
     {
      "text": "town,",
-     "start": 0.557,
-     "end": 1.047
+     "start": 0.382,
+     "end": 0.718
     },
     {
      "text": "everyone",
-     "start": 1.287,
-     "end": 1.71
+     "start": 0.883,
+     "end": 1.173
     },
     {
      "text": "is",
-     "start": 1.719,
-     "end": 1.835
+     "start": 1.179,
+     "end": 1.259
     },
     {
      "text": "born",
-     "start": 1.844,
-     "end": 2.257
+     "start": 1.265,
+     "end": 1.548
     },
     {
      "text": "with",
-     "start": 2.267,
-     "end": 2.392
+     "start": 1.555,
+     "end": 1.641
     },
     {
      "text": "a",
-     "start": 2.401,
-     "end": 2.451
+     "start": 1.647,
+     "end": 1.681
     },
     {
      "text": "number",
-     "start": 2.449,
-     "end": 2.824
+     "start": 1.68,
+     "end": 1.937
     },
     {
      "text": "above",
-     "start": 2.834,
-     "end": 3.102
+     "start": 1.944,
+     "end": 2.128
     },
     {
      "text": "their",
-     "start": 3.112,
-     "end": 3.256
+     "start": 2.134,
+     "end": 2.233
     },
     {
      "text": "head.",
-     "start": 3.266,
-     "end": 3.631
+     "start": 2.24,
+     "end": 2.49
     }
    ]
   },
   {
    "id": "n02",
    "text": "It counts the days you have left. When it hits zero, you die. No one has ever beaten it.",
-   "start": 4.032,
-   "end": 9.13,
+   "start": 2.765,
+   "end": 6.262,
    "words": [
     {
      "text": "It",
-     "start": 4.052,
-     "end": 4.375
+     "start": 2.779,
+     "end": 3.001
     },
     {
      "text": "counts",
-     "start": 4.375,
-     "end": 4.698
+     "start": 3.001,
+     "end": 3.222
     },
     {
      "text": "the",
-     "start": 4.698,
-     "end": 4.768
+     "start": 3.222,
+     "end": 3.27
     },
     {
      "text": "days",
-     "start": 4.777,
-     "end": 5.087
+     "start": 3.276,
+     "end": 3.489
     },
     {
      "text": "you",
-     "start": 5.096,
-     "end": 5.193
+     "start": 3.495,
+     "end": 3.562
     },
     {
      "text": "have",
-     "start": 5.193,
-     "end": 5.551
+     "start": 3.562,
+     "end": 3.807
     },
     {
      "text": "left.",
-     "start": 5.551,
-     "end": 5.909
+     "start": 3.807,
+     "end": 4.053
     },
     {
      "text": "When",
-     "start": 5.909,
-     "end": 6.068
+     "start": 4.053,
+     "end": 4.162
     },
     {
      "text": "it",
-     "start": 6.077,
-     "end": 6.139
+     "start": 4.168,
+     "end": 4.211
     },
     {
      "text": "hits",
-     "start": 6.147,
-     "end": 6.457
+     "start": 4.216,
+     "end": 4.429
     },
     {
      "text": "zero,",
-     "start": 6.466,
-     "end": 6.846
+     "start": 4.435,
+     "end": 4.695
     },
     {
      "text": "you",
-     "start": 6.855,
-     "end": 6.97
+     "start": 4.702,
+     "end": 4.781
     },
     {
      "text": "die.",
-     "start": 6.979,
-     "end": 7.333
+     "start": 4.787,
+     "end": 5.029
     },
     {
      "text": "No",
-     "start": 7.598,
-     "end": 7.757
+     "start": 5.211,
+     "end": 5.32
     },
     {
      "text": "one",
-     "start": 7.765,
-     "end": 7.969
+     "start": 5.326,
+     "end": 5.466
     },
     {
      "text": "has",
-     "start": 7.978,
-     "end": 8.111
+     "start": 5.472,
+     "end": 5.563
     },
     {
      "text": "ever",
-     "start": 8.119,
-     "end": 8.313
+     "start": 5.569,
+     "end": 5.702
     },
     {
      "text": "beaten",
-     "start": 8.323,
-     "end": 8.694
+     "start": 5.709,
+     "end": 5.963
     },
     {
      "text": "it.",
-     "start": 8.694,
-     "end": 9.065
+     "start": 5.963,
+     "end": 6.217
     }
    ]
   },
   {
    "id": "n03",
    "text": "My dad's number says twelve thousand. My mom's says sixteen thousand. My little sister Zoe's says twenty-five thousand, and she won't stop bragging about it.",
-   "start": 9.43,
-   "end": 18.85,
+   "start": 6.468,
+   "end": 12.929,
    "words": [
     {
      "text": "My",
-     "start": 9.455,
-     "end": 9.564
+     "start": 6.485,
+     "end": 6.56
     },
     {
      "text": "dad's",
-     "start": 9.574,
-     "end": 9.994
+     "start": 6.567,
+     "end": 6.855
     },
     {
      "text": "number",
-     "start": 10.004,
-     "end": 10.283
+     "start": 6.861,
+     "end": 7.053
     },
     {
      "text": "says",
-     "start": 10.293,
-     "end": 10.573
+     "start": 7.06,
+     "end": 7.252
     },
     {
      "text": "twelve",
-     "start": 10.583,
-     "end": 10.942
+     "start": 7.259,
+     "end": 7.505
     },
     {
      "text": "thousand.",
-     "start": 10.952,
-     "end": 11.541
+     "start": 7.512,
+     "end": 7.916
     },
     {
      "text": "My",
-     "start": 11.93,
-     "end": 12.069
+     "start": 8.182,
+     "end": 8.278
     },
     {
      "text": "mom's",
-     "start": 12.069,
-     "end": 12.529
+     "start": 8.278,
+     "end": 8.593
     },
     {
      "text": "says",
-     "start": 12.529,
-     "end": 12.768
+     "start": 8.593,
+     "end": 8.757
     },
     {
      "text": "sixteen",
-     "start": 12.778,
-     "end": 13.268
+     "start": 8.764,
+     "end": 9.1
     },
     {
      "text": "thousand.",
-     "start": 13.278,
-     "end": 13.907
+     "start": 9.107,
+     "end": 9.538
     },
     {
      "text": "My",
-     "start": 14.366,
-     "end": 14.486
+     "start": 9.853,
+     "end": 9.936
     },
     {
      "text": "little",
-     "start": 14.496,
-     "end": 14.725
+     "start": 9.942,
+     "end": 10.099
     },
     {
      "text": "sister",
-     "start": 14.725,
-     "end": 15.17
+     "start": 10.099,
+     "end": 10.405
     },
     {
      "text": "Zoe's",
-     "start": 15.17,
-     "end": 15.614
+     "start": 10.405,
+     "end": 10.709
     },
     {
      "text": "says",
-     "start": 15.614,
-     "end": 15.863
+     "start": 10.709,
+     "end": 10.88
     },
     {
      "text": "twenty-five",
-     "start": 15.863,
-     "end": 16.532
+     "start": 10.88,
+     "end": 11.339
     },
     {
      "text": "thousand,",
-     "start": 16.532,
-     "end": 17.131
+     "start": 11.339,
+     "end": 11.75
     },
     {
      "text": "and",
-     "start": 17.141,
-     "end": 17.24
+     "start": 11.757,
+     "end": 11.824
     },
     {
      "text": "she",
-     "start": 17.25,
-     "end": 17.36
+     "start": 11.831,
+     "end": 11.907
     },
     {
      "text": "won't",
-     "start": 17.37,
-     "end": 17.64
+     "start": 11.914,
+     "end": 12.099
     },
     {
      "text": "stop",
-     "start": 17.65,
-     "end": 17.949
+     "start": 12.106,
+     "end": 12.311
     },
     {
      "text": "bragging",
-     "start": 17.959,
-     "end": 18.409
+     "start": 12.318,
+     "end": 12.626
     },
     {
      "text": "about",
-     "start": 18.419,
-     "end": 18.728
+     "start": 12.633,
+     "end": 12.845
     },
     {
      "text": "it.",
-     "start": 18.738,
-     "end": 18.788
+     "start": 12.852,
+     "end": 12.886
     }
    ]
   },
   {
    "id": "z01",
    "text": "I'm gonna live forever!",
-   "start": 19.07,
-   "end": 20.391,
+   "start": 13.08,
+   "end": 13.986,
    "words": [
     {
      "text": "I'm",
-     "start": 19.092,
-     "end": 19.299
+     "start": 13.095,
+     "end": 13.237
     },
     {
      "text": "gonna",
-     "start": 19.299,
-     "end": 19.551
+     "start": 13.237,
+     "end": 13.409
     },
     {
      "text": "live",
-     "start": 19.551,
-     "end": 19.801
+     "start": 13.409,
+     "end": 13.581
     },
     {
      "text": "forever!",
-     "start": 19.801,
-     "end": 20.324
+     "start": 13.581,
+     "end": 13.94
     }
    ]
   },
   {
    "id": "n04",
    "text": "Old Mr. Hale across the street has three. His number has said three for as long as I can remember.",
-   "start": 20.691,
-   "end": 26.984,
+   "start": 14.191,
+   "end": 18.508,
    "words": [
     {
      "text": "Old",
-     "start": 20.711,
-     "end": 20.929
+     "start": 14.205,
+     "end": 14.355
     },
     {
      "text": "Mr.",
-     "start": 20.939,
-     "end": 21.415
+     "start": 14.361,
+     "end": 14.688
     },
     {
      "text": "Hale",
-     "start": 21.78,
-     "end": 22.117
+     "start": 14.938,
+     "end": 15.169
     },
     {
      "text": "across",
-     "start": 22.127,
-     "end": 22.474
+     "start": 15.176,
+     "end": 15.414
     },
     {
      "text": "the",
-     "start": 22.484,
-     "end": 22.553
+     "start": 15.421,
+     "end": 15.468
     },
     {
      "text": "street",
-     "start": 22.563,
-     "end": 22.919
+     "start": 15.475,
+     "end": 15.719
     },
     {
      "text": "has",
-     "start": 22.929,
-     "end": 23.157
+     "start": 15.726,
+     "end": 15.883
     },
     {
      "text": "three.",
-     "start": 23.167,
-     "end": 23.603
+     "start": 15.89,
+     "end": 16.189
     },
     {
      "text": "His",
-     "start": 23.999,
-     "end": 24.137
+     "start": 16.46,
+     "end": 16.555
     },
     {
      "text": "number",
-     "start": 24.147,
-     "end": 24.454
+     "start": 16.562,
+     "end": 16.772
     },
     {
      "text": "has",
-     "start": 24.464,
-     "end": 24.574
+     "start": 16.779,
+     "end": 16.855
     },
     {
      "text": "said",
-     "start": 24.583,
-     "end": 24.861
+     "start": 16.861,
+     "end": 17.051
     },
     {
      "text": "three",
-     "start": 24.871,
-     "end": 25.188
+     "start": 17.058,
+     "end": 17.276
     },
     {
      "text": "for",
-     "start": 25.198,
-     "end": 25.385
+     "start": 17.283,
+     "end": 17.411
     },
     {
      "text": "as",
-     "start": 25.395,
-     "end": 25.505
+     "start": 17.418,
+     "end": 17.493
     },
     {
      "text": "long",
-     "start": 25.515,
-     "end": 25.87
+     "start": 17.5,
+     "end": 17.743
     },
     {
      "text": "as",
-     "start": 25.88,
-     "end": 26.019
+     "start": 17.75,
+     "end": 17.846
     },
     {
      "text": "I",
-     "start": 26.029,
-     "end": 26.148
+     "start": 17.853,
+     "end": 17.934
     },
     {
      "text": "can",
-     "start": 26.157,
-     "end": 26.356
+     "start": 17.94,
+     "end": 18.077
     },
     {
      "text": "remember.",
-     "start": 26.366,
-     "end": 26.881
+     "start": 18.084,
+     "end": 18.437
     }
    ]
   },
   {
    "id": "h01",
    "text": "Three more days, kid. Same as yesterday.",
-   "start": 27.204,
-   "end": 30.423,
+   "start": 18.658,
+   "end": 20.866,
    "words": [
     {
      "text": "Three",
-     "start": 27.234,
-     "end": 27.48
+     "start": 18.679,
+     "end": 18.848
     },
     {
      "text": "more",
-     "start": 27.49,
-     "end": 27.737
+     "start": 18.855,
+     "end": 19.024
     },
     {
      "text": "days,",
-     "start": 27.747,
-     "end": 28.249
+     "start": 19.031,
+     "end": 19.375
     },
     {
      "text": "kid.",
-     "start": 28.249,
-     "end": 28.739
+     "start": 19.375,
+     "end": 19.711
     },
     {
      "text": "Same",
-     "start": 28.739,
-     "end": 29.229
+     "start": 19.711,
+     "end": 20.047
     },
     {
      "text": "as",
-     "start": 29.229,
-     "end": 29.719
+     "start": 20.047,
+     "end": 20.383
     },
     {
      "text": "yesterday.",
-     "start": 29.719,
-     "end": 30.36
+     "start": 20.383,
+     "end": 20.823
     }
    ]
   },
   {
    "id": "n05",
    "text": "And mine? Mine has always said one.",
-   "start": 30.723,
-   "end": 32.842,
+   "start": 21.072,
+   "end": 22.525,
    "words": [
     {
      "text": "And",
-     "start": 30.744,
-     "end": 31.119
+     "start": 21.086,
+     "end": 21.344
     },
     {
      "text": "mine?",
-     "start": 31.119,
-     "end": 31.485
+     "start": 21.344,
+     "end": 21.595
     },
     {
      "text": "Mine",
-     "start": 31.602,
-     "end": 31.885
+     "start": 21.675,
+     "end": 21.869
     },
     {
      "text": "has",
-     "start": 31.885,
-     "end": 31.993
+     "start": 21.869,
+     "end": 21.943
     },
     {
      "text": "always",
-     "start": 31.993,
-     "end": 32.31
+     "start": 21.943,
+     "end": 22.16
     },
     {
      "text": "said",
-     "start": 32.318,
-     "end": 32.527
+     "start": 22.166,
+     "end": 22.309
     },
     {
      "text": "one.",
-     "start": 32.535,
-     "end": 32.752
+     "start": 22.315,
+     "end": 22.464
     }
    ]
   },
   {
    "id": "n06",
    "text": "One day left. Every single day of my life.",
-   "start": 33.192,
-   "end": 36.014,
+   "start": 22.765,
+   "end": 24.701,
    "words": [
     {
      "text": "One",
-     "start": 33.212,
-     "end": 33.422
+     "start": 22.779,
+     "end": 22.923
     },
     {
      "text": "day",
-     "start": 33.432,
-     "end": 33.602
+     "start": 22.93,
+     "end": 23.047
     },
     {
      "text": "left.",
-     "start": 33.612,
-     "end": 34.051
+     "start": 23.053,
+     "end": 23.355
     },
     {
      "text": "Every",
-     "start": 34.341,
-     "end": 34.589
+     "start": 23.553,
+     "end": 23.724
     },
     {
      "text": "single",
-     "start": 34.599,
-     "end": 35.028
+     "start": 23.73,
+     "end": 24.025
     },
     {
      "text": "day",
-     "start": 35.039,
-     "end": 35.228
+     "start": 24.032,
+     "end": 24.162
     },
     {
      "text": "of",
-     "start": 35.238,
-     "end": 35.318
+     "start": 24.169,
+     "end": 24.224
     },
     {
      "text": "my",
-     "start": 35.328,
-     "end": 35.498
+     "start": 24.23,
+     "end": 24.347
     },
     {
      "text": "life.",
-     "start": 35.508,
-     "end": 35.947
+     "start": 24.354,
+     "end": 24.655
     }
    ]
   },
   {
    "id": "n07",
    "text": "Doctors couldn't explain it. At school, they called me One Day Leo.",
-   "start": 36.315,
-   "end": 40.139,
+   "start": 24.907,
+   "end": 27.53,
    "words": [
     {
      "text": "Doctors",
-     "start": 36.35,
-     "end": 36.808
+     "start": 24.931,
+     "end": 25.246
     },
     {
      "text": "couldn't",
-     "start": 36.818,
-     "end": 37.024
+     "start": 25.252,
+     "end": 25.394
     },
     {
      "text": "explain",
-     "start": 37.033,
-     "end": 37.686
+     "start": 25.4,
+     "end": 25.848
     },
     {
      "text": "it.",
-     "start": 37.686,
-     "end": 38.018
+     "start": 25.848,
+     "end": 26.075
     },
     {
      "text": "At",
-     "start": 38.018,
-     "end": 38.144
+     "start": 26.075,
+     "end": 26.162
     },
     {
      "text": "school,",
-     "start": 38.154,
-     "end": 38.554
+     "start": 26.169,
+     "end": 26.443
     },
     {
      "text": "they",
-     "start": 38.564,
-     "end": 38.671
+     "start": 26.45,
+     "end": 26.523
     },
     {
      "text": "called",
-     "start": 38.681,
-     "end": 38.974
+     "start": 26.53,
+     "end": 26.731
     },
     {
      "text": "me",
-     "start": 38.984,
-     "end": 39.101
+     "start": 26.738,
+     "end": 26.818
     },
     {
      "text": "One",
-     "start": 39.11,
-     "end": 39.403
+     "start": 26.824,
+     "end": 27.025
     },
     {
      "text": "Day",
-     "start": 39.413,
-     "end": 39.598
+     "start": 27.032,
+     "end": 27.159
     },
     {
      "text": "Leo.",
-     "start": 39.607,
-     "end": 40.017
+     "start": 27.165,
+     "end": 27.447
     }
    ]
   },
   {
    "id": "k01",
    "text": "Hey, One Day! See you tomorrow... maybe!",
-   "start": 40.359,
-   "end": 42.59,
+   "start": 27.681,
+   "end": 29.211,
    "words": [
     {
      "text": "Hey,",
-     "start": 40.385,
-     "end": 40.644
+     "start": 27.699,
+     "end": 27.877
     },
     {
      "text": "One",
-     "start": 40.644,
-     "end": 40.903
+     "start": 27.877,
+     "end": 28.054
     },
     {
      "text": "Day!",
-     "start": 40.903,
-     "end": 41.162
+     "start": 28.054,
+     "end": 28.232
     },
     {
      "text": "See",
-     "start": 41.162,
-     "end": 41.335
+     "start": 28.232,
+     "end": 28.35
     },
     {
      "text": "you",
-     "start": 41.344,
-     "end": 41.456
+     "start": 28.357,
+     "end": 28.433
     },
     {
      "text": "tomorrow...",
-     "start": 41.464,
-     "end": 42.043
+     "start": 28.439,
+     "end": 28.836
     },
     {
      "text": "maybe!",
-     "start": 42.086,
-     "end": 42.526
+     "start": 28.866,
+     "end": 29.167
     }
    ]
   },
   {
    "id": "n08",
    "text": "My parents threw me a party every single day, just in case. Every night, I said goodbye to my family, and I meant it.",
-   "start": 42.81,
-   "end": 50.08,
+   "start": 29.362,
+   "end": 34.348,
    "words": [
     {
      "text": "My",
-     "start": 42.834,
-     "end": 42.939
+     "start": 29.379,
+     "end": 29.451
     },
     {
      "text": "parents",
-     "start": 42.948,
-     "end": 43.332
+     "start": 29.457,
+     "end": 29.72
     },
     {
      "text": "threw",
-     "start": 43.341,
-     "end": 43.513
+     "start": 29.726,
+     "end": 29.844
     },
     {
      "text": "me",
-     "start": 43.523,
-     "end": 43.638
+     "start": 29.851,
+     "end": 29.93
     },
     {
      "text": "a",
-     "start": 43.647,
-     "end": 43.697
+     "start": 29.936,
+     "end": 29.971
     },
     {
      "text": "party",
-     "start": 43.695,
-     "end": 44.26
+     "start": 29.969,
+     "end": 30.357
     },
     {
      "text": "every",
-     "start": 44.27,
-     "end": 44.5
+     "start": 30.364,
+     "end": 30.521
     },
     {
      "text": "single",
-     "start": 44.509,
-     "end": 44.95
+     "start": 30.527,
+     "end": 30.83
     },
     {
      "text": "day,",
-     "start": 44.96,
-     "end": 45.304
+     "start": 30.837,
+     "end": 31.073
     },
     {
      "text": "just",
-     "start": 45.429,
-     "end": 45.735
+     "start": 31.158,
+     "end": 31.368
     },
     {
      "text": "in",
-     "start": 45.744,
-     "end": 45.86
+     "start": 31.374,
+     "end": 31.454
     },
     {
      "text": "case.",
-     "start": 45.869,
-     "end": 46.29
+     "start": 31.46,
+     "end": 31.749
     },
     {
      "text": "Every",
-     "start": 46.759,
-     "end": 46.98
+     "start": 32.071,
+     "end": 32.222
     },
     {
      "text": "night,",
-     "start": 46.99,
-     "end": 47.286
+     "start": 32.229,
+     "end": 32.432
     },
     {
      "text": "I",
-     "start": 47.382,
-     "end": 47.478
+     "start": 32.498,
+     "end": 32.564
     },
     {
      "text": "said",
-     "start": 47.487,
-     "end": 47.765
+     "start": 32.57,
+     "end": 32.761
     },
     {
      "text": "goodbye",
-     "start": 47.774,
-     "end": 48.176
+     "start": 32.767,
+     "end": 33.043
     },
     {
      "text": "to",
-     "start": 48.186,
-     "end": 48.282
+     "start": 33.049,
+     "end": 33.115
     },
     {
      "text": "my",
-     "start": 48.291,
-     "end": 48.435
+     "start": 33.121,
+     "end": 33.22
     },
     {
      "text": "family,",
-     "start": 48.445,
-     "end": 48.991
+     "start": 33.227,
+     "end": 33.602
     },
     {
      "text": "and",
-     "start": 49.163,
-     "end": 49.287
+     "start": 33.719,
+     "end": 33.805
     },
     {
      "text": "I",
-     "start": 49.287,
-     "end": 49.524
+     "start": 33.805,
+     "end": 33.967
     },
     {
      "text": "meant",
-     "start": 49.524,
-     "end": 49.759
+     "start": 33.967,
+     "end": 34.128
     },
     {
      "text": "it.",
-     "start": 49.759,
-     "end": 49.996
+     "start": 34.128,
+     "end": 34.291
     }
    ]
   },
   {
    "id": "n09",
    "text": "Mr. Hale was the only one who never looked sad about it. He'd just sit on his porch and say,",
-   "start": 50.3,
-   "end": 55.731,
+   "start": 34.499,
+   "end": 38.224,
    "words": [
     {
      "text": "Mr.",
-     "start": 50.32,
-     "end": 50.733
+     "start": 34.513,
+     "end": 34.796
     },
     {
      "text": "Hale",
-     "start": 50.836,
-     "end": 51.155
+     "start": 34.867,
+     "end": 35.086
     },
     {
      "text": "was",
-     "start": 51.164,
-     "end": 51.323
+     "start": 35.092,
+     "end": 35.201
     },
     {
      "text": "the",
-     "start": 51.333,
-     "end": 51.436
+     "start": 35.208,
+     "end": 35.278
     },
     {
      "text": "only",
-     "start": 51.446,
-     "end": 51.802
+     "start": 35.285,
+     "end": 35.529
     },
     {
      "text": "one",
-     "start": 51.811,
-     "end": 52.037
+     "start": 35.536,
+     "end": 35.691
     },
     {
      "text": "who",
-     "start": 52.046,
-     "end": 52.177
+     "start": 35.697,
+     "end": 35.787
     },
     {
      "text": "never",
-     "start": 52.187,
-     "end": 52.421
+     "start": 35.794,
+     "end": 35.954
     },
     {
      "text": "looked",
-     "start": 52.43,
-     "end": 52.665
+     "start": 35.96,
+     "end": 36.121
     },
     {
      "text": "sad",
-     "start": 52.674,
-     "end": 52.956
+     "start": 36.128,
+     "end": 36.321
     },
     {
      "text": "about",
-     "start": 52.965,
-     "end": 53.247
+     "start": 36.327,
+     "end": 36.521
     },
     {
      "text": "it.",
-     "start": 53.256,
-     "end": 53.35
+     "start": 36.527,
+     "end": 36.591
     },
     {
      "text": "He'd",
-     "start": 53.35,
-     "end": 53.857
+     "start": 36.591,
+     "end": 36.939
     },
     {
      "text": "just",
-     "start": 53.857,
-     "end": 54.081
+     "start": 36.939,
+     "end": 37.093
     },
     {
      "text": "sit",
-     "start": 54.091,
-     "end": 54.269
+     "start": 37.099,
+     "end": 37.222
     },
     {
      "text": "on",
-     "start": 54.278,
-     "end": 54.391
+     "start": 37.228,
+     "end": 37.305
     },
     {
      "text": "his",
-     "start": 54.401,
-     "end": 54.513
+     "start": 37.312,
+     "end": 37.389
     },
     {
      "text": "porch",
-     "start": 54.522,
-     "end": 54.954
+     "start": 37.395,
+     "end": 37.691
     },
     {
      "text": "and",
-     "start": 54.963,
-     "end": 55.085
+     "start": 37.698,
+     "end": 37.781
     },
     {
      "text": "say,",
-     "start": 55.085,
-     "end": 55.629
+     "start": 37.781,
+     "end": 38.154
     }
    ]
   },
   {
    "id": "h02",
    "text": "Days aren't for counting, Leo. They're for giving.",
-   "start": 55.951,
-   "end": 59.183,
+   "start": 38.375,
+   "end": 40.592,
    "words": [
     {
      "text": "Days",
-     "start": 55.998,
-     "end": 56.41
+     "start": 38.407,
+     "end": 38.69
     },
     {
      "text": "aren't",
-     "start": 56.41,
-     "end": 56.645
+     "start": 38.69,
+     "end": 38.851
     },
     {
      "text": "for",
-     "start": 56.645,
-     "end": 56.812
+     "start": 38.851,
+     "end": 38.966
     },
     {
      "text": "counting,",
-     "start": 56.822,
-     "end": 57.44
+     "start": 38.973,
+     "end": 39.396
     },
     {
      "text": "Leo.",
-     "start": 57.44,
-     "end": 57.843
+     "start": 39.396,
+     "end": 39.673
     },
     {
      "text": "They're",
-     "start": 57.843,
-     "end": 58.245
+     "start": 39.673,
+     "end": 39.949
     },
     {
      "text": "for",
-     "start": 58.245,
-     "end": 58.647
+     "start": 39.949,
+     "end": 40.224
     },
     {
      "text": "giving.",
-     "start": 58.647,
-     "end": 59.098
+     "start": 40.224,
+     "end": 40.534
     }
    ]
   },
   {
    "id": "n10",
    "text": "Then came my thirteenth birthday. Mom made my favorite cake. Dad lit thirteen candles.",
-   "start": 59.583,
-   "end": 65.309,
+   "start": 40.866,
+   "end": 44.794,
    "words": [
     {
      "text": "Then",
-     "start": 59.608,
-     "end": 59.806
+     "start": 40.883,
+     "end": 41.019
     },
     {
      "text": "came",
-     "start": 59.816,
-     "end": 60.043
+     "start": 41.026,
+     "end": 41.182
     },
     {
      "text": "my",
-     "start": 60.052,
-     "end": 60.213
+     "start": 41.188,
+     "end": 41.298
     },
     {
      "text": "thirteenth",
-     "start": 60.222,
-     "end": 60.686
+     "start": 41.305,
+     "end": 41.623
     },
     {
      "text": "birthday.",
-     "start": 60.695,
-     "end": 61.272
+     "start": 41.629,
+     "end": 42.025
     },
     {
      "text": "Mom",
-     "start": 61.272,
-     "end": 61.81
+     "start": 42.025,
+     "end": 42.394
     },
     {
      "text": "made",
-     "start": 61.81,
-     "end": 62.103
+     "start": 42.394,
+     "end": 42.595
     },
     {
      "text": "my",
-     "start": 62.113,
-     "end": 62.264
+     "start": 42.602,
+     "end": 42.705
     },
     {
      "text": "favorite",
-     "start": 62.273,
-     "end": 62.699
+     "start": 42.711,
+     "end": 43.003
     },
     {
      "text": "cake.",
-     "start": 62.708,
-     "end": 63.115
+     "start": 43.01,
+     "end": 43.289
     },
     {
      "text": "Dad",
-     "start": 63.369,
-     "end": 63.691
+     "start": 43.463,
+     "end": 43.684
     },
     {
      "text": "lit",
-     "start": 63.691,
-     "end": 63.918
+     "start": 43.684,
+     "end": 43.84
     },
     {
      "text": "thirteen",
-     "start": 63.918,
-     "end": 64.371
+     "start": 43.84,
+     "end": 44.15
     },
     {
      "text": "candles.",
-     "start": 64.371,
-     "end": 65.241
+     "start": 44.15,
+     "end": 44.747
     }
    ]
   },
   {
    "id": "d01",
    "text": "Make a wish, buddy.",
-   "start": 65.529,
-   "end": 66.62,
+   "start": 44.944,
+   "end": 45.693,
    "words": [
     {
      "text": "Make",
-     "start": 65.55,
-     "end": 65.658
+     "start": 44.959,
+     "end": 45.033
     },
     {
      "text": "a",
-     "start": 65.666,
-     "end": 65.716
+     "start": 45.038,
+     "end": 45.073
     },
     {
      "text": "wish,",
-     "start": 65.704,
-     "end": 65.95
+     "start": 45.064,
+     "end": 45.233
     },
     {
      "text": "buddy.",
-     "start": 65.95,
-     "end": 66.55
+     "start": 45.233,
+     "end": 45.645
     }
    ]
   },
   {
    "id": "n11",
    "text": "I blew them out, walked outside, and my number hit ZERO.",
-   "start": 66.84,
-   "end": 70.013,
+   "start": 45.844,
+   "end": 48.02,
    "words": [
     {
      "text": "I",
-     "start": 66.861,
-     "end": 66.929
+     "start": 45.858,
+     "end": 45.905
     },
     {
      "text": "blew",
-     "start": 66.939,
-     "end": 67.174
+     "start": 45.912,
+     "end": 46.073
     },
     {
      "text": "them",
-     "start": 67.174,
-     "end": 67.447
+     "start": 46.073,
+     "end": 46.26
     },
     {
      "text": "out,",
-     "start": 67.447,
-     "end": 67.718
+     "start": 46.26,
+     "end": 46.446
     },
     {
      "text": "walked",
-     "start": 67.718,
-     "end": 67.99
+     "start": 46.446,
+     "end": 46.632
     },
     {
      "text": "outside,",
-     "start": 67.99,
-     "end": 68.608
+     "start": 46.632,
+     "end": 47.056
     },
     {
      "text": "and",
-     "start": 68.618,
-     "end": 68.756
+     "start": 47.063,
+     "end": 47.158
     },
     {
      "text": "my",
-     "start": 68.765,
-     "end": 68.873
+     "start": 47.164,
+     "end": 47.238
     },
     {
      "text": "number",
-     "start": 68.883,
-     "end": 69.158
+     "start": 47.245,
+     "end": 47.433
     },
     {
      "text": "hit",
-     "start": 69.168,
-     "end": 69.383
+     "start": 47.44,
+     "end": 47.588
     },
     {
      "text": "ZERO.",
-     "start": 69.393,
-     "end": 69.894
+     "start": 47.595,
+     "end": 47.938
     }
    ]
   },
   {
    "id": "n12",
    "text": "The whole street went quiet. A car stopped in the middle of the road. Neighbors came out of their houses just to look at me.",
-   "start": 70.463,
-   "end": 77.521,
+   "start": 48.329,
+   "end": 53.169,
    "words": [
     {
      "text": "The",
-     "start": 70.483,
-     "end": 70.543
+     "start": 48.342,
+     "end": 48.383
     },
     {
      "text": "whole",
-     "start": 70.553,
-     "end": 70.82
+     "start": 48.39,
+     "end": 48.573
     },
     {
      "text": "street",
-     "start": 70.83,
-     "end": 71.236
+     "start": 48.58,
+     "end": 48.859
     },
     {
      "text": "went",
-     "start": 71.236,
-     "end": 71.805
+     "start": 48.859,
+     "end": 49.249
     },
     {
      "text": "quiet.",
-     "start": 71.805,
-     "end": 72.373
+     "start": 49.249,
+     "end": 49.639
     },
     {
      "text": "A",
-     "start": 72.373,
-     "end": 72.443
+     "start": 49.639,
+     "end": 49.687
     },
     {
      "text": "car",
-     "start": 72.453,
-     "end": 72.849
+     "start": 49.693,
+     "end": 49.965
     },
     {
      "text": "stopped",
-     "start": 72.859,
-     "end": 73.304
+     "start": 49.972,
+     "end": 50.277
     },
     {
      "text": "in",
-     "start": 73.314,
-     "end": 73.412
+     "start": 50.284,
+     "end": 50.351
     },
     {
      "text": "the",
-     "start": 73.422,
-     "end": 73.472
+     "start": 50.358,
+     "end": 50.392
     },
     {
      "text": "middle",
-     "start": 73.482,
-     "end": 73.74
+     "start": 50.399,
+     "end": 50.576
     },
     {
      "text": "of",
-     "start": 73.75,
-     "end": 73.808
+     "start": 50.583,
+     "end": 50.623
     },
     {
      "text": "the",
-     "start": 73.818,
-     "end": 73.878
+     "start": 50.63,
+     "end": 50.671
     },
     {
      "text": "road.",
-     "start": 73.888,
-     "end": 74.383
+     "start": 50.678,
+     "end": 51.017
     },
     {
      "text": "Neighbors",
-     "start": 74.759,
-     "end": 75.234
+     "start": 51.275,
+     "end": 51.601
     },
     {
      "text": "came",
-     "start": 75.244,
-     "end": 75.53
+     "start": 51.608,
+     "end": 51.804
     },
     {
      "text": "out",
-     "start": 75.54,
-     "end": 75.67
+     "start": 51.811,
+     "end": 51.9
     },
     {
      "text": "of",
-     "start": 75.68,
-     "end": 75.748
+     "start": 51.907,
+     "end": 51.953
     },
     {
      "text": "their",
-     "start": 75.758,
-     "end": 75.906
+     "start": 51.96,
+     "end": 52.062
     },
     {
      "text": "houses",
-     "start": 75.916,
-     "end": 76.481
+     "start": 52.069,
+     "end": 52.456
     },
     {
      "text": "just",
-     "start": 76.491,
-     "end": 76.787
+     "start": 52.463,
+     "end": 52.666
     },
     {
      "text": "to",
-     "start": 76.797,
-     "end": 76.867
+     "start": 52.673,
+     "end": 52.721
     },
     {
      "text": "look",
-     "start": 76.877,
-     "end": 77.114
+     "start": 52.728,
+     "end": 52.89
     },
     {
      "text": "at",
-     "start": 77.124,
-     "end": 77.243
+     "start": 52.897,
+     "end": 52.979
     },
     {
      "text": "me.",
-     "start": 77.253,
-     "end": 77.46
+     "start": 52.986,
+     "end": 53.128
     }
    ]
   },
   {
    "id": "m01",
    "text": "No. No, no, no. Leo, come here.",
-   "start": 77.741,
-   "end": 79.909,
+   "start": 53.32,
+   "end": 54.807,
    "words": [
     {
      "text": "No.",
-     "start": 77.762,
-     "end": 78.08
+     "start": 53.335,
+     "end": 53.553
     },
     {
      "text": "No,",
-     "start": 78.08,
-     "end": 78.398
+     "start": 53.553,
+     "end": 53.771
     },
     {
      "text": "no,",
-     "start": 78.398,
-     "end": 78.717
+     "start": 53.771,
+     "end": 53.99
     },
     {
      "text": "no.",
-     "start": 78.717,
-     "end": 79.035
+     "start": 53.99,
+     "end": 54.208
     },
     {
      "text": "Leo,",
-     "start": 79.035,
-     "end": 79.354
+     "start": 54.208,
+     "end": 54.427
     },
     {
      "text": "come",
-     "start": 79.354,
-     "end": 79.567
+     "start": 54.427,
+     "end": 54.573
     },
     {
      "text": "here.",
-     "start": 79.576,
-     "end": 79.834
+     "start": 54.579,
+     "end": 54.756
     }
    ]
   },
   {
    "id": "n13",
    "text": "Mom dropped her coffee. Dad just held me. Nobody said anything.",
-   "start": 80.209,
-   "end": 84.053,
+   "start": 55.013,
+   "end": 57.65,
    "words": [
     {
      "text": "Mom",
-     "start": 80.23,
-     "end": 80.541
+     "start": 55.027,
+     "end": 55.241
     },
     {
      "text": "dropped",
-     "start": 80.541,
-     "end": 80.851
+     "start": 55.241,
+     "end": 55.453
     },
     {
      "text": "her",
-     "start": 80.851,
-     "end": 81.161
+     "start": 55.453,
+     "end": 55.666
     },
     {
      "text": "coffee.",
-     "start": 81.161,
-     "end": 81.623
+     "start": 55.666,
+     "end": 55.983
     },
     {
      "text": "Dad",
-     "start": 81.623,
-     "end": 81.897
+     "start": 55.983,
+     "end": 56.171
     },
     {
      "text": "just",
-     "start": 81.897,
-     "end": 82.172
+     "start": 56.171,
+     "end": 56.359
     },
     {
      "text": "held",
-     "start": 82.172,
-     "end": 82.447
+     "start": 56.359,
+     "end": 56.548
     },
     {
      "text": "me.",
-     "start": 82.447,
-     "end": 82.668
+     "start": 56.548,
+     "end": 56.7
     },
     {
      "text": "Nobody",
-     "start": 82.917,
-     "end": 83.281
+     "start": 56.87,
+     "end": 57.12
     },
     {
      "text": "said",
-     "start": 83.289,
-     "end": 83.52
+     "start": 57.126,
+     "end": 57.284
     },
     {
      "text": "anything.",
-     "start": 83.529,
-     "end": 83.928
+     "start": 57.29,
+     "end": 57.564
     }
    ]
   },
   {
    "id": "n14",
    "text": "So I sat on the porch, and I waited. Morning turned into afternoon. Afternoon turned into night. Nothing happened.",
-   "start": 84.273,
-   "end": 91.442,
+   "start": 57.8,
+   "end": 62.717,
    "words": [
     {
      "text": "So",
-     "start": 84.299,
-     "end": 84.416
+     "start": 57.818,
+     "end": 57.898
     },
     {
      "text": "I",
-     "start": 84.416,
-     "end": 84.678
+     "start": 57.898,
+     "end": 58.078
     },
     {
      "text": "sat",
-     "start": 84.678,
-     "end": 84.94
+     "start": 58.078,
+     "end": 58.258
     },
     {
      "text": "on",
-     "start": 84.94,
-     "end": 85.201
+     "start": 58.258,
+     "end": 58.437
     },
     {
      "text": "the",
-     "start": 85.201,
-     "end": 85.464
+     "start": 58.437,
+     "end": 58.617
     },
     {
      "text": "porch,",
-     "start": 85.464,
-     "end": 85.726
+     "start": 58.617,
+     "end": 58.797
     },
     {
      "text": "and",
-     "start": 85.726,
-     "end": 85.988
+     "start": 58.797,
+     "end": 58.977
     },
     {
      "text": "I",
-     "start": 85.988,
-     "end": 86.25
+     "start": 58.977,
+     "end": 59.156
     },
     {
      "text": "waited.",
-     "start": 86.25,
-     "end": 86.512
+     "start": 59.156,
+     "end": 59.336
     },
     {
      "text": "Morning",
-     "start": 86.512,
-     "end": 86.873
+     "start": 59.336,
+     "end": 59.584
     },
     {
      "text": "turned",
-     "start": 86.883,
-     "end": 87.244
+     "start": 59.591,
+     "end": 59.838
     },
     {
      "text": "into",
-     "start": 87.254,
-     "end": 87.419
+     "start": 59.845,
+     "end": 59.958
     },
     {
      "text": "afternoon.",
-     "start": 87.429,
-     "end": 88.199
+     "start": 59.965,
+     "end": 60.493
     },
     {
      "text": "Afternoon",
-     "start": 88.57,
-     "end": 89.165
+     "start": 60.748,
+     "end": 61.156
     },
     {
      "text": "turned",
-     "start": 89.175,
-     "end": 89.496
+     "start": 61.163,
+     "end": 61.383
     },
     {
      "text": "into",
-     "start": 89.506,
-     "end": 89.701
+     "start": 61.39,
+     "end": 61.523
     },
     {
      "text": "night.",
-     "start": 89.701,
-     "end": 90.344
+     "start": 61.523,
+     "end": 61.964
     },
     {
      "text": "Nothing",
-     "start": 90.344,
-     "end": 90.705
+     "start": 61.964,
+     "end": 62.212
     },
     {
      "text": "happened.",
-     "start": 90.715,
-     "end": 91.242
+     "start": 62.219,
+     "end": 62.58
     }
    ]
   },
   {
    "id": "n15",
    "text": "Then, at exactly midnight, my number moved. Not down. UP.",
-   "start": 91.792,
-   "end": 95.546,
+   "start": 62.957,
+   "end": 65.532,
    "words": [
     {
      "text": "Then,",
-     "start": 91.792,
-     "end": 91.842
+     "start": 62.957,
+     "end": 62.992
     },
     {
      "text": "at",
-     "start": 91.812,
-     "end": 91.887
+     "start": 62.971,
+     "end": 63.023
     },
     {
      "text": "exactly",
-     "start": 91.887,
-     "end": 92.486
+     "start": 63.023,
+     "end": 63.433
     },
     {
      "text": "midnight,",
-     "start": 92.495,
-     "end": 92.947
+     "start": 63.44,
+     "end": 63.75
     },
     {
      "text": "my",
-     "start": 92.956,
-     "end": 93.112
+     "start": 63.756,
+     "end": 63.863
     },
     {
      "text": "number",
-     "start": 93.122,
-     "end": 93.39
+     "start": 63.87,
+     "end": 64.053
     },
     {
      "text": "moved.",
-     "start": 93.399,
-     "end": 93.85
+     "start": 64.06,
+     "end": 64.369
     },
     {
      "text": "Not",
-     "start": 94.164,
-     "end": 94.385
+     "start": 64.584,
+     "end": 64.736
     },
     {
      "text": "down.",
-     "start": 94.394,
-     "end": 94.818
+     "start": 64.742,
+     "end": 65.033
     },
     {
      "text": "UP.",
-     "start": 94.818,
-     "end": 95.482
+     "start": 65.033,
+     "end": 65.488
     }
    ]
   },
   {
    "id": "n16",
    "text": "One. Two. Three. Ten. A hundred. Faster and faster.",
-   "start": 95.846,
-   "end": 98.705,
+   "start": 65.738,
+   "end": 67.699,
    "words": [
     {
      "text": "One.",
-     "start": 95.869,
-     "end": 96.079
+     "start": 65.754,
+     "end": 65.898
     },
     {
      "text": "Two.",
-     "start": 96.088,
-     "end": 96.328
+     "start": 65.904,
+     "end": 66.069
     },
     {
      "text": "Three.",
-     "start": 96.338,
-     "end": 96.657
+     "start": 66.075,
+     "end": 66.294
     },
     {
      "text": "Ten.",
-     "start": 96.667,
-     "end": 97.015
+     "start": 66.301,
+     "end": 66.54
     },
     {
      "text": "A",
-     "start": 97.015,
-     "end": 97.065
+     "start": 66.54,
+     "end": 66.574
     },
     {
      "text": "hundred.",
-     "start": 97.035,
-     "end": 97.573
+     "start": 66.553,
+     "end": 66.922
     },
     {
      "text": "Faster",
-     "start": 97.583,
-     "end": 98.032
+     "start": 66.929,
+     "end": 67.237
     },
     {
      "text": "and",
-     "start": 98.042,
-     "end": 98.141
+     "start": 67.244,
+     "end": 67.312
     },
     {
      "text": "faster.",
-     "start": 98.151,
-     "end": 98.64
+     "start": 67.319,
+     "end": 67.654
     }
    ]
   },
   {
    "id": "m02",
    "text": "Leo... your number!",
-   "start": 98.925,
-   "end": 99.988,
+   "start": 67.85,
+   "end": 68.579,
    "words": [
     {
      "text": "Leo...",
-     "start": 98.949,
-     "end": 99.305
+     "start": 67.866,
+     "end": 68.11
     },
     {
      "text": "your",
-     "start": 99.305,
-     "end": 99.661
+     "start": 68.11,
+     "end": 68.355
     },
     {
      "text": "number!",
-     "start": 99.661,
-     "end": 99.927
+     "start": 68.355,
+     "end": 68.537
     }
    ]
   },
   {
    "id": "n17",
    "text": "And across the street, Mr. Hale's number was going down.",
-   "start": 100.208,
-   "end": 103.469,
+   "start": 68.73,
+   "end": 70.966,
    "words": [
     {
      "text": "And",
-     "start": 100.23,
-     "end": 100.521
+     "start": 68.745,
+     "end": 68.944
     },
     {
      "text": "across",
-     "start": 100.521,
-     "end": 100.873
+     "start": 68.944,
+     "end": 69.186
     },
     {
      "text": "the",
-     "start": 100.882,
-     "end": 100.944
+     "start": 69.192,
+     "end": 69.235
     },
     {
      "text": "street,",
-     "start": 100.952,
-     "end": 101.253
+     "start": 69.24,
+     "end": 69.447
     },
     {
      "text": "Mr.",
-     "start": 101.261,
-     "end": 101.658
+     "start": 69.452,
+     "end": 69.724
     },
     {
      "text": "Hale's",
-     "start": 101.658,
-     "end": 102.231
+     "start": 69.724,
+     "end": 70.117
     },
     {
      "text": "number",
-     "start": 102.231,
-     "end": 102.486
+     "start": 70.117,
+     "end": 70.292
     },
     {
      "text": "was",
-     "start": 102.495,
-     "end": 102.663
+     "start": 70.298,
+     "end": 70.414
     },
     {
      "text": "going",
-     "start": 102.672,
-     "end": 102.989
+     "start": 70.42,
+     "end": 70.637
     },
     {
      "text": "down.",
-     "start": 102.998,
-     "end": 103.368
+     "start": 70.643,
+     "end": 70.897
     }
    ]
   },
   {
    "id": "n18",
    "text": "I ran. For the first time in my life, I ran across that street.",
-   "start": 103.689,
-   "end": 107.364,
+   "start": 71.117,
+   "end": 73.638,
    "words": [
     {
      "text": "I",
-     "start": 103.712,
-     "end": 104.234
+     "start": 71.133,
+     "end": 71.491
     },
     {
      "text": "ran.",
-     "start": 104.234,
-     "end": 104.757
+     "start": 71.491,
+     "end": 71.85
     },
     {
      "text": "For",
-     "start": 104.757,
-     "end": 104.849
+     "start": 71.85,
+     "end": 71.913
     },
     {
      "text": "the",
-     "start": 104.858,
-     "end": 104.913
+     "start": 71.919,
+     "end": 71.957
     },
     {
      "text": "first",
-     "start": 104.922,
-     "end": 105.197
+     "start": 71.963,
+     "end": 72.152
     },
     {
      "text": "time",
-     "start": 105.206,
-     "end": 105.444
+     "start": 72.158,
+     "end": 72.321
     },
     {
      "text": "in",
-     "start": 105.453,
-     "end": 105.503
+     "start": 72.327,
+     "end": 72.361
     },
     {
      "text": "my",
-     "start": 105.508,
-     "end": 105.646
+     "start": 72.365,
+     "end": 72.46
     },
     {
      "text": "life,",
-     "start": 105.655,
-     "end": 106.032
+     "start": 72.466,
+     "end": 72.724
     },
     {
      "text": "I",
-     "start": 106.096,
-     "end": 106.169
+     "start": 72.768,
+     "end": 72.818
     },
     {
      "text": "ran",
-     "start": 106.177,
-     "end": 106.452
+     "start": 72.824,
+     "end": 73.012
     },
     {
      "text": "across",
-     "start": 106.462,
-     "end": 106.792
+     "start": 73.019,
+     "end": 73.246
     },
     {
      "text": "that",
-     "start": 106.792,
-     "end": 106.976
+     "start": 73.246,
+     "end": 73.372
     },
     {
      "text": "street.",
-     "start": 106.976,
-     "end": 107.287
+     "start": 73.372,
+     "end": 73.585
     }
    ]
   },
   {
    "id": "l01",
    "text": "Mr. Hale! What are you doing?",
-   "start": 107.614,
-   "end": 109.362,
+   "start": 73.809,
+   "end": 75.008,
    "words": [
     {
      "text": "Mr.",
-     "start": 107.638,
-     "end": 107.952
+     "start": 73.826,
+     "end": 74.041
     },
     {
      "text": "Hale!",
-     "start": 107.96,
-     "end": 108.48
+     "start": 74.047,
+     "end": 74.403
     },
     {
      "text": "What",
-     "start": 108.518,
-     "end": 108.666
+     "start": 74.429,
+     "end": 74.531
     },
     {
      "text": "are",
-     "start": 108.676,
-     "end": 108.726
+     "start": 74.538,
+     "end": 74.572
     },
     {
      "text": "you",
-     "start": 108.734,
-     "end": 108.872
+     "start": 74.578,
+     "end": 74.672
     },
     {
      "text": "doing?",
-     "start": 108.88,
-     "end": 109.292
+     "start": 74.678,
+     "end": 74.96
     }
    ]
   },
   {
    "id": "h03",
    "text": "Sixty years ago, my number hit zero too. The old man who lived in your house gave me his days.",
-   "start": 109.582,
-   "end": 115.986,
+   "start": 75.159,
+   "end": 79.551,
    "words": [
     {
      "text": "Sixty",
-     "start": 109.602,
-     "end": 109.973
+     "start": 75.173,
+     "end": 75.427
     },
     {
      "text": "years",
-     "start": 109.983,
-     "end": 110.253
+     "start": 75.434,
+     "end": 75.619
     },
     {
      "text": "ago,",
-     "start": 110.263,
-     "end": 110.654
+     "start": 75.626,
+     "end": 75.894
     },
     {
      "text": "my",
-     "start": 110.765,
-     "end": 110.935
+     "start": 75.971,
+     "end": 76.087
     },
     {
      "text": "number",
-     "start": 110.945,
-     "end": 111.245
+     "start": 76.094,
+     "end": 76.3
     },
     {
      "text": "hit",
-     "start": 111.245,
-     "end": 111.555
+     "start": 76.3,
+     "end": 76.512
     },
     {
      "text": "zero",
-     "start": 111.555,
-     "end": 112.006
+     "start": 76.512,
+     "end": 76.822
     },
     {
      "text": "too.",
-     "start": 112.006,
-     "end": 113.039
+     "start": 76.822,
+     "end": 77.53
     },
     {
      "text": "The",
-     "start": 113.039,
-     "end": 113.159
+     "start": 77.53,
+     "end": 77.612
     },
     {
      "text": "old",
-     "start": 113.169,
-     "end": 113.439
+     "start": 77.619,
+     "end": 77.805
     },
     {
      "text": "man",
-     "start": 113.45,
-     "end": 113.8
+     "start": 77.812,
+     "end": 78.052
     },
     {
      "text": "who",
-     "start": 113.81,
-     "end": 113.931
+     "start": 78.059,
+     "end": 78.142
     },
     {
      "text": "lived",
-     "start": 113.941,
-     "end": 114.201
+     "start": 78.149,
+     "end": 78.327
     },
     {
      "text": "in",
-     "start": 114.211,
-     "end": 114.341
+     "start": 78.334,
+     "end": 78.423
     },
     {
      "text": "your",
-     "start": 114.341,
-     "end": 114.421
+     "start": 78.423,
+     "end": 78.478
     },
     {
      "text": "house",
-     "start": 114.421,
-     "end": 114.822
+     "start": 78.478,
+     "end": 78.753
     },
     {
      "text": "gave",
-     "start": 114.832,
-     "end": 115.102
+     "start": 78.76,
+     "end": 78.945
     },
     {
      "text": "me",
-     "start": 115.112,
-     "end": 115.222
+     "start": 78.952,
+     "end": 79.027
     },
     {
      "text": "his",
-     "start": 115.232,
-     "end": 115.413
+     "start": 79.034,
+     "end": 79.158
     },
     {
      "text": "days.",
-     "start": 115.423,
-     "end": 115.924
+     "start": 79.165,
+     "end": 79.509
     }
    ]
   },
   {
    "id": "h04",
    "text": "I've just been waiting for someone to give them to.",
-   "start": 116.206,
-   "end": 118.876,
+   "start": 79.702,
+   "end": 81.534,
    "words": [
     {
      "text": "I've",
-     "start": 116.226,
-     "end": 116.422
+     "start": 79.716,
+     "end": 79.85
     },
     {
      "text": "just",
-     "start": 116.432,
-     "end": 116.726
+     "start": 79.857,
+     "end": 80.059
     },
     {
      "text": "been",
-     "start": 116.736,
-     "end": 116.883
+     "start": 80.066,
+     "end": 80.167
     },
     {
      "text": "waiting",
-     "start": 116.893,
-     "end": 117.314
+     "start": 80.174,
+     "end": 80.462
     },
     {
      "text": "for",
-     "start": 117.324,
-     "end": 117.451
+     "start": 80.469,
+     "end": 80.556
     },
     {
      "text": "someone",
-     "start": 117.461,
-     "end": 117.903
+     "start": 80.563,
+     "end": 80.866
     },
     {
      "text": "to",
-     "start": 117.912,
-     "end": 118.0
+     "start": 80.872,
+     "end": 80.933
     },
     {
      "text": "give",
-     "start": 118.01,
-     "end": 118.274
+     "start": 80.94,
+     "end": 81.121
     },
     {
      "text": "them",
-     "start": 118.284,
-     "end": 118.49
+     "start": 81.128,
+     "end": 81.269
     },
     {
      "text": "to.",
-     "start": 118.5,
-     "end": 118.804
+     "start": 81.276,
+     "end": 81.484
     }
    ]
   },
   {
    "id": "n19",
    "text": "His number hit zero. He smiled, closed his eyes, and fell asleep in his chair.",
-   "start": 119.276,
-   "end": 123.989,
+   "start": 81.808,
+   "end": 85.04,
    "words": [
     {
      "text": "His",
-     "start": 119.303,
-     "end": 119.421
+     "start": 81.826,
+     "end": 81.907
     },
     {
      "text": "number",
-     "start": 119.431,
-     "end": 119.699
+     "start": 81.914,
+     "end": 82.098
     },
     {
      "text": "hit",
-     "start": 119.708,
-     "end": 119.946
+     "start": 82.104,
+     "end": 82.267
     },
     {
      "text": "zero.",
-     "start": 119.956,
-     "end": 120.47
+     "start": 82.274,
+     "end": 82.627
     },
     {
      "text": "He",
-     "start": 120.797,
-     "end": 120.885
+     "start": 82.851,
+     "end": 82.912
     },
     {
      "text": "smiled,",
-     "start": 120.895,
-     "end": 121.478
+     "start": 82.918,
+     "end": 83.318
     },
     {
      "text": "closed",
-     "start": 121.488,
-     "end": 121.923
+     "start": 83.325,
+     "end": 83.623
     },
     {
      "text": "his",
-     "start": 121.933,
-     "end": 122.111
+     "start": 83.63,
+     "end": 83.752
     },
     {
      "text": "eyes,",
-     "start": 122.121,
-     "end": 122.517
+     "start": 83.759,
+     "end": 84.031
     },
     {
      "text": "and",
-     "start": 122.527,
-     "end": 122.625
+     "start": 84.038,
+     "end": 84.105
     },
     {
      "text": "fell",
-     "start": 122.635,
-     "end": 122.882
+     "start": 84.112,
+     "end": 84.281
     },
     {
      "text": "asleep",
-     "start": 122.892,
-     "end": 123.278
+     "start": 84.288,
+     "end": 84.553
     },
     {
      "text": "in",
-     "start": 123.288,
-     "end": 123.357
+     "start": 84.56,
+     "end": 84.607
     },
     {
      "text": "his",
-     "start": 123.367,
-     "end": 123.496
+     "start": 84.614,
+     "end": 84.702
     },
     {
      "text": "chair.",
-     "start": 123.505,
-     "end": 123.901
+     "start": 84.709,
+     "end": 84.98
     }
    ]
   },
   {
    "id": "n20",
    "text": "Mine stopped at twenty-one thousand, nine hundred and fifteen. Sixty years.",
-   "start": 124.389,
-   "end": 128.992,
+   "start": 85.315,
+   "end": 88.472,
    "words": [
     {
      "text": "Mine",
-     "start": 124.412,
-     "end": 124.824
+     "start": 85.331,
+     "end": 85.613
     },
     {
      "text": "stopped",
-     "start": 124.824,
-     "end": 125.236
+     "start": 85.613,
+     "end": 85.896
     },
     {
      "text": "at",
-     "start": 125.236,
-     "end": 125.648
+     "start": 85.896,
+     "end": 86.178
     },
     {
      "text": "twenty-one",
-     "start": 125.648,
-     "end": 126.06
+     "start": 86.178,
+     "end": 86.461
     },
     {
      "text": "thousand,",
-     "start": 126.06,
-     "end": 126.585
+     "start": 86.461,
+     "end": 86.821
     },
     {
      "text": "nine",
-     "start": 126.594,
-     "end": 126.902
+     "start": 86.827,
+     "end": 87.038
     },
     {
      "text": "hundred",
-     "start": 126.911,
-     "end": 127.191
+     "start": 87.045,
+     "end": 87.237
     },
     {
      "text": "and",
-     "start": 127.2,
-     "end": 127.291
+     "start": 87.243,
+     "end": 87.305
     },
     {
      "text": "fifteen.",
-     "start": 127.291,
-     "end": 128.097
+     "start": 87.305,
+     "end": 87.858
     },
     {
      "text": "Sixty",
-     "start": 128.097,
-     "end": 128.423
+     "start": 87.858,
+     "end": 88.082
     },
     {
      "text": "years.",
-     "start": 128.432,
-     "end": 128.93
+     "start": 88.088,
+     "end": 88.429
     }
    ]
   },
   {
    "id": "n21",
    "text": "Now, every morning, I look at my number. Not to count the days I have left. To count the days I have to give.",
-   "start": 129.392,
-   "end": 135.953,
+   "start": 88.746,
+   "end": 93.246,
    "words": [
     {
      "text": "Now,",
-     "start": 129.415,
-     "end": 129.744
+     "start": 88.762,
+     "end": 88.988
     },
     {
      "text": "every",
-     "start": 129.744,
-     "end": 130.053
+     "start": 88.988,
+     "end": 89.2
     },
     {
      "text": "morning,",
-     "start": 130.053,
-     "end": 130.541
+     "start": 89.2,
+     "end": 89.534
     },
     {
      "text": "I",
-     "start": 130.551,
-     "end": 130.66
+     "start": 89.541,
+     "end": 89.616
     },
     {
      "text": "look",
-     "start": 130.67,
-     "end": 130.879
+     "start": 89.623,
+     "end": 89.766
     },
     {
      "text": "at",
-     "start": 130.889,
-     "end": 130.949
+     "start": 89.773,
+     "end": 89.814
     },
     {
      "text": "my",
-     "start": 130.959,
-     "end": 131.099
+     "start": 89.821,
+     "end": 89.917
     },
     {
      "text": "number.",
-     "start": 131.108,
-     "end": 131.557
+     "start": 89.923,
+     "end": 90.231
     },
     {
      "text": "Not",
-     "start": 131.905,
-     "end": 132.115
+     "start": 90.47,
+     "end": 90.614
     },
     {
      "text": "to",
-     "start": 132.125,
-     "end": 132.214
+     "start": 90.621,
+     "end": 90.682
     },
     {
      "text": "count",
-     "start": 132.224,
-     "end": 132.543
+     "start": 90.689,
+     "end": 90.907
     },
     {
      "text": "the",
-     "start": 132.553,
-     "end": 132.653
+     "start": 90.914,
+     "end": 90.983
     },
     {
      "text": "days",
-     "start": 132.662,
-     "end": 133.031
+     "start": 90.989,
+     "end": 91.242
     },
     {
      "text": "I",
-     "start": 133.041,
-     "end": 133.121
+     "start": 91.249,
+     "end": 91.304
     },
     {
      "text": "have",
-     "start": 133.131,
-     "end": 133.28
+     "start": 91.311,
+     "end": 91.413
     },
     {
      "text": "left.",
-     "start": 133.29,
-     "end": 133.738
+     "start": 91.42,
+     "end": 91.727
     },
     {
      "text": "To",
-     "start": 134.057,
-     "end": 134.157
+     "start": 91.946,
+     "end": 92.014
     },
     {
      "text": "count",
-     "start": 134.157,
-     "end": 134.366
+     "start": 92.014,
+     "end": 92.158
     },
     {
      "text": "the",
-     "start": 134.366,
-     "end": 134.575
+     "start": 92.158,
+     "end": 92.301
     },
     {
      "text": "days",
-     "start": 134.575,
-     "end": 134.974
+     "start": 92.301,
+     "end": 92.575
     },
     {
      "text": "I",
-     "start": 134.984,
-     "end": 135.073
+     "start": 92.582,
+     "end": 92.643
     },
     {
      "text": "have",
-     "start": 135.083,
-     "end": 135.322
+     "start": 92.65,
+     "end": 92.813
     },
     {
      "text": "to",
-     "start": 135.332,
-     "end": 135.422
+     "start": 92.82,
+     "end": 92.882
     },
     {
      "text": "give.",
-     "start": 135.432,
-     "end": 135.9
+     "start": 92.889,
+     "end": 93.21
     }
    ]
   }
