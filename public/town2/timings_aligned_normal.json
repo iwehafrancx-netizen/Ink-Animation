@@ -1,0 +1,2719 @@
+{
+ "duration": 153.627,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, every night when you fall asleep, you wake up in someone else's body.",
+   "start": 0.25,
+   "end": 4.709,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.25,
+     "end": 0.38
+    },
+    {
+     "text": "this",
+     "start": 0.389,
+     "end": 0.558
+    },
+    {
+     "text": "town,",
+     "start": 0.568,
+     "end": 0.966
+    },
+    {
+     "text": "every",
+     "start": 0.975,
+     "end": 1.304
+    },
+    {
+     "text": "night",
+     "start": 1.314,
+     "end": 1.552
+    },
+    {
+     "text": "when",
+     "start": 1.563,
+     "end": 1.661
+    },
+    {
+     "text": "you",
+     "start": 1.672,
+     "end": 1.76
+    },
+    {
+     "text": "fall",
+     "start": 1.771,
+     "end": 2.04
+    },
+    {
+     "text": "asleep,",
+     "start": 2.049,
+     "end": 2.506
+    },
+    {
+     "text": "you",
+     "start": 2.716,
+     "end": 2.846
+    },
+    {
+     "text": "wake",
+     "start": 2.855,
+     "end": 3.093
+    },
+    {
+     "text": "up",
+     "start": 3.103,
+     "end": 3.293
+    },
+    {
+     "text": "in",
+     "start": 3.302,
+     "end": 3.411
+    },
+    {
+     "text": "someone",
+     "start": 3.42,
+     "end": 3.77
+    },
+    {
+     "text": "else's",
+     "start": 3.779,
+     "end": 4.147
+    },
+    {
+     "text": "body.",
+     "start": 4.156,
+     "end": 4.635
+    }
+   ]
+  },
+  {
+   "id": "n02",
+   "text": "You see, you get to be them for one whole day. Then at midnight, you swap back. Nobody knows whose body they'll get.",
+   "start": 4.927,
+   "end": 11.213,
+   "words": [
+    {
+     "text": "You",
+     "start": 4.952,
+     "end": 5.032
+    },
+    {
+     "text": "see,",
+     "start": 5.043,
+     "end": 5.301
+    },
+    {
+     "text": "you",
+     "start": 5.312,
+     "end": 5.441
+    },
+    {
+     "text": "get",
+     "start": 5.45,
+     "end": 5.628
+    },
+    {
+     "text": "to",
+     "start": 5.638,
+     "end": 5.719
+    },
+    {
+     "text": "be",
+     "start": 5.729,
+     "end": 5.879
+    },
+    {
+     "text": "them",
+     "start": 5.888,
+     "end": 6.087
+    },
+    {
+     "text": "for",
+     "start": 6.097,
+     "end": 6.217
+    },
+    {
+     "text": "one",
+     "start": 6.226,
+     "end": 6.444
+    },
+    {
+     "text": "whole",
+     "start": 6.455,
+     "end": 6.763
+    },
+    {
+     "text": "day.",
+     "start": 6.773,
+     "end": 7.162
+    },
+    {
+     "text": "Then",
+     "start": 7.4,
+     "end": 7.618
+    },
+    {
+     "text": "at",
+     "start": 7.628,
+     "end": 7.719
+    },
+    {
+     "text": "midnight,",
+     "start": 7.73,
+     "end": 8.267
+    },
+    {
+     "text": "you",
+     "start": 8.276,
+     "end": 8.355
+    },
+    {
+     "text": "swap",
+     "start": 8.364,
+     "end": 8.704
+    },
+    {
+     "text": "back.",
+     "start": 8.714,
+     "end": 9.112
+    },
+    {
+     "text": "Nobody",
+     "start": 9.331,
+     "end": 9.707
+    },
+    {
+     "text": "knows",
+     "start": 9.717,
+     "end": 10.037
+    },
+    {
+     "text": "whose",
+     "start": 10.037,
+     "end": 10.215
+    },
+    {
+     "text": "body",
+     "start": 10.215,
+     "end": 10.565
+    },
+    {
+     "text": "they'll",
+     "start": 10.565,
+     "end": 10.761
+    },
+    {
+     "text": "get.",
+     "start": 10.761,
+     "end": 11.151
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "text": "My mom once woke up as the pizza guy and gave the whole street free pizza.",
+   "start": 11.514,
+   "end": 15.865,
+   "words": [
+    {
+     "text": "My",
+     "start": 11.535,
+     "end": 11.656
+    },
+    {
+     "text": "mom",
+     "start": 11.665,
+     "end": 12.052
+    },
+    {
+     "text": "once",
+     "start": 12.063,
+     "end": 12.251
+    },
+    {
+     "text": "woke",
+     "start": 12.262,
+     "end": 12.519
+    },
+    {
+     "text": "up",
+     "start": 12.529,
+     "end": 12.718
+    },
+    {
+     "text": "as",
+     "start": 12.728,
+     "end": 12.857
+    },
+    {
+     "text": "the",
+     "start": 12.867,
+     "end": 12.938
+    },
+    {
+     "text": "pizza",
+     "start": 12.947,
+     "end": 13.285
+    },
+    {
+     "text": "guy",
+     "start": 13.294,
+     "end": 13.723
+    },
+    {
+     "text": "and",
+     "start": 13.95,
+     "end": 14.1
+    },
+    {
+     "text": "gave",
+     "start": 14.109,
+     "end": 14.317
+    },
+    {
+     "text": "the",
+     "start": 14.327,
+     "end": 14.397
+    },
+    {
+     "text": "whole",
+     "start": 14.408,
+     "end": 14.674
+    },
+    {
+     "text": "street",
+     "start": 14.685,
+     "end": 15.023
+    },
+    {
+     "text": "free",
+     "start": 15.033,
+     "end": 15.28
+    },
+    {
+     "text": "pizza.",
+     "start": 15.291,
+     "end": 15.799
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "text": "My dad was the mailman for a whole week, and delivered every letter to the wrong house.",
+   "start": 16.086,
+   "end": 20.7,
+   "words": [
+    {
+     "text": "My",
+     "start": 16.11,
+     "end": 16.238
+    },
+    {
+     "text": "dad",
+     "start": 16.249,
+     "end": 16.597
+    },
+    {
+     "text": "was",
+     "start": 16.608,
+     "end": 16.775
+    },
+    {
+     "text": "the",
+     "start": 16.786,
+     "end": 16.856
+    },
+    {
+     "text": "mailman",
+     "start": 16.866,
+     "end": 17.315
+    },
+    {
+     "text": "for",
+     "start": 17.324,
+     "end": 17.533
+    },
+    {
+     "text": "a",
+     "start": 17.543,
+     "end": 17.593
+    },
+    {
+     "text": "whole",
+     "start": 17.572,
+     "end": 17.862
+    },
+    {
+     "text": "week,",
+     "start": 17.872,
+     "end": 18.281
+    },
+    {
+     "text": "and",
+     "start": 18.48,
+     "end": 18.61
+    },
+    {
+     "text": "delivered",
+     "start": 18.617,
+     "end": 19.016
+    },
+    {
+     "text": "every",
+     "start": 19.027,
+     "end": 19.305
+    },
+    {
+     "text": "letter",
+     "start": 19.315,
+     "end": 19.604
+    },
+    {
+     "text": "to",
+     "start": 19.613,
+     "end": 19.713
+    },
+    {
+     "text": "the",
+     "start": 19.724,
+     "end": 19.794
+    },
+    {
+     "text": "wrong",
+     "start": 19.803,
+     "end": 20.131
+    },
+    {
+     "text": "house.",
+     "start": 20.141,
+     "end": 20.639
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "text": "My little sister Lily woke up as Grandma Rose and ate twelve cookies before breakfast.",
+   "start": 20.921,
+   "end": 25.683,
+   "words": [
+    {
+     "text": "My",
+     "start": 20.939,
+     "end": 21.057
+    },
+    {
+     "text": "little",
+     "start": 21.068,
+     "end": 21.236
+    },
+    {
+     "text": "sister",
+     "start": 21.245,
+     "end": 21.568
+    },
+    {
+     "text": "Lily",
+     "start": 21.579,
+     "end": 21.874
+    },
+    {
+     "text": "woke",
+     "start": 21.883,
+     "end": 22.159
+    },
+    {
+     "text": "up",
+     "start": 22.169,
+     "end": 22.346
+    },
+    {
+     "text": "as",
+     "start": 22.356,
+     "end": 22.512
+    },
+    {
+     "text": "Grandma",
+     "start": 22.523,
+     "end": 23.004
+    },
+    {
+     "text": "Rose",
+     "start": 23.013,
+     "end": 23.535
+    },
+    {
+     "text": "and",
+     "start": 23.544,
+     "end": 23.702
+    },
+    {
+     "text": "ate",
+     "start": 23.702,
+     "end": 23.889
+    },
+    {
+     "text": "twelve",
+     "start": 23.889,
+     "end": 24.222
+    },
+    {
+     "text": "cookies",
+     "start": 24.232,
+     "end": 24.674
+    },
+    {
+     "text": "before",
+     "start": 24.684,
+     "end": 24.969
+    },
+    {
+     "text": "breakfast.",
+     "start": 24.98,
+     "end": 25.568
+    }
+   ]
+  },
+  {
+   "id": "l01",
+   "text": "Best day of my life!",
+   "start": 25.904,
+   "end": 27.283,
+   "words": [
+    {
+     "text": "Best",
+     "start": 25.93,
+     "end": 26.255
+    },
+    {
+     "text": "day",
+     "start": 26.264,
+     "end": 26.458
+    },
+    {
+     "text": "of",
+     "start": 26.467,
+     "end": 26.52
+    },
+    {
+     "text": "my",
+     "start": 26.528,
+     "end": 26.677
+    },
+    {
+     "text": "life!",
+     "start": 26.686,
+     "end": 27.101
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "text": "Every morning, the whole town wakes up, looks in the mirror, and laughs. Everyone except me.",
+   "start": 27.582,
+   "end": 32.33,
+   "words": [
+    {
+     "text": "Every",
+     "start": 27.603,
+     "end": 27.832
+    },
+    {
+     "text": "morning,",
+     "start": 27.842,
+     "end": 28.198
+    },
+    {
+     "text": "the",
+     "start": 28.209,
+     "end": 28.267
+    },
+    {
+     "text": "whole",
+     "start": 28.278,
+     "end": 28.506
+    },
+    {
+     "text": "town",
+     "start": 28.517,
+     "end": 28.863
+    },
+    {
+     "text": "wakes",
+     "start": 28.873,
+     "end": 29.18
+    },
+    {
+     "text": "up,",
+     "start": 29.19,
+     "end": 29.428
+    },
+    {
+     "text": "looks",
+     "start": 29.439,
+     "end": 29.726
+    },
+    {
+     "text": "in",
+     "start": 29.735,
+     "end": 29.814
+    },
+    {
+     "text": "the",
+     "start": 29.825,
+     "end": 29.874
+    },
+    {
+     "text": "mirror,",
+     "start": 29.883,
+     "end": 30.242
+    },
+    {
+     "text": "and",
+     "start": 30.251,
+     "end": 30.351
+    },
+    {
+     "text": "laughs.",
+     "start": 30.36,
+     "end": 30.897
+    },
+    {
+     "text": "Everyone",
+     "start": 31.243,
+     "end": 31.611
+    },
+    {
+     "text": "except",
+     "start": 31.621,
+     "end": 31.987
+    },
+    {
+     "text": "me.",
+     "start": 31.997,
+     "end": 32.265
+    }
+   ]
+  },
+  {
+   "id": "n07",
+   "text": "I've been Sam for twelve years. Every single morning, I wake up, and I'm still just me.",
+   "start": 32.681,
+   "end": 37.48,
+   "words": [
+    {
+     "text": "I've",
+     "start": 32.702,
+     "end": 32.83
+    },
+    {
+     "text": "been",
+     "start": 32.838,
+     "end": 32.998
+    },
+    {
+     "text": "Sam",
+     "start": 33.008,
+     "end": 33.414
+    },
+    {
+     "text": "for",
+     "start": 33.424,
+     "end": 33.552
+    },
+    {
+     "text": "twelve",
+     "start": 33.562,
+     "end": 33.869
+    },
+    {
+     "text": "years.",
+     "start": 33.879,
+     "end": 34.325
+    },
+    {
+     "text": "Every",
+     "start": 34.631,
+     "end": 34.879
+    },
+    {
+     "text": "single",
+     "start": 34.889,
+     "end": 35.235
+    },
+    {
+     "text": "morning,",
+     "start": 35.246,
+     "end": 35.612
+    },
+    {
+     "text": "I",
+     "start": 35.623,
+     "end": 35.71
+    },
+    {
+     "text": "wake",
+     "start": 35.72,
+     "end": 36.018
+    },
+    {
+     "text": "up,",
+     "start": 36.027,
+     "end": 36.286
+    },
+    {
+     "text": "and",
+     "start": 36.296,
+     "end": 36.413
+    },
+    {
+     "text": "I'm",
+     "start": 36.422,
+     "end": 36.582
+    },
+    {
+     "text": "still",
+     "start": 36.592,
+     "end": 36.869
+    },
+    {
+     "text": "just",
+     "start": 36.88,
+     "end": 37.127
+    },
+    {
+     "text": "me.",
+     "start": 37.137,
+     "end": 37.404
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "text": "I tried everything. Counting sheep. Sleeping upside down. Sleeping in the bathtub. Nothing worked.",
+   "start": 37.779,
+   "end": 43.109,
+   "words": [
+    {
+     "text": "I",
+     "start": 37.803,
+     "end": 37.873
+    },
+    {
+     "text": "tried",
+     "start": 37.882,
+     "end": 38.162
+    },
+    {
+     "text": "everything.",
+     "start": 38.172,
+     "end": 38.688
+    },
+    {
+     "text": "Counting",
+     "start": 38.697,
+     "end": 39.107
+    },
+    {
+     "text": "sheep.",
+     "start": 39.116,
+     "end": 39.524
+    },
+    {
+     "text": "Sleeping",
+     "start": 39.772,
+     "end": 40.19
+    },
+    {
+     "text": "upside",
+     "start": 40.2,
+     "end": 40.638
+    },
+    {
+     "text": "down.",
+     "start": 40.646,
+     "end": 41.064
+    },
+    {
+     "text": "Sleeping",
+     "start": 41.075,
+     "end": 41.512
+    },
+    {
+     "text": "in",
+     "start": 41.522,
+     "end": 41.582
+    },
+    {
+     "text": "the",
+     "start": 41.592,
+     "end": 41.642
+    },
+    {
+     "text": "bathtub.",
+     "start": 41.652,
+     "end": 42.228
+    },
+    {
+     "text": "Nothing",
+     "start": 42.238,
+     "end": 42.645
+    },
+    {
+     "text": "worked.",
+     "start": 42.656,
+     "end": 43.044
+    }
+   ]
+  },
+  {
+   "id": "n09",
+   "text": "Doctors couldn't explain it. And at school, they call me Stuck Sam.",
+   "start": 43.329,
+   "end": 46.781,
+   "words": [
+    {
+     "text": "Doctors",
+     "start": 43.349,
+     "end": 43.805
+    },
+    {
+     "text": "couldn't",
+     "start": 43.815,
+     "end": 44.022
+    },
+    {
+     "text": "explain",
+     "start": 44.032,
+     "end": 44.537
+    },
+    {
+     "text": "it.",
+     "start": 44.547,
+     "end": 44.805
+    },
+    {
+     "text": "And",
+     "start": 44.933,
+     "end": 45.053
+    },
+    {
+     "text": "at",
+     "start": 45.062,
+     "end": 45.122
+    },
+    {
+     "text": "school,",
+     "start": 45.132,
+     "end": 45.538
+    },
+    {
+     "text": "they",
+     "start": 45.548,
+     "end": 45.636
+    },
+    {
+     "text": "call",
+     "start": 45.646,
+     "end": 45.854
+    },
+    {
+     "text": "me",
+     "start": 45.864,
+     "end": 45.982
+    },
+    {
+     "text": "Stuck",
+     "start": 45.982,
+     "end": 46.279
+    },
+    {
+     "text": "Sam.",
+     "start": 46.279,
+     "end": 46.705
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "text": "Hey, Stuck Sam! Still you? Boring!",
+   "start": 46.979,
+   "end": 49.111,
+   "words": [
+    {
+     "text": "Hey,",
+     "start": 47.014,
+     "end": 47.174
+    },
+    {
+     "text": "Stuck",
+     "start": 47.174,
+     "end": 47.533
+    },
+    {
+     "text": "Sam!",
+     "start": 47.533,
+     "end": 47.892
+    },
+    {
+     "text": "Still",
+     "start": 47.892,
+     "end": 48.242
+    },
+    {
+     "text": "you?",
+     "start": 48.252,
+     "end": 48.49
+    },
+    {
+     "text": "Boring!",
+     "start": 48.498,
+     "end": 49.049
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "text": "There's only one other person in town who never swaps. The mayor.",
+   "start": 49.41,
+   "end": 53.066,
+   "words": [
+    {
+     "text": "There's",
+     "start": 49.434,
+     "end": 49.622
+    },
+    {
+     "text": "only",
+     "start": 49.633,
+     "end": 49.94
+    },
+    {
+     "text": "one",
+     "start": 49.95,
+     "end": 50.177
+    },
+    {
+     "text": "other",
+     "start": 50.188,
+     "end": 50.378
+    },
+    {
+     "text": "person",
+     "start": 50.388,
+     "end": 50.762
+    },
+    {
+     "text": "in",
+     "start": 50.773,
+     "end": 50.872
+    },
+    {
+     "text": "town",
+     "start": 50.882,
+     "end": 51.241
+    },
+    {
+     "text": "who",
+     "start": 51.25,
+     "end": 51.319
+    },
+    {
+     "text": "never",
+     "start": 51.329,
+     "end": 51.615
+    },
+    {
+     "text": "swaps.",
+     "start": 51.626,
+     "end": 52.251
+    },
+    {
+     "text": "The",
+     "start": 52.489,
+     "end": 52.569
+    },
+    {
+     "text": "mayor.",
+     "start": 52.579,
+     "end": 53.005
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "text": "People say it's because he's too important. He just smiles, waves, and goes back into his big, empty house.",
+   "start": 53.286,
+   "end": 59.359,
+   "words": [
+    {
+     "text": "People",
+     "start": 53.307,
+     "end": 53.616
+    },
+    {
+     "text": "say",
+     "start": 53.624,
+     "end": 53.884
+    },
+    {
+     "text": "it's",
+     "start": 53.894,
+     "end": 54.103
+    },
+    {
+     "text": "because",
+     "start": 54.114,
+     "end": 54.383
+    },
+    {
+     "text": "he's",
+     "start": 54.392,
+     "end": 54.562
+    },
+    {
+     "text": "too",
+     "start": 54.571,
+     "end": 54.782
+    },
+    {
+     "text": "important.",
+     "start": 54.791,
+     "end": 55.389
+    },
+    {
+     "text": "He",
+     "start": 55.679,
+     "end": 55.769
+    },
+    {
+     "text": "just",
+     "start": 55.779,
+     "end": 55.999
+    },
+    {
+     "text": "smiles,",
+     "start": 56.008,
+     "end": 56.618
+    },
+    {
+     "text": "waves,",
+     "start": 56.628,
+     "end": 57.214
+    },
+    {
+     "text": "and",
+     "start": 57.225,
+     "end": 57.344
+    },
+    {
+     "text": "goes",
+     "start": 57.355,
+     "end": 57.564
+    },
+    {
+     "text": "back",
+     "start": 57.573,
+     "end": 57.842
+    },
+    {
+     "text": "into",
+     "start": 57.853,
+     "end": 57.993
+    },
+    {
+     "text": "his",
+     "start": 58.003,
+     "end": 58.141
+    },
+    {
+     "text": "big,",
+     "start": 58.152,
+     "end": 58.48
+    },
+    {
+     "text": "empty",
+     "start": 58.491,
+     "end": 58.821
+    },
+    {
+     "text": "house.",
+     "start": 58.83,
+     "end": 59.289
+    }
+   ]
+  },
+  {
+   "id": "p01",
+   "text": "Good morning, everyone! Have a wonderful day!",
+   "start": 59.58,
+   "end": 61.931,
+   "words": [
+    {
+     "text": "Good",
+     "start": 59.599,
+     "end": 59.749
+    },
+    {
+     "text": "morning,",
+     "start": 59.76,
+     "end": 60.108
+    },
+    {
+     "text": "everyone!",
+     "start": 60.118,
+     "end": 60.697
+    },
+    {
+     "text": "Have",
+     "start": 60.737,
+     "end": 60.906
+    },
+    {
+     "text": "a",
+     "start": 60.917,
+     "end": 60.966
+    },
+    {
+     "text": "wonderful",
+     "start": 60.966,
+     "end": 61.506
+    },
+    {
+     "text": "day!",
+     "start": 61.516,
+     "end": 61.836
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "text": "Then, last night, something happened. I fell asleep, and I woke up in a giant bed.",
+   "start": 62.23,
+   "end": 66.667,
+   "words": [
+    {
+     "text": "Then,",
+     "start": 62.257,
+     "end": 62.465
+    },
+    {
+     "text": "last",
+     "start": 62.475,
+     "end": 62.763
+    },
+    {
+     "text": "night,",
+     "start": 62.773,
+     "end": 62.998
+    },
+    {
+     "text": "something",
+     "start": 63.008,
+     "end": 63.344
+    },
+    {
+     "text": "happened.",
+     "start": 63.354,
+     "end": 63.887
+    },
+    {
+     "text": "I",
+     "start": 64.214,
+     "end": 64.303
+    },
+    {
+     "text": "fell",
+     "start": 64.311,
+     "end": 64.549
+    },
+    {
+     "text": "asleep,",
+     "start": 64.558,
+     "end": 64.983
+    },
+    {
+     "text": "and",
+     "start": 64.993,
+     "end": 65.103
+    },
+    {
+     "text": "I",
+     "start": 65.112,
+     "end": 65.2
+    },
+    {
+     "text": "woke",
+     "start": 65.211,
+     "end": 65.497
+    },
+    {
+     "text": "up",
+     "start": 65.507,
+     "end": 65.655
+    },
+    {
+     "text": "in",
+     "start": 65.666,
+     "end": 65.744
+    },
+    {
+     "text": "a",
+     "start": 65.754,
+     "end": 65.803
+    },
+    {
+     "text": "giant",
+     "start": 65.793,
+     "end": 66.218
+    },
+    {
+     "text": "bed.",
+     "start": 66.228,
+     "end": 66.594
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "text": "I had a mustache. I had a tie. My back hurt. I was the mayor.",
+   "start": 66.888,
+   "end": 70.058,
+   "words": [
+    {
+     "text": "I",
+     "start": 66.908,
+     "end": 66.998
+    },
+    {
+     "text": "had",
+     "start": 67.008,
+     "end": 67.089
+    },
+    {
+     "text": "a",
+     "start": 67.098,
+     "end": 67.149
+    },
+    {
+     "text": "mustache.",
+     "start": 67.137,
+     "end": 67.724
+    },
+    {
+     "text": "I",
+     "start": 67.733,
+     "end": 67.842
+    },
+    {
+     "text": "had",
+     "start": 67.852,
+     "end": 67.981
+    },
+    {
+     "text": "a",
+     "start": 67.991,
+     "end": 68.041
+    },
+    {
+     "text": "tie.",
+     "start": 68.041,
+     "end": 68.319
+    },
+    {
+     "text": "My",
+     "start": 68.329,
+     "end": 68.497
+    },
+    {
+     "text": "back",
+     "start": 68.507,
+     "end": 68.826
+    },
+    {
+     "text": "hurt.",
+     "start": 68.836,
+     "end": 69.043
+    },
+    {
+     "text": "I",
+     "start": 69.252,
+     "end": 69.323
+    },
+    {
+     "text": "was",
+     "start": 69.333,
+     "end": 69.501
+    },
+    {
+     "text": "the",
+     "start": 69.511,
+     "end": 69.571
+    },
+    {
+     "text": "mayor.",
+     "start": 69.581,
+     "end": 69.988
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "text": "I swapped! I actually swapped!",
+   "start": 70.357,
+   "end": 71.894,
+   "words": [
+    {
+     "text": "I",
+     "start": 70.381,
+     "end": 70.459
+    },
+    {
+     "text": "swapped!",
+     "start": 70.459,
+     "end": 70.728
+    },
+    {
+     "text": "I",
+     "start": 70.728,
+     "end": 70.998
+    },
+    {
+     "text": "actually",
+     "start": 70.998,
+     "end": 71.315
+    },
+    {
+     "text": "swapped!",
+     "start": 71.326,
+     "end": 71.817
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "text": "But his house was weird. There were alarm clocks everywhere. Twenty coffee pots. And a calendar where every single night was crossed out with one word. Awake.",
+   "start": 72.244,
+   "end": 81.168,
+   "words": [
+    {
+     "text": "But",
+     "start": 72.264,
+     "end": 72.559
+    },
+    {
+     "text": "his",
+     "start": 72.559,
+     "end": 72.855
+    },
+    {
+     "text": "house",
+     "start": 72.855,
+     "end": 73.187
+    },
+    {
+     "text": "was",
+     "start": 73.197,
+     "end": 73.347
+    },
+    {
+     "text": "weird.",
+     "start": 73.358,
+     "end": 73.853
+    },
+    {
+     "text": "There",
+     "start": 74.053,
+     "end": 74.175
+    },
+    {
+     "text": "were",
+     "start": 74.186,
+     "end": 74.347
+    },
+    {
+     "text": "alarm",
+     "start": 74.356,
+     "end": 74.729
+    },
+    {
+     "text": "clocks",
+     "start": 74.737,
+     "end": 75.147
+    },
+    {
+     "text": "everywhere.",
+     "start": 75.157,
+     "end": 75.707
+    },
+    {
+     "text": "Twenty",
+     "start": 75.782,
+     "end": 76.059
+    },
+    {
+     "text": "coffee",
+     "start": 76.067,
+     "end": 76.439
+    },
+    {
+     "text": "pots.",
+     "start": 76.449,
+     "end": 76.943
+    },
+    {
+     "text": "And",
+     "start": 76.943,
+     "end": 77.19
+    },
+    {
+     "text": "a",
+     "start": 77.19,
+     "end": 77.24
+    },
+    {
+     "text": "calendar",
+     "start": 77.22,
+     "end": 77.675
+    },
+    {
+     "text": "where",
+     "start": 77.675,
+     "end": 77.884
+    },
+    {
+     "text": "every",
+     "start": 77.884,
+     "end": 78.113
+    },
+    {
+     "text": "single",
+     "start": 78.122,
+     "end": 78.493
+    },
+    {
+     "text": "night",
+     "start": 78.502,
+     "end": 78.72
+    },
+    {
+     "text": "was",
+     "start": 78.731,
+     "end": 78.874
+    },
+    {
+     "text": "crossed",
+     "start": 78.883,
+     "end": 79.226
+    },
+    {
+     "text": "out",
+     "start": 79.236,
+     "end": 79.387
+    },
+    {
+     "text": "with",
+     "start": 79.396,
+     "end": 79.559
+    },
+    {
+     "text": "one",
+     "start": 79.567,
+     "end": 79.767
+    },
+    {
+     "text": "word.",
+     "start": 79.777,
+     "end": 80.166
+    },
+    {
+     "text": "Awake.",
+     "start": 80.622,
+     "end": 81.089
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "text": "The mayor never swapped, because the mayor never slept. Not once, in thirty years.",
+   "start": 81.389,
+   "end": 85.799,
+   "words": [
+    {
+     "text": "The",
+     "start": 81.413,
+     "end": 81.463
+    },
+    {
+     "text": "mayor",
+     "start": 81.472,
+     "end": 81.731
+    },
+    {
+     "text": "never",
+     "start": 81.741,
+     "end": 82.018
+    },
+    {
+     "text": "swapped,",
+     "start": 82.018,
+     "end": 82.515
+    },
+    {
+     "text": "because",
+     "start": 82.515,
+     "end": 82.744
+    },
+    {
+     "text": "the",
+     "start": 82.754,
+     "end": 82.814
+    },
+    {
+     "text": "mayor",
+     "start": 82.823,
+     "end": 83.1
+    },
+    {
+     "text": "never",
+     "start": 83.11,
+     "end": 83.381
+    },
+    {
+     "text": "slept.",
+     "start": 83.39,
+     "end": 83.886
+    },
+    {
+     "text": "Not",
+     "start": 84.174,
+     "end": 84.383
+    },
+    {
+     "text": "once,",
+     "start": 84.392,
+     "end": 84.72
+    },
+    {
+     "text": "in",
+     "start": 84.73,
+     "end": 84.88
+    },
+    {
+     "text": "thirty",
+     "start": 84.889,
+     "end": 85.257
+    },
+    {
+     "text": "years.",
+     "start": 85.266,
+     "end": 85.734
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "text": "And then I got it. Every swap needs a partner. For twelve years, my partner was a man who refused to close his eyes.",
+   "start": 86.198,
+   "end": 92.68,
+   "words": [
+    {
+     "text": "And",
+     "start": 86.221,
+     "end": 86.333
+    },
+    {
+     "text": "then",
+     "start": 86.342,
+     "end": 86.463
+    },
+    {
+     "text": "I",
+     "start": 86.471,
+     "end": 86.56
+    },
+    {
+     "text": "got",
+     "start": 86.571,
+     "end": 86.9
+    },
+    {
+     "text": "it.",
+     "start": 86.909,
+     "end": 87.078
+    },
+    {
+     "text": "Every",
+     "start": 87.166,
+     "end": 87.416
+    },
+    {
+     "text": "swap",
+     "start": 87.426,
+     "end": 87.864
+    },
+    {
+     "text": "needs",
+     "start": 87.864,
+     "end": 88.083
+    },
+    {
+     "text": "a",
+     "start": 88.083,
+     "end": 88.134
+    },
+    {
+     "text": "partner.",
+     "start": 88.123,
+     "end": 88.621
+    },
+    {
+     "text": "For",
+     "start": 88.949,
+     "end": 89.067
+    },
+    {
+     "text": "twelve",
+     "start": 89.077,
+     "end": 89.406
+    },
+    {
+     "text": "years,",
+     "start": 89.417,
+     "end": 89.784
+    },
+    {
+     "text": "my",
+     "start": 89.795,
+     "end": 89.973
+    },
+    {
+     "text": "partner",
+     "start": 89.982,
+     "end": 90.371
+    },
+    {
+     "text": "was",
+     "start": 90.381,
+     "end": 90.559
+    },
+    {
+     "text": "a",
+     "start": 90.57,
+     "end": 90.619
+    },
+    {
+     "text": "man",
+     "start": 90.601,
+     "end": 90.918
+    },
+    {
+     "text": "who",
+     "start": 90.927,
+     "end": 91.038
+    },
+    {
+     "text": "refused",
+     "start": 91.038,
+     "end": 91.495
+    },
+    {
+     "text": "to",
+     "start": 91.495,
+     "end": 91.584
+    },
+    {
+     "text": "close",
+     "start": 91.594,
+     "end": 91.933
+    },
+    {
+     "text": "his",
+     "start": 91.944,
+     "end": 92.084
+    },
+    {
+     "text": "eyes.",
+     "start": 92.092,
+     "end": 92.62
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "text": "But last night, he finally fell asleep. So if I was in his body, he was in mine.",
+   "start": 92.898,
+   "end": 97.501,
+   "words": [
+    {
+     "text": "But",
+     "start": 92.919,
+     "end": 93.228
+    },
+    {
+     "text": "last",
+     "start": 93.228,
+     "end": 93.557
+    },
+    {
+     "text": "night,",
+     "start": 93.566,
+     "end": 93.8
+    },
+    {
+     "text": "he",
+     "start": 93.809,
+     "end": 93.894
+    },
+    {
+     "text": "finally",
+     "start": 93.903,
+     "end": 94.354
+    },
+    {
+     "text": "fell",
+     "start": 94.363,
+     "end": 94.626
+    },
+    {
+     "text": "asleep.",
+     "start": 94.635,
+     "end": 95.057
+    },
+    {
+     "text": "So",
+     "start": 95.328,
+     "end": 95.516
+    },
+    {
+     "text": "if",
+     "start": 95.525,
+     "end": 95.619
+    },
+    {
+     "text": "I",
+     "start": 95.628,
+     "end": 95.75
+    },
+    {
+     "text": "was",
+     "start": 95.758,
+     "end": 95.939
+    },
+    {
+     "text": "in",
+     "start": 95.947,
+     "end": 96.031
+    },
+    {
+     "text": "his",
+     "start": 96.04,
+     "end": 96.162
+    },
+    {
+     "text": "body,",
+     "start": 96.171,
+     "end": 96.556
+    },
+    {
+     "text": "he",
+     "start": 96.565,
+     "end": 96.688
+    },
+    {
+     "text": "was",
+     "start": 96.695,
+     "end": 96.867
+    },
+    {
+     "text": "in",
+     "start": 96.876,
+     "end": 96.977
+    },
+    {
+     "text": "mine.",
+     "start": 96.988,
+     "end": 97.438
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "text": "I ran home as fast as the mayor's old legs could go. Everyone on the street bowed and waved at me. I waved back. I didn't know what else to do.",
+   "start": 97.902,
+   "end": 106.408,
+   "words": [
+    {
+     "text": "I",
+     "start": 97.923,
+     "end": 97.993
+    },
+    {
+     "text": "ran",
+     "start": 98.003,
+     "end": 98.314
+    },
+    {
+     "text": "home",
+     "start": 98.324,
+     "end": 98.662
+    },
+    {
+     "text": "as",
+     "start": 98.673,
+     "end": 98.813
+    },
+    {
+     "text": "fast",
+     "start": 98.823,
+     "end": 99.193
+    },
+    {
+     "text": "as",
+     "start": 99.203,
+     "end": 99.303
+    },
+    {
+     "text": "the",
+     "start": 99.314,
+     "end": 99.394
+    },
+    {
+     "text": "mayor's",
+     "start": 99.405,
+     "end": 99.895
+    },
+    {
+     "text": "old",
+     "start": 99.904,
+     "end": 100.135
+    },
+    {
+     "text": "legs",
+     "start": 100.144,
+     "end": 100.474
+    },
+    {
+     "text": "could",
+     "start": 100.485,
+     "end": 100.645
+    },
+    {
+     "text": "go.",
+     "start": 100.655,
+     "end": 101.096
+    },
+    {
+     "text": "Everyone",
+     "start": 101.517,
+     "end": 101.997
+    },
+    {
+     "text": "on",
+     "start": 102.007,
+     "end": 102.148
+    },
+    {
+     "text": "the",
+     "start": 102.158,
+     "end": 102.207
+    },
+    {
+     "text": "street",
+     "start": 102.218,
+     "end": 102.566
+    },
+    {
+     "text": "bowed",
+     "start": 102.566,
+     "end": 102.869
+    },
+    {
+     "text": "and",
+     "start": 102.869,
+     "end": 103.169
+    },
+    {
+     "text": "waved",
+     "start": 103.169,
+     "end": 103.519
+    },
+    {
+     "text": "at",
+     "start": 103.528,
+     "end": 103.619
+    },
+    {
+     "text": "me.",
+     "start": 103.63,
+     "end": 103.88
+    },
+    {
+     "text": "I",
+     "start": 104.079,
+     "end": 104.199
+    },
+    {
+     "text": "waved",
+     "start": 104.209,
+     "end": 104.619
+    },
+    {
+     "text": "back.",
+     "start": 104.671,
+     "end": 105.091
+    },
+    {
+     "text": "I",
+     "start": 105.192,
+     "end": 105.261
+    },
+    {
+     "text": "didn't",
+     "start": 105.27,
+     "end": 105.431
+    },
+    {
+     "text": "know",
+     "start": 105.442,
+     "end": 105.561
+    },
+    {
+     "text": "what",
+     "start": 105.572,
+     "end": 105.73
+    },
+    {
+     "text": "else",
+     "start": 105.741,
+     "end": 105.963
+    },
+    {
+     "text": "to",
+     "start": 105.972,
+     "end": 106.062
+    },
+    {
+     "text": "do.",
+     "start": 106.071,
+     "end": 106.343
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "text": "And there he was. In my body. At our kitchen table. Eating pancakes.",
+   "start": 106.629,
+   "end": 110.507,
+   "words": [
+    {
+     "text": "And",
+     "start": 106.651,
+     "end": 106.76
+    },
+    {
+     "text": "there",
+     "start": 106.768,
+     "end": 106.928
+    },
+    {
+     "text": "he",
+     "start": 106.938,
+     "end": 107.037
+    },
+    {
+     "text": "was.",
+     "start": 107.047,
+     "end": 107.376
+    },
+    {
+     "text": "In",
+     "start": 107.384,
+     "end": 107.463
+    },
+    {
+     "text": "my",
+     "start": 107.474,
+     "end": 107.622
+    },
+    {
+     "text": "body.",
+     "start": 107.632,
+     "end": 108.139
+    },
+    {
+     "text": "At",
+     "start": 108.378,
+     "end": 108.497
+    },
+    {
+     "text": "our",
+     "start": 108.507,
+     "end": 108.616
+    },
+    {
+     "text": "kitchen",
+     "start": 108.625,
+     "end": 108.965
+    },
+    {
+     "text": "table.",
+     "start": 108.974,
+     "end": 109.4
+    },
+    {
+     "text": "Eating",
+     "start": 109.441,
+     "end": 109.717
+    },
+    {
+     "text": "pancakes.",
+     "start": 109.728,
+     "end": 110.443
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "text": "Please don't be mad. I was just so tired.",
+   "start": 110.807,
+   "end": 114.036,
+   "words": [
+    {
+     "text": "Please",
+     "start": 110.831,
+     "end": 111.223
+    },
+    {
+     "text": "don't",
+     "start": 111.232,
+     "end": 111.413
+    },
+    {
+     "text": "be",
+     "start": 111.422,
+     "end": 111.548
+    },
+    {
+     "text": "mad.",
+     "start": 111.558,
+     "end": 112.078
+    },
+    {
+     "text": "I",
+     "start": 112.432,
+     "end": 112.514
+    },
+    {
+     "text": "was",
+     "start": 112.524,
+     "end": 112.724
+    },
+    {
+     "text": "just",
+     "start": 112.732,
+     "end": 112.915
+    },
+    {
+     "text": "so",
+     "start": 112.923,
+     "end": 113.106
+    },
+    {
+     "text": "tired.",
+     "start": 113.106,
+     "end": 113.961
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "text": "Why didn't you ever sleep?",
+   "start": 114.257,
+   "end": 115.466,
+   "words": [
+    {
+     "text": "Why",
+     "start": 114.275,
+     "end": 114.427
+    },
+    {
+     "text": "didn't",
+     "start": 114.427,
+     "end": 114.577
+    },
+    {
+     "text": "you",
+     "start": 114.577,
+     "end": 114.729
+    },
+    {
+     "text": "ever",
+     "start": 114.737,
+     "end": 114.947
+    },
+    {
+     "text": "sleep?",
+     "start": 114.958,
+     "end": 115.389
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "text": "Because I was scared. What if I woke up as somebody nobody loves?",
+   "start": 115.684,
+   "end": 120.483,
+   "words": [
+    {
+     "text": "Because",
+     "start": 115.706,
+     "end": 116.055
+    },
+    {
+     "text": "I",
+     "start": 116.065,
+     "end": 116.285
+    },
+    {
+     "text": "was",
+     "start": 116.293,
+     "end": 116.493
+    },
+    {
+     "text": "scared.",
+     "start": 116.503,
+     "end": 117.272
+    },
+    {
+     "text": "What",
+     "start": 117.69,
+     "end": 117.928
+    },
+    {
+     "text": "if",
+     "start": 117.939,
+     "end": 118.079
+    },
+    {
+     "text": "I",
+     "start": 118.089,
+     "end": 118.167
+    },
+    {
+     "text": "woke",
+     "start": 118.178,
+     "end": 118.487
+    },
+    {
+     "text": "up",
+     "start": 118.498,
+     "end": 118.716
+    },
+    {
+     "text": "as",
+     "start": 118.725,
+     "end": 118.837
+    },
+    {
+     "text": "somebody",
+     "start": 118.846,
+     "end": 119.356
+    },
+    {
+     "text": "nobody",
+     "start": 119.365,
+     "end": 119.922
+    },
+    {
+     "text": "loves?",
+     "start": 119.933,
+     "end": 120.401
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "text": "My mom didn't say anything. She just put another pancake on his plate. My dad poured him some orange juice.",
+   "start": 120.931,
+   "end": 126.992,
+   "words": [
+    {
+     "text": "My",
+     "start": 120.952,
+     "end": 121.103
+    },
+    {
+     "text": "mom",
+     "start": 121.112,
+     "end": 121.501
+    },
+    {
+     "text": "didn't",
+     "start": 121.511,
+     "end": 121.71
+    },
+    {
+     "text": "say",
+     "start": 121.72,
+     "end": 121.989
+    },
+    {
+     "text": "anything.",
+     "start": 121.999,
+     "end": 122.489
+    },
+    {
+     "text": "She",
+     "start": 122.717,
+     "end": 122.858
+    },
+    {
+     "text": "just",
+     "start": 122.867,
+     "end": 123.048
+    },
+    {
+     "text": "put",
+     "start": 123.058,
+     "end": 123.188
+    },
+    {
+     "text": "another",
+     "start": 123.196,
+     "end": 123.466
+    },
+    {
+     "text": "pancake",
+     "start": 123.477,
+     "end": 124.013
+    },
+    {
+     "text": "on",
+     "start": 124.024,
+     "end": 124.115
+    },
+    {
+     "text": "his",
+     "start": 124.124,
+     "end": 124.253
+    },
+    {
+     "text": "plate.",
+     "start": 124.263,
+     "end": 124.632
+    },
+    {
+     "text": "My",
+     "start": 124.782,
+     "end": 124.961
+    },
+    {
+     "text": "dad",
+     "start": 124.972,
+     "end": 125.271
+    },
+    {
+     "text": "poured",
+     "start": 125.281,
+     "end": 125.562
+    },
+    {
+     "text": "him",
+     "start": 125.562,
+     "end": 125.72
+    },
+    {
+     "text": "some",
+     "start": 125.72,
+     "end": 125.921
+    },
+    {
+     "text": "orange",
+     "start": 125.93,
+     "end": 126.398
+    },
+    {
+     "text": "juice.",
+     "start": 126.408,
+     "end": 126.927
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "text": "Can the mayor stay for breakfast every Saturday?",
+   "start": 127.213,
+   "end": 129.709,
+   "words": [
+    {
+     "text": "Can",
+     "start": 127.235,
+     "end": 127.466
+    },
+    {
+     "text": "the",
+     "start": 127.466,
+     "end": 127.702
+    },
+    {
+     "text": "mayor",
+     "start": 127.702,
+     "end": 127.936
+    },
+    {
+     "text": "stay",
+     "start": 127.936,
+     "end": 128.185
+    },
+    {
+     "text": "for",
+     "start": 128.194,
+     "end": 128.318
+    },
+    {
+     "text": "breakfast",
+     "start": 128.327,
+     "end": 128.805
+    },
+    {
+     "text": "every",
+     "start": 128.814,
+     "end": 129.1
+    },
+    {
+     "text": "Saturday?",
+     "start": 129.109,
+     "end": 129.642
+    }
+   ]
+  },
+  {
+   "id": "o01",
+   "text": "Of course he can, sweetie.",
+   "start": 129.928,
+   "end": 131.306,
+   "words": [
+    {
+     "text": "Of",
+     "start": 129.951,
+     "end": 130.036
+    },
+    {
+     "text": "course",
+     "start": 130.047,
+     "end": 130.308
+    },
+    {
+     "text": "he",
+     "start": 130.319,
+     "end": 130.387
+    },
+    {
+     "text": "can,",
+     "start": 130.395,
+     "end": 130.716
+    },
+    {
+     "text": "sweetie.",
+     "start": 130.725,
+     "end": 131.239
+    }
+   ]
+  },
+  {
+   "id": "n21",
+   "text": "At midnight, we swapped back. And for the first time in thirty years, the mayor slept the whole night.",
+   "start": 131.707,
+   "end": 136.734,
+   "words": [
+    {
+     "text": "At",
+     "start": 131.729,
+     "end": 131.838
+    },
+    {
+     "text": "midnight,",
+     "start": 131.849,
+     "end": 132.302
+    },
+    {
+     "text": "we",
+     "start": 132.313,
+     "end": 132.421
+    },
+    {
+     "text": "swapped",
+     "start": 132.431,
+     "end": 132.838
+    },
+    {
+     "text": "back.",
+     "start": 132.848,
+     "end": 133.263
+    },
+    {
+     "text": "And",
+     "start": 133.49,
+     "end": 133.609
+    },
+    {
+     "text": "for",
+     "start": 133.619,
+     "end": 133.709
+    },
+    {
+     "text": "the",
+     "start": 133.718,
+     "end": 133.787
+    },
+    {
+     "text": "first",
+     "start": 133.797,
+     "end": 134.083
+    },
+    {
+     "text": "time",
+     "start": 134.094,
+     "end": 134.371
+    },
+    {
+     "text": "in",
+     "start": 134.381,
+     "end": 134.481
+    },
+    {
+     "text": "thirty",
+     "start": 134.489,
+     "end": 134.757
+    },
+    {
+     "text": "years,",
+     "start": 134.767,
+     "end": 135.143
+    },
+    {
+     "text": "the",
+     "start": 135.153,
+     "end": 135.222
+    },
+    {
+     "text": "mayor",
+     "start": 135.233,
+     "end": 135.508
+    },
+    {
+     "text": "slept",
+     "start": 135.519,
+     "end": 135.846
+    },
+    {
+     "text": "the",
+     "start": 135.854,
+     "end": 135.945
+    },
+    {
+     "text": "whole",
+     "start": 135.955,
+     "end": 136.241
+    },
+    {
+     "text": "night.",
+     "start": 136.252,
+     "end": 136.657
+    }
+   ]
+  },
+  {
+   "id": "n22",
+   "text": "Now I wake up as somebody new every day. A chef. A grandma. A doctor who can't stop sneezing.",
+   "start": 137.133,
+   "end": 142.74,
+   "words": [
+    {
+     "text": "Now",
+     "start": 137.153,
+     "end": 137.402
+    },
+    {
+     "text": "I",
+     "start": 137.413,
+     "end": 137.501
+    },
+    {
+     "text": "wake",
+     "start": 137.511,
+     "end": 137.752
+    },
+    {
+     "text": "up",
+     "start": 137.762,
+     "end": 137.87
+    },
+    {
+     "text": "as",
+     "start": 137.87,
+     "end": 137.961
+    },
+    {
+     "text": "somebody",
+     "start": 137.961,
+     "end": 138.401
+    },
+    {
+     "text": "new",
+     "start": 138.41,
+     "end": 138.638
+    },
+    {
+     "text": "every",
+     "start": 138.649,
+     "end": 138.859
+    },
+    {
+     "text": "day.",
+     "start": 138.87,
+     "end": 139.268
+    },
+    {
+     "text": "A",
+     "start": 139.268,
+     "end": 139.597
+    },
+    {
+     "text": "chef.",
+     "start": 139.597,
+     "end": 140.095
+    },
+    {
+     "text": "A",
+     "start": 140.195,
+     "end": 140.254
+    },
+    {
+     "text": "grandma.",
+     "start": 140.265,
+     "end": 140.864
+    },
+    {
+     "text": "A",
+     "start": 140.864,
+     "end": 140.994
+    },
+    {
+     "text": "doctor",
+     "start": 140.994,
+     "end": 141.392
+    },
+    {
+     "text": "who",
+     "start": 141.402,
+     "end": 141.501
+    },
+    {
+     "text": "can't",
+     "start": 141.501,
+     "end": 141.77
+    },
+    {
+     "text": "stop",
+     "start": 141.77,
+     "end": 142.111
+    },
+    {
+     "text": "sneezing.",
+     "start": 142.12,
+     "end": 142.669
+    }
+   ]
+  },
+  {
+   "id": "n23",
+   "text": "And every Saturday, no matter whose body he wakes up in, the mayor comes over for pancakes.",
+   "start": 142.96,
+   "end": 148.09,
+   "words": [
+    {
+     "text": "And",
+     "start": 142.982,
+     "end": 143.073
+    },
+    {
+     "text": "every",
+     "start": 143.082,
+     "end": 143.339
+    },
+    {
+     "text": "Saturday,",
+     "start": 143.35,
+     "end": 143.779
+    },
+    {
+     "text": "no",
+     "start": 143.93,
+     "end": 144.157
+    },
+    {
+     "text": "matter",
+     "start": 144.167,
+     "end": 144.537
+    },
+    {
+     "text": "whose",
+     "start": 144.547,
+     "end": 144.756
+    },
+    {
+     "text": "body",
+     "start": 144.767,
+     "end": 145.184
+    },
+    {
+     "text": "he",
+     "start": 145.194,
+     "end": 145.284
+    },
+    {
+     "text": "wakes",
+     "start": 145.293,
+     "end": 145.574
+    },
+    {
+     "text": "up",
+     "start": 145.584,
+     "end": 145.733
+    },
+    {
+     "text": "in,",
+     "start": 145.743,
+     "end": 146.023
+    },
+    {
+     "text": "the",
+     "start": 146.22,
+     "end": 146.31
+    },
+    {
+     "text": "mayor",
+     "start": 146.32,
+     "end": 146.61
+    },
+    {
+     "text": "comes",
+     "start": 146.62,
+     "end": 146.929
+    },
+    {
+     "text": "over",
+     "start": 146.939,
+     "end": 147.147
+    },
+    {
+     "text": "for",
+     "start": 147.157,
+     "end": 147.307
+    },
+    {
+     "text": "pancakes.",
+     "start": 147.317,
+     "end": 148.024
+    }
+   ]
+  },
+  {
+   "id": "n24",
+   "text": "So, if you woke up in someone else's body tomorrow, who would you want it to be?",
+   "start": 148.49,
+   "end": 152.626,
+   "words": [
+    {
+     "text": "So,",
+     "start": 148.515,
+     "end": 148.824
+    },
+    {
+     "text": "if",
+     "start": 148.832,
+     "end": 148.962
+    },
+    {
+     "text": "you",
+     "start": 148.972,
+     "end": 149.092
+    },
+    {
+     "text": "woke",
+     "start": 149.102,
+     "end": 149.332
+    },
+    {
+     "text": "up",
+     "start": 149.34,
+     "end": 149.501
+    },
+    {
+     "text": "in",
+     "start": 149.512,
+     "end": 149.611
+    },
+    {
+     "text": "someone",
+     "start": 149.62,
+     "end": 149.95
+    },
+    {
+     "text": "else's",
+     "start": 149.959,
+     "end": 150.348
+    },
+    {
+     "text": "body",
+     "start": 150.358,
+     "end": 150.716
+    },
+    {
+     "text": "tomorrow,",
+     "start": 150.726,
+     "end": 151.354
+    },
+    {
+     "text": "who",
+     "start": 151.484,
+     "end": 151.593
+    },
+    {
+     "text": "would",
+     "start": 151.603,
+     "end": 151.744
+    },
+    {
+     "text": "you",
+     "start": 151.753,
+     "end": 151.853
+    },
+    {
+     "text": "want",
+     "start": 151.862,
+     "end": 152.092
+    },
+    {
+     "text": "it",
+     "start": 152.101,
+     "end": 152.182
+    },
+    {
+     "text": "to",
+     "start": 152.191,
+     "end": 152.27
+    },
+    {
+     "text": "be?",
+     "start": 152.281,
+     "end": 152.59
+    }
+   ]
+  }
+ ]
+}
