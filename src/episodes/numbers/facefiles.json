@@ -1,214 +1,62 @@
 {
- "-_-": {
-  "slug": "x",
-  "aspect": 1.0
- },
- "Absolutely Shocked": {
-  "slug": "absolutely_shocked",
-  "aspect": 1.0
- },
- "Aghast": {
-  "slug": "aghast",
-  "aspect": 1.0
- },
- "Anguished": {
-  "slug": "anguished",
-  "aspect": 1.0
- },
- "Anime Surprise": {
-  "slug": "anime_surprise",
-  "aspect": 1.0
- },
- "Big Sad Eyes": {
-  "slug": "big_sad_eyes",
-  "aspect": 1.0
- },
- "Bluffing": {
-  "slug": "bluffing",
-  "aspect": 1.0
- },
- "Bored": {
-  "slug": "bored",
-  "aspect": 1.0
- },
- "Check It": {
-  "slug": "check_it",
-  "aspect": 1.0
- },
- "Concerned": {
-  "slug": "concerned",
-  "aspect": 1.0
- },
- "Crybaby": {
-  "slug": "crybaby",
-  "aspect": 1.0
- },
- "Daring": {
-  "slug": "daring",
-  "aspect": 1.0
- },
- "Disbelief": {
-  "slug": "disbelief",
-  "aspect": 1.0
- },
- "Downcast": {
-  "slug": "downcast",
-  "aspect": 1.0
- },
- "Err...": {
-  "slug": "err",
-  "aspect": 1.0
- },
- "Freckles": {
-  "slug": "freckles",
-  "aspect": 1.0
- },
- "Friendly Smile": {
-  "slug": "friendly_smile",
-  "aspect": 1.0
- },
- "Glee": {
-  "slug": "glee",
-  "aspect": 1.0
- },
- "Happy Girl Face": {
-  "slug": "happy_girl_face",
-  "aspect": 1.0
- },
- "Hilarious": {
-  "slug": "hilarious",
-  "aspect": 1.0
- },
- "Hmmm...": {
-  "slug": "hmmm",
-  "aspect": 1.0
- },
- "Joyful Smile": {
-  "slug": "joyful_smile",
-  "aspect": 1.0
- },
- "Laughing Fun": {
-  "slug": "laughing_fun",
-  "aspect": 1.0
- },
- "Mischievous": {
-  "slug": "mischievous",
-  "aspect": 1.0
- },
- "Nervous": {
-  "slug": "nervous",
-  "aspect": 1.0
- },
- "O_o": {
-  "slug": "o_o",
-  "aspect": 1.0
- },
- "Old Man Jenkins": {
-  "slug": "old_man_jenkins",
-  "aspect": 1.0
- },
- "Old Timer": {
-  "slug": "old_timer",
-  "aspect": 1.0
- },
- "Poor Man": {
-  "slug": "poor_man",
-  "aspect": 1.0
- },
- "Rosey Smile": {
-  "slug": "rosey_smile",
-  "aspect": 1.0
- },
- "Sad": {
-  "slug": "sad",
-  "aspect": 1.0
- },
- "Shocked": {
-  "slug": "shocked",
-  "aspect": 1.0
- },
- "SmileV2": {
-  "slug": "smilev2",
-  "aspect": 1.0
- },
- "Smiling Girl": {
-  "slug": "smiling_girl",
-  "aspect": 1.0
- },
- "So Funny": {
-  "slug": "so_funny",
-  "aspect": 1.0
- },
- "Stare": {
-  "slug": "stare",
-  "aspect": 1.0
- },
- "Super Super Happy Face": {
-  "slug": "super_super_happy_face",
-  "aspect": 1.0
- },
- "Surprise!": {
-  "slug": "surprise",
-  "aspect": 1.0
- },
- "Suspicious": {
-  "slug": "suspicious",
-  "aspect": 1.0
- },
- "Sweat It Out": {
-  "slug": "sweat_it_out",
-  "aspect": 1.0
- },
- "Tiger Chase Fear Face": {
-  "slug": "tiger_chase_fear_face",
-  "aspect": 1.0
- },
- "Troublemaker": {
-  "slug": "troublemaker",
-  "aspect": 1.0
- },
- "Uh Oh": {
-  "slug": "uh_oh",
-  "aspect": 1.0
- },
- "Unbelievable": {
-  "slug": "unbelievable",
-  "aspect": 1.0
- },
- "Up To Something": {
-  "slug": "up_to_something",
-  "aspect": 1.0
- },
- "WHAAAaaa!": {
-  "slug": "whaaaaaa",
-  "aspect": 1.0
- },
- "Whistle": {
-  "slug": "whistle",
-  "aspect": 1.0
- },
- "Winning Smile": {
-  "slug": "winning_smile",
-  "aspect": 1.0
- },
- "Woebegone": {
-  "slug": "woebegone",
-  "aspect": 1.0
- },
- "Xtreme Happy": {
-  "slug": "xtreme_happy",
-  "aspect": 1.0
- },
- "ZOMG": {
-  "slug": "zomg",
-  "aspect": 1.0
- },
- "smile": {
-  "slug": "smile",
-  "aspect": 1.0
- },
- "x_x": {
-  "slug": "x_x",
-  "aspect": 1.0
- }
+ "TSE neutral": "tse_neutral",
+ "TSE happy": "tse_happy",
+ "TSE joy": "tse_joy",
+ "TSE shock": "tse_shock",
+ "TSE worried": "tse_worried",
+ "TSE terror": "tse_terror",
+ "TSE scream": "tse_scream",
+ "TSE sad": "tse_sad",
+ "TSE teary": "tse_teary",
+ "TSE cry": "tse_cry",
+ "TSE blank": "tse_blank",
+ "TSE sleep": "tse_sleep",
+ "TSE smug": "tse_smug",
+ "TSE neutral talk1": "tse_neutral_talk1",
+ "TSE neutral talk2": "tse_neutral_talk2",
+ "TSE neutral talk3": "tse_neutral_talk3",
+ "Smiling Girl": "smiling_girl",
+ "Happy Girl Face": "happy_girl_face",
+ "Super Super Happy Face": "super_super_happy_face",
+ "Anime Surprise": "anime_surprise",
+ "Aghast": "aghast",
+ "Concerned": "concerned",
+ "Woebegone": "woebegone",
+ "Big Sad Eyes": "big_sad_eyes",
+ "Smiling Girl talk1": "smiling_girl_talk1",
+ "Smiling Girl talk2": "smiling_girl_talk2",
+ "Smiling Girl talk3": "smiling_girl_talk3",
+ "Check It": "check_it",
+ "Friendly Smile": "friendly_smile",
+ "Glee": "glee",
+ "Disbelief": "disbelief",
+ "Poor Man": "poor_man",
+ "Anguished": "anguished",
+ "Downcast": "downcast",
+ "Check It talk1": "check_it_talk1",
+ "Check It talk2": "check_it_talk2",
+ "Check It talk3": "check_it_talk3",
+ "Rosey Smile": "rosey_smile",
+ "Surprise!": "surprise",
+ "Crybaby": "crybaby",
+ "Rosey Smile talk1": "rosey_smile_talk1",
+ "Rosey Smile talk2": "rosey_smile_talk2",
+ "Rosey Smile talk3": "rosey_smile_talk3",
+ "Bluffing": "bluffing",
+ "Winning Smile": "winning_smile",
+ "Old Man Jenkins": "old_man_jenkins",
+ "O_o": "o_o",
+ "Bluffing talk1": "bluffing_talk1",
+ "Bluffing talk2": "bluffing_talk2",
+ "Bluffing talk3": "bluffing_talk3",
+ "Troublemaker": "troublemaker",
+ "Hilarious": "hilarious",
+ "So Funny": "so_funny",
+ "Troublemaker talk1": "troublemaker_talk1",
+ "Troublemaker talk2": "troublemaker_talk2",
+ "Troublemaker talk3": "troublemaker_talk3",
+ "Laughing Fun": "laughing_fun",
+ "Xtreme Happy": "xtreme_happy",
+ "Hmmm...": "hmmm",
+ "Err...": "err"
 }

@@ -1,694 +1,537 @@
 /**
- * "Everyone Has a Number" (2 min). Blocky avatars wearing the user's picture faces (face pack),
- * drawn in the ink world. Each feeling = one face picture per character (faces.json); faces swap on
- * the words, laughs and whispers animate by swapping two pictures. Wide shots keep the whole set visible.
+ * "Everyone Has a Number" (remake, Dec 2026): snowy village "Frostvale", voice A, bending rig (real Roblox R15 clips +
+ * spring poses + arm IK), drone camera that flies between people (swings round to whoever is behind, cranes between
+ * heights, pulls back to reveal) instead of cutting; hard cuts only between places and on punchlines.
  */
-import React, {useEffect, useState} from 'react';
+import React, {useMemo} from 'react';
+import {Bloom, DepthOfField, EffectComposer, HueSaturation, ToneMapping, Vignette} from '@react-three/postprocessing';
+import {ToneMappingMode} from 'postprocessing';
 import {AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import * as THREE from 'three';
-import {hash} from '../../engine/draw/util';
-import {HatchCatcher, IBox, ICyl, INK, IRBox, ISphere, ITube, V3} from '../../engine/ink/Ink';
-import {InkFrame} from '../../engine/ink/InkCaption';
-import {Shot, ShotCtx, ShotStack} from '../../engine/Shots';
-import {CamKey} from '../../engine/three/Camera';
+import {Actor, actorState, PoseKey, RbxLoader, simulate, STUD, V3} from '../../engine/roblox/Rbx';
+import {animAt, AnimKey, loadClips, RigAvatar} from '../../engine/roblox/Rig';
+import {MODEL, ModelLoader} from '../../engine/roblox/Models';
+import {droneAt, Station} from '../../engine/roblox/Drone';
+import {Shot, ShotStack} from '../../engine/Shots';
 import {makeTimeline, Timings} from '../../engine/timeline';
-import {Avatar, AvatarP, AvLook, FACE_SETS, FACE_TEX} from '../inkstory/Avatar';
-import {chartTex, Decal, Graveyard, lockerTex, Lights, posterTex, Room, Street, Tod, WallClock} from '../inkstory/InkStory';
+import {InkFrame} from '../../engine/ink/InkCaption';
+import {NumberTag} from '../inkstory/InkStory';
+import {B, Balloons, Banner, Cake, Car, Mug, std, TodLights} from '../town1/Sets';
+import {Classroom, CRATE, DECK, DiningRoom, DoctorRoom, HALE_CHAIR, RockingChair, WinterStreet} from './Winter';
 import TJ from '../../../public/numbers/timings.json';
-import FACESETS from './faces.json';
-import FACEFILES from './facefiles.json';
+import MOUTH from '../../../public/numbers/mouth.json';
+import SETS from './faces.json';
+import FILES from './facefiles.json';
 
 const FPS = 30;
 const TT = TJ as Timings;
 const tl = makeTimeline(TT, FPS);
-export const NUMBERS_FRAMES = Math.ceil((TT.duration + 1.6) * FPS);
+const END = TT.duration + 1.6;
+export const NUMBERS_FRAMES = Math.ceil(END * FPS);
 const S = (a: string) => tl.seconds(a);
-const k01 = (t: number, a: number, b: number) => Math.min(1, Math.max(0, (t - a) / (b - a)));
-const ease = (x: number) => x * x * (3 - 2 * x);
-const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
-const lerp3 = (a: V3, b: V3, k: number): V3 => [lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k)];
-const fmt = (n: number) => Math.floor(n).toLocaleString('en-US');
-const within = (t: number, a: string, b?: string) => t >= S(a) && (b === undefined || t < S(b));
+const SET = SETS as Record<string, Record<string, string>>;
+const PI = Math.PI;
+const G = 0;
+const d = (x: number) => (x * PI) / 180;
+type TT_ = number | string;
+const tt = (t: TT_) => (typeof t === 'string' ? S(t) : t);
+const k = (t: TT_, pose: PoseKey['pose'], cls?: PoseKey['cls']): PoseKey => ({t: tt(t), pose, cls});
+const f = (t: TT_, face: string) => ({t: tt(t), face});
+const mv = (t0: TT_, t1: TT_, to: V3, run?: boolean) => ({t0: tt(t0), t1: tt(t1), to, run});
+const tp = (t: TT_, to: V3) => mv(t, t, to);
+const tn = (t: TT_, yaw: number) => ({t: tt(t), yaw});
+const an = (t: TT_, clip: string, w = 1, speed = 1): AnimKey => ({t: tt(t), clip, w, speed});
+const W = (a: TT_, b: TT_): [number, number] => [tt(a), tt(b)];
+const yawTo = (a: V3, b: V3) => Math.atan2(b[0] - a[0], b[2] - a[2]);
+const toRoadE = -PI / 2; // east side (Leo's) faces -x
+const toRoadW = PI / 2;
 
-// ---------------------------------------------------------------- face pictures: preload all of them once
-FACE_SETS.sets = FACESETS as Record<string, Record<string, string>>;
-FACE_SETS.files = FACEFILES as Record<string, {slug: string; aspect: number}>;
-const FaceBank: React.FC<{children: React.ReactNode}> = ({children}) => {
-	const [handle] = useState(() => delayRender('Loading face pictures', {timeoutInMilliseconds: 120000}));
-	const [ready, setReady] = useState(FACE_TEX.size > 0);
-	useEffect(() => {
-		const loader = new THREE.TextureLoader();
-		const names = Object.keys(FACE_SETS.files);
-		Promise.all(
-			names.map(
-				(n) =>
-					new Promise<void>((res) => {
-						if (FACE_TEX.has(n)) return res();
-						loader.load(staticFile(`numbers/faces/${FACE_SETS.files[n].slug}.png`), (t) => {
-							t.colorSpace = THREE.SRGBColorSpace;
-							t.anisotropy = 8;
-							FACE_TEX.set(n, t);
-							res();
-						}, undefined, () => res());
-					}),
-			),
-		).then(() => {
-			setReady(true);
-			continueRender(handle);
-		});
-	}, [handle]);
-	return ready ? <>{children}</> : null;
-};
-
-// ---------------------------------------------------------------- cast
-const LEO: AvLook = {skin: '#f6d3b3', top: '#3fa070', topStyle: 'hoodie', pants: '#3d5a8a', jeans: true, shoes: '#2e2a28', sole: '#f4f2ec', hair: 'fluffy', hairCol: '#3a2618', fs: 'leo'};
-const MOM: AvLook = {skin: '#f6d3b3', top: '#e8789e', topStyle: 'cardigan', inner: '#fbf3e6', pants: '#3f4450', shoes: '#7a4a30', sole: '#5a3a24', hair: 'long', hairCol: '#7a4428', fs: 'mom'};
-const DAD: AvLook = {skin: '#f6d3b3', top: '#5a86c6', topStyle: 'shirt', pants: '#8a7a5e', shoes: '#4a3020', sole: '#2e2a28', hair: 'short', hairCol: '#3a2818', fs: 'dad'};
-const HALE: AvLook = {skin: '#eec9a3', top: '#9a7f5a', topStyle: 'cardigan', inner: '#e8e2d2', pants: '#5e5850', shoes: '#3a2a20', sole: '#2e2a28', hair: 'bald', hairCol: '#e6e6e6', fs: 'hale'};
-const DOC: AvLook = {skin: '#c99468', top: '#f7f7f4', topStyle: 'coat', inner: '#7aa6d0', pants: '#4a5566', shoes: '#2a2a2a', sole: '#2e2a28', hair: 'short', hairCol: '#1a1a1a', fs: 'doc'};
-const CROWD: AvLook[] = [
-	{skin: '#c99468', top: '#eeeeea', topStyle: 'tee', pants: '#2e2e2e', jeans: false, shoes: '#d24a3a', sole: '#f4f2ec', hair: 'cap', hairCol: '#1a1a1a', hatCol: '#c84a3a', fs: 'crowdA'},
-	{skin: '#f6d3b3', top: '#4a78d0', topStyle: 'jacket', inner: '#f4f2ec', pants: '#d9cfb8', shoes: '#6a4430', sole: '#3a2a20', hair: 'short', hairCol: '#e0c060', fs: 'crowdB'},
-	{skin: '#8f5e3e', top: '#f2b844', topStyle: 'hoodie', pants: '#3a4a6a', jeans: true, shoes: '#f4f2ec', sole: '#f4f2ec', hair: 'curly', hairCol: '#1a1a1a', fs: 'crowdC'},
-	{skin: '#f6d3b3', top: '#8e6ad0', topStyle: 'cardigan', inner: '#f4f2ec', pants: '#2e2e3a', shoes: '#2e2a28', sole: '#f4f2ec', hair: 'bun', hairCol: '#2a1a12', fs: 'crowdE'},
-	{skin: '#eec9a3', top: '#86ad62', topStyle: 'shirt', pants: '#4a3a2a', shoes: '#3a2a20', sole: '#2e2a28', hair: 'fluffy', hairCol: '#a0582a', fs: 'crowdD'},
-	{skin: '#c99468', top: '#cf5a48', topStyle: 'hoodie', pants: '#34466b', jeans: true, shoes: '#2e2a28', sole: '#f4f2ec', hair: 'ponytail', hairCol: '#1a1a1a', hatCol: '#f2c040', fs: 'crowdE'},
-	{skin: '#8f5e3e', top: '#f7f7f4', topStyle: 'jacket', inner: '#2e2e2e', pants: '#5a6a7a', shoes: '#2a2a2a', sole: '#f4f2ec', hair: 'short', hairCol: '#1a1a1a', fs: 'crowdF'},
-	{skin: '#f6d3b3', top: '#2e8a9a', topStyle: 'tee', pants: '#2e2e2e', shoes: '#f4f2ec', sole: '#f4f2ec', hair: 'long', hairCol: '#e0b050', fs: 'crowdB'},
-];
-const KIDS: AvLook[] = [
-	{...CROWD[5], fs: 'kidA'},
-	{...CROWD[2], fs: 'kidB'},
-	{...CROWD[0], fs: 'kidC'},
-	{...CROWD[3], fs: 'kidD'},
-];
-const P: React.FC<AvatarP> = (p) => <Avatar {...p} />;
-
-// ---------------------------------------------------------------- places on the street
-const PORCH_Y = 0.3;
-const LEO_DOOR: V3 = [9.7, PORCH_Y, 0];
-const LEO_PORCH: V3 = [8.3, PORCH_Y, 0];
-const LEO_SIT: V3 = [8.05, PORCH_Y, -0.5];
-const DAD_P: V3 = [9.0, PORCH_Y, -1.3];
-const MOM_P: V3 = [9.0, PORCH_Y, 1.3];
-const HALE_P: V3 = [-8.4, PORCH_Y, 0.6];
-const LEO_YAW = -Math.PI / 2 + 0.2;
-const MOM_YAW = -Math.PI / 2 - 0.3;
-const DAD_YAW = -Math.PI / 2 + 0.3;
-const HALE_YAW = Math.PI / 2 - 0.1;
-const TABLE: V3 = [6.4, 0, 0];
-const BENCH: V3 = [-6.45, 0, 8];
-
-// people walking on the sidewalks (day), they stop and stare when the number hits zero
-interface Walker {
-	look: AvLook;
-	x: number;
-	z0: number;
-	dir: number;
-	v: number;
-	seed: number;
-	num: number;
+interface Act extends Actor {
+	anims?: AnimKey[];
+	num?: (t: number) => [string, string] | null;
+	tilt?: (t: number) => V3 | undefined;
+	ground?: boolean;
+	held?: (t: number) => React.ReactNode;
 }
-const WALKERS: Walker[] = Array.from({length: 24}, (_, i) => {
-	const side = i % 2 ? 1 : -1;
-	const dir = hash(i * 9.1) > 0.5 ? 1 : -1;
-	const x = side * (dir > 0 ? 4.05 + hash(i * 4.4) * 0.3 : 4.95 + hash(i * 4.4) * 0.3);
-	return {look: CROWD[i % CROWD.length], x, z0: -46 + hash(i * 2.7) * 66, dir, v: 1.05 + hash(i * 1.9) * 0.3, seed: i + 10, num: 2000 + Math.floor(hash(i * 6.6) * 28000)};
-});
-const walkerState = (w: Walker, t: number) => {
-	const ts = S('b18') - 0.1;
-	const tw = t < ts ? t : ts + 0.25 * (1 - Math.exp(-(t - ts) / 0.25));
-	const z = w.z0 + w.dir * w.v * tw;
-	const stopK = ease(k01(t, ts, ts + 0.5));
-	const toLeo = Math.atan2(LEO_PORCH[0] - w.x, LEO_PORCH[2] - z);
-	const walkYaw = w.dir > 0 ? 0 : Math.PI;
-	let dy = toLeo - walkYaw;
-	while (dy > Math.PI) dy -= 2 * Math.PI;
-	while (dy < -Math.PI) dy += 2 * Math.PI;
-	return {pos: [w.x, 0.16, z] as V3, yaw: walkYaw + dy * stopK, phase: tw * w.v * 5.2, amp: 1 - stopK, stopped: stopK > 0.3};
-};
-// neighbours who come out of their houses (from the front door down to the lawn)
-const NEIGHBORS: {look: AvLook; from: V3; to: V3; yaw: number; num: string}[] = [
-	{look: CROWD[1], from: [9.7, PORCH_Y, 8], to: [6.9, 0, 8.3], yaw: -Math.PI / 2, num: '22,904'},
-	{look: CROWD[3], from: [9.7, PORCH_Y, 19], to: [7.0, 0, 18.6], yaw: -Math.PI / 2, num: '9,317'},
-	{look: CROWD[4], from: [-9.7, PORCH_Y, -7], to: [-6.9, 0, -6.6], yaw: Math.PI / 2, num: '17,050'},
-	{look: CROWD[6], from: [-9.7, PORCH_Y, 15], to: [-7.0, 0, 14.6], yaw: Math.PI / 2, num: '5,288'},
-];
 
-// ---------------------------------------------------------------- the story's numbers
-const RED = '#ff4a3a';
-const leoNum = (t: number) => {
-	const t0 = S('b28@4');
-	const t1 = S('b32@7');
-	if (t < S('b17@4')) return {s: '1', col: '#ffffff', glow: 0};
-	if (t < S('b26@2')) return {s: '0', col: RED, glow: t > S('b25') ? 0.75 : 0.45};
-	if (t < S('b27')) return {s: '1', col: RED, glow: 0.9};
-	if (t < S('b27@3')) return {s: String(t < S('b27@1') ? 1 : t < S('b27@2') ? 2 : 3), col: RED, glow: 0.9};
-	if (t < S('b28')) return {s: String(4 + Math.floor((t - S('b27@3')) / 0.18)), col: RED, glow: 0.9};
-	if (t < S('b28@1')) return {s: '10', col: RED, glow: 1};
-	if (t < S('b28@3')) return {s: '50', col: RED, glow: 1};
-	if (t < t0) return {s: '100', col: RED, glow: 1};
-	if (t < t1) return {s: fmt(Math.min(3649, 100 * Math.exp(Math.log(36.5) * ((t - t0) / (t1 - t0))))), col: RED, glow: 1};
-	return {s: '3,650', col: '#ffffff', glow: 0.8};
+// ---------------------------------------------------------------- the numbers
+const T5 = S('n16@5');
+const TEND = S('n19@3');
+const prog = (t: number) => Math.pow(Math.min(1, Math.max(0, (t - T5) / (TEND - T5))), 1.35);
+const fmt = (n: number) => Math.round(n).toLocaleString('en-US');
+const leoNum = (t: number): [string, string] => {
+	if (t < S('n11@10')) return ['1', '#ff6a5a'];
+	if (t < S('n15@9')) return ['0', '#ff3b30'];
+	if (t < S('n16@1')) return ['1', '#5dff8a'];
+	if (t < S('n16@2')) return ['2', '#5dff8a'];
+	if (t < S('n16@3')) return ['3', '#5dff8a'];
+	if (t < S('n16@5')) return ['10', '#5dff8a'];
+	if (t >= TEND) return ['21,915', '#5dff8a'];
+	return [fmt(100 * Math.pow(21915 / 100, prog(t))), '#5dff8a'];
 };
-const haleNum = (t: number) => {
-	if (t < S('b31@5')) return {s: '3', col: '#ffffff', glow: 0};
-	if (t < S('b31@6')) return {s: '2', col: '#ffffff', glow: 0};
-	if (t < S('b31@7')) return {s: '1', col: RED, glow: 0.3};
-	return {s: '0', col: RED, glow: 0.7};
+const haleNum = (t: number): [string, string] => {
+	if (t < S('n17')) return ['3', '#ffd34a'];
+	if (t >= TEND) return ['0', '#ff3b30'];
+	return [fmt(Math.max(0, 21918 * (1 - prog(t)))), '#ff9a4a'];
 };
-const todAt = (t: number): Tod => (t < S('b24') ? 'day' : t < S('b25') ? 'evening' : 'night');
-const clockAt = (t: number) => (t < S('b24') ? 250 + (t - S('b23')) * 3 : t < S('b25') ? 430 : Math.min(60, 59 + k01(t, S('b25'), S('b25@3'))));
+const fixed = (n: string, c = '#ffffff') => () => [n, c] as [string, string];
 
-// ---------------------------------------------------------------- props
-const Cake: React.FC<{p: V3; t: number; lit: number; out: number}> = ({p, t, lit, out}) => (
-	<group position={p}>
-		<ICyl p={[0, 0.08, 0]} rt={0.24} h={0.16} c="#7a4a2a" />
-		<ICyl p={[0, 0.2, 0]} rt={0.24} h={0.08} c="#f6efe4" />
-		<ICyl p={[0, 0.3, 0]} rt={0.17} h={0.12} c="#7a4a2a" />
-		<ICyl p={[0, 0.37, 0]} rt={0.17} h={0.03} c="#f6efe4" />
-		{Array.from({length: 13}, (_, i) => {
-			const a = (i / 13) * Math.PI * 2;
-			const flame = i < lit && out < 0.5;
-			return (
-				<group key={i} position={[Math.sin(a) * 0.12, 0.44, Math.cos(a) * 0.12]}>
-					<ICyl rt={0.009} h={0.1} c={['#4aa0e0', '#f2c040', '#e05a7a'][i % 3]} edges={false} />
-					{flame && <ISphere p={[0, 0.07, 0]} sc={[1, 1.7, 1]} rad={0.017 + Math.sin(t * 22 + i) * 0.002} c="#ffcf4a" emissive="#ffb020" ei={1} paint={false} ol={0} />}
-					{out > 0 && out < 1 && <ISphere p={[Math.sin(t * 3 + i) * 0.02, 0.1 + out * 0.35, 0]} rad={0.025 + out * 0.04} c="#d8d8d8" opacity={1 - out} paint={false} ol={0} edges={false} />}
-				</group>
-			);
-		})}
-	</group>
-);
-const Table: React.FC<{p: V3; s?: [number, number]; c?: string}> = ({p, s = [0.7, 1.2], c = '#f4f1ea'}) => (
-	<group position={p}>
-		<IBox p={[0, 0.74, 0]} s={[s[0], 0.05, s[1]]} c={c} />
-		{[-1, 1].map((a) => [-1, 1].map((b) => <IBox key={`${a}${b}`} p={[a * (s[0] / 2 - 0.05), 0.36, b * (s[1] / 2 - 0.06)]} s={[0.05, 0.72, 0.05]} c="#b08a5a" />))}
-	</group>
-);
-const Balloons: React.FC<{p: V3; t: number}> = ({p, t}) => (
-	<group position={p}>
-		{[
-			[-0.3, -0.5, '#e05a5a'],
-			[0.25, -0.55, '#4a8ae0'],
-			[-0.2, 0.55, '#f2c040'],
-		].map(([bx, bz, c], i) => {
-			const top: V3 = [(bx as number) * 1.5 + Math.sin(t * 1.3 + i) * 0.05, 2.2 + i * 0.12, (bz as number) * 1.3];
-			return (
-				<group key={i}>
-					<ITube pts={[[bx as number, 0.77, bz as number], [((bx as number) + top[0]) / 2, 1.5, ((bz as number) + top[2]) / 2], [top[0], top[1] - 0.26, top[2]]]} rad={0.004} c={INK} />
-					<ISphere p={top} sc={[1, 1.2, 1]} rad={0.22} c={c as string} />
-				</group>
-			);
-		})}
-	</group>
-);
-const bannerTex2 = (s: string) => {
-	const cv = document.createElement('canvas');
-	cv.width = 512;
-	cv.height = 128;
-	const c = cv.getContext('2d')!;
-	const cols = ['#e05a5a', '#f2c040', '#4a8ae0', '#5ab870'];
-	c.fillStyle = '#fbf6ea';
-	c.fillRect(0, 0, 512, 128);
-	c.strokeStyle = INK;
-	c.lineWidth = 6;
-	c.strokeRect(3, 3, 506, 122);
-	c.font = '900 70px Montserrat';
-	c.textAlign = 'center';
-	c.textBaseline = 'middle';
-	let x = 256 - c.measureText(s).width / 2;
-	for (let i = 0; i < s.length; i++) {
-		const w = c.measureText(s[i]).width;
-		c.fillStyle = cols[i % 4];
-		c.fillText(s[i], x + w / 2, 68);
-		c.lineWidth = 3;
-		c.strokeText(s[i], x + w / 2, 68);
-		x += w;
+// ---------------------------------------------------------------- street marks
+const L_YARD: V3 = [6.7, G, 2.2];
+const D_YARD: V3 = [7.3, G, -2.0];
+const M_YARD: V3 = [7.0, G, -0.7];
+const Z_YARD: V3 = [6.5, G, 0.6];
+const L_DOOR: V3 = [9.2, 0.36, 0];
+const L_OUT: V3 = [7.7, G, 0.1];
+const L_STEP_SIT: V3 = [9.15, 0.36, 0.1];
+const HALE_SIT: V3 = [HALE_CHAIR[0] - 0.05, DECK + 0.62, HALE_CHAIR[2]];
+const CRATE_SIT: V3 = [CRATE[0], DECK + 0.45, CRATE[2]];
+const L_PORCH: V3 = [-8.75, G, -0.1];
+const L_RUN_A: V3 = [7.4, G, 0.3];
+const STREET_A = W(0, 'n07');
+const STREET_B = W('n09', 'n10');
+const STREET_C = W('n11@4', END);
+
+const handAt = (a: Act, t: number, fwd: number, side: number, y: number): V3 => {
+	const st = actorState(a, t);
+	const fx = Math.sin(st.yaw);
+	const fz = Math.cos(st.yaw);
+	return [st.pos[0] + fx * fwd - fz * side, st.pos[1] + y, st.pos[2] + fz * fwd + fx * side];
+};
+
+const STREET: Record<string, Act> = {
+	leo: {
+		avatar: 'jax', fs: 'leo', start: L_YARD, yaw0: toRoadE - 0.25, num: leoNum, lines: ['l01'],
+		vis: [STREET_A, STREET_B, STREET_C],
+		moves: [
+			tp('n09', CRATE_SIT), tp('n11@4', L_DOOR), mv('n11@4', 'n11@8', L_OUT), mv('n14', 'n14@2', [8.6, G, 0.1]), tp('n14@4', L_STEP_SIT),
+			tp('n15@6', [8.2, G, 0.1]), mv('n18', 'n18@13', L_PORCH, true), tp('n21', [4.6, 0.12, 3.5]), mv('n21', 'n21@12', [4.6, 0.12, -6.9]),
+		],
+		turns: [tn('n05', toRoadE - 0.5), tn('n09', toRoadW + 0.45), tn('n11@4', toRoadE), tn('n12@2', toRoadE + 0.6), tn('n12@10', toRoadE - 0.6), tn('n13@4', toRoadE + 0.9), tn('n14@4', toRoadE), tn('n17', toRoadE), tn('n18@13', yawTo(L_PORCH, HALE_SIT)), tn('n21', PI)],
+		keys: [
+			k(0, 'idle'), k('n05@2', 'idle'), k('n06@3', 'sad'), k('n09', 'sit'), k('h02', 'sitSad'), k('h02@5', 'sit'),
+			k('n11@4', 'idle'), k('n11@10', 'shock', 'pop'), k('n12', 'scared'), k('n13@5', 'hug'), k('n14', 'idle'), k('n14@4', 'sitSad'),
+			k('n15@6', 'idle'), k('n15@9', 'lookUp'), k('n16@5', 'handsOnHead', 'pop'), k('m02', 'lookUp'), k('n17@4', 'idle'),
+			k('l01', 'talkR'), k('l01@4', 'handsOut', 'pop'), k('h03', 'idle'), k('h04', 'sad'), k('n19@3', 'mouthCover', 'pop'), k('n20', 'sad'),
+			k('n21', 'idle'), k('n21@16', 'wave'),
+		],
+		anims: [an(0, 'idle'), an('n09', 'sit', 0.0)],
+		faces: [
+			f(0, 'neutral'), f('n05', 'sad'), f('n09', 'neutral'), f('h02@5', 'happy'), f('n11@4', 'happy'), f('n11@9', 'shock'), f('n12', 'scared'), f('n13@5', 'teary'),
+			f('n14@4', 'sad'), f('n14@17', 'blank'), f('n15@6', 'shock'), f('n16@5', 'joy'), f('n17@4', 'worried'), f('n18', 'scared'), f('h03', 'sad'), f('n19@3', 'cry'), f('n20@9', 'teary'), f('n21', 'happy'),
+		],
+	},
+	dad: {
+		avatar: 'dad', fs: 'dad', start: D_YARD, yaw0: toRoadE + 0.3, num: fixed('12,045'),
+		vis: [STREET_A, W('n13@4', 'n14')],
+		moves: [tp('n13@4', [8.9, G, -0.6]), mv('n13@4', 'n13@6', [8.15, G, 0.45])], turns: [tn('n03@4', toRoadE + 0.6), tn('n04@3', toRoadW), tn('n13@6', yawTo([8.15, G, 0.45], L_OUT))],
+		keys: [k(0, 'idle'), k('n03@4', 'talkL'), k('n03@6', 'idle'), k('n13@6', 'hug')],
+		faces: [f(0, 'smile'), f('n04', 'neutral'), f('n13@4', 'sad')],
+	},
+	mom: {
+		avatar: 'mom', fs: 'mom', start: M_YARD, yaw0: toRoadE + 0.1, num: fixed('16,212'), lines: ['m01', 'm02'],
+		vis: [STREET_A, W('m01', 'n14'), W('m02', 'n17')],
+		moves: [tp('m01', L_DOOR), mv('m01', 'm01@4', [8.4, G, -0.5], true), tp('m02', [9.25, 0.36, -0.4])],
+		turns: [tn('n03@9', toRoadE + 0.5), tn('n04@3', toRoadW), tn('m01@4', yawTo([8.4, G, -0.5], L_OUT)), tn('m02', toRoadE + 0.3)],
+		keys: [k(0, 'idle'), k('n03@9', 'hipsIK'), k('n03@12', 'idle'), k('m01', 'holdOne'), k('m01@4', 'reach'), k('n13@1', 'shock', 'pop'), k('n13@4', 'cheeks'), k('m02', 'mouthCover', 'pop'), k('m02@1', 'point', 'pop')],
+		faces: [f(0, 'smile'), f('n04', 'neutral'), f('m01', 'scared'), f('n13', 'cry'), f('m02', 'shock')],
+	},
+	zoe: {
+		avatar: 'zoe', fs: 'zoe', start: Z_YARD, yaw0: toRoadE - 0.1, size: 0.82, num: fixed('25,480'), lines: ['z01'],
+		vis: [STREET_A], turns: [tn('n04@3', toRoadW - 0.3)],
+		keys: [k(0, 'idle'), k('n03@13', 'hipsIK'), k('n03@22', 'point'), k('z01', 'cheer', 'pop'), k('z01@3', 'cheer'), k('n04', 'hipsIK')],
+		anims: [an('z01', 'cheer', 0.6)],
+		faces: [f(0, 'smile'), f('n03@13', 'smug'), f('n04', 'neutral')],
+	},
+	hale: {
+		avatar: 'principal', fs: 'hale', start: HALE_SIT, yaw0: toRoadW - 0.15, num: haleNum, lines: ['h01', 'h02', 'h03', 'h04'], ground: false,
+		turns: [tn('n09', toRoadW - 0.55), tn('n10', toRoadW - 0.15), tn('l01', yawTo(HALE_SIT, L_PORCH))],
+		keys: [k(0, 'sit'), k('h01', 'sitTalk'), k('h01@4', 'sit'), k('h02', 'sitTalk'), k('h02@5', 'sitHand'), k('n10', 'sit'), k('h03', 'sitTalk'), k('h03@8', 'sitHand'), k('h04', 'sitTalk'), k('n19@4', 'sit'), k('n19@6', 'sitAsleep', 'heavy')],
+		anims: [an(0, 'sit', 0.0)],
+		faces: [f(0, 'smile'), f('n17', 'smile'), f('n19@6', 'sleep')],
+	},
+	// neighbours: walkers with their numbers + people coming out to look
+	gary: {avatar: 'gary', fs: 'crowd', start: [-4.5, 0.12, -8], yaw0: 0, num: fixed('9,401'), vis: [STREET_A], moves: [mv(0, 'n05', [-4.5, 0.12, 7])], keys: [k(0, 'idle')], faces: [f(0, 'worried')]},
+	rosa: {avatar: 'rosa', fs: 'crowd', start: [4.3, 0.12, 9], yaw0: PI, num: fixed('2'), vis: [STREET_A], moves: [mv(0, 'n02@12', [4.3, 0.12, 3.4]), mv('n02@14', 'n07', [4.3, 0.12, 16])], turns: [tn('n02@14', 0)], keys: [k(0, 'idle'), k('n02@7', 'sad')], faces: [f(0, 'sad')]},
+	tess: {avatar: 'tess', fs: 'crowd', start: [-4.4, 0.12, 14], yaw0: PI, num: fixed('31,870'), vis: [STREET_A], moves: [mv(0, 'n07', [-4.4, 0.12, -6])], keys: [k(0, 'idle')], faces: [f(0, 'neutral')]},
+	nb1: {avatar: 'fogg', fs: 'crowd', start: [-9.5, 0.36, -17], yaw0: PI / 2, num: fixed('7,233'), vis: [W('n12@14', 'n14')], moves: [mv('n12@14', 'n12@18', [-6.8, G, -15])], turns: [tn('n12@19', yawTo([-6.8, G, -15], L_OUT))], keys: [k(0, 'idle'), k('n12@20', 'shock', 'pop')], faces: [f(0, 'shock')]},
+	nb2: {avatar: 'grandma', fs: 'crowd', start: [9.5, 0.36, -17], yaw0: -PI / 2, num: fixed('1,402'), vis: [W('n12@14', 'n14'), W('n21', END)], moves: [mv('n12@15', 'n12@19', [7.0, G, -14.5]), tp('n21', [5.0, 0.12, -8.0])], turns: [tn('n12@19', yawTo([7.0, G, -14.5], L_OUT)), tn('n21', 0.3)], keys: [k(0, 'idle'), k('n12@21', 'mouthCover', 'pop'), k('n21', 'idle'), k('n21@17', 'wave')], faces: [f(0, 'shock'), f('n21', 'sad')]},
+	nb3: {avatar: 'pizza_guy', fs: 'crowd', start: [-9.5, 0.36, 17], yaw0: PI / 2, num: fixed('14,950'), vis: [W('n12@14', 'n14')], moves: [mv('n12@14', 'n12@18', [-7.0, G, 14.5])], turns: [tn('n12@19', yawTo([-7.0, G, 14.5], L_OUT))], keys: [k(0, 'idle'), k('n12@20', 'sad')], faces: [f(0, 'sad')]},
+};
+
+// ---------------------------------------------------------------- interiors
+const DOCTOR: Record<string, Act> = {
+	leo: {avatar: 'jax', fs: 'leo', start: [-1.5, 0.67, -2.0], yaw0: 0.25, num: leoNum, ground: false, keys: [k(0, 'sit')], anims: [an(0, 'sit', 0)], faces: [f(0, 'worried')]},
+	doc: {avatar: 'doctor', fs: 'doc', start: [0.5, G, -1.3], yaw0: -1.0, num: fixed('18,334'), keys: [k(0, 'chinScratch'), k('n07@2', 'shrug', 'pop')], faces: [f(0, 'confused'), f('n07@2', 'worried')]},
+};
+const CLASS: Record<string, Act> = {
+	leo: {avatar: 'jax', fs: 'leo', start: [0.8, G, -3.1], yaw0: 0.15, num: leoNum, keys: [k(0, 'sad'), k('k01', 'sad')], faces: [f(0, 'sad')]},
+	bully: {avatar: 'remy', fs: 'bully', start: [-0.6, G, 0.9], yaw0: PI - 0.35, num: fixed('22,507'), lines: ['k01'], keys: [k(0, 'cross'), k('k01', 'point', 'pop'), k('k01@3', 'wave2'), k('k01@6', 'point')], anims: [an('k01', 'laugh', 0.5)], faces: [f(0, 'laugh')]},
+	k1: {avatar: 'kai', fs: 'kidA', start: [2.6, G, 0.0], yaw0: -2.4, num: fixed('24,010'), keys: [k(0, 'idle'), k('k01@2', 'laugh', 'pop')], anims: [an('k01@2', 'laugh', 0.7)], faces: [f(0, 'laugh')]},
+	k2: {avatar: 'mia', fs: 'kidB', start: [-2.4, G, -0.2], yaw0: 2.3, num: fixed('23,388'), keys: [k(0, 'mouthCover')], faces: [f(0, 'laugh')]},
+	k3: {avatar: 'dex', fs: 'kidA', start: [1.5, G, 1.5], yaw0: PI + 0.4, num: fixed('25,102'), keys: [k(0, 'idle'), k('k01@3', 'pointLaugh', 'pop')], faces: [f(0, 'laugh')]},
+	k4: {avatar: 'milo', fs: 'kidB', start: [-1.9, G, -1.9], yaw0: 1.0, num: fixed('22,941'), keys: [k(0, 'laugh')], anims: [an(0, 'laugh', 0.6)], faces: [f(0, 'laugh')]},
+};
+const SEATS = {leo: [0, G, -1.0] as V3, mom: [-1.55, G, -0.35] as V3, dad: [1.55, G, -0.3] as V3, zoe: [1.0, G, 1.0] as V3};
+const DINING: Record<string, Act> = {
+	leo: {
+		avatar: 'jax', fs: 'leo', start: SEATS.leo, yaw0: 0, num: leoNum,
+		vis: [W('n08', 'n09'), W('n10', 'n11@4')],
+		moves: [tp('n08@12', [-0.42, G, 1.35]), tp('n10', SEATS.leo)], turns: [tn('n08@12', PI / 2), tn('n10', 0)],
+		keys: [k(0, 'cheer', 'pop'), k('n08@4', 'explain'), k('n08@12', 'hug'), k('n10', 'idle'), k('n10@5', 'explain'), k('d01', 'idle'), k('n11', 'blow', 'pop'), k('n11@3', 'cheer', 'pop')],
+		faces: [f(0, 'joy'), f('n08@6', 'happy'), f('n08@12', 'teary'), f('n10', 'happy'), f('n11', 'neutral'), f('n11@3', 'joy')],
+	},
+	mom: {
+		avatar: 'mom', fs: 'mom', start: SEATS.mom, yaw0: 1.0, num: fixed('16,212'),
+		vis: [W('n08', 'n09'), W('n10', 'n11@4')],
+		moves: [tp('n08@12', [0.36, G, 1.35]), tp('n10', SEATS.mom)], turns: [tn('n08@12', -PI / 2), tn('n10', 1.0)],
+		keys: [k(0, 'cheer', 'pop'), k('n08@3', 'wave'), k('n08@12', 'hug'), k('n10', 'holdFront'), k('n10@10', 'cheeks'), k('n11@3', 'cheer', 'pop')],
+		faces: [f(0, 'happy'), f('n08@12', 'cry'), f('n10', 'smile'), f('n11@3', 'happy')],
+	},
+	dad: {
+		avatar: 'dad', fs: 'dad', start: SEATS.dad, yaw0: -1.0, num: fixed('12,045'), lines: ['d01'],
+		vis: [W('n08', 'n09'), W('n10', 'n11@4')],
+		moves: [tp('n08@12', [1.35, G, 0.75]), tp('n10', SEATS.dad)], turns: [tn('n08@12', -2.2), tn('n10', -1.0)],
+		keys: [k(0, 'cheer', 'pop'), k('n08@4', 'explain'), k('n08@12', 'sad'), k('n10', 'idle'), k('n10@10', 'holdOne'), k('d01', 'talkR'), k('n11', 'idle'), k('n11@3', 'cheer', 'pop')],
+		faces: [f(0, 'happy'), f('n08@12', 'sad'), f('n10', 'smile'), f('n11@3', 'happy')],
+	},
+	zoe: {
+		avatar: 'zoe', fs: 'zoe', start: SEATS.zoe, yaw0: -2.5, size: 0.82, num: fixed('25,480'),
+		vis: [W('n08', 'n09'), W('n10', 'n11@4')],
+		moves: [tp('n08@12', [-1.35, G, 0.95]), tp('n10', SEATS.zoe)], turns: [tn('n08@12', 1.4), tn('n10', -2.5)],
+		keys: [k(0, 'cheer', 'pop'), k('n08@5', 'idle'), k('n08@12', 'sad'), k('n10', 'idle'), k('n11@3', 'cheer', 'pop')],
+		anims: [an(0, 'clap', 0.7), an('n08@5', 'idle'), an('n11@3', 'clap', 0.7)],
+		faces: [f(0, 'smile'), f('n08@12', 'sad'), f('n10', 'smile')],
+	},
+};
+
+const ALL = {STREET, DOCTOR, CLASS, DINING};
+const POSES: Record<string, Record<string, ReturnType<typeof simulate>>> = {};
+for (const [place, cast] of Object.entries(ALL)) {
+	POSES[place] = {};
+	for (const [id, a] of Object.entries(cast)) POSES[place][id] = simulate(a.keys ?? [{t: 0, pose: 'idle'}], END);
+}
+const AVATARS = [...new Set(Object.values(ALL).flatMap((c) => Object.values(c).map((a) => a.avatar)))];
+const lineAt = (t: number) => TT.lines.find((l) => t >= l.start && t < l.end);
+const faceFor = (a: Act, face: string, t: number) => {
+	const set = SET[a.fs ?? 'crowd'];
+	const line = lineAt(t);
+	if (line && a.lines?.includes(line.id) && set.talk) {
+		const m = (MOUTH as number[])[Math.floor(t * FPS)] ?? 0;
+		const step = Math.floor(t / 0.12) % 2;
+		const kk = m > 0.5 ? (step ? 2 : 1) : m > 0.18 ? 1 + step : m > 0.07 ? 3 : 0;
+		return kk === 0 ? set.talk : `${set.talk} talk${kk}`;
 	}
-	const t = new THREE.CanvasTexture(cv);
-	t.colorSpace = THREE.SRGBColorSpace;
-	return t;
+	if (face === 'laugh' && set.laugh2 && Math.floor(t / 0.16) % 2) return set.laugh2;
+	const blink = (t + ((a.start[0] * 3.7) % 3)) % 3.6 < 0.1 && (face === 'neutral' || face === 'smile' || face === 'happy');
+	if (blink && set.sleep) return set.sleep;
+	return set[face] ?? set.neutral;
 };
-const BANNERS = new Map<string, THREE.Texture>();
-const banner = (s: string) => {
-	if (!BANNERS.has(s)) BANNERS.set(s, bannerTex2(s));
-	return BANNERS.get(s)!;
+const posOf = (a: Act, t: number) => actorState(a, t).pos;
+/** where a character's head is (m), for camera targets */
+const headOf = (place: keyof typeof ALL, id: string, t: number, up = 0): V3 => {
+	const a = ALL[place][id];
+	const p = posOf(a, t);
+	const P = POSES[place][id][Math.min(POSES[place][id].length - 1, Math.round(t * FPS))];
+	const h = STUD * (a.size ?? 1) * 1.0;
+	const H = (a.avatar === 'dad' ? 1.2 : a.avatar === 'mom' ? 1.16 : a.avatar === 'principal' ? 1.25 : a.avatar === 'doctor' ? 1.2 : 1) * h;
+	return [p[0], p[1] + H * (4.5 + P.rootY) + up, p[2]];
 };
-const Car: React.FC<{t: number}> = ({t}) => {
-	const ts = S('b19@2');
-	const zStop = -2.5;
-	if (t < S('b19') - 0.2 || t > S('b22')) return null;
-	const z = t < ts - 1 ? zStop - 6 - 12 * (ts - 1 - t) : t < ts ? zStop - 6 * (1 - (t - (ts - 1))) ** 2 : zStop;
-	const pitch = t > ts - 0.15 && t < ts + 0.4 ? Math.sin(((t - ts + 0.15) / 0.55) * Math.PI) * 0.05 : 0;
-	const wheelA = -(z - zStop) / 0.36;
-	return (
-		<group position={[-1.7, 0, z]} rotation={[pitch, 0, 0]}>
-			<IRBox p={[0, 0.62, 0]} s={[1.85, 0.62, 4.2]} rad={0.12} c="#d8554a" />
-			<IRBox p={[0, 1.18, -0.2]} s={[1.65, 0.55, 2.2]} rad={0.12} c="#f2efe8" />
-			<IBox p={[0, 1.18, 0.92]} r={[-0.5, 0, 0]} s={[1.5, 0.5, 0.04]} c="#5f7f9c" />
-			{[-1, 1].map((sd) => (
-				<IBox key={sd} p={[sd * 0.83, 1.2, -0.2]} s={[0.02, 0.4, 1.9]} c="#5f7f9c" />
-			))}
-			{[-1, 1].map((a) =>
-				[-1, 1].map((b) => (
-					<group key={`${a}${b}`} position={[a * 0.9, 0.36, b * 1.35]} rotation={[wheelA, 0, Math.PI / 2]}>
-						<ICyl rt={0.36} h={0.26} c="#2e2a28" />
-						<ICyl rt={0.18} h={0.28} c="#cfcfcf" edges={false} />
-					</group>
-				)),
-			)}
-		</group>
-	);
-};
-const Mug: React.FC<{t: number}> = ({t}) => {
-	const td = S('b20@2');
-	const hand: V3 = [MOM_P[0] - 0.72, MOM_P[1] + 1.12, MOM_P[2] + 0.35];
-	if (t < td) return <ICyl p={hand} rt={0.07} h={0.15} c="#f4f1ea" />;
-	const k = Math.min(1, (t - td) / 0.38);
-	const y = lerp(hand[1], PORCH_Y + 0.07, k * k);
-	const spill = k >= 1 ? Math.min(1, (t - td - 0.38) / 0.4) : 0;
-	return (
-		<group>
-			<ICyl p={[hand[0], y, hand[2]]} r={[k >= 1 ? Math.PI / 2 : k * 2, 0, 0.3]} rt={0.07} h={0.15} c="#f4f1ea" />
-			{spill > 0 && <ICyl p={[hand[0] - 0.15, PORCH_Y + 0.005, hand[2] + 0.1]} rt={0.1 + spill * 0.28} h={0.01} c="#7a4a2a" edges={false} />}
-		</group>
-	);
-};
-const BenchProp: React.FC = () => (
-	<group position={BENCH}>
-		<IBox p={[0, 0.42, 0]} s={[0.5, 0.06, 1.7]} c="#9a6a3a" />
-		<IBox p={[-0.24, 0.72, 0]} s={[0.06, 0.5, 1.7]} c="#9a6a3a" />
-		{[-0.7, 0.7].map((z) => (
-			<IBox key={z} p={[0, 0.2, z]} s={[0.44, 0.4, 0.06]} c="#3a3330" />
-		))}
-	</group>
+const Cast: React.FC<{place: keyof typeof ALL; t: number; hide?: string[]}> = ({place, t, hide = []}) => (
+	<>
+		{Object.entries(ALL[place]).map(([id, a]) => {
+			if (hide.includes(id)) return null;
+			const st = actorState(a, t);
+			if (!st.visible) return null;
+			const P = POSES[place][id];
+			const n = a.num?.(t);
+			return (
+				<RigAvatar
+					key={id}
+					name={a.avatar}
+					pos={st.pos}
+					yaw={st.yaw}
+					pose={P[Math.min(P.length - 1, Math.round(t * FPS))]}
+					anim={animAt(a.anims, t, st.walking, st.walkT, st.run, st.walkT)}
+					face={faceFor(a, st.face, t)}
+					size={a.size}
+					tilt={a.tilt?.(t)}
+					ground={a.ground}
+					label={n ? <NumberTag text={n[0]} col={n[1]} p={[0, 0, 0]} glow={n[1] === '#5dff8a' || n[1] === '#ff3b30' ? 0.8 : 0.35} scale={0.5} /> : undefined}
+				/>
+			);
+		})}
+	</>
 );
 
-// ---------------------------------------------------------------- the street at time t
-const World: React.FC<{t: number; focus: V3; area?: number; crowdNums?: boolean}> = ({t, focus, area = 9, crowdNums = true}) => {
+// ---------------------------------------------------------------- places
+const Post: React.FC<{dof?: V3; night?: boolean}> = ({dof, night}) => {
+	const target = useMemo(() => (dof ? new THREE.Vector3(...dof) : undefined), [dof?.join(',')]);
+	return (
+		<EffectComposer multisampling={4}>
+			{target ? <DepthOfField target={target} focalLength={0.03} bokehScale={3.5} /> : <></>}
+			<Bloom intensity={night ? 0.8 : 0.45} luminanceThreshold={0.85} luminanceSmoothing={0.15} mipmapBlur />
+			<HueSaturation saturation={night ? 0.2 : 0.14} />
+			<Vignette offset={0.35} darkness={night ? 0.5 : 0.3} />
+			<ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
+		</EffectComposer>
+	);
+};
+/** time of day on the street: 0 day, 1 golden, 2 night */
+const todAt = (t: number) => {
+	if (t < S('n09')) return 0;
+	if (t < S('n10')) return 1;
+	if (t < S('n14@9')) return 0.85;
+	if (t < S('n14@13')) return 0.85 + 0.15 * ((t - S('n14@9')) / (S('n14@13') - S('n14@9')));
+	if (t < S('n14@16')) return 1 + (t - S('n14@13')) / (S('n14@16') - S('n14@13'));
+	if (t < S('n21')) return 2;
+	return 0;
+};
+const mugFall = (h: V3, dt: number): V3 => [h[0], Math.max(0.07, h[1] - 4.9 * dt * dt), h[2]];
+const Street: React.FC<{t: number; focus: V3; dof?: V3}> = ({t, focus, dof}) => {
 	const tod = todAt(t);
-	const day = t < S('b22');
-	const party = within(t, 'b11', 'b12');
-	const ln = leoNum(t);
-	const hn = haleNum(t);
-	const night = t >= S('b25');
-	// ---- Leo
-	let leo: AvatarP = {look: LEO, pos: LEO_PORCH, yaw: LEO_YAW, t, seed: 1, face: t < S('b7') ? 'smile' : 'worried'};
-	if (within(t, 'b8', 'b8b')) {
-		const k = k01(t, S('b8'), S('b8b'));
-		leo = {...leo, pos: [4.55, 0.16, lerp(-15, -9.5, k)], yaw: 0, walk: k * 26, walkAmp: 1, face: 'sad'};
-	}
-	if (within(t, 'b8b', 'b9')) leo = {...leo, pos: [8.75, PORCH_Y, 0], yaw: -Math.PI / 2, face: 'sad'};
-	if (party) leo = {...leo, pos: [TABLE[0] + 0.62, 0, 0], yaw: -Math.PI / 2, face: t < S('b11@9') ? 'smile' : 'worried', partyHat: '#4a8ae0'};
-	if (t >= S('b16@5')) {
-		const k = ease(k01(t, S('b16@5'), S('b17@1')));
-		leo = {...leo, pos: lerp3(LEO_DOOR, LEO_PORCH, k), yaw: LEO_YAW, walk: k * 9, walkAmp: k < 1 ? 1 : 0, face: t < S('b17@4') ? 'smile' : t < S('b20@5') ? 'shock' : 'scared', partyHat: undefined};
-	}
-	if (t >= S('b22')) {
-		const f = t < S('b23@4') ? 'worried' : t < S('b25@4') ? 'sad' : t < S('b26@2') ? 'worried' : t < S('b27') ? 'shock' : t < S('b28') ? 'scared' : t < S('b29') ? 'shock' : t < S('b30') ? 'scared' : t < S('b32') ? 'shock' : t < S('b34') ? 'stare' : 'creepy';
-		leo = {...leo, pos: LEO_SIT, yaw: -Math.PI / 2, sit: true, walkAmp: 0, face: f, headYaw: within(t, 'b30', 'b32') ? 0.35 : 0};
-	}
-	// ---- Mom + Dad
-	let mom: AvatarP = {look: MOM, pos: MOM_P, yaw: MOM_YAW, t, seed: 2, face: 'smile'};
-	let dad: AvatarP = {look: DAD, pos: DAD_P, yaw: DAD_YAW, t, seed: 3, face: 'smile'};
-	let showParents = !within(t, 'b8', 'b8b') && !within(t, 'b25', 'b29');
-	if (within(t, 'b8b', 'b9')) {
-		mom = {...mom, pos: [8.15, PORCH_Y, 0.05], yaw: Math.PI / 2, face: 'cry', arms: 'hands'};
-		dad = {...dad, pos: [8.95, PORCH_Y, -0.75], yaw: -Math.PI / 2 - 0.6, face: 'sad', arms: 'hands'};
-	}
-	if (party) {
-		mom = {...mom, pos: [TABLE[0] + 0.3, 0, 1.0], yaw: -Math.PI / 2 - 0.9, face: 'happy', partyHat: '#e05a5a', arms: t < S('b11@9') ? 'up' : 'down'};
-		dad = {...dad, pos: [TABLE[0] + 0.3, 0, -1.0], yaw: -Math.PI / 2 + 0.9, face: 'laugh', partyHat: '#5ab870', arms: t < S('b11@9') ? 'up' : 'down'};
-	}
-	if (t >= S('b16@5')) {
-		mom = {...mom, face: t < S('b17@4') ? 'smile' : t < S('b20@3') ? 'shock' : 'cry', arms: t < S('b20@2') ? 'mug' : t < S('b20@2') + 0.5 ? 'down' : 'face'};
-		dad = {...dad, face: t < S('b17@4') ? 'smile' : 'shock', arms: t > S('b17@4') ? 'hands' : 'down'};
-		if (t >= S('b20@5')) dad = {...dad, pos: [8.85, PORCH_Y, 0.05], yaw: LEO_YAW, face: 'cry', arms: 'hands'};
-	}
-	if (t >= S('b22')) {
-		mom = {...mom, pos: [LEO_SIT[0], PORCH_Y, 0.95], yaw: -Math.PI / 2, sit: true, face: 'sad', arms: 'down'};
-		dad = {...dad, pos: [9.2, PORCH_Y, -0.8], yaw: -Math.PI / 2 - 2.2, face: 'worried', arms: t > S('b23@8') ? 'hold' : 'down'};
-	}
-	if (t >= S('b29')) {
-		const k = ease(k01(t, S('b29'), S('b29@4')));
-		mom = {...mom, sit: false, pos: lerp3([9.7, PORCH_Y, 0.6], [7.35, 0.15, 0.3], k), yaw: k < 1 ? -Math.PI / 2 : 2.36, walk: k * 12, walkAmp: k < 1 ? 1 : 0, face: 'scared', arms: t > S('b29b') ? 'hands' : 'down'};
-		if (t >= S('b30')) mom = {...mom, pos: [8.75, PORCH_Y, 0.75], yaw: -Math.PI / 2 - 0.2, walkAmp: 0, arms: 'face', face: t > S('b31@7') ? 'cry' : 'shock'};
-		const shake = t > S('b29b@4') ? Math.sin(t * 40) * 0.015 : 0;
-		dad = {...dad, pos: lerp3([9.7, PORCH_Y, -0.4], [8.9, PORCH_Y, -1.3 + shake], k), yaw: k < 1 ? -Math.PI / 2 : -Math.PI / 2 - 0.5, walk: k * 10, walkAmp: k < 1 ? 1 : 0, face: t > S('b30') ? 'shock' : 'scared', arms: t > S('b29b@4') ? 'face' : 'down'};
-		showParents = true;
-	}
-	// ---- Mr. Hale
-	const fall = ease(k01(t, S('b31@7') + 0.15, S('b31@7') + 0.6));
-	const hale: AvatarP = {
-		look: HALE,
-		pos: fall > 0 ? lerp3(HALE_P, [HALE_P[0] + 0.55, PORCH_Y, HALE_P[2]], fall) : HALE_P,
-		yaw: HALE_YAW,
-		t,
-		seed: 4,
-		face: t < S('b17@4') ? 'neutral' : t < S('b21') ? 'shock' : t < S('b21@9') ? 'stare' : t < S('b22') ? 'whisper' : t < S('b30') ? 'worried' : t < S('b31@5') ? 'scream' : t < S('b31@7') ? 'scared' : 'dead',
-		talking: within(t, 'b21@9', 'b22'),
-		arms: within(t, 'b30', 'b31@7') ? 'face' : 'down',
-		fall: fall > 0 ? fall : undefined,
-		num: hn.s,
-		numCol: hn.col,
-		numGlow: hn.glow,
-	};
-	// ---- neighbours (out on their lawns from "Neighbors came out" on, again at night)
-	const nk = ease(k01(t, S('b19@9'), S('b19@9') + 1.6));
-	const showN = (t >= S('b19@9') && t < S('b22')) || t >= S('b29');
+	const night = Math.max(0, tod - 1);
+	const carZ = t < S('n12@5') ? 60 : t < S('n12@8') ? 30 - 25.4 * Math.sin(((t - S('n12@5')) / (S('n12@8') - S('n12@5'))) * (PI / 2)) : 4.6;
+	const brake = t > S('n12@8') && t < S('n12@8') + 0.5 ? Math.sin(((t - S('n12@8')) / 0.5) * PI) * 0.05 : 0;
+	const mugDrop = S('n13@1');
+	const leoDoor = (t > S('n11@3') && t < S('n11@9')) || (t > S('m01') - 0.3 && t < S('n13')) || (t > S('n13@3') && t < S('n13@7')) || (t > S('m02') - 0.4 && t < S('n17@4')) ? 1 : 0;
+	const rock = t < S('n19@6') ? Math.sin(t * 2.2) * 0.07 : Math.sin(t * 2.2) * 0.07 * Math.exp(-(t - S('n19@6')) * 1.5);
 	return (
 		<>
-			<Lights tod={tod} focus={focus} area={area} />
-			<Street tod={tod} t={t} clock={clockAt(t)} extra={<BenchProp />} />
-			{day &&
-				WALKERS.map((w, i) => {
-					const s = walkerState(w, t);
-					if (Math.hypot(s.pos[0] - focus[0], s.pos[2] - focus[2]) > 45) return null;
-					if (within(t, 'b8', 'b8b') && Math.hypot(s.pos[0] - leo.pos[0], s.pos[2] - leo.pos[2]) < 2.2) return null;
-					const look = within(t, 'b8', 'b8b') && Math.abs(s.pos[2] - leo.pos[2]) < 6 && Math.sign(s.pos[0]) > 0;
-					return <P key={i} look={w.look} pos={s.pos} yaw={s.yaw} walk={s.phase} walkAmp={s.amp} face={s.stopped ? (i % 3 ? 'shock' : 'worried') : look ? 'worried' : i % 2 ? 'smile' : 'neutral'} headYaw={look ? (w.dir > 0 ? 0.6 : -0.6) : 0} t={t} seed={w.seed} num={crowdNums ? fmt(w.num) : undefined} />;
-				})}
-			{day && <P look={CROWD[1]} pos={[BENCH[0], 0.45, BENCH[2]]} yaw={Math.PI / 2} sit t={t} seed={7} face="worried" num="4" />}
-			{within(t, 'b4b', 'b5') && (
-				<>
-					<P look={KIDS[2]} pos={[-6.4, 0.01, 3.6]} yaw={Math.PI / 2 - 0.4} size={0.72} t={t} seed={30} face="laugh" arms="point" num="25,610" />
-					<P look={KIDS[3]} pos={[-6.6, 0.01, 2.6]} yaw={Math.PI / 2 - 0.2} size={0.7} t={t} seed={31} face="neutral" num="24,980" />
-				</>
+			<TodLights tod={tod} focus={focus} area={14} />
+			{night > 0.3 && <pointLight position={[focus[0], 3.2, focus[2] + 2]} intensity={2.5 * night} color="#a8b8ff" distance={12} />}
+			<WinterStreet t={t} night={night} leoDoor={leoDoor} />
+			<RockingChair p={HALE_CHAIR} yaw={PI / 2 - 0.15} rock={rock} />
+			<B p={[CRATE[0], CRATE[1] + 0.22, CRATE[2]]} s={[0.55, 0.44, 0.55]} m={std('#8a6a44', 0.8)} />
+			{/* the car that stops in the middle of the road */}
+			{t > S('n12@4') && t < S('n14') && (
+				<group>
+					<Car z={carZ} pitch={brake} />
+				</group>
 			)}
-			{showN &&
-				NEIGHBORS.map((n, i) => {
-					const k = t >= S('b29') ? 1 : nk;
-					const pos = lerp3(n.from, n.to, k);
-					const yToLeo = Math.atan2(LEO_PORCH[0] - pos[0], LEO_PORCH[2] - pos[2]);
-					return <P key={'n' + i} look={n.look} pos={[pos[0], k > 0.75 ? 0 : n.from[1], pos[2]]} yaw={k < 1 ? n.yaw : yToLeo} walk={k * 10} walkAmp={k < 1 ? 1 : 0} t={t} seed={40 + i} face={t > S('b31@7') ? 'shock' : 'worried'} num={n.num} />;
-				})}
-			{party && (
-				<>
-					<Table p={TABLE} />
-					<Cake p={[TABLE[0], 0.765, 0]} t={t} lit={3} out={0} />
-					<Balloons p={TABLE} t={t} />
-					<Decal p={[7.93, 3.15, 0]} r={[0, -Math.PI / 2, 0]} s={[1.9, 0.48]} t={banner('ANOTHER DAY!')} />
-				</>
+			{/* mom's coffee */}
+			{t >= S('m01') && t < S('n14') && (
+				<Mug
+					p={t < mugDrop ? handAt(STREET.mom, t, 0.42, 0.28, 0.82) : mugFall(handAt(STREET.mom, mugDrop, 0.42, 0.28, 0.82), t - mugDrop)}
+					r={t < mugDrop ? [0, 0, 0] : [Math.min(1.5, (t - mugDrop) * 5), 0, 0.4]}
+				/>
 			)}
-			<Car t={t} />
-			{within(t, 'b16@5', 'b22') && <Mug t={t} />}
-			<P {...leo} num={ln.s} numCol={ln.col} numGlow={ln.glow} />
-			{showParents && <P {...mom} num="16,204" />}
-			{showParents && <P {...dad} num="12,410" />}
-			<P {...hale} />
+			<Cast place="STREET" t={t} />
+			<Post dof={dof} night={night > 0.5} />
 		</>
 	);
 };
+const Dining: React.FC<{t: number; dof?: V3}> = ({t, dof}) => {
+	const night = t >= S('n08@12') && t < S('n09') ? 1 : t >= S('n10') ? 0.6 : 0;
+	const lit = t < S('n10@11') ? 0 : Math.min(13, Math.floor((t - S('n10@11')) * 14));
+	const out = t < S('n11@2') ? 0 : Math.min(1, (t - S('n11@2')) / 1.2);
+	return (
+		<>
+			<TodLights tod={night > 0.5 ? 2 : 0} focus={[0, 1, 0]} area={6} />
+			<DiningRoom t={t} night={night}>
+				<Banner p={[0, 2.95, -3.36]} text={t < S('n10') ? 'YOU MADE IT ANOTHER DAY!' : 'HAPPY 13TH LEO!'} w={3.4} />
+				<Balloons p={[-2.6, 0, -2.6]} t={t} />
+				<Balloons p={[2.4, 0, -1.6]} t={t + 3} />
+				{t >= S('n10') && <Cake p={[0, 0.85, -0.3]} t={t} lit={lit} out={out} candles={13} />}
+				{t < S('n09') && <Cake p={[0, 0.85, -0.3]} t={t} lit={1} out={0} candles={1} />}
+				{[[-0.75, 0.25], [0.75, 0.2], [0.5, -0.35]].map(([x, z], i) => (
+					<group key={i} position={[x, 0.86, z]}>
+						<mesh material={std('#ffffff', 0.4)}>
+							<cylinderGeometry args={[0.17, 0.14, 0.03, 20]} />
+						</mesh>
+					</group>
+				))}
+			</DiningRoom>
+			<Cast place="DINING" t={t} />
+			<Post dof={dof} night={night > 0.5} />
+		</>
+	);
+};
+const Doctor: React.FC<{t: number}> = ({t}) => (
+	<>
+		<TodLights tod={0} focus={[0, 1, 0]} area={6} />
+		<DoctorRoom />
+		<Cast place="DOCTOR" t={t} />
+		<Post dof={[-0.5, 1.3, -1.6]} />
+	</>
+);
+const School: React.FC<{t: number}> = ({t}) => (
+	<>
+		<TodLights tod={0} focus={[0, 1, 0]} area={7} />
+		<Classroom />
+		<Cast place="CLASS" t={t} />
+		<Post />
+	</>
+);
 
-// ---------------------------------------------------------------- other places
-const BED_TOP = 0.55;
-const calendarTex = () => {
-	const cv = document.createElement('canvas');
-	cv.width = 256;
-	cv.height = 300;
-	const c = cv.getContext('2d')!;
-	c.fillStyle = '#fbf8ef';
-	c.fillRect(0, 0, 256, 300);
-	c.fillStyle = '#d24a3a';
-	c.fillRect(0, 0, 256, 60);
-	c.fillStyle = '#ffffff';
-	c.font = '900 40px Montserrat';
-	c.textAlign = 'center';
-	c.fillText('DAY 4,745', 128, 44);
-	c.strokeStyle = INK;
-	c.lineWidth = 3;
-	for (let r = 0; r < 5; r++)
-		for (let k = 0; k < 7; k++) {
-			const x = 12 + k * 33;
-			const y = 72 + r * 44;
-			c.strokeRect(x, y, 30, 40);
-			c.strokeStyle = '#c0392b';
-			c.beginPath();
-			c.moveTo(x + 5, y + 6);
-			c.lineTo(x + 25, y + 34);
-			c.moveTo(x + 25, y + 6);
-			c.lineTo(x + 5, y + 34);
-			c.stroke();
-			c.strokeStyle = INK;
-		}
-	const t = new THREE.CanvasTexture(cv);
-	t.colorSpace = THREE.SRGBColorSpace;
-	return t;
-};
-let CAL: THREE.Texture | null = null;
-const Bedroom: React.FC<{t: number; tod: Tod; mode: 'sitting' | 'bye'}> = ({t, tod, mode}) => {
-	if (!CAL) CAL = calendarTex();
-	return (
-		<Room tod={tod} wall={tod === 'night' ? '#8fa0c8' : '#b8d4e8'} floor="#c9a77c" focus={[0, 1, -1]} win>
-			<IBox p={[0.3, 0.2, -1.35]} s={[2.2, 0.4, 1.15]} c="#8a6236" />
-			<IBox p={[0.3, 0.47, -1.35]} s={[2.1, 0.16, 1.08]} c="#f4f1ea" />
-			<IBox p={[-0.85, 0.65, -1.35]} s={[0.1, 1.3, 1.15]} c="#8a6236" />
-			<IRBox p={[-0.55, BED_TOP + 0.08, -1.35]} s={[0.4, 0.14, 0.75]} rad={0.06} c="#ffffff" />
-			<IRBox p={[0.55, BED_TOP + 0.06, -1.35]} s={[1.7, 0.1, 1.12]} rad={0.04} c="#4a7ac0" />
-			<P look={LEO} pos={[0.1, BED_TOP + 0.1, -1.1]} yaw={0} sit t={t} seed={1} face={mode === 'bye' ? 'sad' : 'worried'} arms={mode === 'bye' ? 'wave' : 'down'} headYaw={mode === 'bye' ? 0.6 : 0} num="1" />
-			<IBox p={[-1.45, 0.3, -1.7]} s={[0.5, 0.6, 0.45]} c="#a07a4a" />
-			<ICyl p={[-1.45, 0.7, -1.7]} rt={0.05} h={0.2} c="#e0c060" />
-			<ICyl p={[-1.45, 0.88, -1.7]} rt={0.1} rb={0.16} h={0.18} c={tod === 'night' ? '#ffe7a8' : '#f4f1ea'} emissive={tod === 'night' ? '#ffd37a' : undefined} ei={tod === 'night' ? 0.8 : 0} />
-			<Decal p={[-1.55, 1.75, -2.19]} s={[0.6, 0.8]} t={posterTex()} />
-			<Decal p={[2.0, 1.6, -2.19]} s={[0.62, 0.72]} t={CAL} />
-			{mode === 'bye' && (
-				<>
-					<IBox p={[2.48, 1.1, 0.2]} s={[0.06, 2.2, 1.0]} c="#f4f2ec" />
-					<P look={MOM} pos={[1.9, 0, -0.1]} yaw={-Math.PI / 2 - 0.5} t={t} seed={2} face="sad" arms="wave" num="16,204" />
-					<P look={DAD} pos={[2.0, 0, 0.9]} yaw={-Math.PI / 2 - 0.6} t={t + 0.4} seed={3} face="sad" num="12,410" />
-				</>
-			)}
-		</Room>
-	);
-};
-const monitorTex = () => {
-	const cv = document.createElement('canvas');
-	cv.width = 256;
-	cv.height = 160;
-	const c = cv.getContext('2d')!;
-	c.fillStyle = '#12261e';
-	c.fillRect(0, 0, 256, 160);
-	c.strokeStyle = '#5aff9a';
-	c.lineWidth = 4;
-	c.beginPath();
-	for (let x = 0; x <= 256; x += 4) {
-		const k = x % 64;
-		const y = 90 - (k > 26 && k < 34 ? (k < 30 ? (k - 26) * 14 : (34 - k) * 14) : 0);
-		if (x) c.lineTo(x, y);
-		else c.moveTo(x, y);
-	}
-	c.stroke();
-	c.fillStyle = '#5aff9a';
-	c.font = '900 34px Montserrat';
-	c.fillText('DAYS: 1', 12, 145);
-	const t = new THREE.CanvasTexture(cv);
-	t.colorSpace = THREE.SRGBColorSpace;
-	return t;
-};
-let MON: THREE.Texture | null = null;
-const Clinic: React.FC<{t: number}> = ({t}) => {
-	if (!MON) MON = monitorTex();
-	return (
-		<Room tod="day" wall="#cfe6da" floor="#d9d6cc" focus={[0, 1, -1]} win={false}>
-			<IBox p={[-0.3, 0.35, -1.1]} s={[1.9, 0.7, 0.8]} c="#b8c4cc" />
-			<IRBox p={[-0.3, 0.76, -1.1]} s={[1.9, 0.12, 0.8]} rad={0.05} c="#e8eef2" />
-			<P look={LEO} pos={[-0.3, 0.82, -1.0]} yaw={0} sit t={t} seed={1} face="worried" num="1" />
-			<P look={DOC} pos={[1.05, 0, -0.45]} yaw={-0.9} t={t} seed={6} face={t < S('b9@6') ? 'neutral' : 'confused'} arms="hold" headYaw={t < S('b9@6') ? 0 : 0.25} num="21,330" />
-			<Decal p={[1.3, 1.7, -2.19]} s={[0.55, 0.82]} t={chartTex()} />
-			<IBox p={[-1.85, 1.2, -2.0]} s={[0.7, 0.5, 0.3]} c="#d8dde0" />
-			<Decal p={[-1.85, 1.2, -1.845]} s={[0.6, 0.4]} t={MON} basic />
-			<ICyl p={[-1.85, 0.48, -2.0]} rt={0.04} h={0.95} c="#9aa4ad" edges={false} />
-			<IBox p={[-1.85, 0.02, -2.0]} s={[0.5, 0.04, 0.5]} c="#9aa4ad" />
-		</Room>
-	);
-};
-const School: React.FC<{t: number}> = ({t}) => {
-	const kids: [AvLook, V3, number, 'point' | 'hip' | 'hold'][] = [
-		[KIDS[0], [-1.4, 0, 0.5], 1.0, 'point'],
-		[KIDS[1], [1.4, 0, 0.6], -1.0, 'hold'],
-		[KIDS[2], [-1.0, 0, -0.75], 0.7, 'hip'],
-		[KIDS[3], [1.1, 0, -0.7], -0.75, 'point'],
-	];
-	return (
-		<Room tod="day" wall="#efe3c6" floor="#cfd3d6" focus={[0, 1, 0]} w={6} win={false}>
-			{Array.from({length: 9}, (_, i) => (
-				<group key={i} position={[-2.6 + i * 0.65, 0, -2.0]}>
-					<IBox p={[0, 1.0, 0]} s={[0.6, 1.9, 0.35]} c={i % 2 ? '#4a7ac0' : '#5a8ad0'} />
-					<Decal p={[0, 1.2, 0.18]} s={[0.4, 0.8]} t={lockerTex()} />
-				</group>
-			))}
-			<P look={LEO} pos={[0, 0, 0]} yaw={0} t={t} seed={1} face="sad" num="1" />
-			{kids.map(([lk, p, yaw, arms], i) => (
-				<P key={i} look={lk} pos={p} yaw={yaw} t={t + i * 0.07} seed={20 + i} face="laugh" arms={arms} num={fmt(15000 + hash(i * 7) * 15000)}>
-					{arms === 'hold' && <IBox p={[-0.62, 0.92, 0.42]} s={[0.24, 0.02, 0.12]} c="#6fbf6a" />}
-				</P>
-			))}
-		</Room>
-	);
-};
-const Kitchen: React.FC<{t: number}> = ({t}) => {
-	const lit = Math.floor(lerp(0, 13.99, k01(t, S('b15@6'), S('b15@8') + 0.3)));
-	const out = k01(t, S('b16@3') - 0.1, S('b16@3') + 1.1);
-	const blowing = within(t, 'b16@1', 'b16@4');
-	return (
-		<Room tod="day" wall="#f3e2c0" floor="#c9a77c" focus={[0, 1, -0.5]} win>
-			{/* counter + cabinets on the back wall, fridge */}
-			<IBox p={[-0.2, 0.45, -1.9]} s={[3.0, 0.9, 0.6]} c="#7fa6c9" />
-			<IBox p={[-0.2, 0.93, -1.9]} s={[3.1, 0.06, 0.66]} c="#f4f1ea" />
-			{[-1.2, -0.45, 0.3, 1.05].map((x) => (
-				<IBox key={x} p={[x, 0.5, -1.595]} s={[0.04, 0.12, 0.03]} c="#d8d8d8" />
-			))}
-			<IRBox p={[-2.05, 1.0, -1.75]} s={[0.75, 2.0, 0.7]} rad={0.05} c="#f4f2ec" />
-			<IBox p={[-1.74, 1.3, -1.39]} s={[0.04, 0.4, 0.04]} c="#9aa4ad" />
-			<Decal p={[0.6, 2.55, -2.19]} s={[1.9, 0.48]} t={banner('HAPPY 13TH!')} />
-			<Table p={[0, 0, -0.35]} s={[1.3, 0.8]} c="#f4f1ea" />
-			<Cake p={[0, 0.765, -0.35]} t={t} lit={lit} out={out} />
-			<Balloons p={[0.0, 0, -0.35]} t={t} />
-			<P look={LEO} pos={[0, 0, -1.02]} yaw={0} t={t} seed={1} face={blowing ? 'blow' : t > S('b16@4') ? 'happy' : 'smile'} headPitch={blowing ? 0.25 : 0} num="1" partyHat="#4a8ae0" />
-			<P look={MOM} pos={[-1.05, 0, -0.45]} yaw={0.95} t={t} seed={2} face={t < S('b15@5') ? 'happy' : 'smile'} arms={t > S('b16@4') ? 'up' : 'down'} num="16,204" partyHat="#e05a5a" />
-			<P look={DAD} pos={[1.0, 0, -0.35]} yaw={-1.2} t={t} seed={3} face="smile" arms={within(t, 'b15@5', 'b16') ? 'mug' : t > S('b16@4') ? 'up' : 'down'} num="12,410" partyHat="#5ab870" />
-		</Room>
-	);
-};
-
-// ---------------------------------------------------------------- camera helpers
-/** camera in front of a subject: angle off its facing direction, distance, push-in, height and look height above its feet */
-const cam = (Pp: V3, yaw: number, off: number, dist: number, push = 0.35, h = 1.7, lookY = 1.75, fov = 48, sit = false): CamKey[] => {
-	const a = yaw + off;
-	const y0 = Pp[1] - (sit ? 0.54 : 0);
-	const d2 = dist - push;
-	return [
-		{pos: [Pp[0] + Math.sin(a) * dist, y0 + h, Pp[2] + Math.cos(a) * dist], look: [Pp[0], y0 + lookY, Pp[2]], fov},
-		{pos: [Pp[0] + Math.sin(a) * d2, y0 + h + 0.02, Pp[2] + Math.cos(a) * d2], look: [Pp[0], y0 + lookY + 0.03, Pp[2]], fov},
-	];
-};
-const g = (c: ShotCtx) => (c.f - c.at(0)) / FPS;
-const W = (c: ShotCtx, focus: V3, area = 9, crowdNums = true) => <World t={g(c)} focus={focus} area={area} crowdNums={crowdNums} />;
-const L = LEO_PORCH;
-const SI = LEO_SIT;
-const Hx = HALE_P;
-const SIT = -Math.PI / 2;
+// ---------------------------------------------------------------- the drone camera, place by place
+const st = (t: TT_, target: V3, yaw: number, pitch: number, dist: number, o: Partial<Station> = {}): Station => ({t: tt(t), target, yaw, pitch, dist, fov: 50, ...o});
+const H = (id: string, t: TT_, up = 0, place: keyof typeof ALL = 'STREET') => headOf(place, id, tt(t), up);
+const yE = toRoadE; // camera on the road side of Leo's family
+const yW = toRoadW; // camera on the road side of Mr. Hale
+const DR = (stations: Station[]) => (t: number) => droneAt(stations, t);
+const STREET_1 = [
+	st(0, [0, 1.0, 2], 0.35, 34, 21, {fov: 55, drift: 2}),
+	st('n01@4', [-2.0, 1.4, 1.5], 0.55, 12, 9, {fly: 1.5}),
+	st('n02', H('rosa', 'n02@4', 0.25), PI - 0.5, 6, 2.6, {fly: 1.0}),
+	st('n02@13', [0, 1.5, -2], -0.6, 24, 14, {fly: 1.1}),
+	st('n03', H('dad', 'n03@2', 0.2), yE + 0.55, 6, 2.9, {fly: 1.1}),
+	st('n03@6', H('mom', 'n03@7', 0.15), yE + 0.3, 5, 2.8, {fly: 0.8}),
+	st('n03@11', H('zoe', 'n03@12', 0.1), yE + 0.05, -2, 2.4, {fly: 0.9}),
+	st('z01', H('zoe', 'z01', 0.05), yE - 0.1, -4, 1.9, {fly: 0.35}),
+	st('n04', H('hale', 'n04@3', 0.2), yW + 0.35, 10, 4.6, {fly: 1.4, lift: 1.5, dir: -1}),
+	st('n04@7', H('hale', 'n04@7', 0.55), yW + 0.2, 4, 2.4, {fly: 0.6}),
+	st('h01', H('hale', 'h01', 0.05), yW + 0.45, 6, 3.0, {fly: 0.8}),
+	st('n05', H('leo', 'n05@2', 0.1), yE - 0.35, 8, 3.2, {fly: 1.3, lift: 1.2, dir: 1}),
+	st('n05@6', H('leo', 'n05@6', 0.48), yE - 0.3, 2, 1.7, {fly: 0.45}),
+	st('n06@3', H('leo', 'n06@3', -0.2), yE - 0.6, 28, 4.6, {fly: 1.2}),
+];
+const STREET_2 = [
+	st('n09', [-1.5, 1.4, 1.0], yW + 0.4, 18, 9.5, {fov: 52}),
+	st('n09@6', H('hale', 'n09@8', 0), yW + 0.75, 8, 4.0, {fly: 1.6}),
+	st('h02', H('hale', 'h02', 0), yW + 0.35, 6, 3.0, {fly: 0.9}),
+	st('h02@3', H('leo', 'h02@5', 0.05), yW + 1.15, 2, 2.6, {fly: 1.2, dir: 1}),
+];
+const STREET_3 = [
+	st('n11@4', H('leo', 'n11@6', -0.1), yE + 0.55, 10, 4.5, {fov: 52}),
+	st('n11@9', H('leo', 'n11@10', 0.45), yE + 0.15, 2, 1.8, {fly: 0.3}),
+	st('n12', [3.0, 1.5, 0.5], yE + 0.35, 26, 15, {fly: 1.6, drift: 2}),
+	st('n12@5', [0, 1.0, 5.5], 0.2, 12, 9, {fly: 1.0}),
+	st('n12@14', [1, 1.5, -6], yE + 1.2, 18, 15, {fly: 1.3}),
+	st('m01', H('mom', 'm01@2', 0), yE + 0.75, 10, 4.2, {fly: 0.9}),
+	st('n13', [8.2, 0.9, -0.2], yE + 0.45, 18, 2.8, {fly: 0.5}),
+	st('n13@4', H('leo', 'n13@6', 0.1), yE + 0.55, 6, 3.0, {fly: 0.9}),
+	st('n14', H('leo', 'n14@4', -0.1), yE + 0.3, 12, 5.0, {fly: 1.2, drift: 5}),
+	st('n14@9', H('leo', 'n14@9', -0.1), yE - 0.6, 18, 6.5, {fly: 2.6, drift: 3}),
+	st('n15', H('leo', 'n15@3', 0.1), yE - 0.15, 6, 3.4, {fly: 1.2}),
+	st('n15@8', H('leo', 'n15@9', 0.5), yE - 0.05, -4, 2.1, {fly: 0.5}),
+	st('n16@5', H('leo', 'n16@5', 0.1), yE + 0.35, 6, 3.6, {fly: 0.9}),
+	st('m02', H('mom', 'm02', 0), yE - 0.6, 6, 3.2, {fly: 0.7}),
+	st('n17', H('hale', 'n17@6', 0.4), yW + 0.3, 8, 4.2, {fly: 1.5, lift: 2.0, dir: 1}),
+];
+// chase: ride beside Leo as he runs across the street
+const CHASE: Station[] = Array.from({length: 7}, (_, i) => {
+	const t = S('n18') + i * 0.42;
+	const p = posOf(STREET.leo, t + 0.3);
+	return st(t, [p[0], 1.0, p[2]], -PI / 2 - 0.55, 10, 4.4, {fly: 0.42, creep: 0, drift: 0});
+});
+const STREET_4 = [
+	st('n18', H('leo', 'n18', 0), -PI / 2 - 0.4, 8, 3.8, {fov: 52}),
+	...CHASE.slice(1),
+	st('l01', H('leo', 'l01@1', 0), -1.44, 6, 2.5, {fly: 0.8}),
+	st('h03', H('hale', 'h03', 0), yW - 0.5, 4, 3.0, {fly: 1.0, lift: 0.5}),
+	st('h03@8', H('hale', 'h03@8', 0), yW + 0.2, 10, 3.4, {fly: 3.0, drift: 2}),
+	st('h04', H('leo', 'h04@2', 0), -1.4, 6, 2.4, {fly: 1.0}),
+	st('n19', H('hale', 'n19', 0.55), yW + 0.9, 2, 2.2, {fly: 0.8}),
+	st('n19@6', H('hale', 'n19@6', 0), yW + 0.15, 6, 1.7, {fly: 1.4, creep: 0.12}),
+	st('n20', H('leo', 'n20', 0.45), -1.3, 2, 2.0, {fly: 1.2}),
+	st('n20@9', [-9.6, 1.2, 0.6], 0.9, 30, 7.5, {fly: 1.8}),
+];
+const WALK_END: Station[] = Array.from({length: 8}, (_, i) => {
+	const t = S('n21') + i * 0.42;
+	const p = posOf(STREET.leo, t + 0.4);
+	return st(t, [p[0], 1.05, p[2]], PI + 0.55 - i * 0.04, 10, 3.6, {fly: i ? 0.42 : 0, creep: 0, drift: 0, fov: 52});
+});
+const STREET_5 = [...WALK_END, st('n21@16', [3.5, 1.5, -8], PI + 0.6, 30, 15, {fly: 2.4, drift: 3})];
+const DINING_1 = [
+	st('n08', [0, 1.3, -0.3], 0.1, 22, 5.2, {fov: 52, drift: 4}),
+	st('n08@5', [0, 1.2, -0.6], -0.5, 12, 3.6, {fly: 1.4}),
+	st('n08@12', [-0.42, 1.4, 1.35], 1.05, 6, 2.7, {cut: true, drift: 2}),
+	st('n08@19', [0.1, 1.35, 1.2], 0.5, 12, 3.6, {fly: 1.4}),
+];
+const DINING_2 = [
+	st('n10', [0, 1.2, -0.3], 0.3, 26, 4.2, {fov: 50, drift: 3}),
+	st('n10@5', H('mom', 'n10@6', 0, 'DINING'), 0.75, 8, 2.7, {fly: 0.9}),
+	st('n10@10', H('dad', 'n10@11', 0, 'DINING'), -0.6, 6, 2.6, {fly: 0.9}),
+	st('n10@12', [0, 0.98, -0.3], -0.2, 38, 1.4, {fly: 0.7}),
+	st('d01', H('dad', 'd01', 0, 'DINING'), -0.75, 4, 2.4, {fly: 0.8}),
+	st('d01@3', H('leo', 'n11', -0.25, 'DINING'), 0.05, 8, 1.7, {fly: 0.6, lift: -0.3}),
+];
+const DOCTOR_1 = [st('n07', [-0.5, 1.25, -1.7], 0.35, 12, 4.4, {fov: 50, drift: 4}), st('n07@2', [0.2, 1.45, -1.5], 0.1, 8, 3.4, {fly: 0.6})];
+const CLASS_1 = [
+	st('n07@4', H('leo', 'n07@4', 0, 'CLASS'), 0.15, 8, 3.0, {fov: 52}),
+	st('n07@9', H('leo', 'n07@9', 0.15, 'CLASS'), 0.1, 4, 2.7, {fly: 0.5}),
+	st('k01', H('bully', 'k01', 0, 'CLASS'), PI - 0.6, 6, 2.4, {fly: 0.75, dir: 1}),
+	st('k01@4', [0, 1.2, -1.2], 0.25, 18, 5.4, {fly: 1.0}),
+];
 const shots: Shot[] = [
-	{at: 0, cam: [{pos: [3, 7.5, 24], look: [1, 1.4, -6], fov: 55}, {pos: [1.8, 2.0, 15], look: [1, 1.7, -6], fov: 54}], scene: (c) => W(c, [1, 0, 6], 16)},
-	{at: 'b1@8', trans: 'whip', cam: [{pos: [-2.2, 2.0, -4], look: [-4.6, 2.0, -12], fov: 50}, {pos: [-2.4, 2.0, -7], look: [-4.6, 2.0, -15], fov: 50}], scene: (c) => W(c, [-4, 0, -10])},
-	{at: 'b2', fade: 0, cam: [{pos: [-2.6, 0.5, -3], look: [-4.6, 2.6, -10], fov: 55}, {pos: [-2.7, 0.6, -4], look: [-4.6, 2.7, -11], fov: 55}], scene: (c) => W(c, [-4, 0, -9])},
-	{at: 'b3', trans: 'flash', cam: [{pos: [0.3, 0.95, 3.6], look: [0, 0.6, 0], fov: 48}, {pos: [0.2, 0.9, 2.6], look: [0, 0.6, 0], fov: 48}], scene: () => <Graveyard />},
-	{at: 'b3@6', fade: 0, cam: [{pos: [0, 2.2, 4], look: [0, 0.4, -4], fov: 52}, {pos: [0, 6.5, 8], look: [0, 0, -4.5], fov: 52}], scene: () => <Graveyard />},
-	{at: 'b4', trans: 'whip', cam: [{pos: [-1.2, 2.4, 9], look: [-4.6, 1.5, -3], fov: 54}, {pos: [-1.4, 2.3, 7.5], look: [-4.6, 1.5, -3], fov: 54}], scene: (c) => W(c, [-4, 0, 2], 12)},
-	{at: 'b4@6', fade: 0, cam: cam([BENCH[0], 0.45, BENCH[2]], Math.PI / 2, 0.45, 3.4, 0.4, 1.4, 1.5, 50, true), scene: (c) => W(c, BENCH, 7)},
-	{at: 'b4b', trans: 'zoom', cam: [{pos: [-3.2, 1.0, 6.6], look: [-6.3, 1.4, 3.0], fov: 50}, {pos: [-3.6, 1.0, 6.0], look: [-6.3, 1.5, 3.0], fov: 50}], scene: (c) => W(c, [-6, 0, 3], 8)},
-	{at: 'b5', trans: 'whip', cam: cam(DAD_P, DAD_YAW, -0.35, 3.5, 0.4, 1.6, 1.8), scene: (c) => W(c, DAD_P, 7, false)},
-	{at: 'b5@5', trans: 'whip', dir: -1, cam: cam(MOM_P, MOM_YAW, 0.35, 3.5, 0.4, 1.6, 1.8), scene: (c) => W(c, MOM_P, 7, false)},
-	{at: 'b6', trans: 'whip', cam: cam(Hx, HALE_YAW, 0.3, 5.2, 0.6, 1.3, 2.0, 52), scene: (c) => W(c, Hx, 9, false)},
-	{at: 'b7', trans: 'whip', dir: -1, cam: cam(L, LEO_YAW, 0.35, 4.4, 0.6, 1.2, 1.9, 52), scene: (c) => W(c, L, 9, false)},
-	{at: 'b7@2', fade: 0, cam: cam(L, LEO_YAW, 0.3, 2.3, 0.3, 1.9, 2.1, 48), scene: (c) => W(c, L, 6, false)},
-	{at: 'b8', trans: 'dissolve', cam: [{pos: [2.6, 1.7, -8.6], look: [4.55, 1.5, -14.5], fov: 50}, {pos: [2.6, 1.7, -3.6], look: [4.55, 1.5, -9.6], fov: 50}], scene: (c) => W(c, [4, 0, -12], 10)},
-	{at: 'b8b', trans: 'dissolve', cam: [{pos: [8.4, 1.8, 3.8], look: [8.45, 1.5, 0], fov: 50}, {pos: [8.4, 1.75, 3.3], look: [8.45, 1.5, 0], fov: 50}], scene: (c) => W(c, [8.5, 0, 0], 6, false)},
-	{at: 'b9', trans: 'zoom', cam: [{pos: [0.6, 1.8, 3.6], look: [0.2, 1.2, -1], fov: 54}, {pos: [0.6, 1.75, 3.0], look: [0.2, 1.25, -1], fov: 54}], scene: (c) => <Clinic t={g(c)} />},
-	{at: 'b9@6', fade: 0, cam: cam([1.05, 0, -0.45], -0.9, -0.55, 2.6, 0.2, 1.7, 1.7, 48), scene: (c) => <Clinic t={g(c)} />},
-	{at: 'b10', trans: 'whip', cam: [{pos: [0, 1.8, 5.4], look: [0, 1.3, 0], fov: 54}, {pos: [0, 1.75, 4.6], look: [0, 1.35, 0], fov: 54}], scene: (c) => <School t={g(c)} />},
-	{at: 'b10@8', fade: 0, cam: [{pos: [-0.4, 1.6, 3.4], look: [1.0, 1.3, 0.1], fov: 50}, {pos: [-0.3, 1.6, 2.9], look: [1.0, 1.32, 0.1], fov: 50}], scene: (c) => <School t={g(c)} />},
-	{at: 'b11', trans: 'zoom', cam: [{pos: [2.8, 2.7, 5.4], look: [7.2, 1.4, 0], fov: 52}, {pos: [3.4, 2.5, 4.6], look: [7.2, 1.45, 0], fov: 52}], scene: (c) => W(c, TABLE, 7, false)},
-	{at: 'b11@7', fade: 0, cam: cam([TABLE[0] + 0.62, 0, 0], -Math.PI / 2, 0.3, 3.0, 0.3, 1.6, 1.6), scene: (c) => W(c, TABLE, 6, false)},
-	{at: 'b12', trans: 'flash', cam: [{pos: [0.6, 1.8, 3.8], look: [0.5, 1.3, -0.6], fov: 56}, {pos: [0.6, 1.75, 3.3], look: [0.5, 1.32, -0.6], fov: 56}], scene: (c) => <Bedroom t={g(c)} tod="night" mode="bye" />},
-	{at: 'b13', trans: 'flash', cam: [{pos: [1.9, 1.6, 1.8], look: [-0.3, 1.25, -1.35], fov: 52}, {pos: [1.7, 1.6, 1.4], look: [-0.3, 1.3, -1.35], fov: 52}], scene: (c) => <Bedroom t={g(c)} tod="day" mode="sitting" />},
-	{at: 'b13b', fade: 0, cam: [{pos: [-0.4, 1.6, 2.4], look: [1.2, 1.5, -2.0], fov: 50}, {pos: [0.1, 1.6, 1.4], look: [1.6, 1.55, -2.0], fov: 46}], scene: (c) => <Bedroom t={g(c)} tod="day" mode="sitting" />},
-	{at: 'b14', trans: 'zoom', cam: [{pos: [0, 1.9, 4.0], look: [-0.3, 1.2, -0.6], fov: 56}, {pos: [0, 1.85, 3.4], look: [-0.3, 1.22, -0.6], fov: 56}], scene: (c) => <Kitchen t={g(c)} />},
-	{at: 'b15', fade: 0, cam: [{pos: [-0.1, 1.75, 2.3], look: [-0.5, 1.25, -0.4], fov: 52}, {pos: [-0.15, 1.7, 1.95], look: [-0.5, 1.25, -0.4], fov: 52}], scene: (c) => <Kitchen t={g(c)} />},
-	{at: 'b15@5', trans: 'whip', cam: [{pos: [0.9, 1.45, 0.9], look: [0.15, 1.05, -0.35], fov: 48}, {pos: [0.8, 1.4, 0.75], look: [0.12, 1.05, -0.35], fov: 48}], scene: (c) => <Kitchen t={g(c)} />},
-	{at: 'b16', fade: 0, cam: [{pos: [0, 1.6, 1.4], look: [0, 1.4, -1.0], fov: 50}, {pos: [0, 1.6, 1.15], look: [0, 1.42, -1.0], fov: 50}], scene: (c) => <Kitchen t={g(c)} />},
-	{at: 'b16@5', trans: 'whip', cam: [{pos: [5.0, 1.7, 3.2], look: [9.0, 1.6, 0], fov: 52}, {pos: [5.4, 1.7, 2.7], look: [8.6, 1.6, 0], fov: 52}], scene: (c) => W(c, L, 8, false)},
-	{at: 'b17', fade: 0, cam: cam(L, LEO_YAW, 0.3, 3.2, 0.5, 0.9, 2.0, 52), scene: (c) => W(c, L, 7, false)},
-	{at: 'b17@4', trans: 'flash', shake: 0.02, cam: cam(L, LEO_YAW, 0.3, 2.0, 0.15, 1.85, 2.0, 46), scene: (c) => W(c, L, 6, false)},
-	{at: 'b18', fade: 0, cam: [{pos: [-1, 8, 15], look: [5, 0.8, -1], fov: 54}, {pos: [-0.5, 10, 18], look: [5, 0.8, -1], fov: 54}], scene: (c) => W(c, [3, 0, 2], 16)},
-	{at: 'b19', trans: 'whip', cam: [{pos: [1.6, 0.6, 5.5], look: [-1.7, 0.9, -6], fov: 52}, {pos: [1.5, 0.65, 4.8], look: [-1.7, 0.9, -4], fov: 52}], scene: (c) => W(c, [-1.5, 0, -3], 9)},
-	{at: 'b19@9', trans: 'zoom', cam: [{pos: [0.5, 3.4, -11], look: [0, 1.0, 9], fov: 56}, {pos: [0.5, 3.1, -8.5], look: [0, 1.0, 9], fov: 56}], scene: (c) => W(c, [0, 0, 6], 16)},
-	{at: 'b20', trans: 'whip', cam: cam(MOM_P, MOM_YAW, -0.5, 3.4, 0.2, 1.5, 1.5, 52), scene: (c) => W(c, MOM_P, 7, false)},
-	{at: 'b20@5', fade: 0, cam: cam(L, LEO_YAW, 0.3, 3.4, 0.3, 1.6, 1.7), scene: (c) => W(c, L, 7, false)},
-	{at: 'b20b', trans: 'dissolve', cam: [{pos: [9.6, 3.0, -2.6], look: [0, 0.8, 1.5], fov: 52}, {pos: [9.5, 3.0, -2.4], look: [0, 0.8, 0.5], fov: 52}], scene: (c) => W(c, [4, 0, 0], 14)},
-	{at: 'b21', trans: 'whip', cam: cam(Hx, HALE_YAW, -0.3, 3.4), scene: (c) => W(c, Hx, 7, false)},
-	{at: 'b21@9', fade: 0, cam: cam(Hx, HALE_YAW, -0.2, 1.9, 0.15, 1.8, 1.9), scene: (c) => W(c, Hx, 5, false)},
-	{at: 'b22', trans: 'dissolve', cam: [{pos: [4.4, 1.9, 3.8], look: [8.05, 1.0, -0.3], fov: 52}, {pos: [4.8, 1.8, 3.2], look: [8.05, 1.0, -0.3], fov: 52}], scene: (c) => W(c, SI, 8)},
-	{at: 'b23', fade: 0, cam: [{pos: [2.0, 2.6, 7.5], look: [8, 1.0, 0], fov: 52}, {pos: [2.4, 2.4, 6.8], look: [8, 1.0, 0], fov: 52}], scene: (c) => W(c, SI, 10)},
-	{at: 'b23@4', fade: 0, cam: [{pos: [5.5, 1.5, 2.5], look: [8.05, 0.95, 0.2], fov: 50}, {pos: [5.8, 1.45, 2.2], look: [8.05, 0.95, 0.2], fov: 50}], scene: (c) => W(c, SI, 5)},
-	{at: 'b23@8', trans: 'whip', cam: [{pos: [7.0, 2.0, -3.0], look: [9.5, 1.9, -1.0], fov: 48}, {pos: [7.3, 2.0, -2.8], look: [9.5, 1.95, -1.0], fov: 48}], scene: (c) => W(c, [9.3, 0, -0.8], 5)},
-	{at: 'b24', trans: 'dissolve', fade: 10, cam: [{pos: [2.6, 2.2, 7.5], look: [8, 1.2, 0], fov: 52}, {pos: [2.2, 2.6, 8.4], look: [8, 1.2, 0], fov: 52}], scene: (c) => W(c, SI, 10)},
-	{at: 'b24@4', fade: 0, cam: cam(SI, SIT, 0.4, 2.6, 0.2, 1.45, 1.55, 48, true), scene: (c) => W(c, SI, 5)},
-	{at: 'b25', trans: 'dissolve', fade: 10, cam: [{pos: [8.7, 2.3, -0.7], look: [9.96, 2.25, -1.2], fov: 40}, {pos: [8.9, 2.28, -0.85], look: [9.96, 2.25, -1.2], fov: 40}], scene: (c) => W(c, [9.5, 0, -1], 5)},
-	{at: 'b25@4', fade: 0, cam: cam(SI, SIT, 0.5, 3.3, 0.5, 1.4, 1.65, 52, true), scene: (c) => W(c, SI, 7)},
-	{at: 'b26', trans: 'zoom', cam: cam(SI, SIT, 0.35, 2.0, 0.2, 1.75, 2.1, 46, true), scene: (c) => W(c, SI, 5)},
-	{at: 'b27', fade: 0, cam: cam(SI, SIT, 0.3, 2.6, 0.4, 0.6, 1.9, 54, true), scene: (c) => W(c, SI, 5)},
-	{at: 'b28', trans: 'flash', shake: 0.012, cam: cam(SI, SIT, 0.3, 1.8, 0.25, 1.75, 2.05, 48, true), scene: (c) => W(c, SI, 5)},
-	{at: 'b29', trans: 'whip', cam: [{pos: [4.8, 1.9, 3.6], look: [8.6, 1.3, 0], fov: 54}, {pos: [5.1, 1.85, 3.2], look: [8.4, 1.3, 0], fov: 54}], scene: (c) => W(c, SI, 7)},
-	{at: 'b29b', fade: 0, cam: [{pos: [6.2, 1.6, 2.0], look: [7.7, 1.3, -0.1], fov: 50}, {pos: [6.4, 1.6, 1.8], look: [7.7, 1.3, -0.1], fov: 50}], scene: (c) => W(c, SI, 5)},
-	{at: 'b30', trans: 'whip', cam: [{pos: [9.4, 2.1, 1.3], look: [Hx[0], 1.8, Hx[2]], fov: 34}, {pos: [9.4, 2.1, 1.3], look: [Hx[0], 1.9, Hx[2]], fov: 28}], scene: (c) => W(c, [0, 0, 0], 14)},
-	{at: 'b31', trans: 'zoom', cam: cam(Hx, HALE_YAW, 0.3, 2.8, 0.3, 1.7, 1.9), scene: (c) => W(c, Hx, 5)},
-	{at: 'b31@7', fade: 0, shake: 0.01, cam: cam(Hx, HALE_YAW, 0.35, 4.0, 0.2, 1.8, 0.9, 52), scene: (c) => W(c, Hx, 6)},
-	{at: 'b32', trans: 'whip', dir: -1, cam: cam(SI, SIT, 0.3, 2.1, 0.2, 1.75, 2.0, 48, true), scene: (c) => W(c, SI, 5)},
-	{at: 'b32b', trans: 'dissolve', cam: [{pos: [-1, 7.5, 15], look: [5, 0.8, -1], fov: 54}, {pos: [-0.5, 9, 17], look: [5, 0.8, -1], fov: 54}], scene: (c) => W(c, [3, 0, 2], 16)},
-	{at: 'b33', trans: 'zoom', cam: cam(SI, SIT, 0.3, 1.7, 0.2, 1.8, 2.1, 46, true), scene: (c) => W(c, SI, 5)},
-	{at: 'b33@6', fade: 0, cam: cam(SI, SIT, 0.25, 1.6, 0.1, 1.72, 1.7, 44, true), scene: (c) => W(c, SI, 5)},
-	{at: 'b34', trans: 'flash', cam: [...cam(SI, SIT, 0.3, 1.9, 0.1, 1.75, 1.8, 48, true).map((k, i) => ({...k, t: i * 0.4})), {pos: [0.5, 7.5, 11], look: [4, 0.8, 0], fov: 54}], scene: (c) => W(c, [3, 0, 1], 14)},
+	{at: 0, fade: 0, cam: [], pose: DR(STREET_1), scene: (c) => <Street t={c.f / FPS} focus={[3, 0, 0]} />},
+	{at: 'n07', fade: 5, cam: [], pose: DR(DOCTOR_1), scene: (c) => <Doctor t={S('n07') + c.f / FPS} />},
+	{at: 'n07@4', fade: 0, cam: [], pose: DR(CLASS_1), scene: (c) => <School t={S('n07@4') + c.f / FPS} />},
+	{at: 'n08', fade: 6, cam: [], pose: DR(DINING_1), scene: (c) => <Dining t={S('n08') + c.f / FPS} />},
+	{at: 'n09', fade: 8, cam: [], pose: DR(STREET_2), scene: (c) => <Street t={S('n09') + c.f / FPS} focus={[-7, 0, 1]} dof={H('hale', S('n09') + c.f / FPS)} />},
+	{at: 'n10', fade: 8, cam: [], pose: DR(DINING_2), scene: (c) => <Dining t={S('n10') + c.f / FPS} />},
+	{at: 'n11@4', fade: 0, cam: [], pose: DR(STREET_3), scene: (c) => <Street t={S('n11@4') + c.f / FPS} focus={[5, 0, 0]} />},
+	{at: 'n18', fade: 0, cam: [], pose: DR(STREET_4), scene: (c) => <Street t={S('n18') + c.f / FPS} focus={[-4, 0, 1]} />},
+	{at: 'n21', fade: 10, cam: [], pose: DR(STREET_5), scene: (c) => <Street t={S('n21') + c.f / FPS} focus={[4, 0, -6]} />},
 ];
 
-// ---------------------------------------------------------------- captions: small white lead words + one BIG coloured key word
-const REDW = new Set(['zero', 'die', 'up', 'never', 'wrong', 'drop', 'scream', 'midnight', 'taking', 'next', 'stopped', 'dropping', 'shaking']);
-const STOP = new Set(['in', 'this', 'is', 'has', 'a', 'the', 'their', 'it', 'my', 'me', 'you', 'have', 'i', 'to', 'at', 'of', 'and', 'her', 'on', 'for', 'just', 'am', 'whose', 'so', 'not', 'every', 'went', 'mr', 'kept', 'until', 'then', 'with', 'was', 'had', 'his', 'from', 'into', 'we', 'when', 'who', 'they', 'even', 'only', 'some', 'most', 'mine', 'old', 'almost']);
-const COLS = ['#ffe14d', '#5ee8ff', '#ff6be6', '#7dff6a'];
+// ---------------------------------------------------------------- captions
+const YELLOW = new Set(['town', 'number', 'zero', 'die', 'dad', 'mom', 'zoe', 'forever', 'hale', 'three', 'one', 'doctors', 'party', 'goodbye', 'giving', 'thirteenth', 'candles', 'wish', 'quiet', 'midnight', 'up', 'hundred', 'faster', 'down', 'ran', 'sixty', 'days', 'give', 'twelve', 'sixteen', 'twentyfive']);
 const CHUNKS = (() => {
-	const out: {t0: number; lead: string; key: string; col: string}[] = [];
-	let ci = 0;
+	const out: {t0: number; t1: number; words: string[]}[] = [];
 	for (const l of TT.lines) {
 		let cur: typeof l.words = [];
 		const flush = () => {
-			if (!cur.length) return;
-			const keyW = cur[cur.length - 1];
-			const bare = keyW.text.replace(/[^a-zA-Z0-9']/g, '');
-			out.push({t0: cur[0].start, lead: cur.slice(0, -1).map((w) => w.text.replace(/[.,?]/g, '')).join(' ').toLowerCase(), key: bare.toUpperCase(), col: REDW.has(bare.toLowerCase()) ? RED : COLS[ci++ % COLS.length]});
+			if (cur.length) out.push({t0: cur[0].start, t1: cur[cur.length - 1].end, words: cur.map((w) => w.text)});
 			cur = [];
 		};
 		for (const w of l.words) {
 			cur.push(w);
-			const bare = w.text.replace(/[^a-zA-Z0-9']/g, '').toLowerCase();
-			if (/[.,?!]$/.test(w.text) || cur.length >= 4 || (cur.length >= 2 && !STOP.has(bare))) flush();
+			if (/[.,?!]$/.test(w.text) || cur.length >= 3) flush();
 		}
 		flush();
 	}
 	return out;
 })();
 const Captions: React.FC = () => {
-	const frame = useCurrentFrame();
+	const fr = useCurrentFrame();
 	const {width, height} = useVideoConfig();
-	const t = frame / FPS;
-	let i = -1;
-	CHUNKS.forEach((c, j) => {
-		if (t >= c.t0 - 0.04) i = j;
-	});
-	if (i < 0 || t > TT.duration + 0.3) return null;
-	const {lead, key, col, t0} = CHUNKS[i];
-	const age = t - t0 + 0.04;
-	const pop = age < 0.1 ? lerp(0.55, 1.12, age / 0.1) : age < 0.2 ? lerp(1.12, 1, (age - 0.1) / 0.1) : 1;
-	const base: React.CSSProperties = {fontFamily: 'Montserrat', fontWeight: 900, textAlign: 'center', lineHeight: 1.0, WebkitTextStroke: `${0.012 * width}px ${INK}`, paintOrder: 'stroke fill', textShadow: '0 6px 0 rgba(42,38,34,0.6)'};
+	const t = fr / FPS;
+	const c = [...CHUNKS].reverse().find((x) => t >= x.t0 - 0.03);
+	if (!c || t > c.t1 + 0.3) return null;
+	const pop = Math.min(1, (t - c.t0 + 0.03) / 0.08);
 	return (
 		<AbsoluteFill style={{pointerEvents: 'none'}}>
-			<div style={{position: 'absolute', top: height * 0.7, left: 30, right: 30, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-				{lead && <div style={{...base, fontSize: 0.064 * width, color: '#ffffff', opacity: Math.min(1, age / 0.06)}}>{lead}</div>}
-				<div style={{...base, fontSize: (key.length > 8 ? 0.1 : 0.116) * width, color: col, transform: `scale(${pop})`, marginTop: 6}}>{key}</div>
+			<div style={{position: 'absolute', top: height * 0.7, left: 40, right: 40, textAlign: 'center', fontFamily: 'Montserrat', fontWeight: 900, fontSize: 0.07 * width, lineHeight: 1.1, WebkitTextStroke: `${0.011 * width}px #111`, paintOrder: 'stroke fill', textShadow: '0 5px 0 rgba(0,0,0,0.35)', transform: `scale(${0.85 + 0.15 * pop})`}}>
+				{c.words.map((w, i) => {
+					const bare = w.replace(/[^a-zA-Z]/g, '').toLowerCase();
+					return (
+						<span key={i} style={{color: YELLOW.has(bare) ? '#ffd83a' : '#ffffff'}}>
+							{w.replace(/[.,]/g, '')}
+							{i < c.words.length - 1 ? ' ' : ''}
+						</span>
+					);
+				})}
 			</div>
 		</AbsoluteFill>
 	);
 };
-
+const ClipGate: React.FC<{children: React.ReactNode}> = ({children}) => {
+	const [h] = React.useState(() => delayRender('clips'));
+	const [ok, setOk] = React.useState(false);
+	React.useEffect(() => {
+		loadClips().then(() => {
+			setOk(true);
+			continueRender(h);
+		});
+	}, [h]);
+	return ok ? <>{children}</> : null;
+};
+const MODELS = [MODEL.lamp, MODEL.pine, MODEL.fence, MODEL.mailbox, MODEL.snowman, MODEL.bench, MODEL.trash, MODEL.bush, MODEL.clock, MODEL.bookshelf, MODEL.desk];
+export const DEBUG_CAMS = {STREET_1, CLASS_1, DINING_1};
 export const Numbers: React.FC = () => (
 	<InkFrame>
-		<FaceBank>
-			<AbsoluteFill style={{backgroundColor: '#e9eef0'}}>
-				<ShotStack shots={shots} tl={tl} real />
-				<Captions />
-				<Audio src={staticFile('numbers/mix.wav')} />
-			</AbsoluteFill>
-		</FaceBank>
+		<ClipGate>
+			<ModelLoader ids={MODELS}>
+				<RbxLoader avatars={AVATARS} dir="rb/avatars" faces={FILES as Record<string, string>} faceDir="rb/faces3">
+					<AbsoluteFill style={{backgroundColor: '#dfe9f2'}}>
+						<ShotStack shots={shots} tl={tl} real />
+						<Captions />
+						<Audio src={staticFile('numbers/mix.wav')} />
+					</AbsoluteFill>
+				</RbxLoader>
+			</ModelLoader>
+		</ClipGate>
 	</InkFrame>
 );
-void HatchCatcher;

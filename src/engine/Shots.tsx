@@ -30,6 +30,8 @@ export interface Shot {
 	/** whip direction: 1 = new shot comes from the right (camera swings right), -1 from the left */
 	dir?: 1 | -1;
 	cam: CamKey[];
+	/** drone camera: the camera pose at absolute time t (seconds); replaces cam keys */
+	pose?: (t: number) => import('./three/Camera').CamPose;
 	shake?: number;
 	scene: (c: ShotCtx) => React.ReactNode;
 }
@@ -53,7 +55,7 @@ const ShotScene: React.FC<{shot: Shot; dur: number; start: number; tl: Timeline}
 		},
 	};
 	return (
-		<CameraRig keys={shot.cam.map((k) => (k.at !== undefined ? {...k, t: Math.min(1, Math.max(0, (tl.frame(k.at) - start) / Math.max(1, dur - 1)))} : k))} dur={dur} shake={shot.shake}>
+		<CameraRig keys={shot.pose ? [{...shot.pose((start + f) / 30)}] : shot.cam.map((k) => (k.at !== undefined ? {...k, t: Math.min(1, Math.max(0, (tl.frame(k.at) - start) / Math.max(1, dur - 1)))} : k))} dur={dur} shake={shot.shake}>
 			{shot.scene(ctx)}
 		</CameraRig>
 	);

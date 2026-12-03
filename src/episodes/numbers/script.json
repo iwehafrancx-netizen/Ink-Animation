@@ -1,213 +1,255 @@
 {
- "title": "Everyone Has a Number (Part 1, 2 min)",
- "voice": "am_puck",
- "speed": 1.04,
+ "title": "Everyone Has a Number",
+ "voice": "am_adam+am_puck",
+ "speed": 1.0,
  "lines": [
   {
-   "id": "b1",
-   "text": "In this world, everyone is born with a number above their head.",
-   "pause": 0.22
+   "id": "n01",
+   "text": "In this town, everyone is born with a number above their head.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b2",
-   "text": "It counts the days you have left.",
-   "pause": 0.22
+   "id": "n02",
+   "text": "It counts the days you have left. When it hits zero, you die. No one has ever beaten it.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b3",
-   "text": "When it hits zero, you die. No one has ever beaten it.",
-   "pause": 0.3
+   "id": "n03",
+   "text": "My dad's number says twelve thousand. My mom's says sixteen thousand. My little sister Zoe's says twenty-five thousand, and she won't stop bragging about it.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b4",
-   "text": "Most people have thousands of days. Some only have a few.",
-   "pause": 0.22
+   "id": "z01",
+   "text": "I'm gonna live forever!",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.28,
+   "speaker": "Z"
   },
   {
-   "id": "b4b",
-   "text": "Here, kids learn to read numbers before they learn to read words.",
-   "pause": 0.22
+   "id": "n04",
+   "text": "Old Mr. Hale across the street has three. His number has said three for as long as I can remember.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b5",
-   "text": "My dad's says twelve thousand. My mom's says sixteen thousand.",
-   "pause": 0.22
+   "id": "h01",
+   "text": "Three more days, kid. Same as yesterday.",
+   "voice": "am_santa",
+   "speed": 1.0,
+   "pause": 0.28,
+   "speaker": "H"
   },
   {
-   "id": "b6",
-   "text": "Old Mr. Hale across the street has three.",
-   "pause": 0.22
-  },
-  {
-   "id": "b7",
+   "id": "n05",
    "text": "And mine? Mine has always said one.",
-   "pause": 0.3
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b8",
+   "id": "n06",
    "text": "One day left. Every single day of my life.",
-   "pause": 0.22
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b8b",
-   "text": "Every birthday, every holiday, every hug felt like the last one.",
-   "pause": 0.22
+   "id": "n07",
+   "text": "Doctors couldn't explain it. At school, they called me One Day Leo.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b9",
-   "text": "Doctors ran every test they had. Nobody could explain it.",
-   "pause": 0.22
+   "id": "k01",
+   "text": "Hey, One Day! See you tomorrow... maybe!",
+   "voice": "am_echo",
+   "speed": 1.0,
+   "pause": 0.28,
+   "speaker": "K"
   },
   {
-   "id": "b10",
-   "text": "At school, they called me One Day Leo. Some kids even made bets on when I would drop.",
-   "pause": 0.22
+   "id": "n08",
+   "text": "My parents threw me a party every single day, just in case. Every night, I said goodbye to my family, and I meant it.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b11",
-   "text": "My parents threw me a party every single day, just in case.",
-   "pause": 0.22
+   "id": "n09",
+   "text": "Mr. Hale was the only one who never looked sad about it. He'd just sit on his porch and say,",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b12",
-   "text": "Every night, I said goodbye to my family, and I meant it.",
-   "pause": 0.22
+   "id": "h02",
+   "text": "Days aren't for counting, Leo. They're for giving.",
+   "voice": "am_santa",
+   "speed": 1.0,
+   "pause": 0.28,
+   "speaker": "H"
   },
   {
-   "id": "b13",
-   "text": "And every morning, I woke up, and it still said one.",
-   "pause": 0.22
+   "id": "n10",
+   "text": "Then came my thirteenth birthday. Mom made my favorite cake. Dad lit thirteen candles.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b13b",
-   "text": "Thirteen years. Almost five thousand mornings. Always one.",
-   "pause": 0.3
+   "id": "d01",
+   "text": "Make a wish, buddy.",
+   "voice": "am_fenrir",
+   "speed": 1.0,
+   "pause": 0.28,
+   "speaker": "D"
   },
   {
-   "id": "b14",
-   "text": "Until my thirteenth birthday.",
-   "pause": 0.3
+   "id": "n11",
+   "text": "I blew them out, walked outside, and my number hit ZERO.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b15",
-   "text": "Mom made my favorite cake. Dad lit thirteen candles.",
-   "pause": 0.22
+   "id": "n12",
+   "text": "The whole street went quiet. A car stopped in the middle of the road. Neighbors came out of their houses just to look at me.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b16",
-   "text": "I blew them out, and walked outside.",
-   "pause": 0.22
+   "id": "m01",
+   "text": "No. No, no, no. Leo, come here.",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "pause": 0.28,
+   "speaker": "M"
   },
   {
-   "id": "b17",
-   "text": "And my number hit ZERO.",
-   "pause": 0.4
+   "id": "n13",
+   "text": "Mom dropped her coffee. Dad just held me. Nobody said anything.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b18",
-   "text": "The whole street went quiet.",
-   "pause": 0.22
+   "id": "n14",
+   "text": "So I sat on the porch, and I waited. Morning turned into afternoon. Afternoon turned into night. Nothing happened.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b19",
-   "text": "A car stopped in the middle of the road. Neighbors came out of their houses just to look at me.",
-   "pause": 0.22
+   "id": "n15",
+   "text": "Then, at exactly midnight, my number moved. Not down. UP.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b20",
-   "text": "My mom dropped her coffee. My dad just held me.",
-   "pause": 0.22
+   "id": "n16",
+   "text": "One. Two. Three. Ten. A hundred. Faster and faster.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b20b",
-   "text": "Everyone was just waiting for me to fall down.",
-   "pause": 0.22
+   "id": "m02",
+   "text": "Leo... your number!",
+   "voice": "af_heart",
+   "speed": 1.0,
+   "pause": 0.28,
+   "speaker": "M"
   },
   {
-   "id": "b21",
-   "text": "Mr. Hale stared at me from his porch, and whispered, it's never wrong.",
-   "pause": 0.22
+   "id": "n17",
+   "text": "And across the street, Mr. Hale's number was going down.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b22",
-   "text": "So I sat on the porch, and I waited.",
-   "pause": 0.22
+   "id": "n18",
+   "text": "I ran. For the first time in my life, I ran across that street.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b23",
-   "text": "Morning turned into afternoon. Mom held my hand. Dad kept checking the clock.",
-   "pause": 0.22
+   "id": "l01",
+   "text": "Mr. Hale! What are you doing?",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.28,
+   "speaker": "L"
   },
   {
-   "id": "b24",
-   "text": "Afternoon turned into night. Nothing happened.",
-   "pause": 0.4
+   "id": "h03",
+   "text": "Sixty years ago, my number hit zero too. The old man who lived in your house gave me his days.",
+   "voice": "am_santa",
+   "speed": 1.0,
+   "pause": 0.28,
+   "speaker": "H"
   },
   {
-   "id": "b25",
-   "text": "Then, at exactly midnight, my number moved.",
-   "pause": 0.22
+   "id": "h04",
+   "text": "I've just been waiting for someone to give them to.",
+   "voice": "am_santa",
+   "speed": 1.0,
+   "pause": 0.28,
+   "speaker": "H"
   },
   {
-   "id": "b26",
-   "text": "Not down. UP.",
-   "pause": 0.25
+   "id": "n19",
+   "text": "His number hit zero. He smiled, closed his eyes, and fell asleep in his chair.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b27",
-   "text": "One. Two. Three. And it kept going.",
-   "pause": 0.22
+   "id": "n20",
+   "text": "Mine stopped at twenty-one thousand, nine hundred and fifteen. Sixty years.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
-   "id": "b28",
-   "text": "Ten. Fifty. A hundred. Faster and faster.",
-   "pause": 0.22
-  },
-  {
-   "id": "b29",
-   "text": "My parents ran outside. Nobody had ever seen a number go up.",
-   "pause": 0.22
-  },
-  {
-   "id": "b29b",
-   "text": "Mom grabbed my face. Dad was shaking.",
-   "pause": 0.22
-  },
-  {
-   "id": "b30",
-   "text": "Then we heard a scream from across the street.",
-   "pause": 0.3
-  },
-  {
-   "id": "b31",
-   "text": "Mr. Hale's number was dropping. Two. One. Zero.",
-   "pause": 0.4
-  },
-  {
-   "id": "b32",
-   "text": "And the second his hit zero, mine stopped.",
-   "pause": 0.22
-  },
-  {
-   "id": "b32b",
-   "text": "The whole street was staring at me again.",
-   "pause": 0.3
-  },
-  {
-   "id": "b33",
-   "text": "Three thousand, six hundred and fifty. Ten whole years.",
-   "pause": 0.35,
-   "say": "Three thousand, six hundred and fifty. Ten whole years."
-  },
-  {
-   "id": "b34",
-   "text": "So whose days am I taking? And who is next?",
-   "pause": 0.6
-  },
-  {
-   "id": "b35",
-   "text": "Part two is coming.",
-   "pause": 0.8
+   "id": "n21",
+   "text": "Now, every morning, I look at my number. Not to count the days I have left. To count the days I have to give.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
   }
  ]
 }
