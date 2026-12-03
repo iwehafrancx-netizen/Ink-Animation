@@ -69,10 +69,12 @@ const leoNum = (t: number): [string, string] => {
 	if (t >= TEND) return ['21,915', '#5dff8a'];
 	return [fmt(100 * Math.pow(21915 / 100, prog(t))), '#5dff8a'];
 };
+// user (Dec 3): Mr. Hale counts down from his own 3, not from thousands: 3 -> 2 -> 1 -> 0
 const haleNum = (t: number): [string, string] => {
-	if (t < S('n17')) return ['3', '#ffd34a'];
-	if (t >= TEND) return ['0', '#ff3b30'];
-	return [fmt(Math.max(0, 21918 * (1 - prog(t)))), '#ff9a4a'];
+	if (t < S('n17@9')) return ['3', '#ffd34a'];
+	if (t < S('n18@10')) return ['2', '#ff9a4a'];
+	if (t < TEND) return ['1', '#ff6a4a'];
+	return ['0', '#ff3b30'];
 };
 const fixed = (n: string, c = '#ffffff') => () => [n, c] as [string, string];
 
