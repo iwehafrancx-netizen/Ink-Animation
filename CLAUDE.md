@@ -39,6 +39,17 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   `tools/make_voice.py` then `tools/voice_a.py` ONCE (twice = double pitch), sound = `tools/numbers_sound_real.py` style +
   loudnorm -14 LUFS. Interiors as closed rooms (no void). Particles (snow) must stay >1.6 m from the lens (else white frames).
 - Never let walkers/props cross the camera; check that faces are seen from the front (no backs of heads) on a preview sheet.
+- **LIFE + WATCHING (user, Dec 3, after Sleep Swap v2): nobody on screen ever stands still.** Everyone in view is doing
+  something even while the voice talks about someone else (chatting, nodding, looking around, phone, laughing, waving at
+  passers-by, eating with hand to mouth, gardening, kids playing). Use `src/engine/roblox/Life.ts`: `addLife(actor, END,
+  {mode, pool})` on EVERY actor (calm pool for story characters, full pool for extras; scripted keys always win), `route()`
+  for walkers with purpose (walk, stop, do something, walk on, wave at whoever the story is about), extras that would block
+  the lens are left out of the whole shot (`blocksLens` + per-shot set). Characters are busy BEFORE the voice names them
+  (the mayor waves at neighbours before "the mayor"). Example: `src/episodes/swap/Swap.tsx`.
+  The camera must show what the voice names AT that word: flights that pass walls/empty space/backs -> `cut: true`;
+  never a camera behind a wall. Check positions numerically when unsure (bundle a debug export with esbuild and print
+  camera + actor positions/`blocksLens` per time). **Before sending ANY video, watch all of it:**
+  `bash tools/watch_video.sh out/<video>.mp4` and read every sheet (see the script's checklist); fix and re-render.
 
 ## OLDER STYLE (Nov 2026): "ink explainer" (user's reference channel: hand-drawn-looking 3D object explainers)
 - Engine: `src/engine/ink/Ink.tsx` (IBox/ICyl/ISphere/ITorus/Ink = flat painted colour + dark pen outline + edge
