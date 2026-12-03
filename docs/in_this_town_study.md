@@ -68,3 +68,33 @@ reference (14 shorts, 10-35 M views). Plus 120 frames from top "In this town" co
 - Bright saturated "Future" lighting, blue-violet shadow fill, bloom only on bright/emissive things, DOF on medium/close only,
   distance haze, sets full of life (people doing things, props, signs/calendars/clocks that say the sentence).
 - Comic stickers on words ("ZZZ", "???", "!", speed lines, "1 HOUR LATER"), one at a time, never over a face.
+
+## 5. Environments (user, Dec 3: a TOTALLY NEW environment for every video)
+- The hits build places that look like REAL Roblox games, from Creator Store kits (modular buildings, shops, interiors, furniture,
+  realistic trees, cars, street props). Self-made pastel blocks read as a "toy world" (the beginner trap, judged "dead"); what made
+  places feel alive was real materials (brick, cobblestone, wood planks, fabric, plaster) + natural light + people, more than colour.
+- Roblox scale: an R6 kid is 5 studs; doors ~7-8 studs, ceilings 12-14, houses 50-60 studs wide; furniture is chunky (a school desk
+  ~3.6 studs tall reaches a kid's chest). Rooms feel big around small characters. Keep this toy proportion, not real-world sizes.
+- A story needs 2-5 places, revisited from new angles (a main street, a home interior, a school/workplace, a shop/cafe, one special
+  place for the twist). Each video: a different town/world (desert town, snowy village, seaside, city block, farm, school campus,
+  castle kingdom, space station, underwater town...).
+- Interiors are film sets with one open side (where cameras stand), real materials, windows with light (day) or dark blue (night),
+  a warm practical lamp, a floor apron in front so wides never show the void.
+- Every place has its people doing what the place is for, in loops (customers queue and eat, workers work, people wait at the bus
+  stop, kids play), staged in depth (foreground, middle, background); they react to the event together, head first, staggered
+  0.25 s, and calm down for the punchline. Streets: walkers + 1-2 cars. 2+ people in frame 40-60 % of the time.
+- Props tell the story (a counter piled with burgers, a pizza box, party bunting, a menu board), never random clutter. Text in the
+  world says the sentence: signs, calendars, clocks, counters, phone screens, labels on doors.
+- One landmark per place that the viewer recognises when the story returns; a revisited place shows what changed.
+- The rule of the town is VISIBLE in the place (what would a shop, a bus stop, a classroom look like under this rule?).
+- Characters USE the place: hands on what they hold (props attached to the hand every frame), sit on real seats, open doors,
+  eat with food at the mouth, carry bags; nobody walks through walls, tables or each other; walker lanes checked against marks.
+- Clear the camera path: move trees, lamps, stands and awnings near the action (archive, not delete); look from the camera side
+  and move furniture that blocks the main axis.
+- One light mood per place (day 13-15h, golden hour, blue hour, night with a soft fill near the camera so faces stay readable,
+  warm interior, cold room, danger red pulse); change only on a story turn. Colour: one colour world per place, saturation ~0.45-0.75.
+- Assets we can use: 32 real Roblox Creator Store models already converted (town-story-engine `assets/models`: houses, playground,
+  school bus, cafeteria table, school desk, park/picnic benches, street lamp, mailbox, fence, bookshelf, vending machine, wall clock,
+  hedges, flower bed, trash can, Christmas set). More Creator Store models need a free Roblox Open Cloud API key
+  (`apis.roblox.com/asset-delivery-api`, header x-api-key, permission legacy-asset:manage). Poly Haven CC0 models/textures/HDRIs for
+  realistic materials and props.
