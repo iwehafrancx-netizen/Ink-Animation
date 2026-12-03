@@ -22,6 +22,9 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
 - Sound (user, Dec 3): NO synthesized beeps/booms/drones (sounded robotic/AI). Only real recordings: `public/sfx_src`
   (BigSoundBank ids) + Kenney/BigSoundBank in the Town Story Engine `assets/sfx`; ambience per place; music = real
   music-box notes. Recipe: `tools/town1_sound_real.py`.
+- **Upload pack with EVERY finished video (user, Dec 3):** title, description (#shorts first), the YouTube settings to turn
+  on/off, and a ready subtitle file: `python3 tools/make_srt.py public/<ep>/timings.json out/<name>.srt`; send the .srt
+  + an `out/<name>_upload.txt` with the MP4.
 - After EVERY finished video send a list of next stories (title + opening line); when the user picks one, write the
   COMPLETE story (any length) and make it.
 - **Dec 3 study (read before every episode): `docs/in_this_town_study.md`.** User: bodies must BEND (elbows, knees, waist,

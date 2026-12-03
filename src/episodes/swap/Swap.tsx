@@ -326,8 +326,8 @@ const Post: React.FC<{dof?: V3; night?: boolean}> = ({dof, night}) => {
 	);
 };
 const todStreet = (t: number) => (t >= S('n02@11') && t < S('n02@17') ? 2 : 0);
-const Street: React.FC<{t: number; focus: V3; dof?: V3}> = ({t, focus, dof}) => {
-	const tod = todStreet(t);
+const Street: React.FC<{t: number; focus: V3; dof?: V3; night?: boolean}> = ({t, focus, dof, night: forceNight}) => {
+	const tod = forceNight ? 2 : todStreet(t);
 	const night = tod > 1.5 ? 1 : 0;
 	const pizzaGiven = t > S('n03@11');
 	const letterIn = t > S('n04@12');
@@ -474,7 +474,7 @@ const STREET_4 = [
 	st('n18', H('samMayor', 'n18', 0), yW + 0.35, 6, 3.4, {fov: 52}),
 	...RIDE,
 	st('n18@12', [1.5, 1.4, -8.4], -0.75, 14, 7.5, {fly: 1.0}),
-	st('n18@20', H('samMayor', 'n18@21', 0), -0.4, 6, 3.0, {fly: 0.9}),
+	st('n18@20', H('samMayor', 'n18@21', 0), 1.3, 6, 3.0, {fly: 0.9}),
 	st('n18@24', [5.0, 1.3, -3.0], -0.4, 12, 8.0, {fly: 1.0}),
 ];
 const STREET_5 = [
@@ -499,7 +499,7 @@ const ROOM_1 = [
 	st('n08@8', [TUB_SIT[0], 0.95, TUB_SIT[2]], -0.35, 12, 2.9, {fly: 0.9}),
 	st('n09', [-2.1, 1.25, -1.0], 0.2, 8, 3.8, {fly: 1.0}),
 ];
-const ROOM_2 = [st('n12', RM('sam', 'n12@2', 0), 0.6, 40, 2.4, {fov: 52, creep: 0.15}), st('n12@4', RM('sam', 'n12@6', 0), 0.2, 60, 1.6, {fly: 1.4})];
+const ROOM_2 = [st('n12', RM('sam', 'n12@2', 0), 0.6, 40, 2.4, {fov: 52, creep: 0.15}), st('n12@4', RM('sam', 'n12@6', 0.05), 0.35, 42, 2.0, {fly: 1.4})];
 const ROOM_3 = [st('n17@7', RM('mayorSam', 'n17@8', 0), 0.6, 30, 2.4, {fov: 50, creep: 0.12})];
 const SCHOOL_1 = [
 	st('n09@4', SCHOOL ? headOf('SCHOOL', 'sam', S('n09@5'), 0) : [0, 1, 0], 0.2, 8, 3.2, {fov: 52}),
@@ -508,16 +508,16 @@ const SCHOOL_1 = [
 ];
 const MR = (id: string, t: TT_, up = 0) => headOf('MAYOR_ROOM', id, tt(t), up);
 const MAYOR_1 = [
-	st('n12@9', [-2.8, 1.0, MBED.z], 0.5, 62, 3.2, {fov: 52}),
-	st('n12@12', MR('samMayor', 'n12@14', 0), 0.35, 28, 2.6, {fly: 1.2}),
+	st('n12@9', [-2.8, 1.0, MBED.z], 0.6, 28, 3.0, {fov: 52}),
+	st('n12@12', MR('samMayor', 'n12@14', 0), 0.45, 22, 2.4, {fly: 1.2}),
 	st('n13', MR('samMayor', 'n13@2', 0), 0.15, 4, 2.4, {fly: 0.5}),
 	st('n13@6', MR('samMayor', 'n13@7', -0.05), 0.55, 4, 1.8, {fly: 0.8}),
 	st('s01', MR('samMayor', 's01', 0), 0.2, 6, 3.4, {fly: 0.6}),
-	st('n14', [-0.3, 1.3, -0.2], 0.4, 14, 5.2, {fly: 1.0}),
+	st('n14', [-0.3, 1.3, -0.2], -0.9, 14, 4.6, {fly: 1.0}),
 	st('n14@5', [-2.0, 0.6, 0.6], 0.6, 20, 2.6, {fly: 1.0, lift: -0.3}),
 	st('n14@10', [3.2, 1.1, -2.9], 0.15, 12, 2.3, {fly: 1.0}),
-	st('n14@13', [1.2, 2.0, -3.2], 0.0, 4, 2.2, {fly: 1.1, lift: 0.4}),
-	st('n14@24', [1.2, 2.0, -3.2], 0.0, 2, 1.2, {fly: 0.6, creep: 0}),
+	st('n14@13', [1.2, 2.0, -3.17], -0.35, 4, 2.2, {fly: 1.1, lift: 0.4}),
+	st('n14@24', [1.2, 2.0, -3.17], -0.3, 2, 1.3, {fly: 0.6, creep: 0}),
 	st('n15', MR('samMayor', 'n15@2', 0), 0.25, 6, 2.6, {fly: 0.9}),
 	st('n15@9', [-0.6, 1.4, -1.0], 0.5, 22, 5.6, {fly: 1.2}),
 	st('n16', MR('samMayor', 'n16@1', 0), 0.0, 6, 2.2, {fly: 1.0}),
@@ -533,15 +533,15 @@ const KITCHEN_1 = [
 ];
 const KITCHEN_2 = [
 	st('n19', [0.2, 1.2, -0.4], 0.75, 18, 5.0, {fov: 52}),
-	st('n19@4', KT('mayorSam', 'n19@6', 0), 0.2, 6, 2.2, {fly: 0.9}),
-	st('n19@11', [0, 0.85, -0.4], 0.15, 36, 1.5, {fly: 0.6}),
+	st('n19@4', KT('mayorSam', 'n19@6', 0), -0.3, 14, 2.0, {fly: 0.9}),
+	st('n19@11', [0, 0.85, -0.4], 0.15, 60, 1.3, {fly: 0.6}),
 	st('m01', KT('mayorSam', 'm01', 0), -0.25, 4, 1.9, {fly: 0.8}),
 	st('s02', KT('samMayor', 's02', 0), PI - 0.75, 6, 2.0, {fly: 0.8, dir: 1}),
 	st('m02', KT('mayorSam', 'm02', 0), 0.25, 2, 1.8, {fly: 0.8, dir: -1}),
 	st('n20', KT('mom', 'n20@1', -0.1), 0.45, 8, 2.6, {fly: 0.9}),
 	st('n20@13', KT('dad', 'n20@15', -0.2), -0.5, 10, 2.6, {fly: 0.9}),
 	st('l02', KT('lily', 'l02', 0), PI / 2 + 0.3, 4, 1.8, {fly: 0.9}),
-	st('o01', KT('mom', 'o01', 0), 0.55, 4, 2.4, {fly: 0.8}),
+	st('o01', KT('mom', 'o01', 0), 1.05, 10, 2.3, {fly: 0.8}),
 ];
 const KITCHEN_3 = [st('n23', [0, 1.15, -0.6], -0.25, 16, 4.6, {fov: 52}), st('n23@11', KT('mayorSat', 'n23@12', 0), 0.1, 6, 2.0, {fly: 0.9}), st('n23@15', [0, 1.1, -0.7], 0.2, 22, 4.2, {fly: 1.4})];
 const shots: Shot[] = [
@@ -556,7 +556,7 @@ const shots: Shot[] = [
 	{at: 'n17@7', fade: 0, cam: [], pose: DR(ROOM_3), scene: (c) => <Room t={S('n17@7') + c.f / FPS} />},
 	{at: 'n18', fade: 0, cam: [], pose: DR(STREET_4), scene: (c) => <Street t={S('n18') + c.f / FPS} focus={[0, 0, -4]} />},
 	{at: 'n19', fade: 0, cam: [], pose: DR(KITCHEN_2), scene: (c) => <Kitchen t={S('n19') + c.f / FPS} />},
-	{at: 'n21', fade: 8, cam: [], pose: DR(NIGHT_1), scene: (c) => <Street t={S('n02@12') + c.f / FPS} focus={[4, 0, 0]} />},
+	{at: 'n21', fade: 8, cam: [], pose: DR(NIGHT_1), scene: (c) => <Street t={S('n02@12') + c.f / FPS} focus={[4, 0, 0]} night />},
 	{at: 'n21@5', fade: 6, cam: [], pose: DR(MAYOR_2), scene: (c) => <Mayor t={S('n21@5') + c.f / FPS} />},
 	{at: 'n22', fade: 8, cam: [], pose: DR(STREET_5), scene: (c) => <Street t={S('n22') + c.f / FPS} focus={[5, 0, 10]} />},
 	{at: 'n23', fade: 6, cam: [], pose: DR(KITCHEN_3), scene: (c) => <Kitchen t={S('n23') + c.f / FPS} />},

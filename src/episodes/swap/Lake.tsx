@@ -639,17 +639,17 @@ export const MayorRoom: React.FC<{t: number; ring?: boolean; night?: number; chi
 			{Array.from({length: 20}, (_, i) => (
 				<CoffeePot key={i} p={[2.45 + (i % 10) * 0.25, 1.0, -2.95 + Math.floor(i / 10) * 0.25]} />
 			))}
-			<mesh position={[3.6, 1.65, -3.24]}>
+			<mesh position={[3.6, 1.65, -3.17]}>
 				<planeGeometry args={[2.4, 0.5]} />
 				<meshStandardMaterial map={signTex('beans', ['COFFEE', 'never stop'], '#3b2416', '#f4d9a0', 512, 128)} />
 			</mesh>
 			{/* the calendar */}
-			<mesh position={[1.2, 2.1, -3.24]}>
+			<mesh position={[1.2, 2.1, -3.17]}>
 				<planeGeometry args={[1.0, 1.18]} />
 				<meshStandardMaterial map={calTex()} roughness={0.8} />
 			</mesh>
 			{/* portrait of the mayor + window */}
-			<Frame p={[-2.2, 2.35, -3.23]} col="#2a2a3a" w={0.9} h={1.1} />
+			<Frame p={[-2.2, 2.35, -3.17]} col="#2a2a3a" w={0.9} h={1.1} />
 			<LakeView p={[4.9, 2.0, 0.0]} night={night} curtain="#c8a24a" />
 			<group rotation={[0, -PI / 2, 0]} position={[4.9, 0, 0]} />
 			<mesh rotation={[-PI / 2, 0, 0]} position={[0, 0.008, 0.2]} material={std('#2a3a6a', 0.95)}>
@@ -699,7 +699,7 @@ export const KitchenL: React.FC<{banner: string; children?: React.ReactNode}> = 
 			<B p={[-3.0, 1.2, -2.49]} s={[0.04, 0.5, 0.04]} m={std('#c8c8c8', 0.3, 0.8)} />
 			<Poster p={[-3.4, 1.4, -2.48]} text={['LILY', 'drew this']} bg="#ffffff" fg="#e070b0" w={0.45} h={0.55} />
 			<LakeView p={[-1.1, 1.95, -3.25]} night={0} curtain="#e8a23a" />
-			<mesh position={[0.0, 3.1, -3.27]}>
+			<mesh position={[0.0, 3.1, -3.17]}>
 				<planeGeometry args={[3.0, 0.5]} />
 				<meshStandardMaterial map={signTex(`kb${banner}`, [banner], '#ffe08a', '#c8463a', 768, 128)} />
 			</mesh>
