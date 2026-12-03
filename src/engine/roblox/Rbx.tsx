@@ -143,13 +143,27 @@ export const POSES: Record<string, Partial<Pose>> = {
 	talkL: {la: [d(45), 0, d(-14)], torso: [d(-3), d(6), 0]},
 	talkR: {ra: [d(45), 0, d(14)], torso: [d(-3), d(-6), 0]},
 	shrug: {la: [d(20), 0, d(-40)], ra: [d(20), 0, d(40)], head: [0, 0, d(8)], rootY: 0.04},
-	shock: {la: [d(168), 0, d(22)], ra: [d(168), 0, d(-22)], torso: [d(6), 0, 0], head: [d(10), 0, 0], rootY: -0.12},
+	shock: {la: [d(170), 0, d(-14)], ra: [d(170), 0, d(14)], torso: [d(6), 0, 0], head: [d(10), 0, 0], rootY: -0.12},
 	handsOut: {la: [d(30), 0, d(-60)], ra: [d(30), 0, d(60)], torso: [d(8), 0, 0], rootY: -0.08},
 	reach: {la: [d(80), 0, d(-8)], ra: [d(80), 0, d(8)], torso: [d(-12), 0, 0]},
 	hips: {la: [d(-10), 0, d(-38)], ra: [d(-10), 0, d(38)]},
 	cross: {la: [d(80), d(-50), d(30)], ra: [d(80), d(50), d(-30)]},
 	scared: {la: [d(70), 0, d(-20)], ra: [d(70), 0, d(20)], torso: [d(-10), 0, 0], head: [d(-6), 0, 0], rootY: -0.15},
 	cheer: {la: [d(165), 0, d(-25)], ra: [d(165), 0, d(25)], head: [d(12), 0, 0], rootY: 0.1},
+	// sitting: legs forward, hips drop to the seat (actor y = seat top + 0.15 m)
+	sit: {ll: [d(90), 0, d(-4)], rl: [d(90), 0, d(4)], rootY: -2, la: [d(30), 0, d(4)], ra: [d(30), 0, d(-4)]},
+	sitSad: {ll: [d(90), 0, d(-4)], rl: [d(90), 0, d(4)], rootY: -2, la: [d(40), 0, d(10)], ra: [d(40), 0, d(-10)], torso: [d(-12), 0, 0], head: [d(-18), 0, 0]},
+	sitTalk: {ll: [d(90), 0, d(-4)], rl: [d(90), 0, d(4)], rootY: -2, la: [d(30), 0, d(4)], ra: [d(60), 0, d(18)], head: [d(6), 0, 0]},
+	sitWave: {ll: [d(90), 0, d(-4)], rl: [d(90), 0, d(4)], rootY: -2, la: [d(30), 0, d(4)], ra: [d(165), 0, d(-30)]},
+	sitAsleep: {ll: [d(90), 0, d(-4)], rl: [d(90), 0, d(4)], rootY: -2.05, la: [d(10), 0, d(2)], ra: [d(10), 0, d(-2)], torso: [d(8), 0, 0], head: [d(-30), 0, d(10)]},
+	sitHand: {ll: [d(90), 0, d(-4)], rl: [d(90), 0, d(4)], rootY: -2, la: [d(30), 0, d(4)], ra: [d(70), d(-20), d(-10)], head: [d(4), d(-15), 0]},
+	hug: {la: [d(95), 0, d(30)], ra: [d(95), 0, d(-30)], torso: [d(-8), 0, 0], head: [d(-10), 0, 0]},
+	hold: {la: [d(75), 0, d(14)], ra: [d(75), 0, d(-14)]},
+	holdOne: {ra: [d(75), 0, d(-6)]},
+	blow: {torso: [d(-14), 0, 0], head: [d(-10), 0, 0], la: [d(10), 0, d(-8)], ra: [d(10), 0, d(8)]},
+	kneel: {ll: [d(-70), 0, 0], rl: [d(80), 0, 0], rootY: -1.1, torso: [d(-6), 0, 0]},
+	laugh: {torso: [d(10), 0, 0], head: [d(18), 0, 0], la: [d(20), 0, d(-20)], ra: [d(60), 0, d(30)]},
+	pointLaugh: {ra: [d(95), 0, d(-6)], torso: [d(6), d(-10), 0], head: [d(14), 0, 0], la: [d(30), 0, d(20)]},
 };
 export interface PoseKey {
 	t: number;
@@ -214,6 +228,7 @@ export interface Move {
 	t0: number;
 	t1: number;
 	to: V3;
+	run?: boolean;
 }
 /** an actor = avatar + where it is + how it moves + its keys and faces over the whole video */
 export interface Actor {
@@ -230,12 +245,15 @@ export interface Actor {
 	/** spoken line ids (mouth moves on these) */
 	lines?: string[];
 	size?: number;
+	/** visible only in these time windows (default: always) */
+	vis?: [number, number][];
 }
 export const actorState = (a: Actor, t: number) => {
 	let pos: V3 = a.start;
 	let walking = false;
 	let walkT = 0;
 	let dir = 0;
+	let run = false;
 	for (const m of a.moves ?? []) {
 		if (t >= m.t1) {
 			pos = m.to;
@@ -246,6 +264,7 @@ export const actorState = (a: Actor, t: number) => {
 			const from = pos;
 			pos = [from[0] + (m.to[0] - from[0]) * k, from[1] + (m.to[1] - from[1]) * k, from[2] + (m.to[2] - from[2]) * k];
 			walking = true;
+			run = !!m.run;
 			walkT = t - m.t0;
 			dir = Math.atan2(m.to[0] - from[0], m.to[2] - from[2]);
 		}
@@ -270,21 +289,23 @@ export const actorState = (a: Actor, t: number) => {
 	const yaw = walking ? target : target - dy * Math.max(0, ov);
 	let face = 'neutral';
 	for (const k of a.faces ?? []) if (k.t <= t) face = k.face;
-	return {pos, yaw, walking, walkT, face};
+	const visible = !a.vis || a.vis.some(([v0, v1]) => t >= v0 && t < v1);
+	return {pos, yaw, walking, walkT, face, run, visible};
 };
 
 // ---------------------------------------------------------------- the avatar
 const faceGeoCache = new Map<string, THREE.Material>();
-export const RbxAvatar: React.FC<{name: string; pos: V3; yaw: number; pose: Pose; face?: string; walkT?: number; walking?: boolean; size?: number; label?: React.ReactNode; children?: React.ReactNode}> = ({name, pos, yaw, pose, face, walkT = 0, walking, size = 1, label, children}) => {
+const skinCache = new Map<string, THREE.Material>();
+export const RbxAvatar: React.FC<{name: string; pos: V3; yaw: number; pose: Pose; face?: string; walkT?: number; walking?: boolean; run?: boolean; size?: number; label?: React.ReactNode; children?: React.ReactNode}> = ({name, pos, yaw, pose, face, walkT = 0, walking, run, size = 1, label, children}) => {
 	const B = AVATARS.get(name);
 	if (!B) return null;
 	const D = B.data;
 	const h = (D.height ?? 1) * size;
 	// walk cycle: 10 frames per stride, legs +-30 deg, lean 7 deg, bob 0.08 stud lowest just after contact
-	const ph = (walkT * 30 * 2 * Math.PI) / 10;
-	const wl = walking ? Math.sin(ph) * d(32) : 0;
-	const bob = walking ? Math.abs(Math.cos(ph)) * 0.09 - 0.05 : 0;
-	const lean = walking ? d(-7) : 0;
+	const ph = (walkT * 30 * 2 * Math.PI) / (run ? 7 : 10);
+	const wl = walking ? Math.sin(ph) * d(run ? 50 : 32) : 0;
+	const bob = walking ? Math.abs(Math.cos(ph)) * (run ? 0.16 : 0.09) - 0.05 : 0;
+	const lean = walking ? d(run ? -16 : -7) : 0;
 	const P = pose;
 	const rot = (name: string): V3 => {
 		switch (name) {
@@ -308,7 +329,7 @@ export const RbxAvatar: React.FC<{name: string; pos: V3; yaw: number; pose: Pose
 		faceMat = new THREE.MeshStandardMaterial({map: faceTex, transparent: true, alphaTest: 0.04, roughness: 0.6, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2, depthWrite: false});
 		faceGeoCache.set(face ?? `__${name}`, faceMat);
 	}
-	const skinMat = new THREE.MeshStandardMaterial({color: B.skin, roughness: 0.55});
+	const skinMat = skinCache.get(name) ?? skinCache.set(name, new THREE.MeshStandardMaterial({color: B.skin, roughness: 0.55})).get(name)!;
 	const children_of = (parent: string): React.ReactNode =>
 		Object.entries(D.parts)
 			.filter(([, p]) => p.parent === parent)
@@ -334,7 +355,7 @@ export const RbxAvatar: React.FC<{name: string; pos: V3; yaw: number; pose: Pose
 					{children_of('Torso')}
 				</group>
 			</group>
-			{label && <group position={[0, STUD * h * 5.0 + 0.32, 0]}>{label}</group>}
+			{label && <group position={[0, STUD * h * (5.0 + P.rootY) + 0.32, 0]}>{label}</group>}
 			{children}
 		</group>
 	);

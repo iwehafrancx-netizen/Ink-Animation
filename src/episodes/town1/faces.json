@@ -1,0 +1,80 @@
+{
+ "leo": {
+  "neutral": "TSE neutral",
+  "talk": "TSE neutral",
+  "happy": "TSE happy",
+  "joy": "TSE joy",
+  "shock": "TSE shock",
+  "worried": "TSE worried",
+  "scared": "TSE terror",
+  "scream": "TSE scream",
+  "sad": "TSE sad",
+  "teary": "TSE teary",
+  "cry": "TSE cry",
+  "blank": "TSE blank",
+  "sleep": "TSE sleep",
+  "smug": "TSE smug"
+ },
+ "mom": {
+  "neutral": "Smiling Girl",
+  "talk": "Smiling Girl",
+  "smile": "Happy Girl Face",
+  "happy": "Super Super Happy Face",
+  "shock": "Anime Surprise",
+  "scared": "Aghast",
+  "worried": "Concerned",
+  "cry": "Woebegone",
+  "sad": "Big Sad Eyes"
+ },
+ "dad": {
+  "neutral": "Check It",
+  "talk": "Check It",
+  "smile": "Friendly Smile",
+  "happy": "Glee",
+  "shock": "Disbelief",
+  "worried": "Poor Man",
+  "sad": "Anguished",
+  "cry": "Downcast"
+ },
+ "zoe": {
+  "neutral": "Rosey Smile",
+  "talk": "Rosey Smile",
+  "smile": "Super Super Happy Face",
+  "smug": "Rosey Smile",
+  "shock": "Surprise!",
+  "sad": "Big Sad Eyes",
+  "cry": "Crybaby",
+  "sleep": "TSE sleep"
+ },
+ "hale": {
+  "neutral": "Bluffing",
+  "talk": "Bluffing",
+  "smile": "Winning Smile",
+  "worried": "Old Man Jenkins",
+  "shock": "O_o",
+  "sleep": "Winning Smile"
+ },
+ "bully": {
+  "neutral": "Troublemaker",
+  "talk": "Troublemaker",
+  "laugh": "Hilarious",
+  "laugh2": "So Funny"
+ },
+ "kidA": {
+  "laugh": "Laughing Fun",
+  "laugh2": "Xtreme Happy"
+ },
+ "kidB": {
+  "laugh": "So Funny",
+  "laugh2": "Hilarious"
+ },
+ "doc": {
+  "confused": "Hmmm...",
+  "worried": "Err..."
+ },
+ "crowd": {
+  "shock": "TSE shock",
+  "worried": "TSE worried",
+  "sad": "TSE sad"
+ }
+}

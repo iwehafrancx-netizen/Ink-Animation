@@ -93,7 +93,7 @@ def word_times(text: str, audio: np.ndarray, offset: float):
         acc = 0
         for s in segs[:-1]:
             acc += sum(syllables(w) for w in s.split())
-            guess = dur * acc / total
+            guess = max(dur * acc / total, bounds[-1] + 0.05)  # never before the previous boundary
             near = [g for g in gaps if abs((g[0] + g[1]) / 2 - guess) < dur * 0.3 and g[0] > bounds[-1]]
             if near:
                 g = min(near, key=lambda g: abs((g[0] + g[1]) / 2 - guess))
