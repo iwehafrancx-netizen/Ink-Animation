@@ -20,6 +20,7 @@ import {HUMAN_FRAMES, HumanTest} from './episodes/human/Human';
 import {ACTING_FRAMES, ActingTest} from './episodes/acting/Acting';
 import {BlockDuel, DUEL_FRAMES} from './episodes/duel/Duel';
 import {PHONECAM_FRAMES, PhoneCamera} from './episodes/phonecam/PhoneCam';
+import {RBTEST2_FRAMES, RbTest2} from './episodes/rbtest2/RbTest2';
 import {RBTEST_FRAMES, RbTest} from './episodes/rbtest/RbTest';
 import {NUMBERS_FRAMES, Numbers} from './episodes/numbers/Numbers';
 import {AVTEST_FRAMES, AvatarTest} from './episodes/inkstory/AvatarTest';
@@ -55,5 +56,6 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="AvatarTest" component={AvatarTest} durationInFrames={AVTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Numbers" component={Numbers} durationInFrames={NUMBERS_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="RbTest" component={RbTest} durationInFrames={RBTEST_FRAMES} fps={30} width={1080} height={1920} />
+		<Composition id="RbTest2" component={RbTest2} durationInFrames={RBTEST2_FRAMES} fps={30} width={1080} height={1920} />
 	</>
 );

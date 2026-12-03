@@ -1,0 +1,5 @@
+{
+ "leo": {"neutral": "TSE neutral", "talk": "TSE neutral", "happy": "TSE happy", "joy": "TSE joy", "shock": "TSE shock", "worried": "TSE worried", "scared": "TSE terror", "scream": "TSE scream", "sad": "TSE sad", "sus": "TSE sus", "blank": "TSE blank", "teary": "TSE teary"},
+ "mom": {"neutral": "Smiling Girl", "talk": "Smiling Girl", "smile": "Happy Girl Face", "shock": "Anime Surprise", "scared": "Aghast", "worried": "Concerned", "cry": "Woebegone"},
+ "sis": {"neutral": "Rosey Smile", "talk": "Rosey Smile", "smile": "Super Super Happy Face", "shock": "Surprise!", "laugh": "Laughing Fun"}
+}
