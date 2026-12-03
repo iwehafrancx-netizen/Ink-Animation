@@ -23,6 +23,7 @@ import {PHONECAM_FRAMES, PhoneCamera} from './episodes/phonecam/PhoneCam';
 import {TOWN2_FRAMES, Town2} from './episodes/town2/Town2';
 import {TOWN1_FRAMES, Town1} from './episodes/town1/Town1';
 import {RBTEST2_FRAMES, RbTest2} from './episodes/rbtest2/RbTest2';
+import {RIGTEST_FRAMES, RigTest} from './episodes/rigtest/RigTest';
 import {RBTEST_FRAMES, RbTest} from './episodes/rbtest/RbTest';
 import {NUMBERS_FRAMES, Numbers} from './episodes/numbers/Numbers';
 import {AVTEST_FRAMES, AvatarTest} from './episodes/inkstory/AvatarTest';
@@ -59,6 +60,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="Numbers" component={Numbers} durationInFrames={NUMBERS_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="RbTest" component={RbTest} durationInFrames={RBTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="RbTest2" component={RbTest2} durationInFrames={RBTEST2_FRAMES} fps={30} width={1080} height={1920} />
+t	<Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Town1" component={Town1} durationInFrames={TOWN1_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Town2" component={Town2} durationInFrames={TOWN2_FRAMES} fps={30} width={1080} height={1920} />
 	</>

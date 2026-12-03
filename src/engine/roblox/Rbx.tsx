@@ -12,13 +12,13 @@ export type V3 = [number, number, number];
 export const STUD = 0.3;
 
 // ---------------------------------------------------------------- loading
-interface Geo {
+export interface Geo {
 	verts: number[][];
 	normals: number[][];
 	uvs: number[][];
 	faces: number[][];
 }
-interface Part extends Geo {
+export interface Part extends Geo {
 	center: number[];
 	pivot: number[];
 	parent: string | null;
@@ -32,13 +32,13 @@ interface Acc extends Geo {
 	texture: string | null;
 	tint: number[];
 }
-interface AvatarData {
+export interface AvatarData {
 	name: string;
 	height: number;
 	parts: Record<string, Part>;
 	accessories: Acc[];
 }
-interface Built {
+export interface Built {
 	data: AvatarData;
 	geos: Record<string, THREE.BufferGeometry>;
 	accGeos: THREE.BufferGeometry[];
@@ -47,7 +47,7 @@ interface Built {
 	defaultFace: THREE.Texture | null;
 	accMats: THREE.Material[];
 }
-const AVATARS = new Map<string, Built>();
+export const AVATARS = new Map<string, Built>();
 export const FACES = new Map<string, THREE.Texture>();
 const makeGeo = (g: Geo) => {
 	const geo = new THREE.BufferGeometry();
@@ -68,7 +68,7 @@ const makeGeo = (g: Geo) => {
 	if (g.normals.length !== n) geo.computeVertexNormals();
 	return geo;
 };
-const loadTex = (url: string) =>
+export const loadTex = (url: string) =>
 	new Promise<THREE.Texture | null>((res) => {
 		new THREE.TextureLoader().load(
 			url,
@@ -129,26 +129,49 @@ export interface Pose {
 	ll: V3;
 	rl: V3;
 	rootY: number;
+	/** bending rig extras (degrees in radians): elbows, knees, waist, wrists */
+	le?: V3;
+	re?: V3;
+	lk?: V3;
+	rk?: V3;
+	waist?: V3;
+	/** hand targets (studs, torso space, Roblox axes: x right, y up, -z front) + weights [left, right, 0] */
+	lh?: V3;
+	rh?: V3;
+	hw?: V3;
 }
 const Z: V3 = [0, 0, 0];
-export const REST: Pose = {torso: Z, head: Z, la: [0, 0, 0], ra: [0, 0, 0], ll: Z, rl: Z, rootY: 0};
+export const REST: Pose = {torso: Z, head: Z, la: [0, 0, 0], ra: [0, 0, 0], ll: Z, rl: Z, rootY: 0, le: Z, re: Z, lk: Z, rk: Z, waist: Z, lh: [-1.5, -0.86, 0], rh: [1.5, -0.86, 0], hw: Z};
 const d = (deg: number) => (deg * Math.PI) / 180;
 export const POSES: Record<string, Partial<Pose>> = {
 	idle: {},
 	lookUp: {head: [d(28), 0, 0], torso: [d(4), 0, 0]},
-	sad: {head: [d(-22), 0, 0], torso: [d(-8), 0, 0], la: [d(-4), 0, d(3)], ra: [d(-4), 0, d(-3)]},
+	sad: {head: [d(-22), 0, 0], torso: [d(-8), 0, 0], waist: [d(-10), 0, 0], la: [d(-4), 0, d(3)], ra: [d(-4), 0, d(-3)]},
 	point: {ra: [d(100), 0, d(-6)], torso: [d(-4), d(-8), 0], head: [d(8), 0, 0]},
 	pointUp: {ra: [d(160), 0, d(-10)], head: [d(18), 0, 0], torso: [d(4), 0, 0]},
-	wave: {ra: [d(165), 0, d(-30)]},
-	talkL: {la: [d(45), 0, d(-14)], torso: [d(-3), d(6), 0]},
-	talkR: {ra: [d(45), 0, d(14)], torso: [d(-3), d(-6), 0]},
+	wave: {ra: [d(150), 0, d(-20)], re: [d(25), 0, 0], head: [0, 0, d(-6)]},
+	wave2: {ra: [d(150), 0, d(-40)], re: [d(10), 0, 0], head: [0, 0, d(-8)]},
+	talkL: {la: [d(30), 0, d(-14)], le: [d(55), 0, 0], torso: [d(-3), d(6), 0], waist: [0, d(6), 0]},
+	talkR: {ra: [d(30), 0, d(14)], re: [d(55), 0, 0], torso: [d(-3), d(-6), 0], waist: [0, d(-6), 0]},
+	thinkIK: {rh: [0.35, 0.85, -0.75], hw: [0, 1, 0], la: [d(20), 0, d(-6)], head: [d(8), 0, d(8)]},
+	handsOnHead: {lh: [-0.75, 2.0, -0.2], rh: [0.75, 2.0, -0.2], hw: [1, 1, 0], head: [d(-6), 0, 0], rootY: -0.06},
+	cheeks: {lh: [-0.75, 1.3, -0.75], rh: [0.75, 1.3, -0.75], hw: [1, 1, 0], head: [d(6), 0, 0], rootY: -0.1},
+	mouthCover: {rh: [0.05, 1.25, -0.8], lh: [-0.2, 1.1, -0.85], hw: [1, 1, 0], head: [d(-4), 0, 0], torso: [d(-4), 0, 0]},
+	hipsIK: {lh: [-1.15, -0.75, -0.15], rh: [1.15, -0.75, -0.15], hw: [1, 1, 0], torso: [0, 0, d(4)], head: [0, 0, d(6)]},
+	holdFront: {lh: [-0.55, -0.15, -1.25], rh: [0.55, -0.15, -1.25], hw: [1, 1, 0]},
+	chinScratch: {rh: [0.25, 0.75, -0.85], hw: [0, 1, 0], head: [d(10), d(-8), d(6)], la: [d(25), 0, d(-6)], le: [d(80), 0, 0]},
+	facepalmIK: {rh: [0.2, 1.45, -0.85], hw: [0, 1, 0], head: [d(-18), 0, 0], waist: [d(-8), 0, 0]},
+	think: {ra: [d(35), 0, d(8)], re: [d(125), d(-10), 0], la: [d(20), 0, d(-6)], le: [d(70), 0, 0], head: [d(8), 0, d(8)], waist: [0, 0, d(-3)]},
+	explain: {la: [d(25), 0, d(-18)], le: [d(65), 0, 0], ra: [d(25), 0, d(18)], re: [d(65), 0, 0], waist: [d(-4), 0, 0]},
+	facepalm: {ra: [d(60), d(-30), d(20)], re: [d(120), 0, 0], head: [d(-20), 0, 0], waist: [d(-10), 0, 0]},
+	handsHead: {la: [d(150), 0, d(-35)], le: [d(95), 0, 0], ra: [d(150), 0, d(35)], re: [d(95), 0, 0], rootY: -0.06},
 	shrug: {la: [d(20), 0, d(-40)], ra: [d(20), 0, d(40)], head: [0, 0, d(8)], rootY: 0.04},
-	shock: {la: [d(170), 0, d(-14)], ra: [d(170), 0, d(14)], torso: [d(6), 0, 0], head: [d(10), 0, 0], rootY: -0.12},
+	shock: {la: [d(150), 0, d(-30)], le: [d(95), 0, 0], ra: [d(150), 0, d(30)], re: [d(95), 0, 0], torso: [d(6), 0, 0], head: [d(10), 0, 0], rootY: -0.12},
 	handsOut: {la: [d(30), 0, d(-60)], ra: [d(30), 0, d(60)], torso: [d(8), 0, 0], rootY: -0.08},
 	reach: {la: [d(80), 0, d(-8)], ra: [d(80), 0, d(8)], torso: [d(-12), 0, 0]},
 	hips: {la: [d(-10), 0, d(-38)], ra: [d(-10), 0, d(38)]},
-	cross: {la: [d(80), d(-50), d(30)], ra: [d(80), d(50), d(-30)]},
-	scared: {la: [d(70), 0, d(-20)], ra: [d(70), 0, d(20)], torso: [d(-10), 0, 0], head: [d(-6), 0, 0], rootY: -0.15},
+	cross: {la: [d(50), d(-20), d(20)], le: [d(100), d(30), 0], ra: [d(50), d(20), d(-20)], re: [d(100), d(-30), 0]},
+	scared: {la: [d(45), 0, d(-10)], le: [d(70), 0, 0], ra: [d(45), 0, d(10)], re: [d(70), 0, 0], torso: [d(-10), 0, 0], head: [d(-6), 0, 0], lk: [d(-20), 0, 0], rk: [d(-20), 0, 0], ll: [d(14), 0, 0], rl: [d(14), 0, 0], rootY: -0.15},
 	cheer: {la: [d(165), 0, d(-25)], ra: [d(165), 0, d(25)], head: [d(12), 0, 0], rootY: 0.1},
 	// sitting: legs forward, hips drop to the seat (actor y = seat top + 0.15 m)
 	sit: {ll: [d(90), 0, d(-4)], rl: [d(90), 0, d(4)], rootY: -2, la: [d(30), 0, d(4)], ra: [d(30), 0, d(-4)]},
@@ -158,8 +181,8 @@ export const POSES: Record<string, Partial<Pose>> = {
 	sitAsleep: {ll: [d(90), 0, d(-4)], rl: [d(90), 0, d(4)], rootY: -2.05, la: [d(10), 0, d(2)], ra: [d(10), 0, d(-2)], torso: [d(8), 0, 0], head: [d(-30), 0, d(10)]},
 	sitHand: {ll: [d(90), 0, d(-4)], rl: [d(90), 0, d(4)], rootY: -2, la: [d(30), 0, d(4)], ra: [d(70), d(-20), d(-10)], head: [d(4), d(-15), 0]},
 	hug: {la: [d(95), 0, d(30)], ra: [d(95), 0, d(-30)], torso: [d(-8), 0, 0], head: [d(-10), 0, 0]},
-	hold: {la: [d(75), 0, d(14)], ra: [d(75), 0, d(-14)]},
-	holdOne: {ra: [d(75), 0, d(-6)]},
+	hold: {la: [d(45), 0, d(10)], le: [d(45), 0, 0], ra: [d(45), 0, d(-10)], re: [d(45), 0, 0]},
+	holdOne: {ra: [d(30), 0, d(-4)], re: [d(60), 0, 0]},
 	blow: {torso: [d(-14), 0, 0], head: [d(-10), 0, 0], la: [d(10), 0, d(-8)], ra: [d(10), 0, d(8)]},
 	kneel: {ll: [d(-70), 0, 0], rl: [d(80), 0, 0], rootY: -1.1, torso: [d(-6), 0, 0]},
 	laugh: {torso: [d(10), 0, 0], head: [d(18), 0, 0], la: [d(20), 0, d(-20)], ra: [d(60), 0, d(30)]},
@@ -181,9 +204,9 @@ const CLS: Record<string, Spring> = {
 	pop: {w: 2 * Math.PI * 3.2, z: 0.55},
 	heavy: {w: 2 * Math.PI * 2.2, z: 1.28},
 };
-const CHANNELS = ['torso', 'head', 'la', 'ra', 'll', 'rl'] as const;
+const CHANNELS = ['torso', 'head', 'la', 'ra', 'll', 'rl', 'le', 're', 'lk', 'rk', 'waist', 'lh', 'rh', 'hw'] as const;
 // per-group damping (STYLE.md): head looser (overshoots most), legs stiffer; lags in seconds
-const GROUP: Record<string, {z: number; lag: number}> = {torso: {z: 0.5, lag: 0}, head: {z: 0.4, lag: 1 / 30}, la: {z: 0.45, lag: 1 / 30}, ra: {z: 0.45, lag: 1.6 / 30}, ll: {z: 0.55, lag: 0}, rl: {z: 0.55, lag: 0}};
+const GROUP: Record<string, {z: number; lag: number}> = {torso: {z: 0.5, lag: 0}, head: {z: 0.4, lag: 1 / 30}, la: {z: 0.45, lag: 1 / 30}, ra: {z: 0.45, lag: 1.6 / 30}, ll: {z: 0.55, lag: 0}, rl: {z: 0.55, lag: 0}, le: {z: 0.42, lag: 2 / 30}, re: {z: 0.42, lag: 2.6 / 30}, lk: {z: 0.55, lag: 0}, rk: {z: 0.55, lag: 0}, waist: {z: 0.5, lag: 0.5 / 30}, lh: {z: 0.5, lag: 1 / 30}, rh: {z: 0.5, lag: 1.6 / 30}, hw: {z: 0.7, lag: 1 / 30}};
 const resolve = (p: string | Partial<Pose>): Pose => ({...REST, ...(typeof p === 'string' ? POSES[p] ?? {} : p)});
 
 /** Simulates all channels from 0..T at 30 fps (120 Hz substeps). Returns one Pose per frame. */
@@ -192,8 +215,8 @@ export const simulate = (keys: PoseKey[], T: number): Pose[] => {
 	const fps = 30;
 	const sub = 4;
 	const dt = 1 / (fps * sub);
-	const flat = (p: Pose) => [...p.torso, ...p.head, ...p.la, ...p.ra, ...p.ll, ...p.rl, p.rootY];
-	const n = 19;
+	const flat = (p: Pose) => [...p.torso, ...p.head, ...p.la, ...p.ra, ...p.ll, ...p.rl, ...(p.le ?? Z), ...(p.re ?? Z), ...(p.lk ?? Z), ...(p.rk ?? Z), ...(p.waist ?? Z), ...(p.lh ?? REST.lh!), ...(p.rh ?? REST.rh!), ...(p.hw ?? Z), p.rootY];
+	const n = 43;
 	const x = flat(REST);
 	const v = new Array(n).fill(0);
 	const out: Pose[] = [];
@@ -202,15 +225,17 @@ export const simulate = (keys: PoseKey[], T: number): Pose[] => {
 		for (const kk of ks) if (kk.t <= t) k = kk;
 		return k;
 	};
+	const fc = new Map<PoseKey | undefined, number[]>();
+	const flatOf = (k?: PoseKey) => fc.get(k) ?? fc.set(k, flat(resolve(k?.pose ?? 'idle'))).get(k)!;
 	const frames = Math.ceil(T * fps) + 1;
 	for (let f = 0; f < frames; f++) {
 		for (let s = 0; s < sub; s++) {
 			const t = (f * sub + s) * dt;
 			for (let c = 0; c < n; c++) {
-				const ch = c < 18 ? CHANNELS[Math.floor(c / 3)] : 'torso';
+				const ch = c < 42 ? CHANNELS[Math.floor(c / 3)] : 'torso';
 				const g = GROUP[ch];
 				const k = targetAt(t - g.lag);
-				const tgt = flat(resolve(k?.pose ?? 'idle'))[c];
+				const tgt = flatOf(k)[c];
 				const sp = CLS[k?.cls ?? 'std'];
 				const z = k?.cls && k.cls !== 'std' ? sp.z : g.z;
 				const a = sp.w * sp.w * (tgt - x[c]) - 2 * z * sp.w * v[c];
@@ -218,7 +243,7 @@ export const simulate = (keys: PoseKey[], T: number): Pose[] => {
 				x[c] += v[c] * dt;
 			}
 		}
-		out.push({torso: [x[0], x[1], x[2]], head: [x[3], x[4], x[5]], la: [x[6], x[7], x[8]], ra: [x[9], x[10], x[11]], ll: [x[12], x[13], x[14]], rl: [x[15], x[16], x[17]], rootY: x[18]});
+		out.push({torso: [x[0], x[1], x[2]], head: [x[3], x[4], x[5]], la: [x[6], x[7], x[8]], ra: [x[9], x[10], x[11]], ll: [x[12], x[13], x[14]], rl: [x[15], x[16], x[17]], le: [x[18], x[19], x[20]], re: [x[21], x[22], x[23]], lk: [x[24], x[25], x[26]], rk: [x[27], x[28], x[29]], waist: [x[30], x[31], x[32]], lh: [x[33], x[34], x[35]], rh: [x[36], x[37], x[38]], hw: [x[39], x[40], x[41]], rootY: x[42]});
 	}
 	return out;
 };
