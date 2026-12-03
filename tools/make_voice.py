@@ -128,7 +128,11 @@ def main():
     lines = []
     for line in script["lines"]:
         spoken = line.get("say", line["text"])
-        samples, sr = kokoro.create(spoken, voice=line.get("voice", script["voice"]),
+        vname = line.get("voice", script["voice"])
+        if "+" in vname:  # blend of two voices, e.g. "am_adam+am_puck"
+            va, vb = vname.split("+")
+            vname = kokoro.get_voice_style(va) * 0.5 + kokoro.get_voice_style(vb) * 0.5
+        samples, sr = kokoro.create(spoken, voice=vname,
                                     speed=line.get("speed", script.get("speed", 1.0)), lang="en-us")
         assert sr == SR
         audio = trim(samples.astype(np.float32))

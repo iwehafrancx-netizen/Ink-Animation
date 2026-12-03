@@ -296,7 +296,7 @@ export const actorState = (a: Actor, t: number) => {
 // ---------------------------------------------------------------- the avatar
 const faceGeoCache = new Map<string, THREE.Material>();
 const skinCache = new Map<string, THREE.Material>();
-export const RbxAvatar: React.FC<{name: string; pos: V3; yaw: number; pose: Pose; face?: string; walkT?: number; walking?: boolean; run?: boolean; size?: number; label?: React.ReactNode; children?: React.ReactNode}> = ({name, pos, yaw, pose, face, walkT = 0, walking, run, size = 1, label, children}) => {
+export const RbxAvatar: React.FC<{name: string; pos: V3; yaw: number; pose: Pose; face?: string; walkT?: number; walking?: boolean; run?: boolean; size?: number; tilt?: V3; label?: React.ReactNode; children?: React.ReactNode}> = ({name, pos, yaw, pose, face, walkT = 0, walking, run, size = 1, tilt, label, children}) => {
 	const B = AVATARS.get(name);
 	if (!B) return null;
 	const D = B.data;
@@ -348,12 +348,14 @@ export const RbxAvatar: React.FC<{name: string; pos: V3; yaw: number; pose: Pose
 	return (
 		<group position={pos} rotation={[0, yaw, 0]}>
 			{/* Roblox space faces -z: turn it to face +z, studs -> metres */}
+			<group rotation={tilt ?? [0, 0, 0]}>
 			<group rotation={[0, Math.PI, 0]} scale={STUD * h}>
 				<group position={[0, 3 + P.rootY + bob, 0]} rotation={[P.torso[0] + lean, P.torso[1], P.torso[2]]}>
 					<PartMesh B={B} k="Torso" skinMat={skinMat} faceMat={faceMat} />
 					{B.data.accessories.map((a, i) => (a.part === 'Torso' ? <mesh key={i} geometry={B.accGeos[i]} material={B.accMats[i]} castShadow receiveShadow /> : null))}
 					{children_of('Torso')}
 				</group>
+			</group>
 			</group>
 			{label && <group position={[0, STUD * h * (5.0 + P.rootY) + 0.32, 0]}>{label}</group>}
 			{children}

@@ -358,7 +358,7 @@ export const Balloons: React.FC<{p: V3; t: number}> = ({p, t}) => (
 	</group>
 );
 /** kitchen: table at the centre, counters on the back wall, fridge left */
-export const Kitchen: React.FC<{t: number; banner: string; children?: React.ReactNode}> = ({t, banner, children}) => (
+export const Kitchen: React.FC<{t: number; banner: string; balloons?: boolean; children?: React.ReactNode}> = ({t, banner, balloons = true, children}) => (
 	<Room w={7} d={6} wall="#f3e4c4" floor="wood" focus={[0, 0, 0]}>
 		<B p={[-0.6, 0.45, -2.65]} s={[4.2, 0.9, 0.62]} m={std('#6f9ac4', 0.5)} />
 		<B p={[-0.6, 0.93, -2.65]} s={[4.3, 0.06, 0.7]} m={std('#f4f1ea', 0.3)} />
@@ -369,7 +369,7 @@ export const Kitchen: React.FC<{t: number; banner: string; children?: React.Reac
 		<B p={[0, 0.76, 0]} s={[1.6, 0.06, 1.0]} m={std('#a06a3e', 0.5)} />
 		{[-1, 1].map((a) => [-1, 1].map((b) => <B key={`${a}${b}`} p={[a * 0.7, 0.37, b * 0.4]} s={[0.07, 0.74, 0.07]} m={std('#8a5a32', 0.6)} />))}
 		<B p={[0, 0.795, 0]} s={[1.3, 0.01, 0.75]} m={std('#f7f2f4', 0.8)} noShadow />
-		<Balloons p={[-0.55, 0.79, 0.1]} t={t} />
+		{balloons && <Balloons p={[-0.55, 0.79, 0.1]} t={t} />}
 		{children}
 	</Room>
 );

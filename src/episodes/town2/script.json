@@ -1,0 +1,271 @@
+{
+ "title": "The Sleep Swap",
+ "voice": "am_adam+am_puck",
+ "speed": 1.0,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, every night when you fall asleep, you wake up in someone else's body.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n02",
+   "text": "You see, you get to be them for one whole day. Then at midnight, you swap back. Nobody knows whose body they'll get.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n03",
+   "text": "My mom once woke up as the pizza guy and gave the whole street free pizza.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n04",
+   "text": "My dad was the mailman for a whole week, and delivered every letter to the wrong house.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n05",
+   "text": "My little sister Lily woke up as Grandma Rose and ate twelve cookies before breakfast.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l01",
+   "text": "Best day of my life!",
+   "voice": "af_sky",
+   "speed": 1.05,
+   "pause": 0.3,
+   "speaker": "L"
+  },
+  {
+   "id": "n06",
+   "text": "Every morning, the whole town wakes up, looks in the mirror, and laughs. Everyone except me.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n07",
+   "text": "I've been Sam for twelve years. Every single morning, I wake up, and I'm still just me.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n08",
+   "text": "I tried everything. Counting sheep. Sleeping upside down. Sleeping in the bathtub. Nothing worked.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n09",
+   "text": "Doctors couldn't explain it. And at school, they call me Stuck Sam.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "N"
+  },
+  {
+   "id": "b01",
+   "text": "Hey, Stuck Sam! Still you? Boring!",
+   "voice": "am_echo",
+   "speed": 1.05,
+   "pause": 0.3,
+   "speaker": "B"
+  },
+  {
+   "id": "n10",
+   "text": "There's only one other person in town who never swaps. The mayor.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n11",
+   "text": "People say it's because he's too important. He just smiles, waves, and goes back into his big, empty house.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "p01",
+   "text": "Good morning, everyone! Have a wonderful day!",
+   "voice": "am_fenrir",
+   "speed": 1.0,
+   "pause": 0.3,
+   "speaker": "P"
+  },
+  {
+   "id": "n12",
+   "text": "Then, last night, something happened. I fell asleep, and I woke up in a giant bed.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n13",
+   "text": "I had a mustache. I had a tie. My back hurt. I was the mayor.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "s01",
+   "text": "I swapped! I actually swapped!",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.35,
+   "speaker": "S"
+  },
+  {
+   "id": "n14",
+   "text": "But his house was weird. There were alarm clocks everywhere. Twenty coffee pots. And a calendar where every single night was crossed out with one word. Awake.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n15",
+   "text": "The mayor never swapped, because the mayor never slept. Not once, in thirty years.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.4,
+   "speaker": "N"
+  },
+  {
+   "id": "n16",
+   "text": "And then I got it. Every swap needs a partner. For twelve years, my partner was a man who refused to close his eyes.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n17",
+   "text": "But last night, he finally fell asleep. So if I was in his body, he was in mine.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.4,
+   "speaker": "N"
+  },
+  {
+   "id": "n18",
+   "text": "I ran home as fast as the mayor's old legs could go. Everyone on the street bowed and waved at me. I waved back. I didn't know what else to do.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n19",
+   "text": "And there he was. In my body. At our kitchen table. Eating pancakes.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "m01",
+   "text": "Please don't be mad. I was just so tired.",
+   "voice": "am_santa",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "M"
+  },
+  {
+   "id": "s02",
+   "text": "Why didn't you ever sleep?",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "S"
+  },
+  {
+   "id": "m02",
+   "text": "Because I was scared. What if I woke up as somebody nobody loves?",
+   "voice": "am_santa",
+   "speed": 0.92,
+   "pause": 0.45,
+   "speaker": "M"
+  },
+  {
+   "id": "n20",
+   "text": "My mom didn't say anything. She just put another pancake on his plate. My dad poured him some orange juice.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l02",
+   "text": "Can the mayor stay for breakfast every Saturday?",
+   "voice": "af_sky",
+   "speed": 1.05,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "o01",
+   "text": "Of course he can, sweetie.",
+   "voice": "af_heart",
+   "speed": 0.98,
+   "pause": 0.4,
+   "speaker": "O"
+  },
+  {
+   "id": "n21",
+   "text": "At midnight, we swapped back. And for the first time in thirty years, the mayor slept the whole night.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.4,
+   "speaker": "N"
+  },
+  {
+   "id": "n22",
+   "text": "Now I wake up as somebody new every day. A chef. A grandma. A doctor who can't stop sneezing.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n23",
+   "text": "And every Saturday, no matter whose body he wakes up in, the mayor comes over for pancakes.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.4,
+   "speaker": "N"
+  },
+  {
+   "id": "n24",
+   "text": "So, if you woke up in someone else's body tomorrow, who would you want it to be?",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 1.0,
+   "speaker": "N"
+  }
+ ]
+}

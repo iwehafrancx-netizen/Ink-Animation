@@ -1,0 +1,94 @@
+{
+ "sam": {
+  "neutral": "TSE neutral",
+  "talk": "TSE neutral",
+  "happy": "TSE happy",
+  "joy": "TSE joy",
+  "shock": "TSE shock",
+  "worried": "TSE worried",
+  "scared": "TSE terror",
+  "sad": "TSE sad",
+  "teary": "TSE teary",
+  "blank": "TSE blank",
+  "sleep": "TSE sleep",
+  "smug": "TSE smug",
+  "sus": "TSE sus",
+  "pain": "TSE pain",
+  "love": "TSE love",
+  "dizzy": "TSE dizzy"
+ },
+ "mayor": {
+  "neutral": "Bluffing",
+  "talk": "Bluffing",
+  "smile": "Winning Smile",
+  "sad": "Old Man Jenkins",
+  "tired": "TSE blank",
+  "sleep": "Winning Smile",
+  "teary": "TSE teary",
+  "happy": "Winning Smile"
+ },
+ "mom": {
+  "neutral": "Smiling Girl",
+  "talk": "Smiling Girl",
+  "smile": "Happy Girl Face",
+  "happy": "Super Super Happy Face",
+  "shock": "Anime Surprise",
+  "worried": "Concerned",
+  "sad": "Big Sad Eyes"
+ },
+ "dad": {
+  "neutral": "Check It",
+  "talk": "Check It",
+  "smile": "Friendly Smile",
+  "happy": "Glee",
+  "shock": "Disbelief",
+  "worried": "Poor Man",
+  "sad": "Anguished"
+ },
+ "lily": {
+  "neutral": "Rosey Smile",
+  "talk": "Rosey Smile",
+  "smile": "Super Super Happy Face",
+  "happy": "Super Super Happy Face",
+  "shock": "Surprise!",
+  "sad": "Big Sad Eyes",
+  "love": "TSE love"
+ },
+ "bully": {
+  "neutral": "Troublemaker",
+  "talk": "Troublemaker",
+  "laugh": "Hilarious",
+  "laugh2": "So Funny"
+ },
+ "kidA": {
+  "neutral": "Mischievous",
+  "laugh": "Laughing Fun",
+  "laugh2": "Xtreme Happy"
+ },
+ "kidB": {
+  "neutral": "Joyful Smile",
+  "laugh": "So Funny",
+  "laugh2": "Hilarious"
+ },
+ "doc": {
+  "neutral": "SmileV2",
+  "confused": "Hmmm...",
+  "worried": "Err..."
+ },
+ "crowd": {
+  "neutral": "SmileV2",
+  "smile": "Joyful Smile",
+  "laugh": "Laughing Fun",
+  "laugh2": "Xtreme Happy",
+  "shock": "TSE shock",
+  "happy": "TSE joy"
+ },
+ "crowd2": {
+  "neutral": "Freckles",
+  "smile": "Rosey Smile",
+  "laugh": "Hilarious",
+  "laugh2": "So Funny",
+  "shock": "Surprise!",
+  "happy": "Glee"
+ }
+}
