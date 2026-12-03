@@ -19,6 +19,9 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   "Until one day...", twist that uses the rule cleverly, ~100-150 s, dialogue lines get their own voices (mouths move).
 - Voice (user, Dec 3): the "tiny" fast narrator like the hits: make with Kokoro, then `asetrate=sr*1.35,atempo=1.08`
   (pitch ~+5 semitones, ~4.2 words/s) and scale every timing by 1/(1.35*1.08). Example: `public/town1`.
+- Sound (user, Dec 3): NO synthesized beeps/booms/drones (sounded robotic/AI). Only real recordings: `public/sfx_src`
+  (BigSoundBank ids) + Kenney/BigSoundBank in the Town Story Engine `assets/sfx`; ambience per place; music = real
+  music-box notes. Recipe: `tools/town1_sound_real.py`.
 - After EVERY finished video send a list of next stories (title + opening line); when the user picks one, write the
   COMPLETE story (any length) and make it.
 - Never let walkers/props cross the camera; check that faces are seen from the front (no backs of heads) on a preview sheet.
