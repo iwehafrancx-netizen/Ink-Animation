@@ -4,7 +4,22 @@ The user works **from a phone only**: never ask them to use a computer. They sen
 (+ script text if they have it) in the chat; Claude does everything else and sends the finished
 MP4 back in the chat. Don't re-render finished videos unless asked: apply feedback to the NEXT one.
 
-## CURRENT STYLE (Nov 2026): "ink explainer" (user's reference channel: hand-drawn-looking 3D object explainers)
+## CURRENT STYLE (Dec 2026, user approved "you're getting it"): "In this town" Roblox story Shorts
+- Look of the viral Roblox-Studio story Shorts (NOT ink): bright 3D, golden/soft sun, blue-violet shadow fill, light bloom,
+  DOF only on close shots, full sets with neighbours/walkers. Engine: `src/engine/roblox/Rbx.tsx` (real R6 avatars from
+  `public/rb/avatars/<name>/avatar.json` = real Roblox items from the MIT Town Story Engine repo, 33 available upstream;
+  spring "bounce" posing: keys snap in 1.5-3 fr, overshoot, head last, walk lean/bob) + `src/engine/roblox/RbWorld.tsx`
+  (sunset suburb). Example: `src/episodes/rbtest2/RbTest2.tsx` (approved test).
+- Faces: per-character face sets (`faces.json`): user's classic face pack + the 24-expression set; talking mouths
+  (`tools/rb_faces.py` keeps a face's eyes, draws mouth shapes) driven by voice loudness; faces swap 1 frame before the body.
+- Motion/camera rules measured from the hits: `/home/user/kietsmall161203-arch/town-story-engine/bounce/STYLE.md` (if not
+  cloned, clone it read-only) and laSenu/roblox-in-this-town `references/viral_patterns.md`. Shots 0.5-1.8 s, hard cuts,
+  camera always drifting, punch on beats, shake only on screams. Captions: small bold 1-3 words lower third, key word yellow.
+- Story format: "In this town/world, ..." rule in line 1, "You see," explains it, kid hero who is the odd one out,
+  "Until one day...", twist that uses the rule cleverly, ~100-150 s, dialogue lines get their own voices (mouths move).
+- Never let walkers/props cross the camera; check that faces are seen from the front (no backs of heads) on a preview sheet.
+
+## OLDER STYLE (Nov 2026): "ink explainer" (user's reference channel: hand-drawn-looking 3D object explainers)
 - Engine: `src/engine/ink/Ink.tsx` (IBox/ICyl/ISphere/ITorus/Ink = flat painted colour + dark pen outline + edge
   lines; `HatchCatcher` floors/walls show shadows as diagonal pen HATCHING; `InkLights`, `PaintedSky`) and
   `src/engine/ink/InkCaption.tsx` (lowercase heavy captions at the TOP, letter-by-letter wipe; red = problem,
