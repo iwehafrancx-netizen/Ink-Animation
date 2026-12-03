@@ -24,7 +24,8 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
   music-box notes. Recipe: `tools/town1_sound_real.py`.
 - **Upload pack with EVERY finished video (user, Dec 3):** title, description (#shorts first), the YouTube settings to turn (category: Gaming + game title Roblox)
   on/off, and a ready subtitle file: `python3 tools/make_srt.py public/<ep>/timings.json out/<name>.srt`; send the .srt
-  + an `out/<name>_upload.txt` with the MP4.
+  + an `out/<name>_upload.txt` with the MP4. ALSO paste the plain spoken words in the chat in a code block (user pastes
+  them into YouTube Studio > Subtitles > Auto-sync; the .srt alone confused them).
 - After EVERY finished video send a list of next stories (title + opening line); when the user picks one, write the
   COMPLETE story (any length) and make it.
 - **Dec 3 study (read before every episode): `docs/in_this_town_study.md`.** User: bodies must BEND (elbows, knees, waist,
