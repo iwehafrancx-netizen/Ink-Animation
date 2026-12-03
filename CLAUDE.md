@@ -27,6 +27,13 @@ MP4 back in the chat. Don't re-render finished videos unless asked: apply feedba
 - **Dec 3 study (read before every episode): `docs/in_this_town_study.md`.** User: bodies must BEND (elbows, knees, waist,
   head turns), the camera MOVES between people (orbit, swing round to someone behind, fly up/down between heights, slide,
   pull back) instead of cutting; cuts only sometimes; tiny details. Voice A for every episode.
+- **Dec 3 engine (use for every new episode; example `src/episodes/numbers` = winter village):** `src/engine/roblox/Rig.tsx`
+  (`RigAvatar`: R6 parts cut into upper/lower arm+hand, leg+foot, torso, real R15 clips via `animAt`, bending walk/run,
+  arm IK poses like thinkIK/handsOnHead/mouthCover, feet locked to the ground), `src/engine/roblox/Models.tsx` (`RbModel id=`
+  real Creator Store models: houses, fences, lamps, pines, desks, bus...), `src/engine/roblox/Drone.ts` (`droneAt(stations)`:
+  the camera flies between stations around targets with arcs/lift, creeps and drifts at rest; Shot `pose:`), voice A =
+  `tools/make_voice.py` then `tools/voice_a.py` ONCE (twice = double pitch), sound = `tools/numbers_sound_real.py` style +
+  loudnorm -14 LUFS. Interiors as closed rooms (no void). Particles (snow) must stay >1.6 m from the lens (else white frames).
 - Never let walkers/props cross the camera; check that faces are seen from the front (no backs of heads) on a preview sheet.
 
 ## OLDER STYLE (Nov 2026): "ink explainer" (user's reference channel: hand-drawn-looking 3D object explainers)
