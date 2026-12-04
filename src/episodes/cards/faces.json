@@ -1,0 +1,9 @@
+{
+ "hero": {"neutral": "hmmm", "calm": "hmmm", "smile": "check_it", "smirk": "bluffing", "happy": "check_it", "cool": "shades_smirk", "coolgrin": "shades_grin", "cheer": "shades_happy", "sleep": "tse_sleep"},
+ "boss": {"neutral": "troublemaker", "smug": "mischievous", "smile": "mischievous", "happy": "mischievous", "laugh": "hilarious", "laugh2": "so_funny", "shock": "disbelief", "pain": "anguished", "sus": "tse_sus", "sleep": "tse_sleep"},
+ "gary": {"neutral": "err", "smile": "friendly_smile", "happy": "friendly_smile", "worried": "concerned", "sad": "big_sad_eyes", "shock": "anime_surprise", "sus": "hmmm", "laugh": "friendly_smile", "sleep": "tse_sleep"},
+ "pizza": {"neutral": "tse_neutral", "smile": "tse_happy", "happy": "tse_happy", "worried": "tse_worried", "sweat": "tse_worried", "shock": "tse_shock", "sad": "tse_teary", "sus": "tse_sus", "laugh": "tse_joy", "sleep": "tse_sleep"},
+ "guard": {"neutral": "tse_sus", "smile": "tse_smug", "happy": "tse_smug", "shock": "tse_shock", "sus": "tse_sus"},
+ "bar": {"neutral": "friendly_smile", "smile": "friendly_smile", "happy": "glee", "shock": "surprise", "sus": "concerned", "laugh": "glee", "sleep": "tse_sleep"},
+ "crowd": {"neutral": "tse_neutral", "smile": "tse_happy", "happy": "tse_happy", "joy": "tse_joy", "laugh": "tse_joy", "shock": "tse_shock", "sus": "tse_sus", "worried": "tse_worried", "sleep": "tse_sleep"}
+}
