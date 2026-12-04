@@ -283,18 +283,18 @@ const tEar = b(28) + 0.32;
 const STREET: Record<string, Act> = {
 	gma: {
 		avatar: 'grandma', fs: 'gma', start: GMA_BUY, yaw0: -PI / 2,
-		moves: [mv(b(6) + 0.1, 7.55, GM), mv(34.3, 35.05, [BIKE_STOP.bk1[0] + 0.55, SW, BIKE_STOP.bk1[2] + 0.35])],
+		moves: [mv(b(6) + 0.1, 7.55, GM)],
 		turns: [tn(b(5) + 0.25, PI - 0.25), tn(7.6, -PI / 2 - 0.35), tn(9.3, yawTo(GM, B2_STOP)), tn(10.9, -0.3), tn(tSnatch + 0.6, yawTo(GM, L_LICK)), tn(12.6, yawTo(GM, K_CHARGE)), tn(b(26), -1.15), tn(b(50), yawTo(GM, C)), tn(32.1, yawTo(GM, K)), tn(b(61), -0.2)],
 		keys: [
 			k(0, 'idle'), k(1.0, 'talkR'), k(b(5) - 0.15, 'reach'), k(b(5) + 0.15, HOLD1), k(7.6, HOLD1), k(tKnock + 0.05, 'shock', 'pop'), k(9.1, HOLD1), k(tSnatch - 0.1, HOLD1), k(tSnatch, 'shock', 'pop'), k(tSnatch + 0.45, 'hipsIK'),
 			k(b(26), 'idle'), k(tPhone, PHONE_LOOK, 'pop'), k(tPress, PHONE_PRESS), k(tEar, PHONE_EAR, 'pop'), k(16.5, PHONE_EAR), k(b(41), 'hipsIK'),
 			k(b(42), COUNT, 'pop'), k(b(42) + 0.25, COUNT2), k(b(43), COUNT, 'pop'), k(b(43) + 0.25, COUNT2), k(b(44), COUNT, 'pop'), k(b(44) + 0.3, 'hipsIK'),
 			k(28.2, 'hipsIK'), k(b(56), 'laugh'), k(32.1, 'cheer', 'pop'), k(32.9, 'hipsIK'), k(b(61), 'idle'), k(b(62) - 0.2, SHADES_ON, 'pop'), k(b(62) + 0.12, 'hipsIK'),
-			k(35.2, RIDE_BACK), k(b(64), RIDE_BACK_FIST, 'pop'), k(b(64) + 0.5, RIDE_BACK), k(b(66), RIDE_BACK_FIST, 'pop'), k(b(67), RIDE_BACK),
+			k(b(63) - 0.08, RIDE_BACK), k(b(64), RIDE_BACK_FIST, 'pop'), k(b(64) + 0.5, RIDE_BACK), k(b(66), RIDE_BACK_FIST, 'pop'), k(b(67), RIDE_BACK),
 		],
 		anims: [an(0, 'idle', 0.4), an(b(56), 'laugh', 0.5), an(32.1, 'idle', 0.3), an(35.2, 'idle', 0)],
 		faces: [f(0, 'smile'), f(b(4), 'happy'), f(b(5) + 0.1, 'laugh'), f(5.0, 'smile'), f(tKnock + 0.05, 'shock'), f(9.4, 'sus'), f(tSnatch, 'shock'), f(tSnatch + 0.5, 'sus'), f(b(26), 'smirk'), f(tPress + 0.15, 'smile'), f(b(41), 'smirk'), f(b(56), 'laugh'), f(32.1, 'happy'), f(b(61), 'smirk'), f(b(62), 'cool'), f(b(64), 'coolgrin')],
-		ride: (t) => (t >= 35.2 ? seatAt('bk1', t, true) : undefined),
+		ride: (t) => (t >= b(63) - 0.02 ? seatAt('bk1', t, true) : undefined),
 		rHand: (t) => (t >= tBuyG && t < tSnatch ? <Held a={STREET.gma}><Cone scoops={[SCOOP.choc, SCOOP.van]} bite={Math.min(1, Math.max(0, (t - 4) / 4))} /></Held> : t >= tPhone && t < 23.0 ? <Held a={STREET.gma} p={[0, -0.25, -0.05]} r={[-PI / 2 + (t > tEar ? 0.2 : 0.5), 0, 0]}><FlipPhone open={t > tPhone + 0.2 ? 1 : 0} lit={t > tPress} /></Held> : null),
 	},
 	kid: {
@@ -710,7 +710,7 @@ const CAM_8 = [
 	st(b(21), H('leader', b(21) + 0.2, -0.05), -1.5, 6, 1.75, {cut: true}),
 ];
 // 9. the boy charges; the leader holds him off by the head
-const CAM_9 = [st(tCharge, mid(K_CHARGE, L_LICK, 0.95), -1.6, 8, 2.4, {fov: 50, creep: 0.1, drift: 4})];
+const CAM_9 = [st(tCharge, mid(K_CHARGE, L_LICK, 1.05), -1.6, 22, 2.5, {fov: 50, creep: 0.1, drift: 4})];
 // 10. Grandma: calm. Phone out, one button, to the ear.
 const CAM_10 = [st(b(26), H('gma', b(26) + 0.3, -0.08), -1.15, 16, 2.2, {fov: 48, creep: 0.12}), st(tPress - 0.1, [GM[0] - 0.25, 1.1, GM[2] - 0.2], -1.25, 18, 1.6, {fly: 0.35}), st(tEar, H('gma', tEar + 0.3, -0.05), -1.2, 4, 2.0, {fly: 0.35})];
 // 11-13. the garage
