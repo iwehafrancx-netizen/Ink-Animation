@@ -43,6 +43,7 @@ export const makeTimeline = (t: Timings, fps: number) => {
 		seconds,
 		frame: (at: At) => Math.round(seconds(at) * fps),
 		totalFrames: Math.ceil(t.duration * fps),
+		fps,
 		lines: t.lines,
 	};
 };

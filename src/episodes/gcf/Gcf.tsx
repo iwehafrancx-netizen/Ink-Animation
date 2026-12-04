@@ -12,7 +12,7 @@ import {AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrent
 import {Actor, actorState, AVATARS, Pose, PoseKey, RbxLoader, simulate, STUD, V3} from '../../engine/roblox/Rbx';
 import {animAt, AnimKey, loadClips, RigAvatar} from '../../engine/roblox/Rig';
 import {MODEL, ModelLoader} from '../../engine/roblox/Models';
-import {droneAt, Station} from '../../engine/roblox/Drone';
+import {CamFn, chase, drone, droneAt, orbit, seq, Station} from '../../engine/roblox/Drone';
 import {addLife, blocksLens, Leg, LifeAct, route, SITTING, STAND} from '../../engine/roblox/Life';
 import {CamPose} from '../../engine/three/Camera';
 import {Shot, ShotStack} from '../../engine/Shots';
@@ -25,7 +25,8 @@ import BEATS from '../../../public/gcf/beats.json';
 import SETS from './faces.json';
 import FILES from './facefiles.json';
 
-const FPS = 30;
+export const GCF_FPS = 60;
+const FPS = GCF_FPS;
 export const GCF_END = 39.0;
 const END = GCF_END;
 export const GCF_FRAMES = Math.round(END * FPS);
@@ -102,9 +103,19 @@ const crAt = (ks: TK[], t: number): [number, number] => {
 	const p1 = ks[i];
 	const p2 = ks[i + 1];
 	const p3 = ks[Math.min(n - 1, i + 2)];
-	const u = (t - p1.t) / Math.max(1e-6, p2.t - p1.t);
-	const cr = (a: number, bb: number, c: number, e: number) => 0.5 * (2 * bb + (-a + c) * u + (2 * a - 5 * bb + 4 * c - e) * u * u + (-a + 3 * bb - 3 * c + e) * u * u * u);
-	return [cr(p0.x, p1.x, p2.x, p3.x), cr(p0.z, p1.z, p2.z, p3.z)];
+	// time-correct Catmull-Rom (tangents = real velocities): no overshoot when the keys are unevenly spaced in time
+	// (the old uniform version shot a bike 15 m ahead and back = "the bike disappeared", Dec 4)
+	const h = Math.max(1e-6, p2.t - p1.t);
+	const u = (t - p1.t) / h;
+	const v1 = (a: number, c: number, ta: number, tc: number) => (c - a) / Math.max(1e-6, tc - ta);
+	const herm = (a: number, bb: number, c: number, e: number) => {
+		const m1 = (i === 0 ? v1(bb, c, p1.t, p2.t) : v1(a, c, p0.t, p2.t)) * h;
+		const m2 = (i + 2 > n - 1 ? v1(bb, c, p1.t, p2.t) : v1(bb, e, p1.t, p3.t)) * h;
+		const u2 = u * u;
+		const u3 = u2 * u;
+		return (2 * u3 - 3 * u2 + 1) * bb + (u3 - 2 * u2 + u) * m1 + (-2 * u3 + 3 * u2) * c + (u3 - u2) * m2;
+	};
+	return [herm(p0.x, p1.x, p2.x, p3.x), herm(p0.z, p1.z, p2.z, p3.z)];
 };
 const makeTrack = (ks: TK[], yaw0: number, y = 0): Track => {
 	const tr: Track = {pos: [], yaw: [], dist: [], lean: [], speed: []};
@@ -271,6 +282,12 @@ const Held: React.FC<{a: Act; p?: V3; r?: V3; children: React.ReactNode}> = ({a,
 	);
 };
 void AV_H;
+/** Roblox-size props in the fist (user, Dec 4: "I didn't see that she was holding a phone"): the hand block is ~0.33 m,
+ * so a held object must be bigger than the hand and STICK OUT past the fingers (only its end is inside the fist). */
+const PHONE_IN_HAND = {p: [0, -0.02, 0.05] as V3, r: [PI, 0, 0] as V3, s: [3.6, 3.1, 2.6] as V3};
+/** looking at the phone: it stands UP out of the fist, screen towards her face */
+const PHONE_LOOK_IN_HAND = {p: [-0.3, 0.05, 0] as V3, r: [-PI / 2, 0, PI / 2] as V3};
+const HANDSET_IN_HAND = {p: [0, -0.1, 0.05] as V3, r: [0, 0, PI / 2] as V3, s: 1.7};
 
 const tBuyK = b(4);
 const tBuyG = b(5);
@@ -284,7 +301,7 @@ const STREET: Record<string, Act> = {
 	gma: {
 		avatar: 'grandma', fs: 'gma', start: GMA_BUY, yaw0: -PI / 2,
 		moves: [mv(b(6) + 0.1, 7.55, GM)],
-		turns: [tn(b(5) + 0.25, PI - 0.25), tn(7.6, -PI / 2 - 0.35), tn(9.3, yawTo(GM, B2_STOP)), tn(10.9, -0.3), tn(tSnatch + 0.6, yawTo(GM, L_LICK)), tn(12.6, yawTo(GM, K_CHARGE)), tn(b(26), -1.15), tn(b(50), yawTo(GM, C)), tn(32.1, yawTo(GM, K)), tn(b(61), -0.2)],
+		turns: [tn(b(5) + 0.25, PI - 0.25), tn(7.6, -PI / 2 - 0.35), tn(9.3, yawTo(GM, B2_STOP)), tn(10.9, -0.3), tn(tSnatch + 0.6, yawTo(GM, L_LICK)), tn(12.6, yawTo(GM, K_CHARGE)), tn(b(26), -1.15), tn(b(50), yawTo(GM, C)), tn(32.1, yawTo(GM, K)), tn(b(61) - 0.4, -0.2)],
 		keys: [
 			k(0, 'idle'), k(1.0, 'talkR'), k(b(5) - 0.15, 'reach'), k(b(5) + 0.15, HOLD1), k(7.6, HOLD1), k(tKnock + 0.05, 'shock', 'pop'), k(9.1, HOLD1), k(tSnatch - 0.1, HOLD1), k(tSnatch, 'shock', 'pop'), k(tSnatch + 0.45, 'hipsIK'),
 			k(b(26), 'idle'), k(tPhone, PHONE_LOOK, 'pop'), k(tPress, PHONE_PRESS), k(tEar, PHONE_EAR, 'pop'), k(16.5, PHONE_EAR), k(b(41), 'hipsIK'),
@@ -295,7 +312,7 @@ const STREET: Record<string, Act> = {
 		anims: [an(0, 'idle', 0.4), an(b(56), 'laugh', 0.5), an(32.1, 'idle', 0.3), an(35.2, 'idle', 0)],
 		faces: [f(0, 'smile'), f(b(4), 'happy'), f(b(5) + 0.1, 'laugh'), f(5.0, 'smile'), f(tKnock + 0.05, 'shock'), f(9.4, 'sus'), f(tSnatch, 'shock'), f(tSnatch + 0.5, 'sus'), f(b(26), 'smirk'), f(tPress + 0.15, 'smile'), f(b(41), 'smirk'), f(b(56), 'laugh'), f(32.1, 'happy'), f(b(61), 'smirk'), f(b(62), 'cool'), f(b(64), 'coolgrin')],
 		ride: (t) => (t >= b(63) - 0.02 ? seatAt('bk1', t, true) : undefined),
-		rHand: (t) => (t >= tBuyG && t < tSnatch ? <Held a={STREET.gma}><Cone scoops={[SCOOP.choc, SCOOP.van]} bite={Math.min(1, Math.max(0, (t - 4) / 4))} /></Held> : t >= tPhone && t < 23.0 ? <Held a={STREET.gma} p={[0, -0.25, -0.05]} r={[-PI / 2 + (t > tEar ? 0.2 : 0.5), 0, 0]}><FlipPhone open={t > tPhone + 0.2 ? 1 : 0} lit={t > tPress} /></Held> : null),
+		rHand: (t) => (t >= tBuyG && t < tSnatch ? <Held a={STREET.gma}><Cone scoops={[SCOOP.choc, SCOOP.van]} bite={Math.min(1, Math.max(0, (t - 4) / 4))} /></Held> : t >= tPhone && t < 23.0 ? <Held a={STREET.gma} p={t < tEar ? PHONE_LOOK_IN_HAND.p : PHONE_IN_HAND.p} r={t < tEar ? PHONE_LOOK_IN_HAND.r : PHONE_IN_HAND.r}><group scale={PHONE_IN_HAND.s}><FlipPhone open={t > tPhone + 0.2 ? 1 : 0} lit={t > tPress} /></group></Held> : null),
 	},
 	kid: {
 		avatar: 'milo', fs: 'kid', size: 0.8, start: BOY_BUY, yaw0: -PI / 2,
@@ -427,7 +444,7 @@ const GARAGE: Record<string, Act> = {
 		avatar: 'bk1', fs: 'biker', start: SEAT_B, yaw0: 0, ground: false,
 		keys: [k(0, CARDS), k(b(30), SIT({head: [d(-20), 0, 0], la: [d(60), 0, 0]})), k(tPick - 0.1, SIT({rh: [0.25, 0.3, -1.4], hw: [0, 1, 0], head: [d(-20), 0, 0]})), k(tPick + 0.15, SIT_EAR, 'pop'), k(b(34), SIT_EAR), k(tHang - 0.35, SIT({rh: [0.2, 0.25, -1.4], hw: [0, 1, 0]})), k(tHang - 0.22, SIT(SHADES_ON), 'pop'), k(tHang + 0.06, SIT({la: [d(50), d(-20), d(20)], le: [d(100), d(30), 0], ra: [d(50), d(20), d(-20)], re: [d(100), d(-30), 0]}))],
 		faces: [f(0, 'smile'), f(tRing0 + 0.1, 'neutral'), f(tPick + 0.3, 'serious'), f(tHang - 0.02, 'cool')],
-		rHand: (t) => (t >= tPick && t < tHang - 0.3 ? <Held a={GARAGE.bk1} p={[0, -0.25, 0.1]} r={[0, PI / 2, PI / 2]}><Handset /></Held> : t < tRing0 + 0.4 ? <Held a={GARAGE.bk1} p={[0, -0.25, 0]} r={[0, 0, 0]}><B p={[0, 0, 0]} s={[0.07, 0.1, 0.004]} m={std('#ffffff', 0.6)} /></Held> : null),
+		rHand: (t) => (t >= tPick && t < tHang - 0.3 ? <Held a={GARAGE.bk1} p={HANDSET_IN_HAND.p} r={HANDSET_IN_HAND.r}><group scale={HANDSET_IN_HAND.s}><Handset /></group></Held> : t < tRing0 + 0.4 ? <Held a={GARAGE.bk1} p={[0, -0.25, 0]} r={[0, 0, 0]}><B p={[0, 0, 0]} s={[0.07, 0.1, 0.004]} m={std('#ffffff', 0.6)} /></Held> : null),
 	},
 	bk3: {
 		avatar: 'bk3', fs: 'biker', start: SEAT_L, yaw0: PI / 2, ground: false,
@@ -495,7 +512,7 @@ type Place = keyof typeof ALL;
 const POSES: Record<string, Record<string, ReturnType<typeof simulate>>> = {};
 for (const [place, cast] of Object.entries(ALL)) {
 	POSES[place] = {};
-	for (const [id, a] of Object.entries(cast)) POSES[place][id] = simulate(a.keys ?? [{t: 0, pose: 'idle'}], END + 0.2);
+	for (const [id, a] of Object.entries(cast)) POSES[place][id] = simulate(a.keys ?? [{t: 0, pose: 'idle'}], END + 0.2, FPS);
 }
 const AVATAR_LIST = [...new Set(Object.values(ALL).flatMap((c) => Object.values(c).map((a) => a.avatar)))];
 const stateOf = (a: Act, t: number) => {
@@ -521,13 +538,13 @@ const headOf = (place: Place, id: string, t: number, up = 0): V3 => {
 };
 const PASSERBY = /^(w\d|q\d|bn\d|gard)$/;
 const HIDE_CACHE = new Map<string, Set<string>>();
-const blockersOf = (place: Place, stations: Station[], win: [number, number]) => {
+const blockersOf = (place: Place, camFn: CamFn, win: [number, number]) => {
 	const key = `${place}${win[0]}`;
 	const hit = HIDE_CACHE.get(key);
 	if (hit) return hit;
 	const out = new Set<string>();
 	for (let t = win[0]; t < win[1]; t += 0.1) {
-		const cam = droneAt(stations, t);
+		const cam = camFn(t);
 		for (const [id, a] of Object.entries(ALL[place])) {
 			if (!PASSERBY.test(id) || out.has(id)) continue;
 			const st = stateOf(a, t);
@@ -577,8 +594,8 @@ const Post: React.FC<{dim?: boolean}> = ({dim}) => (
 		<ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
 	</EffectComposer>
 );
-const Street: React.FC<{t: number; focus: V3; st?: Station[]; win?: [number, number]}> = ({t, focus, st: stations, win}) => {
-	const blockers = stations && win ? blockersOf('STREET', stations, win) : undefined;
+const Street: React.FC<{t: number; focus: V3; cam?: CamFn; win?: [number, number]}> = ({t, focus, cam, win}) => {
+	const blockers = cam && win ? blockersOf('STREET', cam, win) : undefined;
 	// the knocked cone flies out of the boy's hand and splats
 	const fly = (t - tKnock) / 0.38;
 	const from = useMemo(() => fwdOf(STREET.kid, tKnock, 0.3, -0.12, 0.62), []);
@@ -649,14 +666,15 @@ const ClubOut: React.FC<{t: number}> = ({t}) => {
 };
 
 // ---------------------------------------------------------------- camera
+// RULES (docs/VIDEO_GUIDE.md): anything that MOVES is filmed with chase() (locked to it, even speed, never stop-and-go);
+// 360 orbits with orbit(); still shots with drone stations; people at medium distance (2.4-3.5 m, head to knees).
 const st = (t: number, target: V3, yaw: number, pitch: number, dist: number, o: Partial<Station> = {}): Station => ({t, target, yaw, pitch, dist, fov: 50, ...o});
 const H = (id: string, t: number, up = 0, place: Place = 'STREET') => headOf(place, id, t, up);
 const mid = (a: V3, c: V3, up = 0): V3 => [(a[0] + c[0]) / 2, (a[1] + c[1]) / 2 + up, (a[2] + c[2]) / 2];
-/** a camera that rides along with something moving (stations every `step` s, looking a bit ahead) */
-const follow = (fn: (t: number) => V3, t0: number, t1: number, step: number, yaw: (t: number) => number, pitch: number, dist: number, o: Partial<Station> = {}): Station[] => {
-	const out: Station[] = [];
-	for (let t = t0; t < t1 - 1e-6; t += step) out.push(st(t, fn(t + step), yaw(t + step), pitch, dist, {fly: step, creep: 0, drift: 0, ...o, ...(t === t0 ? {cut: true} : {})}));
-	return out;
+const lerpV = (a: V3, c: V3, k: number): V3 => [a[0] + (c[0] - a[0]) * k, a[1] + (c[1] - a[1]) * k, a[2] + (c[2] - a[2]) * k];
+const sm = (x: number) => {
+	const u = Math.min(1, Math.max(0, x));
+	return u * u * (3 - 2 * u);
 };
 // impact shakes (only on the big hits)
 const SHAKES: [number, number, number][] = [
@@ -664,8 +682,8 @@ const SHAKES: [number, number, number][] = [
 	[b(55), b(55) + 0.5, 0.05],
 	[tKnock, tKnock + 0.25, 0.025],
 ];
-const DR = (stations: Station[]) => (t: number): CamPose => {
-	const p = droneAt(stations, t);
+const DR = (cam: CamFn) => (t: number): CamPose => {
+	const p = cam(t);
 	let s = 0;
 	for (const [a, c, m] of SHAKES) if (t >= a && t < c) s = Math.max(s, m * (1 - (t - a) / (c - a)));
 	if (!s) return p;
@@ -673,119 +691,125 @@ const DR = (stations: Station[]) => (t: number): CamPose => {
 	const oy = Math.cos(t * 77) * s;
 	return {...p, pos: [p.pos[0] + ox, p.pos[1] + oy, p.pos[2]], look: [p.look[0] + ox * 0.6, p.look[1] + oy * 0.6, p.look[2]]};
 };
-const S_KID = (t: number) => H('kid', t);
-const S_GMA = (t: number) => H('gma', t);
 const walkMid = (t: number): V3 => mid(stateOf(STREET.kid, t).pos, stateOf(STREET.gma, t).pos, 0.95);
 const lead = (t: number) => at(SK_L, t).pos;
+const bikeP = (id: string, y = 0.95) => (t: number): V3 => {
+	const p = at(BIKES[id], t).pos;
+	return [p[0], y, p[2]];
+};
+const bikeYaw = (id: string) => (t: number) => at(BIKES[id], t).yaw;
 
-// 1. intro: drone drops from the sky onto the ice-cream van and the queue
-const CAM_1 = [st(0, [3.6, 1.3, 7.8], -0.15, 42, 17, {fov: 54}), st(0.25, [3.9, 1.25, 7.6], 0.4, 10, 6.0, {fly: 1.45})];
+const G_ORBIT0 = -1.3;
+const G_TURNS = 0.27;
+const BIKE_SIDE = -1.25;
+// 1. intro: one flight from the sky down onto the ice-cream van and the queue
+const CAM_1 = drone([st(0, [3.6, 1.3, 7.8], -0.15, 42, 17, {fov: 54}), st(0.25, [3.9, 1.25, 7.6], 0.4, 10, 6.4, {fly: 1.45})]);
 // 2. at the window: the boy gets his cone (cheers), then Grandma
-const CAM_2 = [
-	st(b(3), [3.75, 1.35, 7.6], 0.3, 6, 3.2, {cut: true, fov: 50}),
-	st(b(4), H('kid', b(4) + 0.3, -0.05), 0.3, 4, 2.4, {fly: 0.5}),
-	st(b(5), H('gma', b(5) + 0.3, -0.05), PI - 0.45, 6, 2.4, {cut: true}),
-];
-// 3. walking with their cones: the camera glides backwards in front of them
-const CAM_3 = follow(walkMid, b(6), b(9), 0.42, () => PI + 0.25, 8, 3.7, {fov: 50});
-// 4. the skaters roll in: low camera on the road ahead of them; then the leader's smug face
-const CAM_4 = [
-	...follow((t) => {
+const CAM_2 = drone([
+	st(b(3), [3.75, 1.3, 7.6], 0.3, 6, 3.6, {cut: true, fov: 50}),
+	st(b(4), H('kid', b(4) + 0.3, -0.25), 0.3, 6, 3.0, {fly: 0.5}),
+	st(b(5), H('gma', b(5) + 0.3, -0.25), PI - 0.45, 6, 3.0, {cut: true}),
+]);
+// 3. walking with their cones: the camera glides backwards in front of them at their speed
+const CAM_3 = chase({target: walkMid, yaw: PI + 0.25, pitch: 8, dist: 4.2, fov: 50});
+// 4. the skaters roll in: low camera riding ahead of the leader; then on the leader's smug face as he rolls up
+const CAM_4 = seq([
+	[b(9), chase({target: (t) => {
 		const p = lead(t);
 		return [p[0] - 0.4, 1.0, p[2] - 0.8];
-	}, b(9), b(11), 0.4, () => 0.35, -4, 4.2, {fov: 54}),
-	st(b(11), H('leader', b(11) + 0.3, 0.05), 0.5, 2, 2.0, {cut: true, fov: 48, creep: 0.2}),
-];
+	}, yaw: 0.35, pitch: -4, dist: 4.8, fov: 54})],
+	[b(11), chase({target: (t) => H('leader', t, -0.2), yawOf: (t) => at(SK_L, Math.min(t, OFF_L - 0.3)).yaw, yaw: 0.55, pitch: 4, dist: 2.9, fov: 50})],
+]);
 // 5. the knock (the leader swipes the cone as he passes)
-const CAM_5 = [st(b(12), [3.6, 1.0, 2.6], -PI / 2 + 0.45, 10, 4.8, {fov: 52, creep: 0.25})];
+const CAM_5 = drone([st(b(12), [3.6, 1.0, 2.6], -PI / 2 + 0.45, 10, 5.0, {fov: 52, creep: 0.25})]);
 // 6. the splat + the boy's face
-const CAM_6 = [st(b(15), [4.08, 0.92, 2.15], yawTo(K, SPLAT), 4, 2.0, {creep: 0.1, drift: 3})];
-// 7. the bullies laugh (over the boy's shoulder)
+const CAM_6 = drone([st(b(15), [4.08, 0.85, 2.15], yawTo(K, SPLAT), 6, 2.7, {creep: 0.1, drift: 3})]);
+// 7. the bullies laugh
 const BULLY_MID: V3 = [2.62, 1.2, 4.0];
-const CAM_7 = [st(b(16), BULLY_MID, 1.3, 8, 3.4, {fov: 50}), st(b(18), H('b2', b(18) + 0.2, -0.05), 1.3, 4, 2.0, {fly: 0.55})];
+const CAM_7 = drone([st(b(16), BULLY_MID, 1.3, 8, 3.8, {fov: 50}), st(b(18), H('b2', b(18) + 0.2, -0.25), 0.8, 6, 2.8, {fly: 0.55})]);
 // 8. the leader takes Grandma's cone and licks it
-const CAM_8 = [
-	st(b(19), H('gma', b(19) + 0.5, -0.15), 0.2, 8, 2.9, {fov: 50}),
-	st(tSnatch, mid(L_GMA, GM, 1.15), 0.05, 4, 2.5, {fly: 0.4}),
-	st(b(21), H('leader', b(21) + 0.2, -0.05), -1.5, 6, 1.75, {cut: true}),
-];
-// 9. the boy charges; the leader holds him off by the head
-const CAM_9 = [st(tCharge, mid(K_CHARGE, L_LICK, 1.05), -1.6, 22, 2.5, {fov: 50, creep: 0.1, drift: 4})];
-// 10. Grandma: calm. Phone out, one button, to the ear.
-const CAM_10 = [st(b(26), H('gma', b(26) + 0.3, -0.08), -1.15, 16, 2.2, {fov: 48, creep: 0.12}), st(tPress - 0.1, [GM[0] - 0.25, 1.1, GM[2] - 0.2], -1.25, 18, 1.6, {fly: 0.35}), st(tEar, H('gma', tEar + 0.3, -0.05), -1.2, 4, 2.0, {fly: 0.35})];
-// 11-13. the garage
+const CAM_8 = drone([
+	st(b(19), H('gma', b(19) + 0.5, -0.3), 0.2, 8, 3.3, {fov: 50}),
+	st(tSnatch, mid(L_GMA, GM, 1.05), 0.05, 6, 3.0, {fly: 0.4}),
+	st(b(21), H('leader', b(21) + 0.2, -0.25), -1.5, 6, 2.6, {cut: true}),
+]);
+// 9. the boy charges; the leader holds him off by the head (side view, slow swing, Grandma behind them)
+const CAM_9 = orbit({target: mid(K_CHARGE, L_LICK, 0.95), t0: tCharge, dur: b(26) - tCharge, yaw0: PI + 0.05, turns: 0.09, pitch: 12, dist: 3.4, fov: 50, ease: 0});
+// 10. Grandma: calm. Phone out, one button, to the ear (waist-up, phone hand towards the lens)
+const CAM_10 = drone([
+	st(b(26), H('gma', b(26) + 0.3, -0.3), -0.45, 14, 2.9, {fov: 48, creep: 0.12}),
+	st(tPress - 0.1, H('gma', tPress, -0.4), -0.5, 16, 2.6, {fly: 0.35}),
+	st(tEar, H('gma', tEar + 0.3, -0.25), -1.55, 10, 2.8, {fly: 0.35}),
+]);
+// 11. the garage: a full 360 round the card table while the phone rings, landing on the boss as he answers
 const GH = (id: string, t: number, up = 0) => headOf('GARAGE', id, t, up);
-const CAM_11 = [
-	st(tRing0, [0, 1.15, -1.8], 0.3, 16, 5.4, {fov: 54}),
-	st(b(30), [PHONE_P[0], PHONE_P[1] + 0.12, PHONE_P[2]], 0.2, 30, 1.25, {fly: 0.45}),
-	st(tPick, GH('bk1', tPick + 0.3, 0), 0.15, 6, 1.9, {fly: 0.4}),
-];
-const CAM_12 = [
-	st(b(33), GH('bk1', b(33) + 0.2, 0), 0.05, 4, 1.5, {cut: true, creep: 0.1}),
-	st(b(34), GH('bk3', b(34) + 0.2, 0), 0.95, 4, 1.6, {cut: true}),
-	st(b(35), GH('bk4', b(35) + 0.2, 0), -0.95, 4, 1.6, {cut: true}),
-	st(b(36), GH('bk5', b(36) + 0.2, 0), -0.95, 4, 1.7, {cut: true}),
-];
-const CAM_13 = [
-	st(b(37), GH('bk1', b(37) + 0.3, 0), 0.0, 3, 1.35, {cut: true, creep: 0.2}),
-	st(b(38), GH('bk3', b(38) + 0.3, 0), 1.05, 3, 1.35, {cut: true, creep: 0.2}),
-	st(b(39), GH('bk4', b(39) + 0.3, 0), -1.05, 3, 1.35, {cut: true, creep: 0.2}),
-	st(b(40), mid(GH('bk5', b(40) + 0.3), GH('bk2', b(40) + 0.3), -0.1), -0.4, 6, 3.6, {cut: true, creep: 0.2}),
-];
-// 14. back on the street: the bullies laugh at Grandma; she counts down 3, 2, 1
-const CAM_14 = [
-	st(b(41), mid(H('b2', b(41)), H('b3', b(41)), -0.1), 1.25, 8, 3.0, {fov: 50}),
-	st(b(42), H('gma', b(42) + 0.2, -0.05), -0.75, 4, 1.9, {cut: true}),
-	st(b(43), H('gma', b(43) + 0.2, -0.05), -0.55, 2, 1.65, {cut: true}),
-	st(b(44), H('gma', b(44) + 0.2, -0.05), -0.8, 3, 1.4, {cut: true, creep: 0.25}),
-];
+const T11 = b(33) - tRing0;
+const CAM_11 = orbit({
+	target: (t) => lerpV([0, 0.95, -1.6], GH('bk1', t, -0.2), sm((t - tRing0 - 0.4) / (T11 - 0.4))),
+	t0: tRing0, dur: T11, yaw0: 0.12 - 2 * PI, turns: 1, dir: 1,
+	pitch: (u) => 26 + 22 * Math.sin(PI * u), dist: 3.4, fov: 54, ease: 0.25,
+});
+const CAM_12 = drone([
+	st(b(33), GH('bk1', b(33) + 0.2, -0.15), 0.05, 6, 2.2, {cut: true, creep: 0.1}),
+	st(b(34), GH('bk3', b(34) + 0.2, -0.15), 0.95, 6, 2.2, {cut: true}),
+	st(b(35), GH('bk4', b(35) + 0.2, -0.15), -0.95, 6, 2.2, {cut: true}),
+	st(b(36), GH('bk5', b(36) + 0.2, -0.3), -0.95, 6, 2.6, {cut: true}),
+]);
+const CAM_13 = drone([
+	st(b(37), GH('bk1', b(37) + 0.3, -0.12), 0.0, 4, 2.05, {cut: true, creep: 0.2}),
+	st(b(38), GH('bk3', b(38) + 0.3, -0.12), 1.05, 4, 2.05, {cut: true, creep: 0.2}),
+	st(b(39), GH('bk4', b(39) + 0.3, -0.12), -1.05, 4, 2.05, {cut: true, creep: 0.2}),
+	st(b(40), mid(GH('bk5', b(40) + 0.3), GH('bk2', b(40) + 0.3), -0.25), -0.4, 6, 3.8, {cut: true, creep: 0.2}),
+]);
+// 14. back on the street: the bullies laugh at Grandma; she counts down 3, 2, 1 (punch in a little on each)
+const CAM_14 = drone([
+	st(b(41), mid(H('b2', b(41)), H('b3', b(41)), -0.25), 1.25, 8, 3.4, {fov: 50}),
+	st(b(42), H('gma', b(42) + 0.2, -0.3), -0.75, 6, 2.9, {cut: true}),
+	st(b(43), H('gma', b(43) + 0.2, -0.25), -0.55, 4, 2.55, {cut: true}),
+	st(b(44), H('gma', b(44) + 0.2, -0.2), -0.8, 4, 2.25, {cut: true, creep: 0.25}),
+]);
 // 15. DROP: the garage door flies up and the bikes roar out past the lens
-const CAM_15 = [st(DROP, [0, 1.15, GAR.d / 2 - 1.5], 0.42, 2, 8.6, {fov: 56, creep: 0.4})];
-// 16. the road: riding alongside the line, then a low pass
-const bk5Pos = (t: number) => at(BIKES.bk5, t).pos;
-const CAM_16 = [
-	...follow((t) => {
-		const p = bk5Pos(t);
-		return [p[0] + 0.2, 1.1, p[2]];
-	}, b(47), b(49), 0.35, () => 0.9, 6, 4.2, {fov: 54}),
-	st(b(49), [LANE_X, 0.9, -11], -0.35, 2, 6.5, {cut: true, fov: 58, creep: 0.3}),
-];
-// 17. the circle round the bullies (high orbit, then low on their faces with the bikes flying past behind)
-const CAM_17 = [
-	st(b(50), [C[0], 0.9, C[2]], -0.4, 32, 8.5, {fov: 54, drift: -45}),
-	st(b(52), [C[0] + 0.05, 1.15, C[2] + 0.2], yawTo(C, P_RUN), 15, 2.3, {cut: true, drift: 8}),
-	st(b(53), [C[0], 1.0, C[2]], 1.9, 22, 7.0, {cut: true, drift: -40}),
-];
-// 18. the bikes stop in a ring; the bullies scream and run for the lake
-const CAM_18 = [
+const CAM_15 = drone([st(DROP, [0, 1.15, GAR.d / 2 - 1.5], 0.42, 2, 8.6, {fov: 56, creep: 0.4})]);
+// 16. the road: riding alongside the column (locked to it, whole bikes + wheels in frame), then ahead of the leader
+const CAM_16 = seq([
+	[b(47), chase({target: (t) => {
+		const a = at(BIKES.bk4, t).pos;
+		const c = at(BIKES.bk5, t).pos;
+		return [(a[0] + c[0]) / 2, 0.85, (a[2] + c[2]) / 2];
+	}, yawOf: bikeYaw('bk5'), yaw: 1.05, pitch: 9, dist: 6.2, fov: 54})],
+	[b(49), chase({target: bikeP('bk5', 0.9), yawOf: bikeYaw('bk5'), yaw: 0.18, pitch: 5, dist: 6.0, fov: 54})],
+]);
+// 17. the circle round the bullies: a full 360 the other way round to the bikes, then low on their scared faces
+const CAM_17 = seq([
+	[b(50), orbit({target: [C[0], 0.85, C[2]], t0: b(50), dur: b(53) - b(50), yaw0: -0.4, turns: 1, dir: 1, pitch: (u) => 30 - 14 * u, dist: 6.6, fov: 54, ease: 0.15})],
+	[b(53), drone([st(b(53), [C[0] + 0.05, 1.05, C[2] + 0.2], yawTo(C, P_RUN), 18, 2.4, {drift: 8})])],
+]);
+// 18. the bikes stop in a ring; the bullies scream and run for the lake (filmed from the side, nobody runs into the lens)
+const CAM_18 = drone([
 	st(b(54), [C[0], 0.9, C[2]], 0.9, 40, 7.5, {fov: 54, drift: 6}),
-	st(b(55), mid(H('leader', b(55)), H('b3', b(55)), -0.1), yawTo(C, P_RUN), 6, 2.6, {cut: true}),
+	st(b(55), mid(H('leader', b(55)), H('b3', b(55)), -0.3), yawTo(C, P_RUN) + 0.9, 8, 3.6, {cut: true}),
 	st(b(56), [-3.0, 1.0, 3.4], 1.25, 16, 9.0, {cut: true, drift: 4}),
-];
-// 19. the giant cone
-const CAM_19 = [
-	st(b(57), mid(H('kid', b(57)), H('r_bk2', b(57)), -0.15), -0.55, 6, 2.9, {fov: 50}),
-	st(b(58) + 0.25, H('kid', b(58) + 0.5, 0.1), -PI / 2 + 0.3, 6, 2.1, {fly: 0.5}),
+]);
+// 19. the giant cone (side view: biker and boy both in profile)
+const CAM_19 = drone([
+	st(b(57), mid(H('kid', b(57)), H('r_bk2', b(57)), -0.3), -0.55, 8, 3.6, {fov: 50, creep: 0.12}),
 	st(b(59), [4.0, 1.2, 8.6], PI - 0.35, 8, 4.0, {cut: true}),
 	st(b(60), [C[0] + 0.6, 1.1, C[2]], 2.1, 14, 6.5, {cut: true, drift: 6}),
-];
-// 20. Grandma puts her shades on and climbs on the back of the boss's bike
-const CAM_20 = [
-	st(b(61), H('gma', b(61) + 0.4, -0.05), -0.2, 4, 1.7, {fov: 48, creep: 0.2}),
-	st(b(63), mid(seatAt('bk1', b(63)).pos, seatAt('bk1', b(63), true).pos, 0.75), at(BIKES.bk1, b(63)).yaw + 0.35, 8, 3.3, {cut: true, creep: 0.15}),
-];
-// 21. the boss pops a wheelie towards the lens and away we go (last shot)
-const CAM_21 = [
-	st(b(65), [BIKE_STOP.bk1[0] - 0.6, 1.1, BIKE_STOP.bk1[2] - 1.5], PI - 0.35, 6, 5.0, {fov: 52}),
-	...follow((t) => {
-		const p = at(BIKES.bk1, t).pos;
-		return [p[0], 1.15, p[2]];
-	}, b(66), END + 0.2, 0.4, () => PI + 0.12, 4, 4.4, {fov: 52}).map((s, i) => (i === 0 ? {...s, cut: false, fly: 0.5} : s)),
-];
+]);
+// 20. Grandma: the camera swings round her as the shades go on; then she is on the back of the boss's bike
+const CAM_20 = seq([
+	[b(61), orbit({target: (t) => H('gma', t, -0.25), t0: b(61), dur: b(63) - b(61), yaw0: G_ORBIT0, turns: G_TURNS, dir: 1, pitch: 6, dist: (u) => 3.0 - 0.4 * u, fov: 50, ease: 0.2})],
+	[b(63), drone([st(b(63), mid(seatAt('bk1', b(63)).pos, seatAt('bk1', b(63), true).pos, 0.55), at(BIKES.bk1, b(63)).yaw + BIKE_SIDE, 20, 3.7, {creep: 0.15})])],
+]);
+// 21. the boss pops a wheelie and away they go: the camera rides backwards in front of the bike at its speed
+const CAM_21 = chase({target: (t) => {
+	const p = at(BIKES.bk1, t).pos;
+	return [p[0], 1.1, p[2]];
+}, yaw: PI + 0.14, pitch: 5, dist: 4.8, fov: 52});
 
 const SC = (from: number, fn: (t: number) => React.ReactNode) => (c: {f: number}) => fn(from + c.f / FPS);
-const shot = (from: number, cams: Station[], scene: (t: number) => React.ReactNode, o: Partial<Shot> = {}): Shot => ({at: from, fade: 0, cam: [], pose: DR(cams), scene: SC(from, scene), ...o});
-const streetShot = (from: number, to: number, cams: Station[], focus: V3, o: Partial<Shot> = {}) => shot(from, cams, (t) => <Street t={t} focus={focus} st={cams} win={[from, to]} />, o);
+const shot = (from: number, cam: CamFn, scene: (t: number) => React.ReactNode, o: Partial<Shot> = {}): Shot => ({at: from, fade: 0, cam: [], pose: DR(cam), scene: SC(from, scene), ...o});
+const streetShot = (from: number, to: number, cam: CamFn, focus: V3, o: Partial<Shot> = {}) => shot(from, cam, (t) => <Street t={t} focus={focus} cam={cam} win={[from, to]} />, o);
 const shots: Shot[] = [
 	streetShot(0, b(3), CAM_1, [3, 0, 6]),
 	streetShot(b(3), b(6), CAM_2, [4, 0, 7]),
@@ -801,8 +825,8 @@ const shots: Shot[] = [
 	shot(b(33), CAM_12, (t) => <Club t={t} />),
 	shot(b(37), CAM_13, (t) => <Club t={t} />),
 	streetShot(b(41), DROP, CAM_14, [3, 0, 3]),
-	shot(DROP, CAM_15, (t) => <ClubOut t={t} />, {trans: 'flash', fade: 6}),
-	streetShot(b(47), b(50), CAM_16, [-2, 0, -8], {trans: 'whip', fade: 6, dir: 1}),
+	shot(DROP, CAM_15, (t) => <ClubOut t={t} />, {trans: 'flash', fade: 12}),
+	streetShot(b(47), b(50), CAM_16, [-2, 0, -8], {trans: 'whip', fade: 12, dir: 1}),
 	streetShot(b(50), b(54), CAM_17, [0, 0, 1]),
 	streetShot(b(54), b(57), CAM_18, [0, 0, 1]),
 	streetShot(b(57), b(61), CAM_19, [2, 0, 2]),
@@ -879,4 +903,4 @@ export const Gcf: React.FC = () => (
 	</InkFrame>
 );
 // debug: positions for numeric checks (esbuild bundle)
-export const __DBG = {ALL, stateOf, headOf, shots, BIKES, BIKE_STOP, at, droneAt, CAMS: {CAM_1, CAM_2, CAM_3, CAM_4, CAM_5, CAM_6, CAM_7, CAM_8, CAM_9, CAM_10, CAM_14, CAM_16, CAM_17, CAM_18, CAM_19, CAM_20, CAM_21}};
+export const __DBG = {ALL, stateOf, headOf, shots, BIKES, BIKE_STOP, at, droneAt, CAMS: {CAM_1, CAM_2, CAM_3, CAM_4, CAM_5, CAM_6, CAM_7, CAM_8, CAM_9, CAM_10, CAM_11, CAM_14, CAM_16, CAM_17, CAM_18, CAM_19, CAM_20, CAM_21}};

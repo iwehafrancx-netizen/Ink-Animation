@@ -210,9 +210,8 @@ const GROUP: Record<string, {z: number; lag: number}> = {torso: {z: 0.5, lag: 0}
 const resolve = (p: string | Partial<Pose>): Pose => ({...REST, ...(typeof p === 'string' ? POSES[p] ?? {} : p)});
 
 /** Simulates all channels from 0..T at 30 fps (120 Hz substeps). Returns one Pose per frame. */
-export const simulate = (keys: PoseKey[], T: number): Pose[] => {
+export const simulate = (keys: PoseKey[], T: number, fps = 30): Pose[] => {
 	const ks = [...keys].sort((a, b) => a.t - b.t);
-	const fps = 30;
 	const sub = 4;
 	const dt = 1 / (fps * sub);
 	const flat = (p: Pose) => [...p.torso, ...p.head, ...p.la, ...p.ra, ...p.ll, ...p.rl, ...(p.le ?? Z), ...(p.re ?? Z), ...(p.lk ?? Z), ...(p.rk ?? Z), ...(p.waist ?? Z), ...(p.lh ?? REST.lh!), ...(p.rh ?? REST.rh!), ...(p.hw ?? Z), p.rootY];

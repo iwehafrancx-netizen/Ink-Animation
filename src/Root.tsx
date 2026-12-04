@@ -27,7 +27,7 @@ import {RIGTEST_FRAMES, RigTest} from './episodes/rigtest/RigTest';
 import {MODELTEST_FRAMES, ModelTest} from './episodes/modeltest/ModelTest';
 import {NUMBERS_FRAMES, Numbers} from './episodes/numbers/Numbers';
 import {SWAP_FRAMES, Swap} from './episodes/swap/Swap';
-import {GCF_FRAMES, Gcf} from './episodes/gcf/Gcf';
+import {GCF_FPS, GCF_FRAMES, Gcf} from './episodes/gcf/Gcf';
 import {RBTEST_FRAMES, RbTest} from './episodes/rbtest/RbTest';
 import {AVTEST_FRAMES, AvatarTest} from './episodes/inkstory/AvatarTest';
 import {INKSTORY_FRAMES, InkStory} from './episodes/inkstory/InkStory';
@@ -62,10 +62,10 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="AvatarTest" component={AvatarTest} durationInFrames={AVTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Numbers" component={Numbers} durationInFrames={NUMBERS_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Swap" component={Swap} durationInFrames={SWAP_FRAMES} fps={30} width={1080} height={1920} />
-		<Composition id="Gcf" component={Gcf} durationInFrames={GCF_FRAMES} fps={30} width={1080} height={1920} />
+		<Composition id="Gcf" component={Gcf} durationInFrames={GCF_FRAMES} fps={GCF_FPS} width={1080} height={1920} />
 		<Composition id="RbTest" component={RbTest} durationInFrames={RBTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="RbTest2" component={RbTest2} durationInFrames={RBTEST2_FRAMES} fps={30} width={1080} height={1920} />
-t	<Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1080} height={1920} />
+	<Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1080} height={1920} />
 t	<Composition id="ModelTest" component={ModelTest} durationInFrames={MODELTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Town1" component={Town1} durationInFrames={TOWN1_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="Town2" component={Town2} durationInFrames={TOWN2_FRAMES} fps={30} width={1080} height={1920} />

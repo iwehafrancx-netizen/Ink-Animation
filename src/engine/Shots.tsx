@@ -55,7 +55,7 @@ const ShotScene: React.FC<{shot: Shot; dur: number; start: number; tl: Timeline}
 		},
 	};
 	return (
-		<CameraRig keys={shot.pose ? [{...shot.pose((start + f) / 30)}] : shot.cam.map((k) => (k.at !== undefined ? {...k, t: Math.min(1, Math.max(0, (tl.frame(k.at) - start) / Math.max(1, dur - 1)))} : k))} dur={dur} shake={shot.shake}>
+		<CameraRig keys={shot.pose ? [{...shot.pose((start + f) / tl.fps)}] : shot.cam.map((k) => (k.at !== undefined ? {...k, t: Math.min(1, Math.max(0, (tl.frame(k.at) - start) / Math.max(1, dur - 1)))} : k))} dur={dur} shake={shot.shake}>
 			{shot.scene(ctx)}
 		</CameraRig>
 	);

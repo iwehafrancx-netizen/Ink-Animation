@@ -1,5 +1,10 @@
 # Ink Animation: how this channel's videos are made (read before every new episode)
 
+**FIRST read `docs/VIDEO_GUIDE.md` (the master guide, user order Dec 4 2026) and follow its checklist on EVERY video:**
+chase() cameras for anything moving (never chained stations = stop-and-go), 360 orbits where they belong, medium distance
+(people 2.6-3.5 m, never < 2 m), Roblox-size props sticking out of the fist, 60 fps, numeric checks before rendering, and
+WATCH every finished video frame by frame with `bash tools/watch_video.sh` (every frame measured + 36 pictures/s strips).
+
 The user works **from a phone only**: never ask them to use a computer. They send a voiceover
 (+ script text if they have it) in the chat; Claude does everything else and sends the finished
 MP4 back in the chat. Don't re-render finished videos unless asked: apply feedback to the NEXT one.
