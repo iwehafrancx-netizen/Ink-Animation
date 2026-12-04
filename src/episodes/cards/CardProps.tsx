@@ -7,6 +7,7 @@ import * as THREE from 'three';
 import {V3} from '../../engine/roblox/Rbx';
 import {B, ctex, glow, mat, std} from '../town1/Sets';
 import {signTex} from '../gcf/Props';
+import {PH} from '../../engine/real/assets';
 
 const PI = Math.PI;
 export const CARD_W = 0.24;
@@ -161,16 +162,16 @@ export const Fan: React.FC<{cards: CardId[]; spread?: number; p?: V3; r?: V3; s?
 export const BUNDLE: V3 = [0.3, 0.07, 0.14];
 const billTex = () =>
 	ctex('bill100', 512, 240, (c, W, H) => {
-		c.fillStyle = '#9fcf9a';
+		c.fillStyle = '#6f9a68';
 		c.fillRect(0, 0, W, H);
-		c.strokeStyle = '#3e7a45';
+		c.strokeStyle = '#2e5a33';
 		c.lineWidth = 10;
 		c.strokeRect(10, 10, W - 20, H - 20);
-		c.fillStyle = '#cfe8c8';
+		c.fillStyle = '#93b88a';
 		c.beginPath();
 		c.ellipse(W / 2, H / 2, 70, 88, 0, 0, 2 * PI);
 		c.fill();
-		c.fillStyle = '#2f6a38';
+		c.fillStyle = '#1f4a26';
 		c.font = '900 92px Montserrat, Arial, sans-serif';
 		c.textAlign = 'center';
 		c.textBaseline = 'middle';
@@ -179,15 +180,15 @@ const billTex = () =>
 		c.fillText('100', 78, 52);
 		c.fillText('100', W - 78, H - 52);
 	});
-const billMat = () => mat('bill', () => new THREE.MeshStandardMaterial({map: billTex(), roughness: 0.7, side: THREE.DoubleSide}));
+const billMat = () => mat('bill', () => new THREE.MeshStandardMaterial({map: billTex(), roughness: 0.85, side: THREE.DoubleSide}));
 /** a bundle of $100 bills with a paper band (long axis x) */
 export const Bundle: React.FC<{p: V3; yaw?: number; s?: number}> = ({p, yaw = 0, s = 1}) => (
 	<group position={p} rotation={[0, yaw, 0]} scale={s}>
-		<B p={[0, 0, 0]} s={BUNDLE} m={std('#7fb67c', 0.8)} round={0.008} />
+		<B p={[0, 0, 0]} s={BUNDLE} m={std('#557f52', 0.9)} round={0.008} />
 		<mesh position={[0, BUNDLE[1] / 2 + 0.0015, 0]} rotation={[-PI / 2, 0, 0]} material={billMat()}>
 			<planeGeometry args={[BUNDLE[0] * 0.97, BUNDLE[2] * 0.95]} />
 		</mesh>
-		<B p={[0, 0, 0]} s={[0.07, BUNDLE[1] + 0.006, BUNDLE[2] + 0.006]} m={std('#f3eedd', 0.6)} round={0.003} noShadow />
+		<B p={[0, 0, 0]} s={[0.07, BUNDLE[1] + 0.006, BUNDLE[2] + 0.006]} m={std('#d9d2bc', 0.8)} round={0.003} noShadow />
 	</group>
 );
 const billG = new THREE.PlaneGeometry(0.26, 0.12);
@@ -271,24 +272,19 @@ const feltTex = () =>
 		c.arc(W / 2, H / 2, W * 0.36, 0, 2 * PI);
 		c.stroke();
 	});
+/** the real hanging industrial lamp (Poly Haven, CC0) with a glowing bulb, swaying a little */
 const Lamp: React.FC<{t: number}> = ({t}) => {
-	const sw = Math.sin(t * 1.3) * 0.02;
+	const sw = Math.sin(t * 1.3) * 0.012;
 	return (
 		<group position={[0, ROOM.h, 0]} rotation={[sw, 0, sw * 0.6]}>
-			<B p={[0, -0.45, 0]} s={[0.025, 0.9, 0.025]} m={std('#111111', 0.5)} noShadow />
-			<mesh position={[0, -1.05, 0]} material={mat('shade', () => new THREE.MeshStandardMaterial({color: '#1f5a36', roughness: 0.35, metalness: 0.5, side: THREE.DoubleSide}))}>
-				<cylinderGeometry args={[0.12, 0.55, 0.32, 28, 1, true]} />
-			</mesh>
-			<mesh position={[0, -1.2, 0]} rotation={[PI / 2, 0, 0]} material={std('#c9a24a', 0.3, 0.8)}>
-				<torusGeometry args={[0.55, 0.015, 8, 40]} />
-			</mesh>
-			<mesh position={[0, -1.14, 0]} material={glow([3.2, 2.6, 1.7])}>
-				<sphereGeometry args={[0.08, 16, 12]} />
+			<PH id="hanging_industrial_lamp" scale={1.0} shadow={false} />
+			<mesh position={[0, -1.24, 0]} material={glow([3.2, 2.6, 1.7])}>
+				<sphereGeometry args={[0.07, 16, 12]} />
 			</mesh>
 		</group>
 	);
 };
-export const LAMP_Y = ROOM.h - 1.14;
+export const LAMP_Y = ROOM.h - 1.27;
 export const PokerTable: React.FC = () => (
 	<group>
 		<mesh position={[0, FELT_Y - 0.03, 0]} material={mat('felt', () => new THREE.MeshStandardMaterial({map: feltTex(), roughness: 0.95}))} receiveShadow castShadow>
@@ -305,57 +301,9 @@ export const PokerTable: React.FC = () => (
 		</mesh>
 	</group>
 );
-export const SeatChair: React.FC<{p: V3; yaw: number}> = ({p, yaw}) => (
+export const SeatChair: React.FC<{p: V3; yaw: number; boss?: boolean}> = ({p, yaw, boss}) => (
 	<group position={p} rotation={[0, yaw, 0]}>
-		<B p={[0, 0.45, 0]} s={[0.5, 0.07, 0.48]} m={std('#6a1820', 0.8)} round={0.03} />
-		<B p={[0, 0.85, -0.23]} s={[0.5, 0.7, 0.07]} m={std('#6a1820', 0.8)} round={0.03} />
-		{[[-0.2, -0.2], [0.2, -0.2], [-0.2, 0.2], [0.2, 0.2]].map(([a, b]) => (
-			<B key={`${a}${b}`} p={[a, 0.21, b]} s={[0.045, 0.42, 0.045]} m={std('#2a1a10', 0.5)} />
-		))}
-	</group>
-);
-const Bottle: React.FC<{p: V3; c: string; h?: number}> = ({p, c, h = 0.3}) => (
-	<group position={p}>
-		<mesh position={[0, h * 0.35, 0]} material={mat(`bt${c}`, () => new THREE.MeshStandardMaterial({color: c, roughness: 0.1, metalness: 0.1, transparent: true, opacity: 0.85}))}>
-			<cylinderGeometry args={[0.045, 0.045, h * 0.7, 12]} />
-		</mesh>
-		<mesh position={[0, h * 0.82, 0]} material={std(c, 0.2)}>
-			<cylinderGeometry args={[0.015, 0.035, h * 0.3, 10]} />
-		</mesh>
-	</group>
-);
-const Frame: React.FC<{p: V3; yaw: number; w: number; h: number; c: string}> = ({p, yaw, w, h, c}) => (
-	<group position={p} rotation={[0, yaw, 0]}>
-		<B p={[0, 0, 0]} s={[w, h, 0.04]} m={std('#c9a24a', 0.35, 0.7)} noShadow />
-		<B p={[0, 0, 0.022]} s={[w - 0.1, h - 0.1, 0.01]} m={std(c, 0.8)} noShadow />
-	</group>
-);
-const Clock: React.FC<{p: V3; yaw: number; t: number}> = ({p, yaw, t}) => (
-	<group position={p} rotation={[0, yaw, 0]}>
-		<mesh rotation={[PI / 2, 0, 0]} material={std('#f2ead6', 0.5)}>
-			<cylinderGeometry args={[0.24, 0.24, 0.04, 28]} />
-		</mesh>
-		<mesh rotation={[PI / 2, 0, 0]} position={[0, 0, -0.005]} material={std('#3a2414', 0.5)}>
-			<cylinderGeometry args={[0.27, 0.27, 0.035, 28]} />
-		</mesh>
-		<group position={[0, 0, 0.025]} rotation={[0, 0, -t * 0.6]}>
-			<B p={[0, 0.09, 0]} s={[0.012, 0.18, 0.005]} m={std('#111111', 0.5)} noShadow />
-		</group>
-		<group position={[0, 0, 0.03]} rotation={[0, 0, -2.2 - t * 0.05]}>
-			<B p={[0, 0.06, 0]} s={[0.02, 0.12, 0.005]} m={std('#111111', 0.5)} noShadow />
-		</group>
-	</group>
-);
-const Plant: React.FC<{p: V3}> = ({p}) => (
-	<group position={p}>
-		<mesh position={[0, 0.25, 0]} material={std('#7a3a1a', 0.7)}>
-			<cylinderGeometry args={[0.22, 0.17, 0.5, 14]} />
-		</mesh>
-		{Array.from({length: 9}, (_, i) => (
-			<mesh key={i} position={[Math.cos(i * 2.4) * 0.15, 0.75 + (i % 3) * 0.18, Math.sin(i * 2.4) * 0.15]} rotation={[Math.cos(i) * 0.6, i, Math.sin(i) * 0.6]} material={std(i % 2 ? '#2f6a2a' : '#3f8a35', 0.8)}>
-				<sphereGeometry args={[0.2, 10, 8]} />
-			</mesh>
-		))}
+		<PH id={boss ? 'ArmChair_01' : 'gallinera_chair'} position={[0, 0, boss ? -0.12 : -0.08]} scale={boss ? 1.12 : 1.0} />
 	</group>
 );
 /** the closed card room: walls, ceiling, door (opens inward on the -z wall), bar on the -x wall, lamp over the table */
@@ -410,44 +358,63 @@ export const CardRoom: React.FC<{t: number; door?: number}> = ({t, door = 0}) =>
 				<B p={[-3.65, 1.12, 1.3]} s={[0.75, 0.05, 3.1]} m={std('#2a1a10', 0.25, 0.2)} />
 				<B p={[-4.38, 1.4, 1.3]} s={[0.22, 0.04, 3.0]} m={wood()} noShadow />
 				<B p={[-4.38, 1.95, 1.3]} s={[0.22, 0.04, 3.0]} m={wood()} noShadow />
-				{Array.from({length: 22}, (_, i) => (
-					<Bottle key={i} p={[-4.36, i % 2 ? 1.97 : 1.42, -0.1 + (i >> 1) * 0.27]} c={['#6a2a10', '#2a6a3a', '#c8b060', '#3a1a5a', '#8a1a1a', '#c0d8e0'][i % 6]} h={0.26 + (i % 3) * 0.05} />
+				{/* real bottles on both shelves, goblets + a cash register on the counter */}
+				{[[1.42, -0.1], [1.42, 1.0], [1.42, 2.1], [1.97, 0.0], [1.97, 1.2], [1.97, 2.2]].map(([y, z], i) => (
+					<PH key={i} id="wine_bottles_01" position={[-4.36, y + 0.02, z - 0.3]} rotation={[0, PI / 2 + (i % 2 ? PI : 0), 0]} scale={1.15} />
 				))}
+				<PH id="brass_goblets" position={[-3.62, 1.145, 0.55]} rotation={[0, PI / 2, 0]} scale={1.2} />
+				<PH id="CashRegister_01" position={[-3.7, 1.145, 2.45]} rotation={[0, PI / 2, 0]} scale={0.9} />
 				<mesh position={[-4.38, 2.6, 1.3]} rotation={[0, PI / 2, 0]} material={mat('barsign', () => new THREE.MeshBasicMaterial({map: signTex('barsign', ['LUCKY 7'], '#1a0a0a', '#ff4a5a', 512, 160, 'Montserrat', '#ffe0a0'), toneMapped: false}))}>
 					<planeGeometry args={[1.6, 0.5]} />
 				</mesh>
 				{[0.2, 0.9, 1.6, 2.3].map((z) => (
-					<group key={z} position={[-3.05, 0, z]}>
-						<mesh position={[0, 0.38, 0]} material={std('#222222', 0.3, 0.8)}>
-							<cylinderGeometry args={[0.03, 0.12, 0.76, 10]} />
-						</mesh>
-						<mesh position={[0, 0.78, 0]} material={std('#6a1820', 0.7)}>
-							<cylinderGeometry args={[0.18, 0.18, 0.07, 18]} />
-						</mesh>
-					</group>
+					<PH key={z} id="bar_chair_round_01" position={[-3.0, 0, z]} rotation={[0, PI / 2, 0]} scale={1.05} />
 				))}
 			</group>
 			{/* walls: pictures, a clock, sconces, plants, a couch */}
-			<Frame p={[4.47, 1.9, 1.6]} yaw={-PI / 2} w={1.1} h={0.8} c="#2a4a6a" />
-			<Frame p={[4.47, 1.8, -1.8]} yaw={-PI / 2} w={0.8} h={1.0} c="#6a3a2a" />
-			<Frame p={[-1.8, 1.9, 4.47]} yaw={PI} w={1.2} h={0.8} c="#3a5a3a" />
-			<Clock p={[1.9, 2.35, 4.46]} yaw={PI} t={t} />
-			{([[4.45, 2.3, 0, -PI / 2], [-1.0, 2.3, -4.45, 0], [2.6, 2.3, -4.45, 0], [0.4, 2.3, 4.45, PI]] as [number, number, number, number][]).map(([x, y, z, yw], i) => (
+			<PH id="hanging_picture_frame_02" position={[4.48, 1.95, 1.7]} rotation={[0, -PI / 2, 0]} scale={1.5} />
+			<PH id="dartboard" position={[4.48, 1.75, -1.6]} rotation={[0, -PI / 2, 0]} scale={1.2} />
+			<PH id="fancy_picture_frame_01" position={[-1.0, 1.95, 4.48]} rotation={[0, PI, 0]} scale={1.6} />
+			<PH id="vintage_grandfather_clock_01" position={[-2.6, 0, 4.25]} rotation={[0, PI, 0]} scale={1.05} />
+			{([[4.48, 2.25, 0, -PI / 2], [-1.0, 2.25, -4.48, 0], [2.4, 2.25, -4.48, 0], [1.0, 2.25, 4.48, PI], [-4.48, 2.25, -2.0, PI / 2]] as [number, number, number, number][]).map(([x, y, z, yw], i) => (
 				<group key={i} position={[x, y, z]} rotation={[0, yw, 0]}>
-					<B p={[0, 0, 0.05]} s={[0.12, 0.2, 0.1]} m={std('#c9a24a', 0.3, 0.8)} noShadow />
-					<mesh position={[0, 0.12, 0.08]} material={glow([2.4, 1.7, 0.9])}>
-						<sphereGeometry args={[0.06, 12, 10]} />
+					<PH id="industrial_wall_lamp" scale={1.1} shadow={false} />
+					<mesh position={[0, 0.0, 0.09]} material={glow([2.6, 1.8, 0.9])}>
+						<sphereGeometry args={[0.05, 12, 10]} />
 					</mesh>
 				</group>
 			))}
-			<Plant p={[3.8, 0, 3.8]} />
-			<Plant p={[-3.9, 0, -3.8]} />
-			<Plant p={[3.8, 0, -3.8]} />
-			<group position={[2.9, 0, 3.6]} rotation={[0, PI, 0]}>
-				<B p={[0, 0.25, 0]} s={[1.8, 0.5, 0.8]} m={std('#5a1a1a', 0.8)} round={0.06} />
-				<B p={[0, 0.65, -0.32]} s={[1.8, 0.6, 0.18]} m={std('#5a1a1a', 0.8)} round={0.06} />
-			</group>
+			<PH id="potted_plant_01" position={[3.85, 0, 3.85]} scale={1.2} />
+			<PH id="potted_plant_01" position={[-3.85, 0, -3.85]} rotation={[0, 2, 0]} scale={1.2} />
+			<PH id="wine_barrel_01" position={[3.8, 0, -3.8]} />
+			<PH id="brass_candleholders" position={[3.8, 0.872, -3.8]} rotation={[0, -PI / 4, 0]} scale={0.55} />
+			<PH id="sofa_03" position={[2.2, 0, 4.0]} rotation={[0, PI, 0]} scale={0.95} />
+			<PH id="side_table_01" position={[3.95, 0, 1.6]} rotation={[0, -PI / 2, 0]} />
+			<PH id="chess_set" position={[3.95, 0.548, 1.6]} rotation={[0, 0.3, 0]} scale={0.8} />
+			<PH id="wooden_display_shelves_01" position={[-2.4, 0, -4.25]} rotation={[0, PI / 2, 0]} scale={1.1} />
+			<PH id="potted_plant_04" position={[-2.4, 1.15, -4.2]} scale={1.3} />
 			<Lamp t={t} />
 		</group>
 	);
 };
+/** a whisky tumbler: thick glass, amber drink, two ice cubes (Roblox-size: a bit big) */
+export const Whisky: React.FC<{p: V3; level?: number}> = ({p, level = 0.6}) => (
+	<group position={p}>
+		<mesh position={[0, 0.06, 0]} renderOrder={2} material={mat('tumbler', () => new THREE.MeshPhysicalMaterial({color: '#e8f2f6', roughness: 0.05, transparent: true, opacity: 0.32, depthWrite: false}))}>
+			<cylinderGeometry args={[0.065, 0.058, 0.12, 20, 1, true]} />
+		</mesh>
+		<mesh position={[0, 0.006, 0]} material={mat('tumblerb', () => new THREE.MeshPhysicalMaterial({color: '#dfeef2', roughness: 0.05, transparent: true, opacity: 0.6}))}>
+			<cylinderGeometry args={[0.058, 0.058, 0.012, 20]} />
+		</mesh>
+		<mesh position={[0, 0.012 + (0.1 * level) / 2, 0]} material={mat('whisky', () => new THREE.MeshStandardMaterial({color: '#c06a14', roughness: 0.1, transparent: true, opacity: 0.85, emissive: '#3a1a04'}))}>
+			<cylinderGeometry args={[0.057, 0.055, 0.1 * level, 20]} />
+		</mesh>
+		{[[-0.018, 0.3], [0.02, -0.4]].map(([x, r], i) => (
+			<mesh key={i} position={[x, 0.012 + 0.1 * level - 0.006 + i * 0.008, x * 0.6]} rotation={[r, r * 2, 0]} material={mat('ice', () => new THREE.MeshStandardMaterial({color: '#f4fbff', roughness: 0.1, transparent: true, opacity: 0.7}))}>
+				<boxGeometry args={[0.032, 0.032, 0.032]} />
+			</mesh>
+		))}
+	</group>
+);
+/** real props on the felt (Poly Haven, CC0) */
+export const RealProp: React.FC<{id: string; p: V3; yaw?: number; s?: number; r?: V3}> = ({id, p, yaw = 0, s = 1, r}) => <PH id={id} position={p} rotation={r ?? [0, yaw, 0]} scale={s} />;

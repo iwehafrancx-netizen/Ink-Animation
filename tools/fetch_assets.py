@@ -44,6 +44,11 @@ MODELS = [
     "chinese_stool", "chinese_chandelier", "chinese_commode", "carved_wooden_elephant", "ceramic_vase_01",
     # light bulb explainer
     "lightbulb_01", "lightbulb_led", "pull_chain_light_socket", "hanging_industrial_lamp", "modern_ceiling_lamp_01",
+    # card room (Never bet against the quiet guy)
+    "dining_chair_02", "gallinera_chair", "bar_chair_round_01", "wine_bottles_01", "brass_goblets", "cigarette_pack",
+    "cigarette_case", "vintage_grandfather_clock_01", "sofa_03", "potted_plant_01", "potted_plant_04", "fancy_picture_frame_01",
+    "hanging_picture_frame_02", "side_table_01", "chess_set", "wine_barrel_01", "CashRegister_01", "dartboard",
+    "industrial_wall_lamp", "wooden_display_shelves_01", "Ottoman_01", "ArmChair_01", "brass_candleholders",
 ]
 HDRIS = {
     # id: (lighting .hdr resolution, also download tonemapped JPG background)

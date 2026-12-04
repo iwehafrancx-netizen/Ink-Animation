@@ -25,7 +25,7 @@ import {InkFrame} from '../../engine/ink/InkCaption';
 import {B, mat, std, TodLights} from '../town1/Sets';
 import {signTex} from '../gcf/Props';
 import {LakeStreet, SAM_Z} from '../swap/Lake';
-import {Bill, Briefcase, Bundle, BUNDLE, Card, CardId, CardRoom, CASE, Chips, cid, Fan, FELT_Y, LAMP_Y, PokerTable, SeatChair} from './CardProps';
+import {Bill, Briefcase, Bundle, BUNDLE, Card, CardId, CardRoom, CASE, Chips, cid, Fan, FELT_Y, LAMP_Y, PokerTable, RealProp, SeatChair, Whisky} from './CardProps';
 import SETS from './faces.json';
 import FILES from './facefiles.json';
 
@@ -535,6 +535,11 @@ const TableStuff: React.FC<{t: number; cam: CamPose}> = ({t, cam}) => {
 		out.push(<Chips key={`c${pl}`} p={spot(pl, 0.38, 0.4)} n={6 + i} col={['#c41e2a', '#2a5aa8', '#f0c020', '#1a1a1a'][i]} />);
 		out.push(<Chips key={`c2${pl}`} p={spot(pl, 0.5, 0.33)} n={4 + i} col={['#2a5aa8', '#c41e2a', '#1a1a1a', '#f0c020'][i]} />);
 	});
+	// drinks, cigarettes, a cigarette case by the boss (real models)
+	(['hero', 'gary', 'boss', 'pizza'] as Pl[]).forEach((pl, i) => out.push(<Whisky key={`w${pl}`} p={spot(pl, 0.25, 0.27)} level={[0.35, 0.7, 0.55, 0.8][i]} />));
+	out.push(<RealProp key="ccase" id="cigarette_case" p={spot('boss', 0.24, -0.12)} yaw={PI + 0.3} s={1.5} />);
+	out.push(<RealProp key="cpack" id="cigarette_pack" p={spot('gary', 0.26, -0.15)} yaw={-PI / 2 + 0.5} s={1.7} r={[-PI / 2, -PI / 2 + 0.5, 0]} />);
+	out.push(<RealProp key="cpack2" id="cigarette_pack" p={spot('pizza', 0.24, -0.16)} s={1.7} r={[-PI / 2, PI / 2 - 0.3, 0]} />);
 	// the briefcase: up from the floor onto the table, cash jumps in, lid shuts
 	if (t >= tCase - 0.3 && t < tStand) {
 		const u = cl((t - tCase + 0.3) / 0.3);
@@ -598,7 +603,7 @@ const Room: React.FC<{t: number; cam: CamPose; hide?: string[]}> = ({t, cam, hid
 			<PokerTable />
 			{(Object.keys(SEAT) as Pl[]).map((pl) => {
 				const s = SEAT[pl];
-				return <SeatChair key={pl} p={[s.x - Math.sin(s.yaw) * 0.06, 0, s.z - Math.cos(s.yaw) * 0.06]} yaw={s.yaw} />;
+				return <SeatChair key={pl} p={[s.x - Math.sin(s.yaw) * 0.06, 0, s.z - Math.cos(s.yaw) * 0.06]} yaw={s.yaw} boss={pl === 'boss'} />;
 			})}
 			<TableStuff t={t} cam={cam} />
 			<Cast place="ROOM" t={t} hide={hide} />
@@ -648,15 +653,15 @@ const DR = (cam: CamFn) => (t: number): CamPose => {
 };
 /** first person: the camera in front of the hero's eyes */
 const pov = (look: (t: number) => V3, fov = 58, push = 0): CamFn => (t) => {
-	const hd = RH('hero', t, 0.02);
+	const hd = RH('hero', t, 0.06);
 	const lk = look(t);
 	const dx = lk[0] - hd[0];
 	const dz = lk[2] - hd[2];
 	const L = Math.hypot(dx, dz) || 1;
-	const fwd = 0.27 + push * cl((t - tPeek) / 2);
+	const fwd = 0.4 + push * cl((t - tPeek) / 2);
 	return {pos: [hd[0] + (dx / L) * fwd, hd[1], hd[2] + (dz / L) * fwd], look: lk, fov};
 };
-const heroFanP = (t: number): V3 => fwdOf(ROOM.hero, t, 0.46, -0.02, 0.98);
+const heroFanP = (t: number): V3 => fwdOf(ROOM.hero, t, 0.46, -0.02, 0.5);
 // 1. intro: crane down out of the dark onto the table under the lamp
 const CAM_1 = drone([st(0, [0, 0.85, 0], PI / 4 + 0.45, 52, 2.85, {fov: 54}), st(0.15, [0, 1.0, 0], PI / 4, 26, 3.6, {fly: 2.5, fov: 50})]);
 // 2. the deal: one full 360 round the table
@@ -664,20 +669,20 @@ const CAM_2 = orbit({target: C0, t0: tDeal0, dur: tPick - tDeal0, yaw0: PI / 4, 
 // 3. everybody looks at his cards
 const CAM_3 = drone([
 	st(tPick, [0, 1.0, 0], (3 * PI) / 4, 26, 3.6, {fov: 50, drift: 3}),
-	st(j(17), RH('boss', j(17) + 0.3, -0.15), PI - 0.5, 18, 3.0, {cut: true, fov: 30, creep: 0.15}),
-	st(j(19), RH('gary', j(19) + 0.3, -0.15), -PI / 2 - 0.65, 20, 3.0, {cut: true, fov: 30, creep: 0.15}),
+	st(j(17), RH('boss', j(17) + 0.3, -0.15), PI - 0.5, 18, 3.0, {cut: true, fov: 40, creep: 0.15}),
+	st(j(19), RH('gary', j(19) + 0.3, -0.15), -PI / 2 - 0.65, 20, 3.0, {cut: true, fov: 40, creep: 0.15}),
 ]);
 // 4. POV: the hero peeks at his cards ... four aces
 const CAM_4 = pov(heroFanP, 56, 0.04);
 const CAM_5 = drone([
-	st(j(23), RH('hero', j(23) + 0.3, -0.12), 0.55, 18, 3.0, {fov: 30, creep: 0.15}),
-	st(j(24), RH('guard', j(24) + 0.3, -0.15), PI - 1.0, 12, 2.9, {cut: true, fov: 34}),
+	st(j(23), RH('hero', j(23) + 0.3, -0.12), 0.55, 18, 3.0, {fov: 40, creep: 0.15}),
+	st(j(24), RH('guard', j(24) + 0.3, -0.15), PI - 1.0, 12, 2.9, {cut: true, fov: 44}),
 ]);
 // 5. the bets: each player in turn, the cash flying in
 const midP = (a: V3, c: V3, up = 0): V3 => [(a[0] + c[0]) / 2, (a[1] + c[1]) / 2 + up, (a[2] + c[2]) / 2];
 const CAM_6 = drone([
 	st(tGaryBet, midP(RH('gary', tGaryBet), C0, -0.2), -PI / 2 - 0.75, 30, 3.0, {fov: 44, creep: 0.12}),
-	st(tGaryFold, RH('gary', tGaryFold + 0.4, -0.15), -PI / 2 - 0.65, 20, 3.0, {cut: true, fov: 32}),
+	st(tGaryFold, RH('gary', tGaryFold + 0.4, -0.15), -PI / 2 - 0.65, 20, 3.0, {cut: true, fov: 42}),
 	st(tPizzaBet, midP(RH('pizza', tPizzaBet), C0, -0.2), PI / 2 + 0.75, 30, 3.0, {cut: true, fov: 44}),
 	st(tHeroBet, midP(RH('hero', tHeroBet), C0, -0.2), 0.75, 30, 3.0, {cut: true, fov: 44}),
 ]);
@@ -685,35 +690,35 @@ const CAM_6 = drone([
 const CAM_7 = drone([
 	st(tBossAll, midP(RH('boss', tBossAll), C0, -0.25), PI - 0.62, 26, 3.1, {fov: 46, creep: 0.15}),
 	st(tHeroAll, midP(RH('hero', tHeroAll), C0, -0.25), 0.62, 26, 3.1, {cut: true, fov: 46, creep: 0.15}),
-	st(tPizzaFold, RH('pizza', tPizzaFold + 0.3, -0.15), PI / 2 + 0.65, 20, 3.0, {cut: true, fov: 34}),
+	st(tPizzaFold, RH('pizza', tPizzaFold + 0.3, -0.15), PI / 2 + 0.65, 20, 3.0, {cut: true, fov: 44}),
 ]);
 // 7. the stare-down (quiet part): tight faces, POV across the table, a swing from one to the other
 const CAM_8 = drone([
-	st(j(39), RH('boss', j(39) + 0.3, -0.08), PI - 0.32, 12, 3.2, {fov: 22, creep: 0.25, drift: 0.5}),
-	st(j(41), RH('hero', j(41) + 0.3, -0.08), 0.32, 12, 3.2, {cut: true, fov: 22, creep: 0.25, drift: 0.5}),
+	st(j(39), RH('boss', j(39) + 0.3, -0.08), PI - 0.32, 12, 3.2, {fov: 36, creep: 0.25, drift: 0.5}),
+	st(j(41), RH('hero', j(41) + 0.3, -0.08), 0.32, 12, 3.2, {cut: true, fov: 36, creep: 0.25, drift: 0.5}),
 ]);
 const CAM_9 = pov((t) => RH('boss', t, -0.12), 34);
 const CAM_10 = drone([
-	st(j(45), RH('boss', j(45) + 0.3, -0.1), PI - 0.45, 14, 3.1, {fov: 26}),
+	st(j(45), RH('boss', j(45) + 0.3, -0.1), PI - 0.45, 14, 3.1, {fov: 36}),
 	st(j(46), RH('hero', j(46) + 0.3, -0.1), 0.45, 14, 3.1, {fly: 0.55, dir: -1, lift: 1.0}),
 ]);
 // 8. four kings slapped down (from above the hero's shoulder), the boss laughs and reaches for the pot; the hero smirks
 const CAM_11 = drone([
 	st(tSlap, spot('boss', CARDS_FWD, 0, FELT_Y + 0.1), PI, 40, 2.6, {fov: 46, creep: 0.2}),
 	st(j(48), midP(RH('boss', j(48)), C0, 0), PI - 0.5, 20, 3.1, {cut: true, fov: 40, creep: 0.2}),
-	st(tRaise, RH('hero', tRaise + 0.2, -0.05), 0.4, 10, 3.0, {cut: true, fov: 32, creep: 0.3}),
+	st(tRaise, RH('hero', tRaise + 0.2, -0.05), 0.4, 10, 3.0, {cut: true, fov: 42, creep: 0.3}),
 ]);
 // 9. DROP: the aces land (from above the boss's side, the hero behind his cards), the faces
 const CAM_12 = drone([
 	st(DROP, spot('hero', CARDS_FWD, 0, FELT_Y + 0.15), 0.1, 38, 2.7, {fov: 50, creep: 0.25}),
-	st(j(53), RH('boss', j(53) + 0.3, -0.1), PI - 0.4, 14, 3.0, {cut: true, fov: 30}),
-	st(j(54), RH('gary', j(54) + 0.3, -0.15), -PI / 2 - 0.6, 18, 3.0, {cut: true, fov: 32}),
+	st(j(53), RH('boss', j(53) + 0.3, -0.1), PI - 0.4, 14, 3.0, {cut: true, fov: 40}),
+	st(j(54), RH('gary', j(54) + 0.3, -0.15), -PI / 2 - 0.6, 18, 3.0, {cut: true, fov: 42}),
 	st(j(55), midP(RH('pizza', j(55)), RH('guard', j(55)), -0.2), PI / 2 + 0.95, 14, 3.4, {cut: true, fov: 44}),
 ]);
 // 10. the hero pulls the pot, money rains: a swing round the table; shades on
 const CAM_13 = seq([
 	[tPull, orbit({target: (t) => lerpV([0, 0.95, -0.3], RH('hero', t, -0.3), 0.4), t0: tPull, dur: tShades - tPull, yaw0: 0.9, turns: 0.32, dir: -1, pitch: 26, dist: 3.4, fov: 46, ease: 0.2})],
-	[tShades, drone([st(tShades, RH('hero', tShades + 0.3, -0.1), 0.35, 10, 3.0, {fov: 30, creep: 0.2})])],
+	[tShades, drone([st(tShades, RH('hero', tShades + 0.3, -0.1), 0.35, 10, 3.0, {fov: 40, creep: 0.2})])],
 ]);
 // 11. the case
 const CAM_14 = drone([st(tCase, [CASE_P[0] + 0.1, 0.95, CASE_P[2] - 0.05], 0.85, 36, 2.7, {fov: 46, creep: 0.2, drift: 3})]);
