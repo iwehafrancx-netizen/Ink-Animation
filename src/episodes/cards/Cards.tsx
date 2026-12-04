@@ -413,16 +413,16 @@ const ITEMS: Item[] = [];
 const BETS: Record<Pl, number[]> = {
 	gary: [tGaryBet, tGaryBet + 0.27],
 	pizza: [tPizzaBet, tPizzaBet + 0.27],
-	hero: [tHeroBet, tHeroBet + 0.27, ...Array(8).fill(tHeroAll + 0.05)],
-	boss: Array(10).fill(tBossAll + 0.05),
+	hero: [tHeroBet, tHeroBet + 0.27, ...Array(4).fill(tHeroAll + 0.05)],
+	boss: Array(6).fill(tBossAll + 0.05),
 };
 let potN = 0;
 for (const pl of ['gary', 'pizza', 'hero', 'boss'] as Pl[]) {
-	for (let i = 0; i < 10; i++) {
+	for (let i = 0; i < 6; i++) {
 		const col = i % 2;
 		const lev = Math.floor(i / 2);
-		const home = spot(pl, 0.36 + col * 0.15, -0.42, FELT_Y + BUNDLE[1] / 2 + lev * (BUNDLE[1] + 0.003));
-		const level = 9 - i;
+		const home = spot(pl, 0.36 + col * 0.15, -0.5, FELT_Y + BUNDLE[1] / 2 + lev * (BUNDLE[1] + 0.003));
+		const level = 5 - i;
 		const tBet = BETS[pl][level] ?? 99;
 		const all = pl === 'boss' || (pl === 'hero' && level >= 2);
 		let pot: V3 = [0, 0, 0];
@@ -430,7 +430,7 @@ for (const pl of ['gary', 'pizza', 'hero', 'boss'] as Pl[]) {
 		if (tBet < 99 && all) {
 			// the whole stack slides in as a block, keeping its shape
 			const off = pl === 'boss' ? [0, 0.27] : [0, -0.27];
-			const base = spot(pl, 0.36 + 0.075, -0.42, 0);
+			const base = spot(pl, 0.36 + 0.075, -0.5, 0);
 			pot = [home[0] - base[0] + off[0], home[1], home[2] - base[2] + off[1]];
 			potYaw = yawOf(pl);
 		} else if (tBet < 99) {
@@ -562,7 +562,7 @@ const TableStuff: React.FC<{t: number; cam: CamPose}> = ({t, cam}) => {
 // ---------------------------------------------------------------- places
 const Post: React.FC<{dim?: boolean}> = ({dim}) => (
 	<EffectComposer multisampling={4}>
-		<Bloom intensity={dim ? 0.8 : 0.55} luminanceThreshold={0.8} luminanceSmoothing={0.15} mipmapBlur />
+		<Bloom intensity={dim ? 0.6 : 0.55} luminanceThreshold={dim ? 0.92 : 0.8} luminanceSmoothing={0.15} mipmapBlur />
 		<HueSaturation saturation={0.18} />
 		<Vignette offset={0.3} darkness={dim ? 0.5 : 0.42} />
 		<ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
@@ -584,17 +584,44 @@ const RoomLights: React.FC<{t: number}> = ({t}) => {
 		<>
 			<color attach="background" args={['#120c08']} />
 			<primitive object={target} />
-			<hemisphereLight args={['#ffd9b0', '#3a2414', 0.55]} />
-			<ambientLight intensity={0.32} color="#ffcf9a" />
-			<spotLight position={[0, LAMP_Y, 0]} target={target} angle={1.0} penumbra={0.55} intensity={16 + flash * 20} decay={2} distance={0} color="#ffe2b0" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-normalBias={0.02} shadow-radius={4} />
+			<hemisphereLight args={['#ffd9b0', '#3a2414', 0.95]} />
+			<ambientLight intensity={0.45} color="#ffcf9a" />
+			<spotLight position={[0, LAMP_Y, 0]} target={target} angle={1.0} penumbra={0.55} intensity={9 + flash * 16} decay={2} distance={0} color="#ffe2b0" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-normalBias={0.02} shadow-radius={4} />
 			<pointLight position={[0, 2.6, 2.2]} intensity={2.2} distance={7} decay={1.6} color="#ffb070" />
 			<pointLight position={[0, 2.6, -2.2]} intensity={2.2} distance={7} decay={1.6} color="#ffb070" />
 			<pointLight position={[-3.6, 2.4, 1.3]} intensity={2.5} distance={4} decay={1.6} color="#ff6a5a" />
 			<pointLight position={[3.0, 2.2, 0]} intensity={1.6} distance={6} decay={1.6} color="#ffc890" />
+			{([[4.2, 2.2, 0], [-1.0, 2.2, -4.2], [2.4, 2.2, -4.2], [1.0, 2.2, 4.2], [-4.2, 2.2, -2.0]] as V3[]).map((q, i) => (
+				<pointLight key={i} position={q} intensity={1.8} distance={5} decay={1.6} color="#ffb870" />
+			))}
 		</>
 	);
 };
-const Room: React.FC<{t: number; cam: CamPose; hide?: string[]}> = ({t, cam, hide}) => {
+const SKIN = '#e8b07a';
+const SLEEVE = '#2f9a3e';
+/** first person: the hero's own Roblox hands holding his cards, fixed in front of the lens */
+const PovHands: React.FC<{t: number; cam: CamPose; low?: boolean}> = ({t, cam, low}) => {
+	const q = React.useMemo(() => {
+		const m = new THREE.Matrix4().lookAt(new THREE.Vector3(...cam.pos), new THREE.Vector3(...cam.look), new THREE.Vector3(0, 1, 0));
+		return new THREE.Quaternion().setFromRotationMatrix(m);
+	}, [cam.pos[0], cam.pos[1], cam.pos[2], cam.look[0], cam.look[1], cam.look[2]]);
+	const bob = Math.sin(t * 2.1) * 0.004;
+	const fp: V3 = low ? [0.07, -0.25 + bob, -0.5] : [0.03, -0.17 + bob, -0.46];
+	return (
+		<group position={cam.pos} quaternion={q}>
+			<group position={fp} rotation={[low ? -0.5 : -0.3, 0.05, -0.12]}>
+				<Fan cards={HANDS.hero} spread={fanSpread(t)} s={0.62} />
+				{/* right hand holding the bottom of the fan, sleeve going back out of the frame */}
+				<B p={[0.03, 0.0, -0.02]} s={[0.085, 0.085, 0.085]} m={std(SKIN, 0.7)} round={0.012} />
+				<B p={[0.08, -0.12, 0.12]} s={[0.1, 0.1, 0.3]} r={[0.6, 0.3, 0]} m={std(SLEEVE, 0.85)} round={0.015} />
+				{/* left thumb pushing the cards open */}
+				<B p={[-0.1, 0.05, -0.015]} s={[0.075, 0.075, 0.075]} m={std(SKIN, 0.7)} round={0.012} />
+				<B p={[-0.16, -0.08, 0.12]} s={[0.09, 0.09, 0.3]} r={[0.6, -0.4, 0]} m={std(SLEEVE, 0.85)} round={0.015} />
+			</group>
+		</group>
+	);
+};
+const Room: React.FC<{t: number; cam: CamPose; hide?: string[]; pov?: 'fan' | 'low'}> = ({t, cam, hide, pov}) => {
 	const door = sm((t - (tStreet - 1.0)) / 0.5);
 	return (
 		<>
@@ -607,6 +634,7 @@ const Room: React.FC<{t: number; cam: CamPose; hide?: string[]}> = ({t, cam, hid
 			})}
 			<TableStuff t={t} cam={cam} />
 			<Cast place="ROOM" t={t} hide={hide} />
+			{pov && <PovHands t={t} cam={cam} low={pov === 'low'} />}
 			<Post dim />
 		</>
 	);
@@ -624,7 +652,8 @@ const Street: React.FC<{t: number; focus: V3}> = ({t, focus}) => {
 					<planeGeometry args={[2.6, 1.3]} />
 				</mesh>
 			</group>
-			<pointLight position={[h[0] - 1.2, 2.6, h[2] + 1.0]} intensity={4} distance={7} decay={1.6} color="#cfd8ff" />
+			<pointLight position={[h[0] - 1.6, 2.2, h[2] + 1.6]} intensity={9} distance={8} decay={1.5} color="#d8e0ff" />
+			<pointLight position={[h[0] - 2.2, 1.6, h[2] - 0.5]} intensity={5} distance={7} decay={1.5} color="#ffd8a8" />
 			<Cast place="STREET" t={t} />
 			<Post />
 		</>
@@ -658,12 +687,11 @@ const pov = (look: (t: number) => V3, fov = 58, push = 0): CamFn => (t) => {
 	const dx = lk[0] - hd[0];
 	const dz = lk[2] - hd[2];
 	const L = Math.hypot(dx, dz) || 1;
-	const fwd = 0.4 + push * cl((t - tPeek) / 2);
+	const fwd = 0.08 + push * cl((t - tPeek) / 2);
 	return {pos: [hd[0] + (dx / L) * fwd, hd[1], hd[2] + (dz / L) * fwd], look: lk, fov};
 };
-const heroFanP = (t: number): V3 => fwdOf(ROOM.hero, t, 0.46, -0.02, 0.5);
 // 1. intro: crane down out of the dark onto the table under the lamp
-const CAM_1 = drone([st(0, [0, 0.85, 0], PI / 4 + 0.45, 52, 2.85, {fov: 54}), st(0.15, [0, 1.0, 0], PI / 4, 26, 3.6, {fly: 2.5, fov: 50})]);
+const CAM_1 = drone([st(0, [-1.2, 1.1, 0.9], (3 * PI) / 4 - 0.15, 14, 4.6, {fov: 56}), st(0.25, [0, 1.0, 0], PI / 4, 26, 3.6, {fly: 2.4, fov: 50, dir: -1, lift: 0.4})]);
 // 2. the deal: one full 360 round the table
 const CAM_2 = orbit({target: C0, t0: tDeal0, dur: tPick - tDeal0, yaw0: PI / 4, turns: 1, dir: 1, pitch: 38, dist: 3.5, fov: 50, ease: 0.25});
 // 3. everybody looks at his cards
@@ -673,7 +701,7 @@ const CAM_3 = drone([
 	st(j(19), RH('gary', j(19) + 0.3, -0.15), -PI / 2 - 0.65, 20, 3.0, {cut: true, fov: 40, creep: 0.15}),
 ]);
 // 4. POV: the hero peeks at his cards ... four aces
-const CAM_4 = pov(heroFanP, 56, 0.04);
+const CAM_4 = pov((t) => lerpV(spot('hero', 0.55, 0, FELT_Y), RH('boss', t, -0.3), 0.25), 56, 0.04);
 const CAM_5 = drone([
 	st(j(23), RH('hero', j(23) + 0.3, -0.12), 0.55, 18, 3.0, {fov: 40, creep: 0.15}),
 	st(j(24), RH('guard', j(24) + 0.3, -0.15), PI - 1.0, 12, 2.9, {cut: true, fov: 44}),
@@ -694,8 +722,8 @@ const CAM_7 = drone([
 ]);
 // 7. the stare-down (quiet part): tight faces, POV across the table, a swing from one to the other
 const CAM_8 = drone([
-	st(j(39), RH('boss', j(39) + 0.3, -0.08), PI - 0.32, 12, 3.2, {fov: 36, creep: 0.25, drift: 0.5}),
-	st(j(41), RH('hero', j(41) + 0.3, -0.08), 0.32, 12, 3.2, {cut: true, fov: 36, creep: 0.25, drift: 0.5}),
+	st(j(39), RH('boss', j(39) + 0.3, -0.12), PI - 0.32, 12, 3.4, {fov: 42, creep: 0.2, drift: 0.5}),
+	st(j(41), RH('hero', j(41) + 0.3, -0.12), 0.32, 12, 3.4, {cut: true, fov: 42, creep: 0.2, drift: 0.5}),
 ]);
 const CAM_9 = pov((t) => RH('boss', t, -0.12), 34);
 const CAM_10 = drone([
@@ -725,8 +753,8 @@ const CAM_14 = drone([st(tCase, [CASE_P[0] + 0.1, 0.95, CASE_P[2] - 0.05], 0.85,
 // 12. he stands up and walks to the door (side view, locked to him)
 const CAM_15 = chase({target: (t) => {
 	const s = stateOf(ROOM.hero, t).pos;
-	return [s[0], 1.05, s[2]];
-}, yaw: PI / 2 - 0.2, pitch: 8, dist: 3.1, fov: 44, smooth: 0.4});
+	return [s[0], 1.05, Math.max(-3.2, s[2])];
+}, yaw: PI / 2 + 0.3, pitch: 8, dist: 2.9, fov: 46, smooth: 0.4});
 // 13. outside at night: in front of him, then a full 360 round him, then the door
 const heroSt = (t: number): V3 => {
 	const p = stateOf(STREET.hero, t).pos;
@@ -735,25 +763,25 @@ const heroSt = (t: number): V3 => {
 const CAM_16 = chase({target: heroSt, yaw: 0.35, pitch: 8, dist: 3.3, fov: 46, smooth: 0.4});
 const CAM_17 = orbit({target: heroSt, t0: j(78), dur: tTurnPath - j(78), yaw0: 0.35, turns: 1, dir: -1, pitch: 12, dist: 3.3, fov: 46, ease: 0.15});
 const CAM_18 = drone([
-	st(tTurnPath, [7.0, 1.1, SAM_Z], -PI / 2 + 0.75, 10, 5.0, {fov: 46, creep: 0.12}),
-	st(tLook - 0.15, headOf('STREET', 'hero', tLook + 0.3, -0.2), -PI / 2 + 0.2, 6, 3.0, {cut: true, fov: 36, creep: 0.25}),
+	st(tTurnPath, [7.0, 1.1, SAM_Z], -PI / 2 + 1.05, 10, 4.6, {fov: 48, creep: 0.12}),
+	st(tLook - 0.15, headOf('STREET', 'hero', tLook + 0.3, -0.35), -PI / 2 + 0.25, 6, 3.2, {cut: true, fov: 44, creep: 0.2}),
 	st(tIn + 0.2, [9.4, 1.2, SAM_Z], -PI / 2 + 0.3, 8, 4.4, {cut: true, fov: 44, creep: 0.1}),
 ]);
 
 const SC = (from: number, fn: (t: number) => React.ReactNode) => (c: {f: number}) => fn(from + c.f / FPS);
 const shot = (from: number, cam: CamFn, scene: (t: number) => React.ReactNode, o: Partial<Shot> = {}): Shot => ({at: from, fade: 0, cam: [], pose: DR(cam), scene: SC(from, scene), ...o});
-const roomShot = (from: number, cam: CamFn, o: Partial<Shot> = {}, hide?: string[]) => shot(from, cam, (t) => <Room t={t} cam={DR(cam)(t)} hide={hide} />, o);
+const roomShot = (from: number, cam: CamFn, o: Partial<Shot> = {}, hide?: string[], pv?: 'fan' | 'low') => shot(from, cam, (t) => <Room t={t} cam={DR(cam)(t)} hide={hide} pov={pv} />, o);
 const streetShot = (from: number, cam: CamFn, focus: V3, o: Partial<Shot> = {}) => shot(from, cam, (t) => <Street t={t} focus={focus} />, o);
 const shots: Shot[] = [
 	roomShot(0, CAM_1, {fade: 20}),
 	roomShot(tDeal0, CAM_2),
 	roomShot(tPick, CAM_3),
-	roomShot(tPeek, CAM_4),
+	roomShot(tPeek, CAM_4, {}, ['hero'], 'fan'),
 	roomShot(j(23), CAM_5),
 	roomShot(tGaryBet, CAM_6),
 	roomShot(tBossAll, CAM_7),
 	roomShot(j(39), CAM_8),
-	roomShot(j(43), CAM_9),
+	roomShot(j(43), CAM_9, {}, ['hero'], 'low'),
 	roomShot(j(45), CAM_10),
 	roomShot(tSlap, CAM_11),
 	roomShot(DROP, CAM_12, {trans: 'flash', fade: 10}),
