@@ -762,7 +762,7 @@ const heroSt = (t: number): V3 => {
 };
 const CAM_16 = chase({target: heroSt, yaw: 0.35, pitch: 8, dist: 3.3, fov: 46, smooth: 0.4});
 const CAM_17 = orbit({target: heroSt, t0: j(78), dur: tTurnPath - j(78), yaw0: 0.35, turns: 1, dir: -1, pitch: 12, dist: 3.3, fov: 46, ease: 0.15});
-const CAM_18 = seq([[tTurnPath, chase({target: heroSt, yaw: -PI / 2 + 0.95, pitch: 9, dist: 3.6, fov: 48, smooth: 0.5})], [tLook - 0.15, drone([
+const CAM_18 = seq([[tTurnPath, chase({target: heroSt, yaw: 0.12, pitch: 9, dist: 3.4, fov: 48, smooth: 0.5})], [tLook - 0.15, drone([
 	st(tLook - 0.15, headOf('STREET', 'hero', tLook + 0.3, -0.35), -PI / 2 + 0.25, 6, 3.2, {fov: 44, creep: 0.2}),
 	st(tIn + 0.2, [9.4, 1.2, SAM_Z], -PI / 2 + 0.3, 8, 4.4, {cut: true, fov: 44, creep: 0.1}),
 ])]]);
