@@ -698,7 +698,7 @@ const CAM_2 = orbit({target: C0, t0: tDeal0, dur: tPick - tDeal0, yaw0: PI / 4, 
 const CAM_3 = drone([
 	st(tPick, [0, 1.0, 0], (3 * PI) / 4, 26, 3.6, {fov: 50, drift: 3}),
 	st(j(17), RH('boss', j(17) + 0.3, -0.15), PI - 0.5, 18, 3.0, {cut: true, fov: 40, creep: 0.15}),
-	st(j(19), RH('gary', j(19) + 0.3, -0.15), -PI / 2 - 0.65, 20, 3.0, {cut: true, fov: 40, creep: 0.15}),
+	st(j(19), RH('gary', j(19) + 0.3, -0.15), -PI / 2 - 0.4, 34, 3.0, {cut: true, fov: 42, creep: 0.15}),
 ]);
 // 4. POV: the hero peeks at his cards ... four aces
 const CAM_4 = pov((t) => lerpV(spot('hero', 0.55, 0, FELT_Y), RH('boss', t, -0.3), 0.25), 56, 0.04);
@@ -710,7 +710,7 @@ const CAM_5 = drone([
 const midP = (a: V3, c: V3, up = 0): V3 => [(a[0] + c[0]) / 2, (a[1] + c[1]) / 2 + up, (a[2] + c[2]) / 2];
 const CAM_6 = drone([
 	st(tGaryBet, midP(RH('gary', tGaryBet), C0, -0.2), -PI / 2 - 0.75, 30, 3.0, {fov: 44, creep: 0.12}),
-	st(tGaryFold, RH('gary', tGaryFold + 0.4, -0.15), -PI / 2 - 0.65, 20, 3.0, {cut: true, fov: 42}),
+	st(tGaryFold, RH('gary', tGaryFold + 0.4, -0.15), -PI / 2 - 0.4, 34, 3.0, {cut: true, fov: 42}),
 	st(tPizzaBet, midP(RH('pizza', tPizzaBet), C0, -0.2), PI / 2 + 0.75, 30, 3.0, {cut: true, fov: 44}),
 	st(tHeroBet, midP(RH('hero', tHeroBet), C0, -0.2), 0.75, 30, 3.0, {cut: true, fov: 44}),
 ]);
@@ -718,7 +718,7 @@ const CAM_6 = drone([
 const CAM_7 = drone([
 	st(tBossAll, midP(RH('boss', tBossAll), C0, -0.25), PI - 0.62, 26, 3.1, {fov: 46, creep: 0.15}),
 	st(tHeroAll, midP(RH('hero', tHeroAll), C0, -0.25), 0.62, 26, 3.1, {cut: true, fov: 46, creep: 0.15}),
-	st(tPizzaFold, RH('pizza', tPizzaFold + 0.3, -0.15), PI / 2 + 0.65, 20, 3.0, {cut: true, fov: 44}),
+	st(tPizzaFold, RH('pizza', tPizzaFold + 0.3, -0.15), PI / 2 + 0.4, 34, 3.0, {cut: true, fov: 44}),
 ]);
 // 7. the stare-down (quiet part): tight faces, POV across the table, a swing from one to the other
 const CAM_8 = drone([
@@ -740,12 +740,12 @@ const CAM_11 = drone([
 const CAM_12 = drone([
 	st(DROP, spot('hero', CARDS_FWD, 0, FELT_Y + 0.15), 0.1, 38, 2.7, {fov: 50, creep: 0.25}),
 	st(j(53), RH('boss', j(53) + 0.3, -0.1), PI - 0.4, 14, 3.0, {cut: true, fov: 40}),
-	st(j(54), RH('gary', j(54) + 0.3, -0.15), -PI / 2 - 0.6, 18, 3.0, {cut: true, fov: 42}),
+	st(j(54), RH('gary', j(54) + 0.3, -0.15), -PI / 2 - 0.4, 34, 3.0, {cut: true, fov: 42}),
 	st(j(55), midP(RH('pizza', j(55)), RH('guard', j(55)), -0.2), PI / 2 + 0.95, 14, 3.4, {cut: true, fov: 44}),
 ]);
 // 10. the hero pulls the pot, money rains: a swing round the table; shades on
 const CAM_13 = seq([
-	[tPull, orbit({target: (t) => lerpV([0, 0.95, -0.3], RH('hero', t, -0.3), 0.4), t0: tPull, dur: tShades - tPull, yaw0: 0.9, turns: 0.32, dir: -1, pitch: 26, dist: 3.4, fov: 46, ease: 0.2})],
+	[tPull, orbit({target: (t) => lerpV([0, 0.95, -0.3], RH('hero', t, -0.3), 0.4), t0: tPull, dur: tShades - tPull, yaw0: 0.9, turns: 0.32, dir: -1, pitch: 36, dist: 3.3, fov: 46, ease: 0.2})],
 	[tShades, drone([st(tShades, RH('hero', tShades + 0.3, -0.1), 0.35, 10, 3.0, {fov: 40, creep: 0.2})])],
 ]);
 // 11. the case
@@ -762,11 +762,10 @@ const heroSt = (t: number): V3 => {
 };
 const CAM_16 = chase({target: heroSt, yaw: 0.35, pitch: 8, dist: 3.3, fov: 46, smooth: 0.4});
 const CAM_17 = orbit({target: heroSt, t0: j(78), dur: tTurnPath - j(78), yaw0: 0.35, turns: 1, dir: -1, pitch: 12, dist: 3.3, fov: 46, ease: 0.15});
-const CAM_18 = drone([
-	st(tTurnPath, [7.0, 1.1, SAM_Z], -PI / 2 + 1.05, 10, 4.6, {fov: 48, creep: 0.12}),
-	st(tLook - 0.15, headOf('STREET', 'hero', tLook + 0.3, -0.35), -PI / 2 + 0.25, 6, 3.2, {cut: true, fov: 44, creep: 0.2}),
+const CAM_18 = seq([[tTurnPath, chase({target: heroSt, yaw: -PI / 2 + 0.95, pitch: 9, dist: 3.6, fov: 48, smooth: 0.5})], [tLook - 0.15, drone([
+	st(tLook - 0.15, headOf('STREET', 'hero', tLook + 0.3, -0.35), -PI / 2 + 0.25, 6, 3.2, {fov: 44, creep: 0.2}),
 	st(tIn + 0.2, [9.4, 1.2, SAM_Z], -PI / 2 + 0.3, 8, 4.4, {cut: true, fov: 44, creep: 0.1}),
-]);
+])]]);
 
 const SC = (from: number, fn: (t: number) => React.ReactNode) => (c: {f: number}) => fn(from + c.f / FPS);
 const shot = (from: number, cam: CamFn, scene: (t: number) => React.ReactNode, o: Partial<Shot> = {}): Shot => ({at: from, fade: 0, cam: [], pose: DR(cam), scene: SC(from, scene), ...o});
