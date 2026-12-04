@@ -852,7 +852,7 @@ const CAM_1 = drone([st(0, [0.4, 1.2, -3.7], 0.72, 8, 4.4, {fov: 54, creep: 0.12
 const CAM_2 = chase({target: heroR, yaw: -0.35, pitch: 12, dist: 3.5, fov: 50, smooth: 0.35});
 // 3. he sits, the boss shuffles and deals: one slow 360 round the big table
 const CAM_3 = seq([
-	[tDeal0 - 0.1, orbit({target: [0, 0.85, 0], t0: tDeal0 - 0.1, dur: tPick - tDeal0 + 0.1, yaw0: PI / 4, turns: 1, dir: 1, pitch: 36, dist: 4.0, fov: 52, ease: 0.3})],
+	[tDeal0 - 0.1, orbit({target: [0, 0.85, 0], t0: tDeal0 - 0.1, dur: tPick - tDeal0 + 0.1, yaw0: PI / 4, turns: 1, dir: 1, pitch: 38, dist: 2.6, fov: 54, ease: 0.3})],
 ]);
 // 4. cards up: the boss looks, then the hero's POV (closed cards, angry men across)
 const CAM_4 = drone([faceCam('boss', tPick, -0.4, 12, 3.2, 38)]);
@@ -864,7 +864,7 @@ const CAM_6 = drone([betCam('army', tBet1.army - 0.05, false), betCam('navy', tB
 const CAM_7 = drone([st(tBossAll - 0.15, midP(RH('boss', tBossAll), C0, -0.3), PI + 0.62, 18, 3.2, {fov: 44, creep: 0.2})]);
 const CAM_8 = drone([betCam('army', tArmyAll - 0.1, false, 0.62)]);
 // 7. the navy man sweats ... and pushes it all in
-const CAM_9 = drone([faceCam('navy', 16.1, 0.3, 8, 3.3, 34, {creep: 0.35})]);
+const CAM_9 = drone([faceCam('navy', 16.1, 0.3, -3, 3.3, 34, {creep: 0.35})]);
 const CAM_10 = drone([betCam('navy', tNavyAll - 0.1, false, -0.62)]);
 // 8. the hero: one hand, calm
 const CAM_11 = drone([st(tHeroAll - 0.1, midP(RH('hero', tHeroAll), C0, -0.3), 0.62, 16, 3.1, {fov: 44, creep: 0.2})]);
@@ -872,14 +872,14 @@ const CAM_11 = drone([st(tHeroAll - 0.1, midP(RH('hero', tHeroAll), C0, -0.3), 0
 const CAM_12 = drone([
 	faceCam('boss', 18.7, 0.3, 10, 3.2, 36),
 	faceCam('army', 19.6, -0.35, 10, 3.2, 36, {cut: true}),
-	faceCam('navy', 20.5, 0.35, 8, 3.2, 34, {cut: true}),
+	faceCam('navy', 20.5, 0.35, -3, 3.2, 34, {cut: true}),
 	faceCam('hero', 21.4, -0.3, 10, 3.2, 36, {cut: true}),
 ]);
 const CAM_13 = pov((t) => RH('boss', t, -0.1), 32);
 const CAM_14 = orbit({target: [0, 0.95, 0], t0: 23.2, dur: tNavyShow - 23.2, yaw0: PI / 2 + 0.7, turns: 0.06, dir: -1, pitch: 26, dist: 4.4, fov: 46, ease: 0.1});
 // 10. the show: three nines, full house, four kings (boss laughs, reaches for the pot), the hero raises his hand
 const showCam = (pl: Pl, t: number, cut: boolean) => st(t, spot(pl, CARDS_FWD + 0.05, 0, FELT_Y + 0.1), yawOf(pl) + 0.35, 58, 2.5, {fov: 50, creep: 0.2, cut});
-const CAM_15 = drone([showCam('navy', tNavyShow - 0.1, false), faceCam('navy', tNavyShow + 0.65, 0.3, 10, 3.2, 38, {cut: true}), showCam('army', tArmyShow - 0.15, true), faceCam('army', tArmyShow + 0.65, -0.3, 10, 3.2, 38, {cut: true})]);
+const CAM_15 = drone([showCam('navy', tNavyShow - 0.1, false), faceCam('navy', tNavyShow + 0.65, 0.3, -2, 3.2, 38, {cut: true}), showCam('army', tArmyShow - 0.15, true), faceCam('army', tArmyShow + 0.65, -0.3, 10, 3.2, 38, {cut: true})]);
 const CAM_16 = drone([
 	st(tBossShow - 0.2, spot('boss', CARDS_FWD + 0.05, 0, FELT_Y + 0.1), PI + 0.35, 58, 2.5, {fov: 48, creep: 0.2}),
 	faceCam('boss', tBossShow + 0.6, -0.25, 12, 3.1, 38, {cut: true}),
@@ -901,7 +901,7 @@ const CAM_20 = (t: number): CamPose => {
 	const h = heroR(t);
 	const a = heroR(t - 0.15);
 	const b = heroR(t + 0.15);
-	return {pos: [2.3, 1.6, -4.15], look: [(h[0] + a[0] + b[0]) / 3, 1.15, (h[2] + a[2] + b[2]) / 3], fov: 50};
+	return {pos: [3.3, 1.75, -3.9], look: [(h[0] + a[0] + b[0]) / 3, 1.15, (h[2] + a[2] + b[2]) / 3], fov: 50};
 };
 // 13. outside: out of the door to the car, the door opens, he gets in, lights, gone
 // he walks out of the door TOWARD the camera (face seen), the car waits on the right

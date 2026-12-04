@@ -60,6 +60,8 @@ const build = (scene: THREE.Group): Built => {
 				tail.push(s);
 			}
 		}
+		// the white leather/plastic cabin glared at night: make it a dark, rich interior
+		if (/^(Interior_light|Interior_dark|Leather|Carpet)$/.test(n)) s.color.multiplyScalar(n === 'Interior_light' ? 0.18 : 0.45);
 		if (n === 'metal_chrome') {
 			s.metalness = 1;
 			s.roughness = 0.12;
