@@ -285,16 +285,16 @@ const Lamp: React.FC<{t: number}> = ({t}) => {
 	);
 };
 export const LAMP_Y = ROOM.h - 1.27;
-export const PokerTable: React.FC = () => (
+export const PokerTable: React.FC<{r?: number}> = ({r = TABLE_R}) => (
 	<group>
 		<mesh position={[0, FELT_Y - 0.03, 0]} material={mat('felt', () => new THREE.MeshStandardMaterial({map: feltTex(), roughness: 0.95}))} receiveShadow castShadow>
-			<cylinderGeometry args={[TABLE_R, TABLE_R, 0.06, 48]} />
+			<cylinderGeometry args={[r, r, 0.06, 64]} />
 		</mesh>
 		<mesh position={[0, FELT_Y - 0.01, 0]} rotation={[PI / 2, 0, 0]} material={std('#5a3018', 0.4)} castShadow>
-			<torusGeometry args={[TABLE_R + 0.02, 0.055, 10, 56]} />
+			<torusGeometry args={[r + 0.02, 0.055, 10, 72]} />
 		</mesh>
 		<mesh position={[0, 0.38, 0]} material={wood()} castShadow>
-			<cylinderGeometry args={[0.12, 0.16, 0.76, 14]} />
+			<cylinderGeometry args={[0.12 * Math.max(1, r), 0.16 * Math.max(1, r), 0.76, 14]} />
 		</mesh>
 		<mesh position={[0, 0.03, 0]} material={wood()} receiveShadow castShadow>
 			<cylinderGeometry args={[0.55, 0.6, 0.06, 24]} />
@@ -307,7 +307,7 @@ export const SeatChair: React.FC<{p: V3; yaw: number; boss?: boolean}> = ({p, ya
 	</group>
 );
 /** the closed card room: walls, ceiling, door (opens inward on the -z wall), bar on the -x wall, lamp over the table */
-export const CardRoom: React.FC<{t: number; door?: number}> = ({t, door = 0}) => {
+export const CardRoom: React.FC<{t: number; door?: number; rug?: number}> = ({t, door = 0, rug = 2.5}) => {
 	const {w, d, h, doorX, doorW, doorH} = ROOM;
 	const wm = mat('cwallm', () => new THREE.MeshStandardMaterial({map: wallTex(), roughness: 0.9}));
 	const trim = std('#4a2c1a', 0.6);
@@ -319,10 +319,10 @@ export const CardRoom: React.FC<{t: number; door?: number}> = ({t, door = 0}) =>
 				<planeGeometry args={[w, d]} />
 			</mesh>
 			<mesh position={[0, 0.006, 0]} rotation={[-PI / 2, 0, 0]} receiveShadow material={std('#5a171d', 0.95)}>
-				<circleGeometry args={[2.5, 48]} />
+				<circleGeometry args={[rug, 64]} />
 			</mesh>
 			<mesh position={[0, 0.007, 0]} rotation={[-PI / 2, 0, 0]} receiveShadow material={std('#c9a24a', 0.8)}>
-				<ringGeometry args={[2.3, 2.38, 48]} />
+				<ringGeometry args={[rug - 0.2, rug - 0.12, 64]} />
 			</mesh>
 			{/* walls (+ wainscot) */}
 			<B p={[0, h / 2, d / 2 + 0.1]} s={[w + 0.4, h, 0.2]} m={wm} round={0.002} />

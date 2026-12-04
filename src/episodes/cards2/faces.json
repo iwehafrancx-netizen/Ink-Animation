@@ -1,0 +1,41 @@
+{
+ "hero": {
+  "neutral": "mad_cold",
+  "cold": "mad_cold",
+  "glare": "mad_glare",
+  "smirk": "mad_smirk",
+  "cool": "shades_tough",
+  "coolsmirk": "shades_smirk"
+ },
+ "boss": {
+  "neutral": "mad_glare",
+  "smug": "mad_smirk",
+  "laugh": "mad_grin",
+  "shock": "mad_shock",
+  "rage": "mad_rage",
+  "side": "mad_side"
+ },
+ "army": {
+  "neutral": "mad_glare",
+  "snarl": "mad_snarl",
+  "shock": "mad_shock",
+  "rage": "mad_rage",
+  "side": "mad_side"
+ },
+ "navy": {
+  "neutral": "mad_sweat",
+  "sweat": "mad_sweat",
+  "glare": "mad_glare",
+  "shock": "mad_shock",
+  "cold": "mad_cold"
+ },
+ "guard": {
+  "neutral": "shades_tough",
+  "smirk": "shades_smirk"
+ },
+ "bar": {
+  "neutral": "mad_cold",
+  "side": "mad_side",
+  "shock": "mad_shock"
+ }
+}
