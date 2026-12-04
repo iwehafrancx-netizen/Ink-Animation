@@ -774,11 +774,11 @@ const CAM_8 = orbit({target: FIGHT_K, t0: tKidGo, dur: tPushK + 0.9 - tKidGo, ya
 const FIGHT_G: V3 = [4.3, 0.9, 3.85];
 const CAM_9 = seq([
 	[tPushK + 0.9, drone([st(tPushK + 0.9, H('gma', tPushK + 1.2, -0.3), -1.6, 10, 3.0, {creep: 0.15})])],
-	[tGmaGo + 0.75, orbit({target: FIGHT_G, t0: tGmaGo + 0.75, dur: tPushG + 1.1 - tGmaGo - 0.75, yaw0: -2.0, turns: 0.04, dir: 1, pitch: 14, dist: 3.6, fov: 50, ease: 0})],
+	[tGmaGo, orbit({target: FIGHT_G, t0: tGmaGo, dur: tPushG + 1.1 - tGmaGo, yaw0: -2.0, turns: 0.04, dir: 1, pitch: 14, dist: 3.6, fov: 50, ease: 0})],
 	[tPushG + 1.1, drone([
 		st(tPushG + 1.1, mid(H('leader', tPushG + 1.3), H('b2', tPushG + 1.3), -0.3), 2.6, 8, 3.4, {drift: 3}),
 		st(17.0, mid(KF, GD, 0.55), -1.75, 18, 3.0, {cut: true, creep: 0.12}),
-		st(18.1, H('gma', 18.4, -0.2), -0.2, 12, 2.7, {fly: 0.6}),
+		st(18.1, H('gma', 18.4, -0.2), -0.2, 12, 2.7, {cut: true, creep: 0.12}),
 	])],
 ]);
 // 10. Grandma: calm. Phone out, one button, to the ear (waist-up, phone hand towards the lens)
