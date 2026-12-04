@@ -761,7 +761,7 @@ const CAM_4 = seq([
 const CAM_5 = drone([st(b(12), [3.6, 1.0, 2.6], -PI / 2 + 0.45, 10, 5.0, {fov: 52, creep: 0.25})]);
 // 6. the boy's empty hand + sad face, then the leader licking HIS cone
 const CAM_6 = drone([
-	st(b(15), H('kid', b(15) + 0.3, -0.3), -0.9, 8, 2.9, {creep: 0.1, drift: 3}),
+	st(b(15), H('kid', b(15) + 0.3, -0.3), -1.2, 8, 2.9, {creep: 0.1, drift: 3}),
 	st(9.55, H('leader', 9.85, -0.25), PI - 0.6, 8, 2.9, {fly: 0.5}),
 ]);
 // 7. the other two laugh
