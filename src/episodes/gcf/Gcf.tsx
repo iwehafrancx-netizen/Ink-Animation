@@ -284,7 +284,7 @@ const STREET: Record<string, Act> = {
 	gma: {
 		avatar: 'grandma', fs: 'gma', start: GMA_BUY, yaw0: -PI / 2,
 		moves: [mv(b(6) + 0.1, 7.55, GM), mv(34.3, 35.05, [BIKE_STOP.bk1[0] + 0.55, SW, BIKE_STOP.bk1[2] + 0.35])],
-		turns: [tn(b(5) + 0.25, PI - 0.25), tn(7.6, -PI / 2 - 0.35), tn(9.3, yawTo(GM, B2_STOP)), tn(10.9, -0.3), tn(tSnatch + 0.6, yawTo(GM, L_LICK)), tn(12.6, yawTo(GM, K_CHARGE)), tn(b(26), -1.15), tn(b(50), yawTo(GM, C)), tn(32.1, yawTo(GM, K)), tn(b(61), -1.0)],
+		turns: [tn(b(5) + 0.25, PI - 0.25), tn(7.6, -PI / 2 - 0.35), tn(9.3, yawTo(GM, B2_STOP)), tn(10.9, -0.3), tn(tSnatch + 0.6, yawTo(GM, L_LICK)), tn(12.6, yawTo(GM, K_CHARGE)), tn(b(26), -1.15), tn(b(50), yawTo(GM, C)), tn(32.1, yawTo(GM, K)), tn(b(61), -0.2)],
 		keys: [
 			k(0, 'idle'), k(1.0, 'talkR'), k(b(5) - 0.15, 'reach'), k(b(5) + 0.15, HOLD1), k(7.6, HOLD1), k(tKnock + 0.05, 'shock', 'pop'), k(9.1, HOLD1), k(tSnatch - 0.1, HOLD1), k(tSnatch, 'shock', 'pop'), k(tSnatch + 0.45, 'hipsIK'),
 			k(b(26), 'idle'), k(tPhone, PHONE_LOOK, 'pop'), k(tPress, PHONE_PRESS), k(tEar, PHONE_EAR, 'pop'), k(16.5, PHONE_EAR), k(b(41), 'hipsIK'),
@@ -679,7 +679,7 @@ const walkMid = (t: number): V3 => mid(stateOf(STREET.kid, t).pos, stateOf(STREE
 const lead = (t: number) => at(SK_L, t).pos;
 
 // 1. intro: drone drops from the sky onto the ice-cream van and the queue
-const CAM_1 = [st(0, [3.6, 1.3, 7.8], -0.15, 42, 17, {fov: 54}), st(0.25, [3.75, 1.25, 7.8], -0.55, 10, 5.6, {fly: 1.45})];
+const CAM_1 = [st(0, [3.6, 1.3, 7.8], -0.15, 42, 17, {fov: 54}), st(0.25, [3.9, 1.25, 7.6], 0.4, 10, 6.0, {fly: 1.45})];
 // 2. at the window: the boy gets his cone (cheers), then Grandma
 const CAM_2 = [
 	st(b(3), [3.75, 1.35, 7.6], 0.3, 6, 3.2, {cut: true, fov: 50}),
@@ -710,7 +710,7 @@ const CAM_8 = [
 	st(b(21), H('leader', b(21) + 0.2, -0.05), -1.5, 6, 1.75, {cut: true}),
 ];
 // 9. the boy charges; the leader holds him off by the head
-const CAM_9 = [st(tCharge, mid(K_CHARGE, L_LICK, 0.95), -0.9, 10, 2.25, {fov: 50, creep: 0.1, drift: 4})];
+const CAM_9 = [st(tCharge, mid(K_CHARGE, L_LICK, 0.95), -1.6, 8, 2.4, {fov: 50, creep: 0.1, drift: 4})];
 // 10. Grandma: calm. Phone out, one button, to the ear.
 const CAM_10 = [st(b(26), H('gma', b(26) + 0.3, -0.08), -1.15, 16, 2.2, {fov: 48, creep: 0.12}), st(tPress - 0.1, [GM[0] - 0.25, 1.1, GM[2] - 0.2], -1.25, 18, 1.6, {fly: 0.35}), st(tEar, H('gma', tEar + 0.3, -0.05), -1.2, 4, 2.0, {fly: 0.35})];
 // 11-13. the garage
@@ -759,7 +759,7 @@ const CAM_17 = [
 // 18. the bikes stop in a ring; the bullies scream and run for the lake
 const CAM_18 = [
 	st(b(54), [C[0], 0.9, C[2]], 0.9, 40, 7.5, {fov: 54, drift: 6}),
-	st(b(55), mid(H('leader', b(55)), H('b3', b(55)), -0.1), yawTo(C, P_RUN), 4, 1.7, {cut: true}),
+	st(b(55), mid(H('leader', b(55)), H('b3', b(55)), -0.1), yawTo(C, P_RUN), 6, 2.6, {cut: true}),
 	st(b(56), [-3.0, 1.0, 3.4], 1.25, 16, 9.0, {cut: true, drift: 4}),
 ];
 // 19. the giant cone
@@ -771,7 +771,7 @@ const CAM_19 = [
 ];
 // 20. Grandma puts her shades on and climbs on the back of the boss's bike
 const CAM_20 = [
-	st(b(61), H('gma', b(61) + 0.4, -0.05), -1.0, 4, 1.6, {fov: 48, creep: 0.2}),
+	st(b(61), H('gma', b(61) + 0.4, -0.05), -0.2, 4, 1.7, {fov: 48, creep: 0.2}),
 	st(b(63), mid(seatAt('bk1', b(63)).pos, seatAt('bk1', b(63), true).pos, 0.75), at(BIKES.bk1, b(63)).yaw + 0.35, 8, 3.3, {cut: true, creep: 0.15}),
 ];
 // 21. the boss pops a wheelie towards the lens and away we go (last shot)
