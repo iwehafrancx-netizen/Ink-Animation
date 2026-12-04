@@ -1,0 +1,72 @@
+{
+ "gma": {
+  "neutral": "smiling_girl",
+  "smile": "winning_smile",
+  "happy": "joyful_smile",
+  "laugh": "laughing_fun",
+  "smirk": "bluffing",
+  "shock": "tse_shock",
+  "sus": "tse_sus",
+  "cool": "shades_smirk",
+  "coolgrin": "shades_grin",
+  "sleep": "tse_sleep"
+ },
+ "kid": {
+  "neutral": "tse_neutral",
+  "smile": "tse_happy",
+  "happy": "tse_happy",
+  "joy": "tse_joy",
+  "laugh": "tse_joy",
+  "shock": "tse_shock",
+  "teary": "tse_teary",
+  "angry": "tse_sad",
+  "terror": "tse_terror",
+  "love": "tse_love",
+  "sus": "tse_sus",
+  "sleep": "tse_sleep"
+ },
+ "bully": {
+  "neutral": "troublemaker",
+  "smile": "mischievous",
+  "happy": "mischievous",
+  "smug": "mischievous",
+  "laugh": "hilarious",
+  "laugh2": "so_funny",
+  "sus": "tse_sus",
+  "shock": "tse_shock",
+  "terror": "tse_terror",
+  "yum": "tse_smug"
+ },
+ "biker": {
+  "neutral": "err",
+  "smile": "check_it",
+  "happy": "friendly_smile",
+  "laugh": "friendly_smile",
+  "sus": "hmmm",
+  "serious": "hmmm",
+  "cool": "shades_tough",
+  "grin": "shades_grin",
+  "cheer": "shades_happy"
+ },
+ "vendor": {
+  "neutral": "friendly_smile",
+  "smile": "friendly_smile",
+  "happy": "glee",
+  "laugh": "glee",
+  "shock": "disbelief",
+  "sus": "concerned",
+  "cheer": "xtreme_happy",
+  "sleep": "tse_sleep"
+ },
+ "crowd": {
+  "neutral": "tse_neutral",
+  "smile": "tse_happy",
+  "happy": "tse_happy",
+  "joy": "tse_joy",
+  "laugh": "tse_joy",
+  "shock": "tse_shock",
+  "sus": "tse_sus",
+  "worried": "tse_worried",
+  "sleep": "tse_sleep"
+ }
+}
