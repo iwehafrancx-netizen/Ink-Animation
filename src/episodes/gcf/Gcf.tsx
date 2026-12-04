@@ -27,12 +27,16 @@ import FILES from './facefiles.json';
 
 export const GCF_FPS = 60;
 const FPS = GCF_FPS;
-export const GCF_END = 39.0;
+const BT0 = (BEATS as {beats: number[]}).beats;
+/** v3 (Dec 4): 8 beats of the quiet part were added to the song after beat 20, so the fight plays slower */
+const DT = BT0[20] - BT0[12];
+const S = (t: number) => t + DT;
+export const GCF_END = 39.0 + DT;
 const END = GCF_END;
 export const GCF_FRAMES = Math.round(END * FPS);
 const tl = makeTimeline({duration: END, lines: []}, FPS);
 const SET = SETS as Record<string, Record<string, string>>;
-const BT = (BEATS as {beats: number[]}).beats;
+const BT = BT0.map((x, i) => (i >= 20 ? x + DT : x));
 const b = (i: number) => BT[i];
 const PI = Math.PI;
 const G = 0;
@@ -166,8 +170,8 @@ const L_GMA: V3 = [5.15, SW, 2.55];
 const L_LICK: V3 = [5.25, SW, 1.95];
 const L_VIA: V3 = [4.3, SW, 1.6];
 const P_RUN: V3 = [-3.5, G, 3.6];
-const B2_STOP: V3 = [2.55, G, 3.2];
-const B3_STOP: V3 = [2.35, G, 4.55];
+const B2_STOP: V3 = [1.6, G, 5.6];
+const B3_STOP: V3 = [2.2, G, 7.0];
 const C: V3 = [-0.2, G, 1.4];
 const L_MID: V3 = [0.2, G, 1.6];
 const B2_MID: V3 = [-0.35, G, 1.15];
@@ -192,22 +196,26 @@ const OFF_B2 = 9.15;
 const OFF_B3 = 9.35;
 
 // bikes: straight up the road, a clockwise circle round the bullies, then turn in and stop facing them
-const CR_R = 2.9;
-const STOP_R = 2.2;
-const W_ANG = 9.5 / CR_R;
-const T_STOP = 30.25;
-const LANE_X = C[0] + CR_R * Math.cos(d(-150));
-const ENTRY_Z = C[2] + CR_R * Math.sin(d(-150));
+const CR_X = 2.95;
+const CR_Z = 4.9;
+const STOP_K = 0.74;
+const RING_V = 12.0;
+const ell = (a: number, k = 1): [number, number] => [C[0] + CR_X * k * Math.cos(a), C[2] + CR_Z * k * Math.sin(a)];
+const T_STOP = S(30.25);
+const [LANE_X, ENTRY_Z] = ell(d(-150));
 const bikeKeys = (i: number): {ks: TK[]; stopA: number} => {
-	const te = 28.3 + i * 0.3;
+	const te = S(28.3) + i * 0.3;
 	const ks: TK[] = [{t: 0, x: LANE_X, z: ENTRY_Z - 12 * (te - 0)}, {t: te - 1.0, x: LANE_X, z: ENTRY_Z - 12}, {t: te, x: LANE_X, z: ENTRY_Z}];
 	let a = d(-150);
 	for (let t = te + 0.1; t <= T_STOP + 1e-6; t += 0.1) {
-		a -= W_ANG * 0.1;
-		ks.push({t, x: C[0] + CR_R * Math.cos(a), z: C[2] + CR_R * Math.sin(a)});
+		// even speed round the ellipse: angle step = distance / local radius
+		a -= (RING_V * 0.1) / Math.hypot(CR_X * Math.sin(a), CR_Z * Math.cos(a));
+		const [x, z] = ell(a);
+		ks.push({t, x, z});
 	}
-	ks.push({t: T_STOP + 0.35, x: C[0] + STOP_R * Math.cos(a), z: C[2] + STOP_R * Math.sin(a)});
-	ks.push({t: T_STOP + 0.5, x: C[0] + STOP_R * Math.cos(a), z: C[2] + STOP_R * Math.sin(a)});
+	const [sx, sz] = ell(a, STOP_K);
+	ks.push({t: T_STOP + 0.35, x: sx, z: sz});
+	ks.push({t: T_STOP + 0.5, x: sx, z: sz});
 	return {ks, stopA: a};
 };
 // riders in arrival order (bk5 leads), bk1 = the boss, stops next to the boy and Grandma
@@ -234,7 +242,7 @@ const BIKES: Record<string, Track> = {};
 const BIKE_STOP: Record<string, V3> = {};
 ORDER.forEach((id, i) => {
 	const {ks, stopA} = bikeKeys(i);
-	const stop: V3 = [C[0] + STOP_R * Math.cos(stopA), G, C[2] + STOP_R * Math.sin(stopA)];
+	const stop: V3 = [ell(stopA, STOP_K)[0], G, ell(stopA, STOP_K)[1]];
 	BIKE_STOP[id] = stop;
 	BIKES[id] = makeTrack(finalKeys(id, stop, ks), 0);
 });
@@ -291,111 +299,137 @@ const HANDSET_IN_HAND = {p: [0, -0.1, 0.05] as V3, r: [0, 0, PI / 2] as V3, s: 1
 
 const tBuyK = b(4);
 const tBuyG = b(5);
-const tKnock = b(14);
-const tSnatch = b(20);
-const tCharge = b(22);
+// v3 story (user, Dec 4): the leader SNATCHES the boy's cone, the boy tries to get it back and is PUSHED to the ground;
+// Grandma drops her cone, steps up with her fists ready, and they push HER to the ground too; from the ground she calls.
+const tTake = b(14);
+const tKnock = tTake;
+const tKidGo = b(18);
+const tPushK = BT0[20];
+const tDropC = tPushK + 0.25;
+const tGmaGo = 12.45;
+const tPushG = 14.8;
 const tPhone = b(27);
 const tPress = b(28);
 const tEar = b(28) + 0.32;
+const tUp = b(29) + 1.0;
+const L_SW: V3 = [3.75, SW, 4.4];
+const KR: V3 = [3.98, SW, 3.5];
+const KF: V3 = [4.12, SW, 2.88];
+const GF: V3 = [4.32, SW, 3.78];
+const GD: V3 = [4.88, SW, 3.55];
+const B2_P: V3 = [3.62, SW, 3.6];
+const B2_BACK: V3 = B2_STOP;
+const GSPLAT: V3 = [4.72, SW, 2.72];
+const PUSH_L: Partial<Pose> = {la: [d(88), 0, d(2)], le: [d(4), 0, 0], ra: [d(150), 0, d(8)], re: [d(20), 0, 0], torso: [d(-12), d(-16), 0], head: [d(-2), 0, 0], ll: [d(-12), 0, 0], rl: [d(18), 0, 0]};
+const PUSH2: Partial<Pose> = {la: [d(88), 0, d(4)], ra: [d(88), 0, d(-4)], le: [d(4), 0, 0], re: [d(4), 0, 0], torso: [d(-14), 0, 0], ll: [d(-14), 0, 0], rl: [d(20), 0, 0]};
+const CONE_UP: Partial<Pose> = {ra: [d(160), 0, d(8)], re: [d(12), 0, 0], la: [d(20), 0, d(-12)], head: [d(8), 0, 0], torso: [d(4), d(10), 0]};
+const REACH_UP: Partial<Pose> = {la: [d(150), 0, d(-8)], ra: [d(150), 0, d(8)], torso: [d(4), 0, 0], head: [d(18), 0, 0]};
+const FALLSIT: Partial<Pose> = {ll: [d(84), 0, d(-10)], rl: [d(80), 0, d(10)], lk: [d(-18), 0, 0], rk: [d(-26), 0, 0], rootY: -2, torso: [d(16), 0, 0], la: [d(-38), 0, d(-16)], ra: [d(-38), 0, d(16)], le: [d(10), 0, 0], re: [d(10), 0, 0], head: [d(-2), 0, 0]};
+const FALL_CRY: Partial<Pose> = {...FALLSIT, la: [d(70), 0, d(10)], le: [d(110), 0, 0], ra: [d(70), 0, d(-10)], re: [d(110), 0, 0], head: [d(-12), 0, 0], torso: [d(-4), 0, 0]};
+const FIGHT_A: Partial<Pose> = {lh: [-0.35, 1.1, -1.3], rh: [0.4, 0.75, -0.9], hw: [1, 1, 0], torso: [d(-8), d(10), 0], head: [d(-4), 0, 0], ll: [d(-10), 0, d(-8)], rl: [d(14), 0, d(8)]};
+const FIGHT_B: Partial<Pose> = {...FIGHT_A, lh: [-0.4, 0.75, -0.9], rh: [0.35, 1.1, -1.4], torso: [d(-8), d(-10), 0]};
+const SIT_PH = (o: Partial<Pose>): Partial<Pose> => ({...FALLSIT, ...o, torso: [d(8), 0, 0]});
 const STREET: Record<string, Act> = {
 	gma: {
 		avatar: 'grandma', fs: 'gma', start: GMA_BUY, yaw0: -PI / 2,
-		moves: [mv(b(6) + 0.1, 7.55, GM)],
-		turns: [tn(b(5) + 0.25, PI - 0.25), tn(7.6, -PI / 2 - 0.35), tn(9.3, yawTo(GM, B2_STOP)), tn(10.7, -0.3), tn(tSnatch + 0.6, yawTo(GM, L_LICK)), tn(12.6, yawTo(GM, K_CHARGE)), tn(b(26), -1.15), tn(b(50), yawTo(GM, C)), tn(32.1, yawTo(GM, K)), tn(b(61) - 0.4, -0.2)],
+		moves: [mv(b(6) + 0.1, 7.55, GM), mv(tGmaGo, tGmaGo + 0.7, GF), mv(tPushG + 0.05, tPushG + 0.32, GD)],
+		turns: [tn(b(5) + 0.25, PI - 0.25), tn(7.6, -PI / 2 - 0.35), tn(tTake + 0.1, yawTo(GM, L_SW)), tn(tPushK + 0.1, yawTo(GM, KF)), tn(tGmaGo, yawTo(GM, GF)), tn(tGmaGo + 0.7, yawTo(GF, L_SW)), tn(tPushG + 1.0, yawTo(GD, L_SW)), tn(b(26), 0.25), tn(b(41) - 0.3, -0.5), tn(b(50), yawTo(GD, C)), tn(S(32.1), yawTo(GD, K)), tn(b(61) - 0.4, -0.2)],
 		keys: [
-			k(0, 'idle'), k(1.0, 'talkR'), k(b(5) - 0.15, 'reach'), k(b(5) + 0.15, HOLD1), k(7.6, HOLD1), k(tKnock + 0.05, 'shock', 'pop'), k(9.1, HOLD1), k(tSnatch - 0.1, HOLD1), k(tSnatch, 'shock', 'pop'), k(tSnatch + 0.45, 'hipsIK'),
-			k(b(26), 'idle'), k(tPhone, PHONE_LOOK, 'pop'), k(tPress, PHONE_PRESS), k(tEar, PHONE_EAR, 'pop'), k(16.5, PHONE_EAR), k(b(41), 'hipsIK'),
+			k(0, 'idle'), k(1.0, 'talkR'), k(b(5) - 0.15, 'reach'), k(b(5) + 0.15, HOLD1), k(7.6, HOLD1), k(tTake + 0.05, 'shock', 'pop'), k(9.2, HOLD1), k(tPushK + 0.12, 'shock', 'pop'), k(tPushK + 0.7, 'hipsIK'),
+			k(tGmaGo, 'idle'), ...Array.from({length: 8}, (_, i) => k(tGmaGo + 0.7 + i * 0.26, i % 2 ? FIGHT_B : FIGHT_A, i ? 'light' : 'pop')),
+			k(tPushG + 0.06, 'shock', 'pop'), k(tPushG + 0.25, FALLSIT, 'pop'), k(tPushG + 1.3, {...FALLSIT, head: [d(4), d(-25), 0]}), k(b(26), {...FALLSIT, head: [d(-4), 0, 0]}),
+			k(tPhone, SIT_PH(PHONE_LOOK), 'pop'), k(tPress, SIT_PH(PHONE_PRESS)), k(tEar, SIT_PH(PHONE_EAR), 'pop'), k(tEar + 0.8, SIT_PH(PHONE_EAR)), k(tUp, 'hipsIK'), k(b(41), 'hipsIK'),
 			k(b(42), COUNT, 'pop'), k(b(42) + 0.25, COUNT2), k(b(43), COUNT, 'pop'), k(b(43) + 0.25, COUNT2), k(b(44), COUNT, 'pop'), k(b(44) + 0.3, 'hipsIK'),
-			k(28.2, 'hipsIK'), k(b(56), 'laugh'), k(32.1, 'cheer', 'pop'), k(32.9, 'hipsIK'), k(b(61), 'idle'), k(b(62) - 0.2, SHADES_ON, 'pop'), k(b(62) + 0.12, 'hipsIK'),
+			k(S(28.2), 'hipsIK'), k(b(56), 'laugh'), k(S(32.1), 'cheer', 'pop'), k(S(32.9), 'hipsIK'), k(b(61), 'idle'), k(b(62) - 0.2, SHADES_ON, 'pop'), k(b(62) + 0.12, 'hipsIK'),
 			k(b(63) - 0.08, RIDE_BACK), k(b(64), RIDE_BACK_FIST, 'pop'), k(b(64) + 0.5, RIDE_BACK), k(b(66), RIDE_BACK_FIST, 'pop'), k(b(67), RIDE_BACK),
 		],
-		anims: [an(0, 'idle', 0.4), an(b(56), 'laugh', 0.5), an(32.1, 'idle', 0.3), an(35.2, 'idle', 0)],
-		faces: [f(0, 'smile'), f(b(4), 'happy'), f(b(5) + 0.1, 'laugh'), f(5.0, 'smile'), f(tKnock + 0.05, 'shock'), f(9.4, 'sus'), f(tSnatch, 'shock'), f(tSnatch + 0.5, 'sus'), f(b(26), 'smirk'), f(tPress + 0.15, 'smile'), f(b(41), 'smirk'), f(b(56), 'laugh'), f(32.1, 'happy'), f(b(61), 'smirk'), f(b(62), 'cool'), f(b(64), 'coolgrin')],
+		anims: [an(0, 'idle', 0.4), an(tPushG, 'idle', 0), an(tUp, 'idle', 0.4), an(b(56), 'laugh', 0.5), an(S(32.1), 'idle', 0.3), an(S(35.2), 'idle', 0)],
+		faces: [f(0, 'smile'), f(b(4), 'happy'), f(b(5) + 0.1, 'laugh'), f(5.0, 'smile'), f(tTake + 0.05, 'shock'), f(9.0, 'sus'), f(tPushK + 0.1, 'shock'), f(tPushK + 0.9, 'angry'), f(tPushG + 0.05, 'shock'), f(tPushG + 0.35, 'pain'), f(tPushG + 1.3, 'angry'), f(b(26), 'smirk'), f(tPress + 0.15, 'smile'), f(b(41), 'smirk'), f(b(56), 'laugh'), f(S(32.1), 'happy'), f(b(61), 'smirk'), f(b(62), 'cool'), f(b(64), 'coolgrin')],
 		ride: (t) => (t >= b(63) - 0.02 ? seatAt('bk1', t, true) : undefined),
-		rHand: (t) => (t >= tBuyG && t < tSnatch ? <Held a={STREET.gma}><Cone scoops={[SCOOP.choc, SCOOP.van]} bite={Math.min(1, Math.max(0, (t - 4) / 4))} /></Held> : t >= tPhone && t < 23.0 ? <Held a={STREET.gma} p={t < tEar ? PHONE_LOOK_IN_HAND.p : PHONE_IN_HAND.p} r={t < tEar ? PHONE_LOOK_IN_HAND.r : PHONE_IN_HAND.r}><group scale={PHONE_IN_HAND.s}><FlipPhone open={t > tPhone + 0.2 ? 1 : 0} lit={t > tPress} /></group></Held> : null),
+		rHand: (t) => (t >= tBuyG && t < tDropC ? <Held a={STREET.gma}><Cone scoops={[SCOOP.choc, SCOOP.van]} bite={Math.min(1, Math.max(0, (t - 4) / 6)) * 0.6} /></Held> : t >= tPhone && t < S(23.0) ? <Held a={STREET.gma} p={t < tEar ? PHONE_LOOK_IN_HAND.p : PHONE_IN_HAND.p} r={t < tEar ? PHONE_LOOK_IN_HAND.r : PHONE_IN_HAND.r}><group scale={PHONE_IN_HAND.s}><FlipPhone open={t > tPhone + 0.2 ? 1 : 0} lit={t > tPress} /></group></Held> : null),
 	},
 	kid: {
 		avatar: 'milo', fs: 'kid', size: 0.8, start: BOY_BUY, yaw0: -PI / 2,
-		moves: [mv(b(6), 7.5, K), mv(tCharge, tCharge + 0.3, K_CHARGE, true), mv(b(26) - 0.05, b(26) + 0.4, K_BACK), mv(b(57) - 0.2, b(57), [4.15, SW, 2.55])],
-		turns: [tn(b(4) + 0.2, -0.5), tn(b(4) + 0.8, -PI / 2), tn(7.55, -PI / 2 - 0.25), tn(tKnock + 0.25, yawTo(K, SPLAT)), tn(9.3, yawTo(K, L_STOP)), tn(tSnatch, yawTo(K, L_GMA)), tn(tCharge, yawTo(K, L_LICK)), tn(b(26) + 0.45, yawTo(K_BACK, GM) - 0.5), tn(b(43), yawTo(K_BACK, GM)), tn(b(50), yawTo(K_BACK, C)), tn(b(57), -PI / 2 - 0.2)],
+		moves: [mv(b(6), 7.5, K), mv(tKidGo + 0.05, tKidGo + 0.65, KR), mv(tPushK + 0.05, tPushK + 0.32, KF), mv(b(57) - 0.2, b(57), [4.15, SW, 2.55])],
+		turns: [tn(b(4) + 0.2, -0.5), tn(b(4) + 0.8, -PI / 2), tn(7.55, -PI / 2 - 0.25), tn(tTake + 0.25, yawTo(K, L_STOP)), tn(9.3, yawTo(K, L_SW)), tn(tKidGo + 0.65, yawTo(KR, L_SW)), tn(tPushG, yawTo(KF, GD)), tn(tUp, yawTo(KF, GD) - 0.3), tn(b(43), yawTo(KF, GD)), tn(b(50), yawTo(KF, C)), tn(b(57), -PI / 2 - 0.2)],
 		keys: [
-			k(0, 'idle'), k(b(3), 'reach'), k(b(4), 'cheer', 'pop'), k(b(4) + 0.4, HOLD1), k(5.5, LICK), k(5.8, HOLD1), k(6.4, LICK), k(6.7, HOLD1), k(tKnock - 0.02, 'shock', 'pop'), k(b(15), LOOKDOWN), k(b(17), 'sad'),
-			k(b(20), 'shock', 'pop'), k(b(21), 'hipsIK'),
-			...Array.from({length: 14}, (_, i) => k(tCharge + 0.35 + i * 0.14, i % 2 ? WM1 : WM2, 'light')),
-			k(b(26), 'sad'), k(b(28), 'idle'), k(b(43), 'lookUp'), k(b(45), 'idle'), k(28.2, 'scared'), k(b(56), 'cheer', 'pop'), k(31.9, 'idle'), k(b(58), GIANT, 'pop'), k(b(59), 'cheer', 'pop'), k(b(60), GIANT),
+			k(0, 'idle'), k(b(3), 'reach'), k(b(4), 'cheer', 'pop'), k(b(4) + 0.4, HOLD1), k(5.5, LICK), k(5.8, HOLD1), k(6.4, LICK), k(6.7, HOLD1), k(tTake - 0.02, 'shock', 'pop'), k(8.7, LOOKDOWN), k(b(16), 'sad'),
+			k(tKidGo, 'idle'), k(tKidGo + 0.7, REACH_UP, 'pop'), k(tKidGo + 0.9, 'reach'), k(tKidGo + 1.05, REACH_UP), k(tKidGo + 1.2, 'reach'),
+			k(tPushK + 0.06, 'shock', 'pop'), k(tPushK + 0.22, FALLSIT, 'pop'), k(tPushK + 0.9, FALL_CRY), k(tPushG + 0.1, {...FALLSIT, head: [d(4), d(20), 0]}, 'pop'), k(tPushG + 1.2, FALL_CRY), k(tUp, 'sad'),
+			k(b(43), 'lookUp'), k(b(45), 'idle'), k(S(28.2), 'scared'), k(b(56), 'cheer', 'pop'), k(S(31.9), 'idle'), k(b(58), GIANT, 'pop'), k(b(59), 'cheer', 'pop'), k(b(60), GIANT),
 			k(b(66), 'cheer', 'pop'), k(b(67), GIANT),
 		],
-		anims: [an(b(4), 'cheer', 0.5), an(b(4) + 0.6, 'idle', 0.3), an(b(17), 'sad', 0.6), an(b(20), 'idle', 0.3), an(b(56), 'cheer', 0.5), an(b(58), 'idle', 0.3)],
-		faces: [f(0, 'happy'), f(b(4), 'joy'), f(b(5), 'happy'), f(tKnock, 'shock'), f(b(15), 'teary'), f(b(20), 'shock'), f(b(21), 'angry'), f(b(26), 'teary'), f(b(28), 'sus'), f(b(43), 'shock'), f(28.2, 'shock'), f(b(56), 'joy'), f(b(58), 'love'), f(b(59), 'joy')],
-		rHand: (t) => (t >= tBuyK && t < tKnock ? <Held a={STREET.kid}><Cone scoops={[SCOOP.mint, SCOOP.pink]} bite={Math.min(1, Math.max(0, (t - 5.5) / 2))} /></Held> : null),
+		anims: [an(b(4), 'cheer', 0.5), an(b(4) + 0.6, 'idle', 0.3), an(8.7, 'sad', 0.5), an(tKidGo, 'idle', 0.3), an(tPushK, 'idle', 0), an(tUp, 'sad', 0.5), an(b(41), 'idle', 0.3), an(b(56), 'cheer', 0.5), an(b(58), 'idle', 0.3)],
+		faces: [f(0, 'happy'), f(b(4), 'joy'), f(b(5), 'happy'), f(tTake, 'shock'), f(8.8, 'teary'), f(tKidGo, 'angry'), f(tPushK + 0.05, 'shock'), f(tPushK + 0.3, 'pain'), f(tPushK + 0.8, 'teary'), f(tPushG, 'shock'), f(tPushG + 0.6, 'teary'), f(tUp, 'sus'), f(b(43), 'shock'), f(S(28.2), 'shock'), f(b(56), 'joy'), f(b(58), 'love'), f(b(59), 'joy')],
+		rHand: (t) => (t >= tBuyK && t < tTake ? <Held a={STREET.kid}><Cone scoops={[SCOOP.mint, SCOOP.pink]} bite={Math.min(1, Math.max(0, (t - 5.5) / 2)) * 0.5} /></Held> : null),
 	},
 	vendor: {
 		avatar: 'lunchlady', fs: 'vendor', start: VENDOR, yaw0: PI / 2, ground: false,
 		turns: [tn(b(4) + 0.2, PI / 2 + 0.35), tn(b(5) + 0.2, PI / 2), tn(tKnock, PI / 2 - 0.6), tn(b(57), PI / 2 - 0.6)],
-		keys: [k(0, HOLD1), k(b(3) + 0.1, 'reach'), k(b(4) + 0.1, HOLD1), k(b(4) + 0.4, 'reach'), k(b(5) + 0.1, 'wave'), k(b(6), 'idle'), k(tKnock + 0.05, 'shock', 'pop'), k(b(16), 'mouthCover'), k(b(19), 'cross'), k(b(58), 'cheer', 'pop'), k(b(60), 'wave')],
+		keys: [k(0, HOLD1), k(b(3) + 0.1, 'reach'), k(b(4) + 0.1, HOLD1), k(b(4) + 0.4, 'reach'), k(b(5) + 0.1, 'wave'), k(b(6), 'idle'), k(tKnock + 0.05, 'shock', 'pop'), k(b(16), 'mouthCover'), k(b(19), 'cross'), k(tPushK + 0.1, 'shock', 'pop'), k(tPushK + 0.8, 'mouthCover'), k(tPushG + 0.1, 'handsOnHead', 'pop'), k(tPushG + 1.5, 'cross'), k(b(58), 'cheer', 'pop'), k(b(60), 'wave')],
 		anims: [an(b(58), 'cheer', 0.5)],
-		faces: [f(0, 'smile'), f(b(4), 'happy'), f(tKnock, 'shock'), f(b(19), 'sus'), f(28.2, 'shock'), f(b(58), 'cheer')],
+		faces: [f(0, 'smile'), f(b(4), 'happy'), f(tKnock, 'shock'), f(b(19), 'sus'), f(tPushK + 0.1, 'shock'), f(S(28.2), 'shock'), f(b(58), 'cheer')],
 		rHand: (t) => (t < tBuyK ? <Held a={STREET.vendor}><Cone scoops={[SCOOP.mint, SCOOP.pink]} /></Held> : t < tBuyG ? <Held a={STREET.vendor}><Cone scoops={[SCOOP.choc, SCOOP.van]} /></Held> : null),
 	},
 	// the bullies (skate in, then on foot)
 	leader: {
 		avatar: 'remy', fs: 'bully', start: L_STOP, yaw0: yawTo(L_STOP, K),
 		ride: (t) => (t < OFF_L ? {...at(SK_L, t), yaw: at(SK_L, t).yaw + 0.55} : undefined),
-		moves: [mv(b(19) + 0.05, b(19) + 0.3, L_VIA, true), mv(b(19) + 0.3, tSnatch - 0.05, L_GMA, true), mv(tSnatch + 0.15, tSnatch + 0.45, L_LICK), mv(DROP + 0.1, 27.6, L_MID), mv(b(55) + 0.05, 33.0, [-11, G, 6.5], true)],
-		turns: [tn(OFF_L, yawTo(L_STOP, K) - 0.3), tn(tSnatch, yawTo(L_GMA, GM)), tn(tSnatch + 0.5, yawTo(L_LICK, K)), tn(b(26) + 0.2, yawTo(L_LICK, K_BACK)), tn(b(41), yawTo(L_LICK, GM)), tn(28.2, yawTo(L_MID, [3, 0, -4])), tn(29.0, yawTo(L_MID, P_RUN) + 0.3), tn(30.4, yawTo(L_MID, P_RUN))],
+		moves: [mv(9.0, 9.55, L_SW), mv(DROP + 0.1, S(27.6), L_MID), mv(b(55) + 0.05, S(33.0), [-11, G, 6.5], true)],
+		turns: [tn(OFF_L, yawTo(L_STOP, K) - 0.3), tn(9.6, yawTo(L_SW, K)), tn(tKidGo + 0.3, yawTo(L_SW, KR)), tn(tGmaGo + 0.3, yawTo(L_SW, GF)), tn(tPushG + 0.6, yawTo(L_SW, GD) + 0.3), tn(b(41), yawTo(L_SW, GD)), tn(S(28.2), yawTo(L_MID, [3, 0, -4])), tn(S(29.0), yawTo(L_MID, P_RUN) + 0.3), tn(S(30.4), yawTo(L_MID, P_RUN))],
 		keys: [
-			k(0, SKATE), k(6.2, SKATE2), k(6.9, SKATE), k(tKnock - 0.12, SWIPE, 'pop'), k(tKnock + 0.2, SKATE), k(OFF_L, 'idle'), k(b(16), 'pointLaugh', 'pop'), k(b(17), 'laugh'), k(b(18), 'pointLaugh'),
-			k(b(19), 'idle'), k(tSnatch - 0.1, 'reach', 'pop'), k(tSnatch + 0.1, HOLD1), k(b(21), LICK), k(b(21) + 0.3, HOLD1), k(tCharge + 0.15, HOLD_HEAD, 'pop'),
-			k(b(26), 'laugh'), k(b(28), 'pointLaugh'), k(b(29), 'idle'), k(b(41), 'pointLaugh', 'pop'), k(b(42), 'laugh'), k(DROP, 'idle'),
-			k(28.2, 'scared'), k(b(52), 'handsOnHead'), k(b(54), 'scared'), k(b(55), 'shock', 'pop'), k(b(56), 'idle'),
+			k(0, SKATE), k(6.2, SKATE2), k(6.9, SKATE), k(tTake - 0.12, SWIPE, 'pop'), k(tTake + 0.2, {...SKATE, ...HOLD1}), k(OFF_L, HOLD1), k(9.6, 'laugh', 'pop'), k(9.85, LICK), k(10.15, HOLD1), k(10.25, 'pointLaugh'),
+			k(tKidGo + 0.55, CONE_UP, 'pop'), k(tPushK - 0.06, PUSH_L, 'pop'), k(tPushK + 0.4, CONE_UP), k(tPushK + 0.6, 'laugh'), k(12.3, LICK), k(12.6, HOLD1), k(13.2, 'laugh'),
+			k(tPushG - 0.08, PUSH_L, 'pop'), k(tPushG + 0.4, 'laugh'), k(16.2, LICK), k(16.5, 'pointLaugh'), k(17.4, 'laugh'), k(b(26), 'laugh'), k(b(28), 'pointLaugh'), k(b(29), 'idle'),
+			k(b(41), 'pointLaugh', 'pop'), k(b(42), 'laugh'), k(DROP, 'idle'), k(S(28.2), 'scared'), k(b(52), 'handsOnHead'), k(b(54), 'scared'), k(b(55), 'shock', 'pop'), k(b(56), 'idle'),
 		],
-		anims: [an(b(16), 'laugh', 0.55), an(b(19), 'idle', 0.3), an(tCharge + 0.2, 'laugh', 0.4), an(b(26), 'biglaugh', 0.5), an(b(29), 'idle', 0.3), an(b(41), 'laugh', 0.5), an(DROP, 'idle', 0.3)],
-		faces: [f(0, 'smug'), f(tKnock - 0.1, 'laugh'), f(b(19), 'smug'), f(tSnatch, 'smug'), f(b(21), 'yum'), f(tCharge, 'laugh'), f(b(29), 'smug'), f(b(41), 'laugh'), f(DROP, 'sus'), f(28.2, 'shock'), f(b(52), 'terror')],
-		rHand: (t) => (t >= tSnatch && t < 27.0 ? <Held a={STREET.leader}><Cone scoops={[SCOOP.choc, SCOOP.van]} bite={1} /></Held> : null),
+		anims: [an(9.6, 'laugh', 0.5), an(10.3, 'idle', 0.3), an(tPushK + 0.6, 'laugh', 0.45), an(12.3, 'idle', 0.3), an(13.2, 'laugh', 0.4), an(14.5, 'idle', 0.3), an(tPushG + 0.4, 'biglaugh', 0.5), an(b(29), 'idle', 0.3), an(b(41), 'laugh', 0.5), an(DROP, 'idle', 0.3)],
+		faces: [f(0, 'smug'), f(tTake - 0.1, 'laugh'), f(9.0, 'smug'), f(9.6, 'laugh'), f(9.85, 'yum'), f(10.2, 'laugh'), f(10.8, 'smug'), f(tPushK + 0.4, 'laugh'), f(12.3, 'yum'), f(13.0, 'laugh'), f(14.5, 'smug'), f(tPushG + 0.3, 'laugh'), f(b(29), 'smug'), f(b(41), 'laugh'), f(DROP, 'sus'), f(S(28.2), 'shock'), f(b(52), 'terror')],
+		rHand: (t) => (t >= tTake && t < S(27.0) ? <Held a={STREET.leader}><Cone scoops={[SCOOP.mint, SCOOP.pink]} bite={0.5 + Math.min(0.5, Math.max(0, (t - 9.8) / 10))} /></Held> : null),
 	},
 	b2: {
 		avatar: 'red', fs: 'bully', start: B2_STOP, yaw0: yawTo(B2_STOP, K),
 		ride: (t) => (t < OFF_B2 ? {...at(SK_B2, t), yaw: at(SK_B2, t).yaw + 0.5} : undefined),
-		moves: [mv(DROP + 0.2, 27.2, B2_MID), mv(b(55) + 0.15, 33.0, [-10.5, G, 4.6], true)],
-		turns: [tn(OFF_B2, yawTo(B2_STOP, K)), tn(tSnatch, yawTo(B2_STOP, GM)), tn(tCharge, yawTo(B2_STOP, K_CHARGE)), tn(28.2, yawTo(B2_MID, [-3, 0, -3])), tn(29.0, yawTo(B2_MID, P_RUN) - 0.3), tn(30.4, yawTo(B2_MID, P_RUN))],
-		keys: [k(0, SKATE2), k(6.5, SKATE), k(OFF_B2, 'idle'), k(b(16) + 0.1, 'laugh', 'pop'), k(b(17), 'pointLaugh'), k(b(19), 'cross'), k(tSnatch + 0.1, 'laugh', 'pop'), k(tCharge + 0.3, 'pointLaugh'), k(b(26), 'laugh'), k(b(29), 'cross'), k(b(41) + 0.1, 'laugh', 'pop'), k(DROP, 'idle'), k(28.2, 'scared'), k(b(53), 'handsOnHead'), k(b(55), 'shock', 'pop')],
-		anims: [an(b(16), 'biglaugh', 0.5), an(b(19), 'idle', 0.3), an(tSnatch, 'laugh', 0.5), an(b(29), 'idle', 0.3), an(b(41), 'laugh', 0.5), an(DROP, 'idle', 0.3)],
-		faces: [f(0, 'smug'), f(b(16), 'laugh'), f(b(19), 'smug'), f(tSnatch, 'laugh'), f(b(29), 'smug'), f(b(41), 'laugh'), f(DROP, 'sus'), f(28.2, 'shock'), f(b(53), 'terror')],
+		moves: [mv(tGmaGo + 0.2, tGmaGo + 1.3, B2_P), mv(17.0, 17.8, B2_BACK), mv(DROP + 0.2, S(27.2), B2_MID), mv(b(55) + 0.15, S(33.0), [-10.5, G, 4.6], true)],
+		turns: [tn(OFF_B2, yawTo(B2_STOP, K)), tn(tKidGo + 0.3, yawTo(B2_STOP, KR)), tn(tGmaGo + 1.2, yawTo(B2_P, GF)), tn(17.8, yawTo(B2_BACK, GD)), tn(S(28.2), yawTo(B2_MID, [-3, 0, -3])), tn(S(29.0), yawTo(B2_MID, P_RUN) - 0.3), tn(S(30.4), yawTo(B2_MID, P_RUN))],
+		keys: [k(0, SKATE2), k(6.5, SKATE), k(OFF_B2, 'idle'), k(9.3, 'laugh', 'pop'), k(9.9, 'pointLaugh'), k(tPushK + 0.2, 'laugh', 'pop'), k(12.3, 'cross'), k(tGmaGo + 1.3, 'hipsIK'), k(tPushG - 0.1, PUSH2, 'pop'), k(tPushG + 0.35, 'laugh'), k(16.6, 'pointLaugh'), k(b(26), 'laugh'), k(b(29), 'cross'), k(b(41) + 0.1, 'laugh', 'pop'), k(DROP, 'idle'), k(S(28.2), 'scared'), k(b(53), 'handsOnHead'), k(b(55), 'shock', 'pop')],
+		anims: [an(9.3, 'biglaugh', 0.5), an(10.3, 'idle', 0.3), an(tPushK + 0.2, 'laugh', 0.5), an(12.3, 'idle', 0.3), an(tPushG + 0.35, 'biglaugh', 0.5), an(b(29), 'idle', 0.3), an(b(41), 'laugh', 0.5), an(DROP, 'idle', 0.3)],
+		faces: [f(0, 'smug'), f(9.3, 'laugh'), f(10.4, 'smug'), f(tPushK + 0.2, 'laugh'), f(12.4, 'smug'), f(tPushG + 0.3, 'laugh'), f(b(29), 'smug'), f(b(41), 'laugh'), f(DROP, 'sus'), f(S(28.2), 'shock'), f(b(53), 'terror')],
 	},
 	b3: {
 		avatar: 'kai', fs: 'bully', start: B3_STOP, yaw0: yawTo(B3_STOP, K),
 		ride: (t) => (t < OFF_B3 ? {...at(SK_B3, t), yaw: at(SK_B3, t).yaw + 0.6} : undefined),
-		moves: [mv(DROP + 0.3, 27.4, B3_MID), mv(b(55) + 0.25, 33.0, [-11.5, G, 8.2], true)],
-		turns: [tn(OFF_B3, yawTo(B3_STOP, K)), tn(tSnatch, yawTo(B3_STOP, GM)), tn(28.2, yawTo(B3_MID, [-3, 0, 5])), tn(29.0, yawTo(B3_MID, P_RUN) + 0.4), tn(30.4, yawTo(B3_MID, P_RUN))],
-		keys: [k(0, SKATE), k(6.8, SKATE2), k(OFF_B3, 'idle'), k(b(16) + 0.2, 'pointLaugh', 'pop'), k(b(18), 'laugh'), k(b(19), 'hipsIK'), k(tSnatch + 0.15, 'pointLaugh', 'pop'), k(tCharge + 0.2, 'laugh'), k(b(29), 'hipsIK'), k(b(41) + 0.2, 'pointLaugh', 'pop'), k(DROP, 'idle'), k(28.2, 'scared'), k(b(52), 'mouthCover'), k(b(55), 'shock', 'pop')],
-		anims: [an(b(16), 'laugh', 0.5), an(b(19), 'idle', 0.3), an(tSnatch, 'biglaugh', 0.5), an(b(29), 'idle', 0.3), an(b(41), 'biglaugh', 0.5), an(DROP, 'idle', 0.3)],
-		faces: [f(0, 'smug'), f(b(16), 'laugh'), f(b(19), 'smug'), f(tSnatch, 'laugh'), f(b(29), 'smug'), f(b(41), 'laugh2'), f(DROP, 'sus'), f(28.2, 'shock'), f(b(52), 'terror')],
+		moves: [mv(DROP + 0.3, S(27.4), B3_MID), mv(b(55) + 0.25, S(33.0), [-11.5, G, 8.2], true)],
+		turns: [tn(OFF_B3, yawTo(B3_STOP, K)), tn(tKidGo + 0.3, yawTo(B3_STOP, KR)), tn(tGmaGo + 0.3, yawTo(B3_STOP, GF)), tn(tPushG + 0.5, yawTo(B3_STOP, GD)), tn(S(28.2), yawTo(B3_MID, [-3, 0, 5])), tn(S(29.0), yawTo(B3_MID, P_RUN) + 0.4), tn(S(30.4), yawTo(B3_MID, P_RUN))],
+		keys: [k(0, SKATE), k(6.8, SKATE2), k(OFF_B3, 'idle'), k(9.4, 'pointLaugh', 'pop'), k(10.1, 'laugh'), k(10.6, 'hipsIK'), k(tPushK + 0.25, 'pointLaugh', 'pop'), k(12.3, 'laugh'), k(13.0, 'hipsIK'), k(13.5, 'pointLaugh'), k(14.2, 'hipsIK'), k(tPushG + 0.3, 'pointLaugh', 'pop'), k(16.0, 'laugh'), k(b(29), 'hipsIK'), k(b(41) + 0.2, 'pointLaugh', 'pop'), k(DROP, 'idle'), k(S(28.2), 'scared'), k(b(52), 'mouthCover'), k(b(55), 'shock', 'pop')],
+		anims: [an(9.4, 'laugh', 0.5), an(10.6, 'idle', 0.3), an(tPushK + 0.25, 'biglaugh', 0.5), an(13.0, 'idle', 0.3), an(tPushG + 0.3, 'biglaugh', 0.5), an(b(29), 'idle', 0.3), an(b(41), 'biglaugh', 0.5), an(DROP, 'idle', 0.3)],
+		faces: [f(0, 'smug'), f(9.4, 'laugh'), f(10.6, 'smug'), f(tPushK + 0.25, 'laugh'), f(13.0, 'smug'), f(13.5, 'laugh'), f(14.2, 'smug'), f(tPushG + 0.3, 'laugh'), f(b(29), 'smug'), f(b(41), 'laugh2'), f(DROP, 'sus'), f(S(28.2), 'shock'), f(b(52), 'terror')],
 	},
 	// bystanders: two kids in the queue, neighbours on the bench, a gardener, walkers
 	q1: {
 		avatar: 'zoe', fs: 'crowd', size: 0.8, start: [4.25, SW, 9.3], yaw0: -PI / 2 - 0.2,
-		turns: [tn(tKnock + 0.1, yawTo([4.25, SW, 9.3], K)), tn(DROP, -PI / 2), tn(28.3, yawTo([4.25, SW, 9.3], C))],
+		turns: [tn(tKnock + 0.1, yawTo([4.25, SW, 9.3], K)), tn(DROP, -PI / 2), tn(S(28.3), yawTo([4.25, SW, 9.3], C))],
 		keys: [k(0, 'idle'), k(tKnock + 0.1, 'mouthCover', 'pop'), k(b(18), 'idle'), k(b(56), 'cheer', 'pop'), k(b(58), 'cheer', 'pop')],
 		anims: [an(b(56), 'cheer', 0.6)],
-		faces: [f(0, 'happy'), f(tKnock + 0.1, 'shock'), f(b(18), 'worried'), f(28.3, 'shock'), f(b(56), 'joy')],
+		faces: [f(0, 'happy'), f(tKnock + 0.1, 'shock'), f(b(18), 'worried'), f(S(28.3), 'shock'), f(b(56), 'joy')],
 	},
 	q2: {
 		avatar: 'lily', fs: 'crowd', size: 0.78, start: [4.5, SW, 10.1], yaw0: -PI / 2 + 0.2,
-		turns: [tn(tKnock + 0.15, yawTo([4.5, SW, 10.1], K)), tn(28.3, yawTo([4.5, SW, 10.1], C))],
+		turns: [tn(tKnock + 0.15, yawTo([4.5, SW, 10.1], K)), tn(S(28.3), yawTo([4.5, SW, 10.1], C))],
 		keys: [k(0, 'idle'), k(tKnock + 0.15, 'shock', 'pop'), k(b(17), 'cross'), k(b(56) + 0.1, 'cheer', 'pop')],
 		anims: [an(b(56), 'cheer', 0.6)],
-		faces: [f(0, 'smile'), f(tKnock + 0.1, 'shock'), f(b(17), 'sus'), f(28.3, 'shock'), f(b(56), 'joy')],
+		faces: [f(0, 'smile'), f(tKnock + 0.1, 'shock'), f(b(17), 'sus'), f(S(28.3), 'shock'), f(b(56), 'joy')],
 	},
-	bn1: {avatar: 'nora', fs: 'crowd', start: [-6.45, 0.47, 2.62], yaw0: PI / 2 + 0.35, ground: false, keys: [k(0, 'sit'), k(28.3, SIT({head: [d(4), d(-25), 0]})), k(b(57), 'sitWave', 'pop')], anims: [an(0, 'sit', 0)], faces: [f(0, 'smile'), f(28.3, 'shock'), f(b(57), 'joy')]},
-	bn2: {avatar: 'theo', fs: 'crowd', start: [-6.45, 0.47, 3.38], yaw0: PI / 2 - 0.35, ground: false, keys: [k(0, 'sit'), k(28.3, SIT({head: [d(4), d(20), 0]})), k(b(57) + 0.2, 'sitWave', 'pop')], anims: [an(0, 'sit', 0)], faces: [f(0, 'happy'), f(28.3, 'shock'), f(b(57), 'joy')]},
+	bn1: {avatar: 'nora', fs: 'crowd', start: [-6.45, 0.47, 2.62], yaw0: PI / 2 + 0.35, ground: false, keys: [k(0, 'sit'), k(S(28.3), SIT({head: [d(4), d(-25), 0]})), k(b(57), 'sitWave', 'pop')], anims: [an(0, 'sit', 0)], faces: [f(0, 'smile'), f(S(28.3), 'shock'), f(b(57), 'joy')]},
+	bn2: {avatar: 'theo', fs: 'crowd', start: [-6.45, 0.47, 3.38], yaw0: PI / 2 - 0.35, ground: false, keys: [k(0, 'sit'), k(S(28.3), SIT({head: [d(4), d(20), 0]})), k(b(57) + 0.2, 'sitWave', 'pop')], anims: [an(0, 'sit', 0)], faces: [f(0, 'happy'), f(S(28.3), 'shock'), f(b(57), 'joy')]},
 };
 // a gardener kneeling at the Parkers' flower bed, again and again
 const KNEEL_A: Partial<Pose> = {ll: [d(-70), 0, 0], rl: [d(80), 0, 0], rootY: -1.1, torso: [d(-20), 0, 0], la: [d(60), 0, d(-6)], ra: [d(70), 0, d(6)], head: [d(-20), 0, 0]};
 const KNEEL_B: Partial<Pose> = {...KNEEL_A, ra: [d(40), 0, d(10)], la: [d(75), 0, d(-10)], torso: [d(-28), 0, 0]};
 STREET.gard = {
 	avatar: 'jax', fs: 'crowd', start: [7.6, G, 9.8], yaw0: -PI / 2 + 0.5,
-	keys: [...Array.from({length: 20}, (_, j) => k(j * 1.35, j % 5 === 4 ? {...KNEEL_A, torso: [d(-4), 0, 0], head: [d(6), d(30), 0], ra: [d(150), 0, d(-20)]} : j % 2 ? KNEEL_A : KNEEL_B)), k(28.3, {...KNEEL_A, torso: [0, 0, 0], head: [d(8), d(-30), 0]}), k(b(57), 'cheer', 'pop')],
-	faces: [f(0, 'smile'), f(28.3, 'shock'), f(b(57), 'joy')],
+	keys: [...Array.from({length: 20}, (_, j) => k(j * 1.35, j % 5 === 4 ? {...KNEEL_A, torso: [d(-4), 0, 0], head: [d(6), d(30), 0], ra: [d(150), 0, d(-20)]} : j % 2 ? KNEEL_A : KNEEL_B)), k(S(28.3), {...KNEEL_A, torso: [0, 0, 0], head: [d(8), d(-30), 0]}), k(b(57), 'cheer', 'pop')],
+	faces: [f(0, 'smile'), f(S(28.3), 'shock'), f(b(57), 'joy')],
 };
 // walkers with purpose on the west sidewalk
 const WALKERS: [string, number, number][] = [['tess', -18, 1], ['dex', 16, -1], ['skye', -6, 1]];
@@ -404,8 +438,8 @@ WALKERS.forEach(([name, z0, dir], i) => {
 	const legs: Leg[] = Array.from({length: 8}, (_, j) => ({to: [x, SW, z0 + dir * (j + 1) * 4.5] as V3, speed: 1.2 + i * 0.1, pause: j % 2 ? 1.2 : 0, act: j % 4 === 1 ? 'wave' : 'holdFront', clip: j % 4 === 1 ? 'hello' : undefined, face: 'happy', look: j % 4 === 1 ? ([4, 1, z0 + dir * (j + 1) * 4.5] as V3) : undefined}));
 	const r = route([x, SW, z0], legs);
 	const cut = (tEnd: number) => ({moves: r.moves.filter((m) => m.t0 < tEnd), keys: r.keys.filter((q) => q.t < tEnd), turns: r.turns.filter((q) => q.t < tEnd), anims: r.anims.filter((q) => q.t < tEnd), faces: r.faces.filter((q) => q.t < tEnd)});
-	const c = cut(28.0);
-	STREET[`w${i}`] = {avatar: name, fs: 'crowd', start: [x, SW, z0], yaw0: dir > 0 ? 0 : PI, ...c, keys: [...c.keys, k(28.3, 'shock', 'pop'), k(b(57), 'cheer', 'pop')], faces: [...c.faces, f(28.3, 'shock'), f(b(57), 'joy')]};
+	const c = cut(S(28.0));
+	STREET[`w${i}`] = {avatar: name, fs: 'crowd', start: [x, SW, z0], yaw0: dir > 0 ? 0 : PI, ...c, keys: [...c.keys, k(S(28.3), 'shock', 'pop'), k(b(57), 'cheer', 'pop')], faces: [...c.faces, f(S(28.3), 'shock'), f(b(57), 'joy')]};
 });
 // the riders on the street (from the drop)
 const RIDE_KEYS = (id: string): PoseKey[] => {
@@ -415,14 +449,14 @@ const RIDE_KEYS = (id: string): PoseKey[] => {
 	return [...base, k(b(59) + 0.1 * ORDER.indexOf(id), RIDE_FIST, 'pop'), k(b(60), RIDE_CROSS), k(FINAL_T - 0.3, RIDE)];
 };
 ORDER.forEach((id) => {
-	const dismount = id === 'bk2' ? 31.4 : 99;
+	const dismount = id === 'bk2' ? S(31.4) : 99;
 	STREET[`r_${id}`] = {
-		avatar: id, fs: 'biker', start: [3.25, G, 1.95], yaw0: PI / 2, vis: [W(26.0, END)],
+		avatar: id, fs: 'biker', start: [BIKE_STOP[id][0] + 0.7, G, BIKE_STOP[id][2]], yaw0: PI / 2, vis: [W(S(26.0), END)],
 		ride: (t) => (t < dismount ? seatAt(id, t) : undefined),
 		ground: id === 'bk2' ? undefined : false,
-		keys: id === 'bk2' ? [...RIDE_KEYS(id), k(dismount, 'idle'), k(31.6, GIANT), k(b(58), 'reach', 'pop'), k(b(58) + 0.35, 'cheer', 'pop'), k(b(59) + 0.2, 'hipsIK'), k(b(61), 'cheer', 'pop'), k(b(62), 'cross')] : RIDE_KEYS(id),
+		keys: id === 'bk2' ? [...RIDE_KEYS(id), k(dismount, 'idle'), k(S(31.6), GIANT), k(b(58), 'reach', 'pop'), k(b(58) + 0.35, 'cheer', 'pop'), k(b(59) + 0.2, 'hipsIK'), k(b(61), 'cheer', 'pop'), k(b(62), 'cross')] : RIDE_KEYS(id),
 		turns: id === 'bk2' ? [tn(dismount, yawTo([3.25, G, 1.95], K)), tn(b(61) + 0.3, yawTo([3.0, G, 0.4], K))] : undefined,
-		moves: id === 'bk2' ? [mv(b(60) + 0.1, b(61) + 0.3, [3.0, G, 0.4])] : undefined,
+		moves: id === 'bk2' ? [mv(dismount + 0.1, dismount + 1.0, [3.25, G, 1.95]), mv(b(60) + 0.1, b(61) + 0.3, [3.0, G, 0.4])] : undefined,
 		anims: id === 'bk2' ? [an(b(58) + 0.35, 'cheer', 0.5), an(b(59) + 0.2, 'idle', 0.3)] : undefined,
 		faces: [f(0, 'cool'), f(b(48), 'grin'), f(b(49), 'cool'), f(b(58), 'cheer'), f(b(60), 'grin'), f(FINAL_T, 'cool'), f(b(66), 'cheer')],
 		rHand: undefined,
@@ -501,8 +535,8 @@ const EXIT_CAST: Record<string, Act> = Object.fromEntries(
 
 // LIFE: everyone keeps doing something in the gaps (scripted keys win)
 const CALM: LifeAct[] = STAND.filter((x) => typeof x.pose !== 'string' || ['chinScratch', 'cross', 'hipsIK', 'talkR', 'talkL'].includes(x.pose)).map((x) => ({...x, face: undefined}));
-for (const id of ['q1', 'q2', 'gard'] as const) STREET[id] = addLife(STREET[id], END, {mode: 'stand', pool: STAND, seed: `st.${id}`, skip: [[tKnock - 0.4, b(19)], [27.8, END]]});
-for (const id of ['bn1', 'bn2'] as const) STREET[id] = addLife(STREET[id], END, {mode: 'sit', pool: SITTING, seed: `st.${id}`, skip: [[27.8, END]]});
+for (const id of ['q1', 'q2', 'gard'] as const) STREET[id] = addLife(STREET[id], END, {mode: 'stand', pool: STAND, seed: `st.${id}`, skip: [[tKnock - 0.4, tUp], [S(27.8), END]]});
+for (const id of ['bn1', 'bn2'] as const) STREET[id] = addLife(STREET[id], END, {mode: 'sit', pool: SITTING, seed: `st.${id}`, skip: [[S(27.8), END]]});
 STREET.vendor = addLife(STREET.vendor, END, {mode: 'stand', pool: CALM, seed: 'vendor', skip: [[0, b(6)]]});
 for (const id of ['bk3', 'bk4'] as const) GARAGE[id] = addLife(GARAGE[id], END, {mode: 'sit', pool: SITTING.slice(0, 4), seed: `g.${id}`, only: [[0, tRing0]]});
 GARAGE.bk1 = addLife(GARAGE.bk1, END, {mode: 'sit', pool: SITTING.slice(0, 2), seed: 'g.bk1', only: [[0, tRing0]]});
@@ -596,10 +630,10 @@ const Post: React.FC<{dim?: boolean}> = ({dim}) => (
 );
 const Street: React.FC<{t: number; focus: V3; cam?: CamFn; win?: [number, number]}> = ({t, focus, cam, win}) => {
 	const blockers = cam && win ? blockersOf('STREET', cam, win) : undefined;
-	// the knocked cone flies out of the boy's hand and splats
-	const fly = (t - tKnock) / 0.38;
-	const from = useMemo(() => fwdOf(STREET.kid, tKnock, 0.3, -0.12, 0.62), []);
-	const giantHeld = t >= 31.5;
+	// Grandma's cone drops out of her hand when the boy is pushed, and splats
+	const fly = (t - tDropC) / 0.42;
+	const from = useMemo(() => fwdOf(STREET.gma, tDropC, 0.3, -0.12, 0.9), []);
+	const giantHeld = t >= S(31.5);
 	return (
 		<>
 			<TodLights tod={0.15} focus={focus} area={16} />
@@ -611,11 +645,11 @@ const Street: React.FC<{t: number; focus: V3; cam?: CamFn; win?: [number, number
 				return <Skateboard key={id} p={[s.pos[0], 0, s.pos[2]]} yaw={s.yaw} col={col} roll={s.dist / 0.032} flip={id === 'b3' && t > b(55) + 0.4} />;
 			})}
 			{/* the boy's cone: flying, then splatted */}
-			{fly > 0 && fly < 1 && <Cone p={[from[0] + (SPLAT[0] - from[0]) * fly, from[1] + (SPLAT[1] - from[1]) * fly + Math.sin(fly * PI) * 0.45, from[2] + (SPLAT[2] - from[2]) * fly]} r={[fly * 7, 0, fly * 4]} scoops={[SCOOP.mint, SCOOP.pink]} />}
-			{fly >= 1 && <Splat p={[SPLAT[0], SW, SPLAT[2]]} c={SCOOP.mint} k={Math.min(1, (t - tKnock - 0.38) * 6)} />}
+			{fly > 0 && fly < 1 && <Cone p={[from[0] + (GSPLAT[0] - from[0]) * fly, from[1] + (GSPLAT[1] - from[1]) * fly + Math.sin(fly * PI) * 0.2, from[2] + (GSPLAT[2] - from[2]) * fly]} r={[fly * 5, 0, fly * 3]} scoops={[SCOOP.choc, SCOOP.van]} />}
+			{fly >= 1 && t < DROP && <Splat p={[GSPLAT[0], SW, GSPLAT[2]]} c={SCOOP.choc} k={Math.min(1, (t - tDropC - 0.42) * 6)} />}
 			{/* bikes */}
 			{ORDER.map((id) => {
-				if (t < 26.0) return null;
+				if (t < S(26.0)) return null;
 				const s = at(BIKES[id], t);
 				return <Chopper key={id} p={s.pos} yaw={s.yaw} col={BIKE_COL[id][0]} flame={BIKE_COL[id][1]} dist={s.dist} lean={s.lean} wheelie={id === 'bk1' ? wheelieAt(t) : 0} />;
 			})}
@@ -680,7 +714,8 @@ const sm = (x: number) => {
 const SHAKES: [number, number, number][] = [
 	[DROP, DROP + 0.6, 0.07],
 	[b(55), b(55) + 0.5, 0.05],
-	[tKnock, tKnock + 0.25, 0.025],
+	[tPushK, tPushK + 0.25, 0.025],
+	[tPushG, tPushG + 0.3, 0.03],
 ];
 const DR = (cam: CamFn) => (t: number): CamPose => {
 	const p = cam(t);
@@ -720,26 +755,35 @@ const CAM_4 = seq([
 	}, yaw: 0.35, pitch: -4, dist: 4.8, fov: 54})],
 	[b(11), chase({target: (t) => H('leader', t, -0.2), yawOf: (t) => at(SK_L, Math.min(t, OFF_L - 0.3)).yaw, yaw: 0.55, pitch: 4, dist: 2.9, fov: 50})],
 ]);
-// 5. the knock (the leader swipes the cone as he passes)
+// 5. the snatch: the leader grabs the boy's cone as he rolls past
 const CAM_5 = drone([st(b(12), [3.6, 1.0, 2.6], -PI / 2 + 0.45, 10, 5.0, {fov: 52, creep: 0.25})]);
-// 6. the splat + the boy's face
-const CAM_6 = drone([st(b(15), [4.08, 0.85, 2.15], yawTo(K, SPLAT), 6, 2.7, {creep: 0.1, drift: 3})]);
-// 7. the bullies laugh
-const BULLY_MID: V3 = [2.62, 1.2, 4.0];
-const CAM_7 = drone([st(b(16), BULLY_MID, 1.3, 8, 3.8, {fov: 50}), st(b(18), H('b2', b(18) + 0.2, -0.25), 0.8, 6, 2.8, {fly: 0.55})]);
-// 8. the leader takes Grandma's cone and licks it
-const CAM_8 = drone([
-	st(b(19), H('gma', b(19) + 0.5, -0.3), 0.2, 8, 3.3, {fov: 50}),
-	st(tSnatch, mid(L_GMA, GM, 1.05), 0.05, 6, 3.0, {fly: 0.4}),
-	st(b(21), H('leader', b(21) + 0.2, -0.25), -1.0, 22, 2.8, {cut: true}),
+// 6. the boy's empty hand + sad face, then the leader licking HIS cone
+const CAM_6 = drone([
+	st(b(15), H('kid', b(15) + 0.3, -0.3), 0.45, 8, 2.8, {creep: 0.1, drift: 3}),
+	st(9.55, H('leader', 9.85, -0.25), PI - 0.6, 8, 2.9, {fly: 0.5}),
 ]);
-// 9. the boy charges; the leader holds him off by the head (side view, slow swing, Grandma behind them)
-const CAM_9 = orbit({target: mid(K_CHARGE, L_LICK, 0.95), t0: tCharge, dur: b(26) - tCharge, yaw0: PI + 0.05, turns: 0.09, pitch: 12, dist: 3.4, fov: 50, ease: 0});
+// 7. the other two laugh
+const BULLY_MID: V3 = [(B2_STOP[0] + B3_STOP[0]) / 2, 1.2, (B2_STOP[2] + B3_STOP[2]) / 2];
+const CAM_7 = drone([st(b(17), BULLY_MID, 3.0, 8, 3.4, {fov: 50, drift: 4})]);
+// 8. the boy goes to get it back, reaches, gets pushed down (side view from the road, slow swing)
+const FIGHT_K: V3 = mid(KR, L_SW, 0.85);
+const CAM_8 = orbit({target: FIGHT_K, t0: tKidGo, dur: tPushK + 0.9 - tKidGo, yaw0: -PI / 2 + 0.12, turns: 0.035, dir: -1, pitch: 12, dist: 3.5, fov: 50, ease: 0});
+// 9. Grandma: shocked, angry; she walks up with her fists ready; they push her down; they laugh; she sits there
+const FIGHT_G: V3 = [4.15, 0.9, 3.85];
+const CAM_9 = seq([
+	[tPushK + 0.9, drone([st(tPushK + 0.9, H('gma', tPushK + 1.2, -0.3), -1.6, 10, 3.0, {creep: 0.15})])],
+	[tGmaGo + 0.75, orbit({target: FIGHT_G, t0: tGmaGo + 0.75, dur: tPushG + 1.1 - tGmaGo - 0.75, yaw0: -PI / 2 - 0.3, turns: 0.05, dir: 1, pitch: 14, dist: 3.8, fov: 50, ease: 0})],
+	[tPushG + 1.1, drone([
+		st(tPushG + 1.1, mid(H('leader', tPushG + 1.3), H('b2', tPushG + 1.3), -0.3), 1.4, 8, 3.4, {drift: 3}),
+		st(17.0, mid(KF, GD, 0.55), -1.75, 18, 3.0, {cut: true, creep: 0.12}),
+		st(18.1, H('gma', 18.4, -0.2), -0.75, 12, 2.7, {fly: 0.6}),
+	])],
+]);
 // 10. Grandma: calm. Phone out, one button, to the ear (waist-up, phone hand towards the lens)
 const CAM_10 = drone([
-	st(b(26), H('gma', b(26) + 0.3, -0.3), -0.45, 14, 2.9, {fov: 48, creep: 0.12}),
-	st(tPress - 0.1, H('gma', tPress, -0.4), -0.5, 16, 2.6, {fly: 0.35}),
-	st(tEar, H('gma', tEar + 0.3, -0.25), -1.2, 10, 2.8, {fly: 0.35}),
+	st(b(26), H('gma', b(26) + 0.3, -0.3), -0.2, 14, 2.9, {fov: 48, creep: 0.12}),
+	st(tPress - 0.1, H('gma', tPress, -0.4), -0.25, 16, 2.6, {fly: 0.35}),
+	st(tEar, H('gma', tEar + 0.3, -0.25), -0.6, 10, 2.8, {fly: 0.35}),
 ]);
 // 11. the garage: a full 360 round the card table while the phone rings, landing on the boss as he answers
 const GH = (id: string, t: number, up = 0) => headOf('GARAGE', id, t, up);
@@ -764,9 +808,9 @@ const CAM_13 = drone([
 // 14. back on the street: the bullies laugh at Grandma; she counts down 3, 2, 1 (punch in a little on each)
 const CAM_14 = drone([
 	st(b(41), mid(H('b2', b(41)), H('b3', b(41)), -0.25), 1.25, 8, 3.4, {fov: 50}),
-	st(b(42), H('gma', b(42) + 0.2, -0.3), -0.75, 6, 2.9, {cut: true}),
-	st(b(43), H('gma', b(43) + 0.2, -0.25), -0.55, 4, 2.55, {cut: true}),
-	st(b(44), H('gma', b(44) + 0.2, -0.2), -0.8, 4, 2.25, {cut: true, creep: 0.25}),
+	st(b(42), H('gma', b(42) + 0.2, -0.3), 0.05, 6, 2.9, {cut: true}),
+	st(b(43), H('gma', b(43) + 0.2, -0.25), -0.05, 4, 2.6, {cut: true}),
+	st(b(44), H('gma', b(44) + 0.2, -0.2), 0.1, 4, 2.35, {cut: true, creep: 0.25}),
 ]);
 // 15. DROP: the garage door flies up and the bikes roar out past the lens
 const CAM_15 = drone([st(DROP, [0, 1.15, GAR.d / 2 - 1.5], 0.42, 2, 8.6, {fov: 56, creep: 0.4})]);
@@ -805,7 +849,7 @@ const CAM_20 = seq([
 const CAM_21 = chase({target: (t) => {
 	const p = at(BIKES.bk1, t).pos;
 	return [p[0], 1.1, p[2]];
-}, yaw: PI + 0.14, pitch: 5, dist: 4.8, fov: 52});
+}, yaw: PI + 0.14, pitch: 28, dist: 6.0, fov: 52});
 
 const SC = (from: number, fn: (t: number) => React.ReactNode) => (c: {f: number}) => fn(from + c.f / FPS);
 const shot = (from: number, cam: CamFn, scene: (t: number) => React.ReactNode, o: Partial<Shot> = {}): Shot => ({at: from, fade: 0, cam: [], pose: DR(cam), scene: SC(from, scene), ...o});
@@ -816,10 +860,10 @@ const shots: Shot[] = [
 	streetShot(b(6), b(9), CAM_3, [4, 0, 4]),
 	streetShot(b(9), b(12), CAM_4, [3, 0, -6]),
 	streetShot(b(12), b(15), CAM_5, [3, 0, 3]),
-	streetShot(b(15), b(16), CAM_6, [3, 0, 3]),
-	streetShot(b(16), b(19), CAM_7, [3, 0, 3]),
-	streetShot(b(19), tCharge, CAM_8, [4, 0, 3]),
-	streetShot(tCharge, b(26), CAM_9, [4, 0, 3]),
+	streetShot(b(15), b(17), CAM_6, [3, 0, 3]),
+	streetShot(b(17), tKidGo, CAM_7, [3, 0, 3]),
+	streetShot(tKidGo, tPushK + 0.9, CAM_8, [4, 0, 3]),
+	streetShot(tPushK + 0.9, b(26), CAM_9, [4, 0, 3]),
 	streetShot(b(26), tRing0, CAM_10, [4, 0, 3]),
 	shot(tRing0, CAM_11, (t) => <Club t={t} />),
 	shot(b(33), CAM_12, (t) => <Club t={t} />),

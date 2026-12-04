@@ -9,7 +9,9 @@
   "sus": "tse_sus",
   "cool": "shades_smirk",
   "coolgrin": "shades_grin",
-  "sleep": "tse_sleep"
+  "sleep": "tse_sleep",
+  "angry": "tse_sus",
+  "pain": "tse_pain"
  },
  "kid": {
   "neutral": "tse_neutral",
@@ -23,7 +25,8 @@
   "terror": "tse_terror",
   "love": "tse_love",
   "sus": "tse_sus",
-  "sleep": "tse_sleep"
+  "sleep": "tse_sleep",
+  "pain": "tse_pain"
  },
  "bully": {
   "neutral": "troublemaker",
