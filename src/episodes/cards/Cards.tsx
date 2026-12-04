@@ -753,8 +753,8 @@ const CAM_14 = drone([st(tCase, [CASE_P[0] + 0.1, 0.95, CASE_P[2] - 0.05], 0.85,
 // 12. he stands up and walks to the door (side view, locked to him)
 const CAM_15 = chase({target: (t) => {
 	const s = stateOf(ROOM.hero, t).pos;
-	return [s[0], 1.05, Math.max(-3.2, s[2])];
-}, yaw: PI / 2 + 0.3, pitch: 8, dist: 2.9, fov: 46, smooth: 0.4});
+	return [s[0], 1.05, Math.max(-2.9, s[2])];
+}, yaw: PI / 2 + 0.55, pitch: 8, dist: 2.7, fov: 50, smooth: 0.4});
 // 13. outside at night: in front of him, then a full 360 round him, then the door
 const heroSt = (t: number): V3 => {
 	const p = stateOf(STREET.hero, t).pos;
