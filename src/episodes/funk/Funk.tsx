@@ -293,25 +293,25 @@ const SH = (cam: CamFn) => (t: number): CamPose => {
 };
 const B = (i: number) => beat(i);
 // 1. the class, quiet: wide from the board side (faces), slow drift
-const CAM_1 = drone([st(0, [0.2, 0.85, -0.1], PI + 0.42, 16, 5.0, {fov: 50, creep: 0.25, drift: 2.0})]);
+const CAM_1 = drone([st(0, [0.4, 0.85, -0.2], PI - 0.85, 20, 3.9, {fov: 50, creep: 0.25, drift: 2.0})]);
 // 2. his hand tapping the desk + his closed-eye vibe
 const CAM_2 = drone([st(B(5), [0.15, 0.95, 0.45], PI + 0.55, 18, 2.7, {fov: 40, creep: 0.3, drift: -2.5})]);
 // 3. the leg bouncing (low, from the aisle side)
-const CAM_3 = drone([st(B(9), [0.1, 0.5, 0.8], PI / 2 + 0.85, 8, 1.7, {fov: 54, creep: 0.25, drift: 2})]);
+const CAM_3 = drone([st(B(9), [0.1, 0.72, 0.75], PI / 2 + 0.35, 10, 1.45, {fov: 60, creep: 0.25, drift: 2})]);
 // 4. the girl next to him glances over (did she hear that?)
-const CAM_4 = drone([st(B(12), [1.6, 0.95, 0.55], PI + 0.2, 10, 3.0, {fov: 44, creep: 0.2, drift: -1.5})]);
+const CAM_4 = drone([st(B(12), HH(B(12), -0.25), PI + 0.55, 14, 2.4, {fov: 44, creep: 0.2, drift: -1.5})]);
 // 5. the build: push in on his face while he drums
 const CAM_5 = drone([st(B(14), HH(B(14), -0.15), PI + 0.3, 8, 3.2, {fov: 42}), st(DROP - 0.05, HH(DROP - 0.1, -0.1), PI + 0.22, 6, 2.2, {fov: 42})]);
 // 6. THE DROP: low angle, he is up in the aisle, shades on
 const CAM_6 = drone([st(DROP, HH(DROP + 0.4, -0.3), PI + 0.3, 4, 2.4, {fov: 48, creep: 0.35, drift: 4})]);
 // 7. 360 orbit around him while he rolls his arms
-const CAM_7 = orbit({target: (t) => HH(t, -0.35), t0: DROP + B(2), dur: B(8), yaw0: PI + 0.3, turns: 1, dir: 1, pitch: 12, dist: 1.95, fov: 52, ease: 0.25});
+const CAM_7 = orbit({target: (t) => HH(t, -0.35), t0: DROP + B(2), dur: B(8), yaw0: PI - 1.2, turns: 0.38, dir: 1, pitch: 12, dist: 1.95, fov: 52, ease: 0.25});
 // 8. the teacher turns round
 const CAM_8 = drone([st(DROP + B(10), [-0.6, 1.55, -4.15], 0.25 + 0.2, 6, 2.8, {fov: 40, creep: 0.3, drift: -2})]);
 // 9. the whole class staring at him (from the front: their faces + him in the aisle)
 const CAM_9 = drone([st(DROP + B(12), [-0.5, 0.9, -0.3], 1.0, 10, 5.0, {fov: 52, creep: 0.3, drift: -2})]);
 // 10. aura farming: half orbit, crane from low to eye level
-const CAM_10 = orbit({target: (t) => HH(t, -0.4), t0: DROP + B(14), dur: B(8), yaw0: PI + 0.45, turns: 0.5, dir: -1, pitch: (u) => 8 + u * 8, dist: 1.95, fov: 52, ease: 0.2});
+const CAM_10 = orbit({target: (t) => HH(t, -0.4), t0: DROP + B(14), dur: B(8), yaw0: PI + 1.2, turns: 0.38, dir: -1, pitch: (u) => 8 + u * 8, dist: 1.95, fov: 52, ease: 0.2});
 // 11. the end: arms crossed, slow push-in on the shades
 const CAM_11 = drone([st(DROP + B(22), HH(DROP + B(23), -0.15), PI + 0.3, 6, 2.6, {fov: 44}), st(END, HH(END, -0.1), PI + 0.22, 6, 2.0, {fov: 44})]);
 void seq;
