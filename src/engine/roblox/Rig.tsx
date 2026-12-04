@@ -329,10 +329,12 @@ export const RigAvatar: React.FC<{
 	/** things held in the right / left hand (hand-local, metres-free: studs, palm at origin) */
 	rHand?: React.ReactNode;
 	lHand?: React.ReactNode;
+	/** things worn on the head (head-local studs, head centre at origin, face towards -z): headphones, glasses */
+	headProp?: React.ReactNode;
 	/** keep feet on the ground (default: when standing) */
 	ground?: boolean;
 	children?: React.ReactNode;
-}> = ({name, pos, yaw, pose: P, anim: A, face, size = 1, tilt, label, rHand, lHand, ground, children}) => {
+}> = ({name, pos, yaw, pose: P, anim: A, face, size = 1, tilt, label, rHand, lHand, headProp, ground, children}) => {
 	const B = AVATARS.get(name);
 	if (!B) return null;
 	const D = B.data.parts;
@@ -418,6 +420,7 @@ export const RigAvatar: React.FC<{
 												<mesh geometry={B.geos.Head} material={skinMat} castShadow receiveShadow />
 												<mesh geometry={B.geos.Head} material={faceMat} />
 												{acc('Head')}
+												{headProp}
 											</group>
 										</group>
 									)}

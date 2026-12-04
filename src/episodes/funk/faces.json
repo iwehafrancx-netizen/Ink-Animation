@@ -1,0 +1,6 @@
+{
+ "hero": {"neutral": "tse_neutral", "vibe": "tse_sleep", "smug": "tse_smug", "shades": "shades_smirk", "shadesB": "shades_tough"},
+ "kidA": {"neutral": "tse_neutral", "shock": "tse_shock", "wow": "anime_surprise", "sus": "tse_sus"},
+ "kidB": {"neutral": "tse_neutral", "shock": "tse_shock", "wow": "anime_surprise", "sus": "tse_sus"},
+ "teacher": {"neutral": "tse_neutral", "shock": "disbelief"}
+}
