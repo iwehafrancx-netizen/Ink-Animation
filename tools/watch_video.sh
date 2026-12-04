@@ -15,9 +15,9 @@ rm -rf "$OUT" && mkdir -p "$OUT"
 python3 tools/motion_check.py "$IN" --plot "$OUT/motion.png" --times "$OUT/problems.txt" | tee "$OUT/motion.txt"
 ffmpeg -loglevel error -i "$IN" -vf "fps=6,scale=180:320,drawtext=text='%{pts\:hms}':x=3:y=3:fontsize=15:fontcolor=yellow:box=1:boxcolor=black,tile=10x3" "$OUT/s%02d.png"
 if [ -s "$OUT/problems.txt" ]; then
-  while read -r T KIND; do
+  while read -r T KIND || [ -n "$T" ]; do
     S=$(python3 -c "print(max(0, $T - 0.5))")
-    ffmpeg -loglevel error -y -ss "$S" -t 1.0 -i "$IN" -vf "fps=36,scale=150:266,drawtext=text='%{pts\:hms} $KIND':x=2:y=2:fontsize=11:fontcolor=yellow:box=1:boxcolor=black,tile=12x3" -frames:v 1 "$OUT/d_${T}.png"
+    ffmpeg -nostdin -loglevel error -y -ss "$S" -t 1.0 -i "$IN" -vf "fps=36,scale=150:266,drawtext=text='%{pts\:hms} $KIND':x=2:y=2:fontsize=11:fontcolor=yellow:box=1:boxcolor=black,tile=12x3" -frames:v 1 "$OUT/d_${T}.png"
   done < "$OUT/problems.txt"
 fi
 ls "$OUT"

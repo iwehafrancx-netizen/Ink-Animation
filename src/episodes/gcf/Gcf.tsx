@@ -301,7 +301,7 @@ const STREET: Record<string, Act> = {
 	gma: {
 		avatar: 'grandma', fs: 'gma', start: GMA_BUY, yaw0: -PI / 2,
 		moves: [mv(b(6) + 0.1, 7.55, GM)],
-		turns: [tn(b(5) + 0.25, PI - 0.25), tn(7.6, -PI / 2 - 0.35), tn(9.3, yawTo(GM, B2_STOP)), tn(10.9, -0.3), tn(tSnatch + 0.6, yawTo(GM, L_LICK)), tn(12.6, yawTo(GM, K_CHARGE)), tn(b(26), -1.15), tn(b(50), yawTo(GM, C)), tn(32.1, yawTo(GM, K)), tn(b(61) - 0.4, -0.2)],
+		turns: [tn(b(5) + 0.25, PI - 0.25), tn(7.6, -PI / 2 - 0.35), tn(9.3, yawTo(GM, B2_STOP)), tn(10.7, -0.3), tn(tSnatch + 0.6, yawTo(GM, L_LICK)), tn(12.6, yawTo(GM, K_CHARGE)), tn(b(26), -1.15), tn(b(50), yawTo(GM, C)), tn(32.1, yawTo(GM, K)), tn(b(61) - 0.4, -0.2)],
 		keys: [
 			k(0, 'idle'), k(1.0, 'talkR'), k(b(5) - 0.15, 'reach'), k(b(5) + 0.15, HOLD1), k(7.6, HOLD1), k(tKnock + 0.05, 'shock', 'pop'), k(9.1, HOLD1), k(tSnatch - 0.1, HOLD1), k(tSnatch, 'shock', 'pop'), k(tSnatch + 0.45, 'hipsIK'),
 			k(b(26), 'idle'), k(tPhone, PHONE_LOOK, 'pop'), k(tPress, PHONE_PRESS), k(tEar, PHONE_EAR, 'pop'), k(16.5, PHONE_EAR), k(b(41), 'hipsIK'),
@@ -464,7 +464,7 @@ const GARAGE: Record<string, Act> = {
 	},
 	bk2: {
 		avatar: 'bk2', fs: 'biker', start: POLISH, yaw0: -PI / 2 + 0.3,
-		moves: [mv(b(37), b(39), [2.6, G, -1.6])],
+		moves: [mv(b(37), b(38), [0, G, 1.2]), mv(b(38), b(39), [2.6, G, -1.6])],
 		turns: [tn(b(39) + 0.05, -0.45)],
 		keys: [...Array.from({length: 30}, (_, j) => k(j * 0.42, j % 2 ? POLISH_A : POLISH_B)).filter((q) => q.t < b(36)), k(b(36), 'idle'), k(b(40) - 0.2, SHADES_ON, 'pop'), k(b(40) + 0.1, KNUCKLE_B), k(b(40) + 0.24, KNUCKLE_A), k(b(40) + 0.38, KNUCKLE_B), k(b(40) + 0.55, 'hipsIK')],
 		faces: [f(0, 'smile'), f(b(36), 'serious'), f(b(40) + 0.0, 'cool')],
@@ -701,7 +701,7 @@ const bikeYaw = (id: string) => (t: number) => at(BIKES[id], t).yaw;
 
 const G_ORBIT0 = -1.3;
 const G_TURNS = 0.27;
-const BIKE_SIDE = -1.25;
+const BIKE_SIDE = 0.8;
 // 1. intro: one flight from the sky down onto the ice-cream van and the queue
 const CAM_1 = drone([st(0, [3.6, 1.3, 7.8], -0.15, 42, 17, {fov: 54}), st(0.25, [3.9, 1.25, 7.6], 0.4, 10, 6.4, {fly: 1.45})]);
 // 2. at the window: the boy gets his cone (cheers), then Grandma
@@ -731,7 +731,7 @@ const CAM_7 = drone([st(b(16), BULLY_MID, 1.3, 8, 3.8, {fov: 50}), st(b(18), H('
 const CAM_8 = drone([
 	st(b(19), H('gma', b(19) + 0.5, -0.3), 0.2, 8, 3.3, {fov: 50}),
 	st(tSnatch, mid(L_GMA, GM, 1.05), 0.05, 6, 3.0, {fly: 0.4}),
-	st(b(21), H('leader', b(21) + 0.2, -0.25), -1.5, 6, 2.6, {cut: true}),
+	st(b(21), H('leader', b(21) + 0.2, -0.25), -1.0, 22, 2.8, {cut: true}),
 ]);
 // 9. the boy charges; the leader holds him off by the head (side view, slow swing, Grandma behind them)
 const CAM_9 = orbit({target: mid(K_CHARGE, L_LICK, 0.95), t0: tCharge, dur: b(26) - tCharge, yaw0: PI + 0.05, turns: 0.09, pitch: 12, dist: 3.4, fov: 50, ease: 0});
@@ -739,7 +739,7 @@ const CAM_9 = orbit({target: mid(K_CHARGE, L_LICK, 0.95), t0: tCharge, dur: b(26
 const CAM_10 = drone([
 	st(b(26), H('gma', b(26) + 0.3, -0.3), -0.45, 14, 2.9, {fov: 48, creep: 0.12}),
 	st(tPress - 0.1, H('gma', tPress, -0.4), -0.5, 16, 2.6, {fly: 0.35}),
-	st(tEar, H('gma', tEar + 0.3, -0.25), -1.55, 10, 2.8, {fly: 0.35}),
+	st(tEar, H('gma', tEar + 0.3, -0.25), -1.2, 10, 2.8, {fly: 0.35}),
 ]);
 // 11. the garage: a full 360 round the card table while the phone rings, landing on the boss as he answers
 const GH = (id: string, t: number, up = 0) => headOf('GARAGE', id, t, up);
@@ -782,12 +782,12 @@ const CAM_16 = seq([
 // 17. the circle round the bullies: a full 360 the other way round to the bikes, then low on their scared faces
 const CAM_17 = seq([
 	[b(50), orbit({target: [C[0], 0.85, C[2]], t0: b(50), dur: b(53) - b(50), yaw0: -0.4, turns: 1, dir: 1, pitch: (u) => 30 - 14 * u, dist: 6.6, fov: 54, ease: 0.15})],
-	[b(53), drone([st(b(53), [C[0] + 0.05, 1.05, C[2] + 0.2], yawTo(C, P_RUN), 18, 2.4, {drift: 8})])],
+	[b(53), drone([st(b(53), [C[0] + 0.05, 1.05, C[2] + 0.2], yawTo(C, P_RUN), 30, 2.6, {drift: 8})])],
 ]);
 // 18. the bikes stop in a ring; the bullies scream and run for the lake (filmed from the side, nobody runs into the lens)
 const CAM_18 = drone([
 	st(b(54), [C[0], 0.9, C[2]], 0.9, 40, 7.5, {fov: 54, drift: 6}),
-	st(b(55), mid(H('leader', b(55)), H('b3', b(55)), -0.3), yawTo(C, P_RUN) + 0.9, 8, 3.6, {cut: true}),
+	st(b(55), mid(H('leader', b(55)), H('b3', b(55)), -0.3), -0.4, 15, 3.6, {cut: true}),
 	st(b(56), [-3.0, 1.0, 3.4], 1.25, 16, 9.0, {cut: true, drift: 4}),
 ]);
 // 19. the giant cone (side view: biker and boy both in profile)
@@ -799,7 +799,7 @@ const CAM_19 = drone([
 // 20. Grandma: the camera swings round her as the shades go on; then she is on the back of the boss's bike
 const CAM_20 = seq([
 	[b(61), orbit({target: (t) => H('gma', t, -0.25), t0: b(61), dur: b(63) - b(61), yaw0: G_ORBIT0, turns: G_TURNS, dir: 1, pitch: 6, dist: (u) => 3.0 - 0.4 * u, fov: 50, ease: 0.2})],
-	[b(63), drone([st(b(63), mid(seatAt('bk1', b(63)).pos, seatAt('bk1', b(63), true).pos, 0.55), at(BIKES.bk1, b(63)).yaw + BIKE_SIDE, 20, 3.7, {creep: 0.15})])],
+	[b(63), drone([st(b(63), mid(seatAt('bk1', b(63)).pos, seatAt('bk1', b(63), true).pos, 0.55), at(BIKES.bk1, b(63)).yaw + BIKE_SIDE, 24, 3.7, {creep: 0.15})])],
 ]);
 // 21. the boss pops a wheelie and away they go: the camera rides backwards in front of the bike at its speed
 const CAM_21 = chase({target: (t) => {
