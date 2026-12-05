@@ -89,16 +89,16 @@ export const SchoolRoom: React.FC<{t: number; ventOpen: number; eyes: number; ra
 					<boxGeometry args={[2.4, 0.06, 0.4]} />
 				</mesh>
 			))}
-			<group position={[VENT[0], VENT[1] + 0.03, VENT[2]]}>
+			<group position={[VENT[0], VENT[1] + 0.006, VENT[2]]}>
 				<mesh rotation={[PI / 2, 0, 0]}>
 					<planeGeometry args={[0.9, 0.6]} />
 					<meshBasicMaterial color="#050506" side={THREE.DoubleSide} />
 				</mesh>
 				{eyes > 0 &&
 					[-1, 1].map((s) => (
-						<mesh key={s} position={[s * 0.13, -0.01, 0.05]} rotation={[PI / 2, 0, 0]}>
+						<mesh key={s} position={[s * 0.13, -0.004, 0.05]} rotation={[PI / 2, 0, 0]}>
 							<circleGeometry args={[0.055, 14]} />
-							<meshBasicMaterial color={[5 * eyes, 0.2, 0.1]} toneMapped={false} side={THREE.DoubleSide} />
+							<meshBasicMaterial color={[2.2 * eyes, 0.12, 0.08]} toneMapped={false} side={THREE.DoubleSide} />
 						</mesh>
 					))}
 			</group>
