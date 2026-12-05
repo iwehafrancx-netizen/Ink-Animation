@@ -10,7 +10,9 @@ import {BED, Bedroom, Dining, Dog, RoomLights, Sky, TABLE_TOP, Town, WELL, LAMPS
 import {
 	ALL, BARK, BARK_SIT, Cast, MONSTER2, CHEER, circle, cl, d, drone, f, FLOOR, FPS, HANDS_HIPS, HOLD_HAND_L, HOLD_HAND_R, HUG_SELF, HUNCH, k, LIE, LOOK_DOWN, LOOK_UP,
 	LS, mv, onA, onP, onTwo, PI, POINT, Post, reg, S, SCARED, SIT, sm, st, tn, W, WAVE, WE, WT, MONSTER, GRAB, LE, SH,
+	ROOM_BOX,
 } from './core';
+ROOM_BOX.bed = [[-3.1, 0.35, -2.85], [3.1, 3.0, 2.9]];
 
 // ---------------------------------------------------------------- scenes
 export const TOWN_EXTRAS: ((t: number, day: boolean) => React.ReactNode)[] = [];
@@ -245,7 +247,7 @@ S(N803 - 0.05, onP([0.6, 0.8, -1.95], 0.3, 18, 2.8, N803, {fov: 44}), 'bed', end
 S(T_LICK - 0.05, onP([0.6, 0.8, -1.95], 0.6, 10, 2.4, T_LICK, {fov: 42}), 'bed', endBed('nice'));
 S(N804 - 0.05, onA('bed', 'leoEnd', N804, {dist: 2.4, yaw: 1.0, pitch: 4, fov: 40}), 'bed', endBed('nice'));
 S(N805 - 0.05, onA('bed', 'zoeEnd', N805, {dist: 3.0, off: 0.1, pitch: 6}), 'bed', endBed('nice'));
-S(N806 + 0.2, onTwo('bed', 'zoeEnd', 'leoEnd', N806 + 0.2, {dist: 3.2, pitch: 6}), 'bed', endBed('nice'));
+S(N806 + 0.2, onA('bed', 'leoEnd', N806 + 0.2, {dist: 2.6, yaw: 0.9, pitch: 8}), 'bed', endBed('nice'));
 S(Z801 - 0.08, drone([st(Z801 - 0.08, [0.5, 1.15, -1.2], 0.2, 4, 2.2, {fov: 36, creep: 0.3})]), 'bed', endBed('nice'));
 S(Z801 + 0.62, onA('bed', 'leoEnd', Z801 + 0.62, {dist: 2.3, yaw: 0.9, pitch: 4, fov: 38}), 'bed', endBed('nice'));
 

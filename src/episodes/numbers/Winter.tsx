@@ -310,7 +310,7 @@ const SnowMound: React.FC<{p: V3; s: V3}> = ({p, s}) => (
 );
 const ST = 0.3;
 /** the whole street */
-export const WinterStreet: React.FC<{t: number; night: number; leoDoor?: number; haleDoor?: number; children?: React.ReactNode}> = ({t, night, leoDoor = 0, haleDoor = 0, children}) => (
+export const WinterStreet: React.FC<{t: number; night: number; leoDoor?: number; haleDoor?: number; noYardFence?: boolean; children?: React.ReactNode}> = ({t, night, leoDoor = 0, haleDoor = 0, noYardFence, children}) => (
 	<group>
 		{/* snow ground, road, sidewalks */}
 		<mesh rotation={[-PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow material={tm('snowg', snowTex([24, 24]), 0.95)}>
@@ -351,7 +351,7 @@ export const WinterStreet: React.FC<{t: number; night: number; leoDoor?: number;
 		))}
 		{/* fences along the front yards (gap at the paths) */}
 		{[-1, 1].map((s) =>
-			[-12.5, -6.6, 6.6, 12.5].map((z) => <RbModel key={`f${s}${z}`} id={MODEL.fence} pos={[s * 6.0, 0, z]} yaw={PI / 2} scale={ST * 0.92} />),
+			[-12.5, -6.6, 6.6, 12.5].filter((z) => !(noYardFence && s < 0 && z > 0 && z < 10)).map((z) => <RbModel key={`f${s}${z}`} id={MODEL.fence} pos={[s * 6.0, 0, z]} yaw={PI / 2} scale={ST * 0.92} />),
 		)}
 		<RbModel id={MODEL.mailbox} pos={[5.9, 0, -3.7]} yaw={-PI / 2} />
 		<RbModel id={MODEL.mailbox} pos={[-5.9, 0, -4.2]} yaw={PI / 2} />

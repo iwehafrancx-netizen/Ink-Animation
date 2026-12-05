@@ -118,7 +118,7 @@ export const LakeSet: React.FC<{t: number; night: number; sign?: string[]}> = ({
 				<planeGeometry args={[1.3, 0.98]} />
 			</mesh>
 		</group>
-		<Umbrella p={[-13.4, 0, 13.5]} c1="#e84a3a" c2="#ffffff" />
+		<Umbrella p={[-10.4, 0, 21.5]} c1="#e84a3a" c2="#ffffff" />
 		<Umbrella p={[-13.0, 0, 19]} c1="#2a8ad8" c2="#ffe14a" />
 		<Towel p={[-14.2, 0, 14.2]} c="#2a9ad8" />
 		<Towel p={[-13.6, 0, 18.4]} c="#f0c030" yaw={0.2} />
@@ -137,7 +137,9 @@ export const LakeScene: React.FC<{t: number; tod: number; focus: V3; hide?: stri
 	return (
 		<>
 			<TodLights tod={tod} focus={focus} area={16} />
-			{night > 0 && <pointLight position={[focus[0] + 3, 5, focus[2] + 3]} intensity={4} color="#a8b8ff" distance={26} />}
+			{night > 0 && <pointLight position={[focus[0] + 3, 5, focus[2] + 3]} intensity={8} color="#a8b8ff" distance={30} />}
+			{night > 0 && <ambientLight intensity={0.35} color="#b4c2ff" />}
+			{night > 0 && <hemisphereLight args={['#6a7ec8', '#2a2a3a', 0.45]} />}
 			<LakeSet t={t} night={night} />
 			<Cast pl="lake" t={t} night={night > 0} hide={hide} />
 			{children}

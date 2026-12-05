@@ -401,7 +401,16 @@ export type SceneFn = (t: number) => React.ReactNode;
 export const SHOTS: Shot[] = [];
 export const SHOT_INFO: {t: number; pl: Place}[] = [];
 /** a shot from time `from` (s): camera fn + scene fn (absolute time) */
+/** closed rooms: cameras of that place are kept inside this box (min x,y,z / max x,y,z) so they never sit in a wall */
+export const ROOM_BOX: Partial<Record<Place, [V3, V3]>> = {};
+const boxed = (cam: CamFn, pl: Place): CamFn => (t) => {
+	const bx = ROOM_BOX[pl];
+	const p = cam(t);
+	if (!bx) return p;
+	const c = (v: number, i: number) => Math.min(bx[1][i], Math.max(bx[0][i], v));
+	return {...p, pos: [c(p.pos[0], 0), c(p.pos[1], 1), c(p.pos[2], 2)]};
+};
 export const S = (from: number, cam: CamFn, pl: Place, scene: SceneFn, o: Partial<Shot> = {}) => {
 	SHOT_INFO.push({t: from, pl});
-	SHOTS.push({at: from, fade: 0, cam: [], pose: cam, scene: (c: {f: number}) => scene(from + c.f / FPS), ...o});
+	SHOTS.push({at: from, fade: 0, cam: [], pose: boxed(cam, pl), scene: (c: {f: number}) => scene(from + c.f / FPS), ...o});
 };

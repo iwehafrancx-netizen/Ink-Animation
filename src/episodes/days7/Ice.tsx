@@ -75,7 +75,7 @@ const ZOE_Q: V3 = [WIN[0] + 1.3, 0, WIN[2] - 0.9];
 reg('town', 'leoIce', {
 	avatar: 'kai', fs: 'leo', start: [9.2, 0, -2.5], yaw0: PI, vis: [DAY],
 	moves: [mv(N302 + 0.5, N302 + 4.5, LEO_Q), mv(N307 + 0.2, N307 + 2.4, [9.0, 0, -13], true)],
-	turns: [tn(N302 + 4.6, -PI / 2), tn(N303 + 2.2, PI + 0.6), tn(N305, -PI / 2 + 0.2), tn(N306, -PI / 2 - 0.3)],
+	turns: [tn(N302 + 4.6, -PI / 2), tn(N303 + 2.2, 0.35), tn(N305, -PI / 2 + 0.2), tn(N306, -PI / 2 - 0.3)],
 	keys: [k(0, 'idle'), k(N303, {ra: [d(80), 0, d(8)], re: [d(20), 0, 0]}), k(N303 + 2.2, {ra: [d(60), 0, d(-10)], re: [d(40), 0, 0], la: [d(60), 0, d(10)], le: [d(70), 0, 0]}), k(T_DONTLIKE, {la: [d(60), 0, d(10)], le: [d(110), 0, 0], head: [d(-6), 0, 0]}), k(N303B + 2, {la: [d(50), 0, d(10)], le: [d(100), 0, 0], head: [d(10), d(-20), 0]}), k(N306, {...SCARED, ...LOOK_UP}, 'pop')],
 	faces: [f(0, 'neutral'), f(N303 + 3, 'smile'), f(T_LAUGHING, 'laugh'), f(N304, 'smile'), f(N305, 'sus'), f(N306, 'terror')],
 	rHand: (t) => (t > N303 + 1.2 && t < N303 + 2.6 ? <Cone c="#ff8fb8" /> : null), lHand: (t) => (t > N303 + 1.6 && t < N307 + 0.3 ? <Cone c="#6b3f22" /> : null),
@@ -83,7 +83,7 @@ reg('town', 'leoIce', {
 reg('town', 'zoeIce', {
 	avatar: 'zoe', fs: 'zoe', start: [8.6, 0, -1.4], yaw0: PI, vis: [DAY],
 	moves: [mv(N302 + 0.8, N302 + 4.8, ZOE_Q), mv(N307 + 0.1, N307 + 2.3, [8.4, 0, -12.2], true)],
-	turns: [tn(N302 + 5.0, -PI / 2 + 0.6), tn(N306, -PI / 2 - 0.3)],
+	turns: [tn(N302 + 5.0, -PI / 2 + 0.6), tn(N303 + 2.6, 0.5), tn(N306, -PI / 2 - 0.3)],
 	keys: [k(0, 'idle'), k(N303 + 2.6, {ra: [d(70), 0, d(8)], re: [d(70), 0, 0], head: [d(-4), 0, 0]}), ...Array.from({length: 6}, (_, b) => k(N303B + b * 0.6, {ra: [d(70), 0, d(8)], re: [d(110 - (b % 2) * 30), 0, 0], head: [d(-4 + (b % 2) * 8), 0, 0]})), k(N306, {...SCARED, ...LOOK_UP}, 'pop')],
 	faces: [f(0, 'happy'), f(N303B, 'joy'), f(N305, 'worried'), f(N306, 'terror')],
 	rHand: (t) => (t > N303 + 2.5 && t < N307 + 0.3 ? <Cone c="#ff8fb8" /> : null),
@@ -92,14 +92,14 @@ reg('town', 'zoeIce', {
 const AVA0: V3 = [WIN[0] + 2.6, 0, WIN[2] + 1.8];
 reg('town', 'ava', {
 	avatar: 'mia', fs: 'girl', start: [10.5, 0, 6], yaw0: PI, vis: [DAY],
-	moves: [mv(N302 + 1.0, N302 + 5.5, AVA0), mv(T_MOMENT - 0.2, T_MOMENT + 2.4, [11, 0, 8], true)],
-	turns: [tn(N302 + 5.6, -PI / 2 - 0.5), tn(T_SHOWING, -PI / 2 + 0.6), tn(N304B, PI / 2 + 0.3), tn(N307 + 0.2, -0.3), tn(N308 + 0.4, -PI / 2 - 0.6)],
+	moves: [mv(N302 + 1.0, N302 + 5.5, AVA0), mv(T_MOMENT - 0.2, T_MOMENT + 2.4, [4.6, 0, 14], true)],
+	turns: [tn(N302 + 5.6, -PI / 2 - 0.5), tn(T_SHOWING, -PI / 2 + 0.6), tn(N304B, 0.3), tn(N307 + 0.2, -0.3), tn(N308 + 0.4, -PI / 2 - 0.6)],
 	keys: [k(0, FILM), k(T_SHOWING, {...FILM, la: [d(60), 0, d(20)], le: [d(60), 0, 0]}), k(N304B, {rh: [0.25, 1.35, -1.4], hw: [0, 1, 0], la: [d(30), 0, d(-20)], head: [d(2), 0, 0]}), k(N307 + 0.2, {...SCARED, rh: [0.5, 0.6, -1.0]}, 'pop'), k(N308 + 0.4, FILM, 'pop'), k(T_MOMENT - 0.2, SCARED, 'pop')],
 	faces: [f(0, 'happy'), f(N305, 'worried'), f(N306, 'terror'), f(N308 + 0.4, 'shock'), f(N310, 'sus'), f(T_MOMENT - 0.2, 'terror')],
 	talk: ['a301'], rHand: () => <PhoneProp lit face />,
 }, 'stand');
 // neighbours queue + flee
-const NB: [string, string, V3, V3][] = [['tess', 'crowd', [11, 0, -14], [WIN[0] + 1.0, 0, WIN[2] - 2.0]], ['ben', 'crowd', [12, 0, 3], [WIN[0] + 2.2, 0, WIN[2] - 0.2]], ['rosa', 'girl', [-9, 0, -4], [WIN[0] + 1.6, 0, WIN[2] + 1.1]], ['dex', 'crowd', [-8, 0, -16], [WIN[0] + 3.0, 0, WIN[2] - 1.4]], ['nora', 'girl', [11, 0, -20], [WIN[0] + 2.4, 0, WIN[2] - 2.6]]];
+const NB: [string, string, V3, V3][] = [['tess', 'crowd', [11, 0, -14], [WIN[0] + 1.0, 0, WIN[2] - 2.0]], ['ben', 'crowd', [12, 0, 3], [WIN[0] + 2.2, 0, WIN[2] - 0.2]], ['rosa', 'girl', [-9, 0, -4], [WIN[0] + 1.4, 0, WIN[2] - 3.15]], ['dex', 'crowd', [-8, 0, -16], [WIN[0] + 2.4, 0, WIN[2] - 1.6]], ['nora', 'girl', [11, 0, -20], [WIN[0] + 2.4, 0, WIN[2] - 2.6]]];
 NB.forEach(([av, fs, a, b], i) => reg('town', `nb${i}`, {
 	avatar: av, fs, start: a, yaw0: PI / 2, vis: [DAY],
 	moves: [mv(N302 + 0.4 + i * 0.5, N302 + 5.5 + i * 0.4, b), mv(N307 + 0.05 * i, N307 + 3, [i % 2 ? -10 : 12, 0, b[2] + (i - 2) * 5], true)],
@@ -111,7 +111,7 @@ NB.forEach(([av, fs, a, b], i) => reg('town', `nb${i}`, {
 // next day customers
 reg('town', 'cust0', {avatar: 'theo', fs: 'crowd', start: [WIN[0] + 1.0, 0, WIN[2] + 0.2], yaw0: -PI / 2, vis: [NEXT], keys: [k(0, {ra: [d(70), 0, d(8)], re: [d(30), 0, 0]})], faces: [f(0, 'worried')]}, 'stand');
 reg('town', 'cust1', {avatar: 'lily', fs: 'girl', start: [WIN[0] + 1.9, 0, WIN[2] - 0.8], yaw0: -PI / 2 - 0.3, vis: [NEXT], keys: [k(0, 'idle')], faces: [f(0, 'worried')]}, 'stand');
-reg('town', 'leoNote3', {avatar: 'kai', fs: 'leo', start: [WIN[0] + 3.2, 0, WIN[2] + 1.4], yaw0: -PI / 2 + 0.7, vis: [NEXT], keys: [k(0, {...WRITE, ll: [0, 0, 0], rl: [0, 0, 0], rootY: 0})], faces: [f(0, 'sus'), f(N313, 'think')], rHand: () => <Notebook />});
+reg('town', 'leoNote3', {avatar: 'kai', fs: 'leo', start: [WIN[0] + 1.9, 0, WIN[2] + 2.0], yaw0: -PI / 2 + 0.7, vis: [NEXT], keys: [k(0, {...WRITE, ll: [0, 0, 0], rl: [0, 0, 0], rootY: 0})], faces: [f(0, 'sus'), f(N313, 'think')], rHand: () => <Notebook />});
 
 // Speed: on the roof -> frozen by the camera -> poses -> jumps -> through the window -> runs off with Lou
 const SP_ROOF: V3 = [VP[0], ROOF, VP[2] - 1.75];
@@ -139,12 +139,12 @@ S(N301 - 2.4, drone([st(N301 - 2.4, [VP[0], 1.5, VP[2] + 6], -0.5, 18, 16, {fov:
 S(N302 - 0.05, drone([st(N302 - 0.05, [VP[0], 1.4, VP[2] + 4], 0.35, 8, 9, {fov: 50}), st(N302 + 3.4, [VP[0], 1.4, VP[2]], PI / 2 + 0.3, 10, 8.5, {fov: 50})]), 'town', TD);
 S(T_EVERY - 0.05, drone([st(T_EVERY - 0.05, [WIN[0] + 1.6, 1.0, WIN[2]], PI / 2 + 0.5, 14, 7.0, {fov: 52, drift: 1})]), 'town', TD);
 S(N303 - 0.05, onTwo('town', 'leoIce', 'lou', N303 + 0.3, {dist: 3.4, pitch: 6, yaw: PI / 2 + 0.6}), 'town', TD);
-S(N303 + 2.3, onTwo('town', 'leoIce', 'zoeIce', N303 + 2.4, {dist: 3.2, pitch: 8}), 'town', TD);
-S(T_DONTLIKE - 0.05, onA('town', 'leoIce', T_DONTLIKE, {dist: 2.6, off: 0.25, fov: 42}), 'town', TD);
-S(N303B - 0.05, onA('town', 'zoeIce', N303B, {dist: 2.4, off: -0.2, fov: 40, pitch: 8}), 'town', TD);
+S(N303 + 2.3, onTwo('town', 'leoIce', 'zoeIce', N303 + 2.4, {dist: 3.6, pitch: 8, yaw: 0.5}), 'town', TD);
+S(T_DONTLIKE - 0.05, onA('town', 'leoIce', T_DONTLIKE, {dist: 2.8, yaw: 0.1, fov: 42}), 'town', TD);
+S(N303B - 0.05, onA('town', 'zoeIce', N303B, {dist: 2.4, yaw: 0.25, fov: 40, pitch: 8}), 'town', TD);
 S(T_LAUGHING - 0.05, drone([st(T_LAUGHING - 0.05, [WIN[0] + 1.8, 1.0, WIN[2] - 0.3], PI / 2 + 0.2, 12, 6.0, {fov: 52, drift: 1.2})]), 'town', TD);
-S(N304 - 0.05, onA('town', 'ava', N304 + 0.1, {dist: 3.0, off: 0.4, pitch: 4}), 'town', TD);
-S(T_SHOWING - 0.05, onA('town', 'ava', T_SHOWING + 0.1, {dist: 2.4, off: -0.6, pitch: 10, fov: 40}), 'town', TD);
+S(N304 - 0.05, onA('town', 'ava', N304 + 0.1, {dist: 3.0, yaw: -1.0, pitch: 4}), 'town', TD);
+S(T_SHOWING - 0.05, onA('town', 'ava', T_SHOWING + 0.1, {dist: 2.4, yaw: 0.1, pitch: 10, fov: 40}), 'town', TD);
 S(N304B - 0.05, onA('town', 'ava', N304B + 0.1, {dist: 2.6, off: 0.1, pitch: 4}), 'town', TD);
 S(A301 - 0.05, onA('town', 'ava', A301 + 0.1, {dist: 2.2, off: 0.15, pitch: 2, fov: 40}), 'town', TD);
 S(N305 - 0.05, drone([st(N305 - 0.05, [VP[0] + 0.5, 1.6, VP[2] - 0.6], PI / 2 + 0.7, 4, 6.0, {fov: 50, creep: 0.4})]), 'town', TD);
@@ -153,21 +153,21 @@ S(N306 - 0.05, drone([st(N306 - 0.05, [SP_ROOF[0], ROOF + 1.2, SP_ROOF[2]], PI /
 S(T_NOBODY - 0.05, onA('town', 'spdIce', T_NOBODY, {dist: 3.0, yaw: PI / 2 + 0.4, pitch: -10, fov: 42}), 'town', TD);
 S(N307 - 0.05, drone([st(N307 - 0.05, [WIN[0] + 2.0, 1.2, WIN[2]], PI / 2 + 0.9, 16, 9.0, {fov: 52})]), 'town', TD);
 S(T_DUCK - 0.05, onP([VP[0] + 0.2, 1.2, VP[2] - 1.0], PI / 2 + 0.2, 6, 3.2, T_DUCK, {fov: 50}), 'town', TD);
-S(N308 - 0.05, onA('town', 'ava', N308 + 0.5, {dist: 2.6, yaw: -0.1, pitch: 4}), 'town', TD);
-S(T_FROZE - 0.05, onA('town', 'spdIce', T_FROZE, {dist: 3.6, yaw: SP_YAW, pitch: -8, fov: 42}), 'town', TD);
-S(N309 - 0.05, onA('town', 'spdIce', N309, {dist: 3.0, yaw: SP_YAW + 0.25, pitch: -6, fov: 40, push: -0.15}), 'town', TD);
-S(S301 - 0.05, onA('town', 'spdIce', S301, {dist: 2.4, yaw: SP_YAW - 0.1, pitch: -4, fov: 38}), 'town', TD);
+S(N308 - 0.05, onA('town', 'ava', N308 + 0.5, {dist: 2.6, yaw: -0.8, pitch: 4}), 'town', TD);
+S(T_FROZE - 0.05, onA('town', 'spdIce', T_FROZE, {dist: 4.4, yaw: SP_YAW, pitch: -8, fov: 42}), 'town', TD);
+S(N309 - 0.05, onA('town', 'spdIce', N309, {dist: 4.4, yaw: SP_YAW + 0.25, pitch: -6, fov: 42, push: -0.15}), 'town', TD);
+S(S301 - 0.05, onA('town', 'spdIce', S301, {dist: 4.0, yaw: SP_YAW - 0.1, pitch: -4, fov: 42}), 'town', TD);
 S(N310 - 0.05, onTwo('town', 'ava', 'spdIce', N310, {dist: 6.5, pitch: 6, yaw: SP_YAW + 1.3}), 'town', TD);
-S(T_DANCE - 0.05, onA('town', 'spdIce', T_DANCE, {dist: 3.6, yaw: SP_YAW + 0.4, pitch: -6, fov: 44}), 'town', TD);
-S(T_HEART - 0.05, onA('town', 'spdIce', T_HEART, {dist: 2.6, yaw: SP_YAW, pitch: -4, fov: 40}), 'town', TD);
-S(N311 - 0.05, run('town', 'ava', {off: PI + 0.3, dist: 3.4, pitch: 6}), 'town', TD);
-S(T_JUMP - 0.05, drone([st(T_JUMP - 0.05, [WIN[0], 1.6, WIN[2]], PI / 2 + 0.9, 10, 7.0, {fov: 52})]), 'town', TD);
+S(T_DANCE - 0.05, onA('town', 'spdIce', T_DANCE, {dist: 4.4, yaw: SP_YAW + 0.4, pitch: -6, fov: 44}), 'town', TD);
+S(T_HEART - 0.05, onA('town', 'spdIce', T_HEART, {dist: 4.0, yaw: SP_YAW, pitch: -4, fov: 42}), 'town', TD);
+S(N311 - 0.05, run('town', 'ava', {off: 0.5, dist: 3.4, pitch: 6}), 'town', TD);
+S(T_JUMP - 0.05, drone([st(T_JUMP - 0.05, [WIN[0], 1.6, WIN[2]], PI - 0.25, 10, 7.0, {fov: 52})]), 'town', TD);
 S(T_WINDOW - 0.05, onP([WIN[0], 1.6, WIN[2]], PI / 2 + 1.2, 4, 4.4, T_WINDOW, {fov: 48}), 'town', TD);
-S(T_TOOK - 0.05, run('town', 'spdIce', {off: 2.6, dist: 6.0, pitch: 8}), 'town', TD);
+S(T_TOOK - 0.05, run('town', 'spdIce', {off: 0.7, dist: 6.0, pitch: 8}), 'town', TD);
 S(T_MUSIC - 0.05, drone([st(T_MUSIC - 0.05, [VP[0], 1.4, VP[2]], PI / 2 + 0.8, 10, 9.0, {fov: 50, drift: 1.2})]), 'town', TN);
-S(N312B - 0.05, drone([st(N312B - 0.05, [WIN[0] + 1.2, 1.3, WIN[2]], PI / 2 + 0.6, 10, 6.5, {fov: 50, drift: 1})]), 'town', TD);
+S(N312B - 0.05, drone([st(N312B - 0.05, [WIN[0] + 1.2, 1.3, WIN[2]], PI / 2 + 0.6, 18, 5.0, {fov: 50, drift: 1})]), 'town', TD);
 S(T_LOUWIN - 0.05, onA('town', 'lou2', T_LOUWIN, {dist: 2.6, yaw: PI / 2 + 0.3, pitch: 2, fov: 42}), 'town', TD);
-S(T_STILL - 0.05, onTwo('town', 'cust0', 'lou2', T_STILL, {dist: 3.6, pitch: 6, yaw: PI / 2 + 0.9}), 'town', TD);
+S(T_STILL - 0.05, onTwo('town', 'cust0', 'lou2', T_STILL, {dist: 3.6, pitch: 18, yaw: PI / 2 + 0.5}), 'town', TD);
 S(N313 - 0.05, onA('town', 'leoNote3', N313, {dist: 2.6, off: 0.3, pitch: 14, fov: 42}), 'town', TD);
-S(N313 + 2.6, onA('town', 'leoNote3', N313 + 2.6, {dist: 2.4, off: -0.3, pitch: 4, fov: 40}), 'town', TD);
+S(N313 + 2.6, onA('town', 'leoNote3', N313 + 2.6, {dist: 2.4, off: 0.6, pitch: 4, fov: 40}), 'town', TD);
 void [CHEER, POINT, SH, LOOK_UP];
