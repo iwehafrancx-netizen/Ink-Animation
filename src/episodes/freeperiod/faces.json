@@ -1,0 +1,29 @@
+{
+ "hero": {
+  "neutral": "tse_blank",
+  "bored": "tse_sleep",
+  "shock": "anime_surprise",
+  "shades": "shades_smirk",
+  "shadesB": "shades_tough",
+  "grin": "shades_grin"
+ },
+ "kidA": {
+  "neutral": "tse_neutral",
+  "shock": "tse_shock",
+  "wow": "anime_surprise",
+  "sus": "tse_sus"
+ },
+ "kidB": {
+  "neutral": "tse_neutral",
+  "shock": "tse_shock",
+  "wow": "anime_surprise",
+  "sus": "tse_sus"
+ },
+ "teacher": {
+  "neutral": "tse_neutral",
+  "t1": "tse_neutral_talk1",
+  "t2": "tse_neutral_talk2",
+  "t3": "tse_neutral_talk3",
+  "shock": "disbelief"
+ }
+}
