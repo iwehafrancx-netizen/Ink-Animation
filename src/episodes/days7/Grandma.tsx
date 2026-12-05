@@ -504,12 +504,13 @@ S(L501 - 0.05, onA('snow', 'leoSnow', L501, {dist: 2.4, yaw: -1.5, pitch: 2, fov
 S(N510 - 0.05, onA('snow', 'spdSnow', N510, {dist: 2.8, yaw: PI / 2 + 0.9, pitch: -4, fov: 40}), 'snow', SD5);
 S(S501 - 0.05, onA('snow', 'spdSnow', S501, {dist: 2.4, yaw: PI / 2 + 0.4, pitch: -4, fov: 38}), 'snow', SD5);
 S(N511 - 0.05, drone([st(N511 - 0.05, [-9.5, 1.0, 13], 0.4, 10, 9.0, {fov: 50, drift: 1})]), 'snow', SN(0, [-12, 0, 18]));
-S(N511 + 2.6, run('snow', 'spdSnow', {off: 0.7, dist: 5.4, pitch: 6}), 'snow', SN(0, [-12, 0, 18]));
+S(N511 + 2.6, run('snow', 'spdSnow', {off: 0.0, dist: 4.6, pitch: 12}), 'snow', SN(0, [-12, 0, 18]));
 S(T_TREES - 0.05, run('snow', 'leoSnow', {off: 0.5, dist: 3.6, pitch: 6}), 'snow', SN(0, [-18, 0, 24]));
-S(N512 - 0.05, run('snow', 'spdSnow', {off: 0.4, dist: 5.0, pitch: 10}), 'snow', SN(0, [-18, 0, 24]));
+S(N512 - 0.05, drone([st(N512 - 0.05, [-9.5, 1.0, 13], 0.4, 10, 9.0, {fov: 50, drift: 1})]), 'snow', SN(0, [-12, 0, 18]));
+S(N512 + 1.9, onP([-15.5, 1.2, 21.8], 0.8, 12, 7.5, N512, {fov: 50}), 'snow', SN(0, [-18, 0, 24]));
 S(N513 - 0.05, onA('snow', 'leoSnow', N513 + 0.4, {dist: 3.0, yaw: PI + 0.6, pitch: 4}), 'snow', SN(0, [-19, 0, 25]));
 S(T_LIFT - 0.05, onTwo('snow', 'spdSnow', 'leoHeld', T_LIFT + 0.3, {dist: 4.6, pitch: 2, yaw: PI / 2 + 0.9}), 'snow', SN(0, [-19, 0, 25]));
-S(T_LOOKED - 0.05, onA('snow', 'leoHeld', T_LOOKED, {dist: 2.4, yaw: PI + 0.5, pitch: 0, fov: 40}), 'snow', SN(0, [-19, 0, 25]));
+S(T_LOOKED - 0.05, onTwo('snow', 'spdSnow', 'leoHeld', T_LOOKED, {dist: 3.8, pitch: 2, yaw: 1.6}), 'snow', SN(0, [-19, 0, 25]));
 S(S502 - 0.05, onTwo('snow', 'spdSnow', 'leoHeld', S502, {dist: 4.6, pitch: 4}), 'snow', SN(0, [-19, 0, 25]));
 S(N514 - 0.05, onP([-19.4, 0.6, 25.4], PI / 2 + 0.7, 14, 4.6, N514, {fov: 50}), 'snow', SN(0, [-19, 0, 25]));
 S(T_ZPORCH - 0.05, onA('snow', 'zoePorch', T_ZPORCH + 0.3, {dist: 2.8, yaw: PI / 2 + 0.5, pitch: 6}), 'snow', SDusk);

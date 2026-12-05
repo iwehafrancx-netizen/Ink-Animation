@@ -12,7 +12,7 @@ import {MODEL, ModelLoader} from '../../engine/roblox/Models';
 import {ShotStack} from '../../engine/Shots';
 import {makeTimeline} from '../../engine/timeline';
 import {InkFrame} from '../../engine/ink/InkCaption';
-import {ALL, cl, END, FPS, LS, SHOTS, TT} from './core';
+import {ALL, cl, END, FPS, LS, SHOT_INFO, SHOTS, TT} from './core';
 import './Home';
 import './School';
 import './LakeDay';
@@ -109,4 +109,4 @@ export const Days7: React.FC = () => (
 		</ClipGate>
 	</InkFrame>
 );
-export const __DBG = {ALL, SHOTS};
+export const __DBG = {ALL, SHOTS, SHOT_INFO};

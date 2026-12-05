@@ -148,7 +148,7 @@ S(T_SHOWING - 0.05, onA('town', 'ava', T_SHOWING + 0.1, {dist: 2.4, yaw: 0.1, pi
 S(N304B - 0.05, onA('town', 'ava', N304B + 0.1, {dist: 2.6, off: 0.1, pitch: 4}), 'town', TD);
 S(A301 - 0.05, onA('town', 'ava', A301 + 0.1, {dist: 2.2, off: 0.15, pitch: 2, fov: 40}), 'town', TD);
 S(N305 - 0.05, drone([st(N305 - 0.05, [VP[0] + 0.5, 1.6, VP[2] - 0.6], PI / 2 + 0.7, 4, 6.0, {fov: 50, creep: 0.4})]), 'town', TD);
-S(T_LOWER - 0.05, onTwo('town', 'leoIce', 'zoeIce', T_LOWER, {dist: 3.0, pitch: 4}), 'town', TD);
+S(T_LOWER - 0.05, drone([st(T_LOWER - 0.05, [VP[0], 2.4, VP[2]], PI / 2 + 1.2, 25, 5.0, {fov: 48, creep: 0.4})]), 'town', TD);
 S(N306 - 0.05, drone([st(N306 - 0.05, [SP_ROOF[0], ROOF + 1.2, SP_ROOF[2]], PI / 2 + 0.6, -24, 6.0, {fov: 48, creep: 0.5})]), 'town', TD);
 S(T_NOBODY - 0.05, onA('town', 'spdIce', T_NOBODY, {dist: 3.0, yaw: PI / 2 + 0.4, pitch: -10, fov: 42}), 'town', TD);
 S(N307 - 0.05, drone([st(N307 - 0.05, [WIN[0] + 2.0, 1.2, WIN[2]], PI / 2 + 0.9, 16, 9.0, {fov: 52})]), 'town', TD);
@@ -160,7 +160,7 @@ S(S301 - 0.05, onA('town', 'spdIce', S301, {dist: 4.0, yaw: SP_YAW - 0.1, pitch:
 S(N310 - 0.05, onTwo('town', 'ava', 'spdIce', N310, {dist: 6.5, pitch: 6, yaw: SP_YAW + 1.3}), 'town', TD);
 S(T_DANCE - 0.05, onA('town', 'spdIce', T_DANCE, {dist: 4.4, yaw: SP_YAW + 0.4, pitch: -6, fov: 44}), 'town', TD);
 S(T_HEART - 0.05, onA('town', 'spdIce', T_HEART, {dist: 4.0, yaw: SP_YAW, pitch: -4, fov: 42}), 'town', TD);
-S(N311 - 0.05, run('town', 'ava', {off: 0.5, dist: 3.4, pitch: 6}), 'town', TD);
+S(N311 - 0.05, run('town', 'ava', {yaw: 0.15, dist: 4.0, pitch: 10}), 'town', TD);
 S(T_JUMP - 0.05, drone([st(T_JUMP - 0.05, [WIN[0], 1.6, WIN[2]], PI - 0.25, 10, 7.0, {fov: 52})]), 'town', TD);
 S(T_WINDOW - 0.05, onP([WIN[0], 1.6, WIN[2]], PI / 2 + 1.2, 4, 4.4, T_WINDOW, {fov: 48}), 'town', TD);
 S(T_TOOK - 0.05, run('town', 'spdIce', {off: 0.7, dist: 6.0, pitch: 8}), 'town', TD);

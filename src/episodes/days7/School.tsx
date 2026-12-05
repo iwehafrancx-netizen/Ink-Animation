@@ -246,7 +246,7 @@ S(N103 - 0.05, drone([st(N103 - 0.05, [0.6, 1.0, 0.4], PI + 0.3, 12, 3.9, {fov: 
 S(N103 + 1.4, onA('school', 'jaySit', N103 + 1.4, {dist: 2.6, off: 0.35, pitch: 8}), 'school', SC);
 S(N103B - 0.05, run('town', 'jayGym', {off: 0.9, dist: 5.0, pitch: 6}), 'town', TP);
 S(T_LAP, onP([-3, 1.0, 67], -PI / 2 - 0.6, 8, 7.5, T_LAP), 'town', TP);
-S(N104 - 0.05, drone([st(N104 - 0.05, [-0.6, 1.8, -4.3], PI / 2 + 0.6, 4, 3.6, {fov: 48})]), 'school', SC);
+S(N104 - 0.05, drone([st(N104 - 0.05, [-0.6, 1.8, -4.3], 0.5, 4, 3.6, {fov: 48})]), 'school', SC);
 S(T_VENT - 0.05, drone([st(T_VENT - 0.05, VENT, PI - 0.5, -50, 3.0, {fov: 46, creep: 0.5})]), 'school', SC);
 S(N105 - 0.05, onP([0.6, 1.4, 0.9], PI + 0.4, 6, 3.6, N105, {fov: 46}), 'school', SC);
 S(N106 - 0.05, onTwo('school', 'leoSit', 'jaySit', N106, {yaw: PI, dist: 4.0, pitch: 8}), 'school', SC);

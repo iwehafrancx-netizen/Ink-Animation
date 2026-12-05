@@ -346,14 +346,14 @@ S(T_ROPES - 0.05, onP([-23, -0.1, 3], PI / 2 + 0.3, 14, 9.0, T_ROPES, {fov: 50})
 S(T_GULLS - 0.05, onA('lake', 'tony', T_GULLS, {dist: 3.0, pitch: 6}), 'lake', LK);
 S(T201 - 0.05, onA('lake', 'tony', T201, {dist: 2.6, pitch: 4, fov: 40}), 'lake', LK);
 S(N205 - 0.05, onA('lake', 'leoSand', N205 + 0.3, {dist: 2.6, yaw: PI - 0.6, pitch: 6, up: -0.1}), 'lake', LK);
-S(T_SAW - 0.05, onP([-11.3, 1.3, 45.5], PI - 0.05, 2, 30, T_SAW, {fov: 16, push: -1.2}), 'lake', LK);
+S(T_SAW - 0.05, onP([-11.3, 1.3, 45.5], PI + 0.12, 5, 30, T_SAW, {fov: 16, push: -1.2}), 'lake', LK);
 S(N206 - 0.05, run('lake', 'spdLake', {off: 0.6, dist: 5.5, pitch: 6}), 'lake', LK);
 S(T_PEOPLE - 0.05, drone([st(T_PEOPLE - 0.05, [-13.2, 0.8, 15], PI / 2 + 0.7, 14, 8.0, {fov: 52})]), 'lake', LK);
 S(N207 - 0.05, onA('lake', 'tony', N207, {dist: 3.2, yaw: PI / 2 + 0.6, pitch: 4}), 'lake', LK);
 S(T_WALKIN - 0.05, drone([st(T_WALKIN - 0.05, [-17.2, 0.6, 3.8], PI / 2 + 1.25, 8, 7.0, {fov: 50, drift: 1.5})]), 'lake', LK);
 S(N208 - 0.05, onA('lake', 'spdLake', N208 + 0.4, {dist: 5.0, yaw: -PI / 2 - 0.3, pitch: 6, at: N208 + 0.5}), 'lake', LK);
 S(T_PACE - 0.05, onP([-16.6, 1.2, 4.4], -PI / 2 + 0.6, 6, 6.5, T_PACE, {fov: 50, drift: -0.03}), 'lake', LK);
-S(N208B - 0.05, onA('lake', 'tony', N208B, {dist: 3.2, yaw: PI / 2 + 0.35, pitch: 6}), 'lake', LK);
+S(N208B - 0.05, onA('lake', 'tony', N208B, {dist: 3.0, yaw: 0.65, pitch: 6}), 'lake', LK);
 S(N208B + 3.6, onTwo('lake', 'tony', 'spdLake', N208B + 3.6, {dist: 6.0, pitch: 8, yaw: -PI / 2 - 0.5}), 'lake', LK);
 S(S201 - 0.05, SH(onA('lake', 'spdLake', S201, {dist: 2.6, yaw: -PI / 2 + 0.2, pitch: -4, fov: 38}), 0.03, S201, S201 + 0.6), 'lake', LK);
 S(N209 - 0.05, onA('lake', 'tony', N209, {dist: 2.8, yaw: PI / 2 + 0.9, pitch: 4}), 'lake', LK);
