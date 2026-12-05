@@ -1,0 +1,1622 @@
+{
+ "duration": 67.303,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, if you say Ronaldo after midnight, IShowSpeed comes for you.",
+   "start": 0.191,
+   "end": 3.536,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.191,
+     "end": 0.29
+    },
+    {
+     "text": "this",
+     "start": 0.298,
+     "end": 0.42
+    },
+    {
+     "text": "town,",
+     "start": 0.428,
+     "end": 0.725
+    },
+    {
+     "text": "if",
+     "start": 0.733,
+     "end": 0.832
+    },
+    {
+     "text": "you",
+     "start": 0.84,
+     "end": 0.909
+    },
+    {
+     "text": "say",
+     "start": 0.916,
+     "end": 1.092
+    },
+    {
+     "text": "Ronaldo",
+     "start": 1.1,
+     "end": 1.573
+    },
+    {
+     "text": "after",
+     "start": 1.581,
+     "end": 1.786
+    },
+    {
+     "text": "midnight,",
+     "start": 1.795,
+     "end": 2.176
+    },
+    {
+     "text": "IShowSpeed",
+     "start": 2.176,
+     "end": 2.978
+    },
+    {
+     "text": "comes",
+     "start": 2.978,
+     "end": 3.214
+    },
+    {
+     "text": "for",
+     "start": 3.222,
+     "end": 3.306
+    },
+    {
+     "text": "you.",
+     "start": 3.313,
+     "end": 3.49
+    }
+   ]
+  },
+  {
+   "id": "n02",
+   "text": "You see, at night Speed isn't a streamer anymore. His eyes glow red, he grins from ear to ear, and he runs faster than a car.",
+   "start": 3.704,
+   "end": 9.269,
+   "words": [
+    {
+     "text": "You",
+     "start": 3.72,
+     "end": 3.781
+    },
+    {
+     "text": "see,",
+     "start": 3.789,
+     "end": 4.01
+    },
+    {
+     "text": "at",
+     "start": 4.018,
+     "end": 4.117
+    },
+    {
+     "text": "night",
+     "start": 4.125,
+     "end": 4.323
+    },
+    {
+     "text": "Speed",
+     "start": 4.33,
+     "end": 4.651
+    },
+    {
+     "text": "isn't",
+     "start": 4.659,
+     "end": 4.789
+    },
+    {
+     "text": "a",
+     "start": 5.27,
+     "end": 5.308
+    },
+    {
+     "text": "streamer",
+     "start": 5.286,
+     "end": 5.571
+    },
+    {
+     "text": "anymore.",
+     "start": 5.571,
+     "end": 5.858
+    },
+    {
+     "text": "His",
+     "start": 5.858,
+     "end": 6.012
+    },
+    {
+     "text": "eyes",
+     "start": 6.019,
+     "end": 6.278
+    },
+    {
+     "text": "glow",
+     "start": 6.286,
+     "end": 6.491
+    },
+    {
+     "text": "red,",
+     "start": 6.499,
+     "end": 6.781
+    },
+    {
+     "text": "he",
+     "start": 6.85,
+     "end": 6.935
+    },
+    {
+     "text": "grins",
+     "start": 6.942,
+     "end": 7.225
+    },
+    {
+     "text": "from",
+     "start": 7.233,
+     "end": 7.354
+    },
+    {
+     "text": "ear",
+     "start": 7.363,
+     "end": 7.567
+    },
+    {
+     "text": "to",
+     "start": 7.576,
+     "end": 7.683
+    },
+    {
+     "text": "ear,",
+     "start": 7.692,
+     "end": 7.996
+    },
+    {
+     "text": "and",
+     "start": 8.004,
+     "end": 8.102
+    },
+    {
+     "text": "he",
+     "start": 8.111,
+     "end": 8.164
+    },
+    {
+     "text": "runs",
+     "start": 8.173,
+     "end": 8.423
+    },
+    {
+     "text": "faster",
+     "start": 8.431,
+     "end": 8.722
+    },
+    {
+     "text": "than",
+     "start": 8.73,
+     "end": 8.828
+    },
+    {
+     "text": "a",
+     "start": 8.837,
+     "end": 8.874
+    },
+    {
+     "text": "car.",
+     "start": 8.867,
+     "end": 9.218
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "text": "Anyone he catches can never talk again. They can only bark.",
+   "start": 9.436,
+   "end": 11.93,
+   "words": [
+    {
+     "text": "Anyone",
+     "start": 9.455,
+     "end": 9.687
+    },
+    {
+     "text": "he",
+     "start": 9.694,
+     "end": 9.747
+    },
+    {
+     "text": "catches",
+     "start": 9.755,
+     "end": 10.115
+    },
+    {
+     "text": "can",
+     "start": 10.123,
+     "end": 10.258
+    },
+    {
+     "text": "never",
+     "start": 10.265,
+     "end": 10.445
+    },
+    {
+     "text": "talk",
+     "start": 10.453,
+     "end": 10.678
+    },
+    {
+     "text": "again.",
+     "start": 10.685,
+     "end": 10.956
+    },
+    {
+     "text": "They",
+     "start": 11.104,
+     "end": 11.188
+    },
+    {
+     "text": "can",
+     "start": 11.196,
+     "end": 11.308
+    },
+    {
+     "text": "only",
+     "start": 11.316,
+     "end": 11.511
+    },
+    {
+     "text": "bark.",
+     "start": 11.518,
+     "end": 11.872
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "text": "That's why our town goes quiet after dark. Nobody even whispers.",
+   "start": 12.098,
+   "end": 14.928,
+   "words": [
+    {
+     "text": "That's",
+     "start": 12.113,
+     "end": 12.272
+    },
+    {
+     "text": "why",
+     "start": 12.28,
+     "end": 12.433
+    },
+    {
+     "text": "our",
+     "start": 12.44,
+     "end": 12.485
+    },
+    {
+     "text": "town",
+     "start": 12.492,
+     "end": 12.736
+    },
+    {
+     "text": "goes",
+     "start": 12.745,
+     "end": 12.881
+    },
+    {
+     "text": "quiet",
+     "start": 12.888,
+     "end": 13.17
+    },
+    {
+     "text": "after",
+     "start": 13.177,
+     "end": 13.368
+    },
+    {
+     "text": "dark.",
+     "start": 13.375,
+     "end": 13.717
+    },
+    {
+     "text": "Nobody",
+     "start": 13.886,
+     "end": 14.227
+    },
+    {
+     "text": "even",
+     "start": 14.235,
+     "end": 14.395
+    },
+    {
+     "text": "whispers.",
+     "start": 14.402,
+     "end": 14.881
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "text": "My name is Leo, and I don't laugh at the Speed jokes like the other kids.",
+   "start": 15.096,
+   "end": 18.038,
+   "words": [
+    {
+     "text": "My",
+     "start": 15.111,
+     "end": 15.226
+    },
+    {
+     "text": "name",
+     "start": 15.234,
+     "end": 15.453
+    },
+    {
+     "text": "is",
+     "start": 15.461,
+     "end": 15.568
+    },
+    {
+     "text": "Leo,",
+     "start": 15.575,
+     "end": 15.978
+    },
+    {
+     "text": "and",
+     "start": 16.046,
+     "end": 16.146
+    },
+    {
+     "text": "I",
+     "start": 16.153,
+     "end": 16.199
+    },
+    {
+     "text": "don't",
+     "start": 16.207,
+     "end": 16.335
+    },
+    {
+     "text": "laugh",
+     "start": 16.342,
+     "end": 16.578
+    },
+    {
+     "text": "at",
+     "start": 16.586,
+     "end": 16.632
+    },
+    {
+     "text": "the",
+     "start": 16.639,
+     "end": 16.685
+    },
+    {
+     "text": "Speed",
+     "start": 16.694,
+     "end": 17.004
+    },
+    {
+     "text": "jokes",
+     "start": 17.012,
+     "end": 17.323
+    },
+    {
+     "text": "like",
+     "start": 17.33,
+     "end": 17.438
+    },
+    {
+     "text": "the",
+     "start": 17.445,
+     "end": 17.506
+    },
+    {
+     "text": "other",
+     "start": 17.513,
+     "end": 17.619
+    },
+    {
+     "text": "kids.",
+     "start": 17.627,
+     "end": 17.992
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "text": "Last summer, Speed caught my big brother Max. Now Max barks at the dinner table, and Mom acts like it's normal.",
+   "start": 18.207,
+   "end": 23.104,
+   "words": [
+    {
+     "text": "Last",
+     "start": 18.224,
+     "end": 18.454
+    },
+    {
+     "text": "summer,",
+     "start": 18.461,
+     "end": 18.704
+    },
+    {
+     "text": "Speed",
+     "start": 18.712,
+     "end": 19.071
+    },
+    {
+     "text": "caught",
+     "start": 19.078,
+     "end": 19.261
+    },
+    {
+     "text": "my",
+     "start": 19.268,
+     "end": 19.406
+    },
+    {
+     "text": "big",
+     "start": 19.413,
+     "end": 19.604
+    },
+    {
+     "text": "brother",
+     "start": 19.611,
+     "end": 19.81
+    },
+    {
+     "text": "Max.",
+     "start": 19.817,
+     "end": 20.206
+    },
+    {
+     "text": "Now",
+     "start": 20.465,
+     "end": 20.625
+    },
+    {
+     "text": "Max",
+     "start": 20.633,
+     "end": 20.923
+    },
+    {
+     "text": "barks",
+     "start": 20.923,
+     "end": 21.09
+    },
+    {
+     "text": "at",
+     "start": 21.09,
+     "end": 21.258
+    },
+    {
+     "text": "the",
+     "start": 21.258,
+     "end": 21.327
+    },
+    {
+     "text": "dinner",
+     "start": 21.334,
+     "end": 21.494
+    },
+    {
+     "text": "table,",
+     "start": 21.502,
+     "end": 21.815
+    },
+    {
+     "text": "and",
+     "start": 21.815,
+     "end": 21.921
+    },
+    {
+     "text": "Mom",
+     "start": 21.921,
+     "end": 22.218
+    },
+    {
+     "text": "acts",
+     "start": 22.226,
+     "end": 22.462
+    },
+    {
+     "text": "like",
+     "start": 22.469,
+     "end": 22.592
+    },
+    {
+     "text": "it's",
+     "start": 22.6,
+     "end": 22.714
+    },
+    {
+     "text": "normal.",
+     "start": 22.721,
+     "end": 23.049
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "text": "Woof! Woof!",
+   "start": 23.273,
+   "end": 24.169,
+   "words": [
+    {
+     "text": "Woof!",
+     "start": 23.293,
+     "end": 23.593
+    },
+    {
+     "text": "Woof!",
+     "start": 23.604,
+     "end": 24.101
+    }
+   ]
+  },
+  {
+   "id": "n07",
+   "text": "Until one night, my little sister Zoe had a sleepover in the living room.",
+   "start": 24.464,
+   "end": 27.426,
+   "words": [
+    {
+     "text": "Until",
+     "start": 24.48,
+     "end": 24.728
+    },
+    {
+     "text": "one",
+     "start": 24.735,
+     "end": 24.879
+    },
+    {
+     "text": "night,",
+     "start": 24.885,
+     "end": 25.089
+    },
+    {
+     "text": "my",
+     "start": 25.186,
+     "end": 25.308
+    },
+    {
+     "text": "little",
+     "start": 25.315,
+     "end": 25.464
+    },
+    {
+     "text": "sister",
+     "start": 25.464,
+     "end": 25.774
+    },
+    {
+     "text": "Zoe",
+     "start": 25.774,
+     "end": 26.082
+    },
+    {
+     "text": "had",
+     "start": 26.082,
+     "end": 26.195
+    },
+    {
+     "text": "a",
+     "start": 26.203,
+     "end": 26.24
+    },
+    {
+     "text": "sleepover",
+     "start": 26.225,
+     "end": 26.722
+    },
+    {
+     "text": "in",
+     "start": 26.729,
+     "end": 26.789
+    },
+    {
+     "text": "the",
+     "start": 26.797,
+     "end": 26.843
+    },
+    {
+     "text": "living",
+     "start": 26.851,
+     "end": 27.106
+    },
+    {
+     "text": "room.",
+     "start": 27.113,
+     "end": 27.354
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "text": "At twelve oh one, she sat up in her sleep and said one word.",
+   "start": 27.595,
+   "end": 29.944,
+   "words": [
+    {
+     "text": "At",
+     "start": 27.612,
+     "end": 27.686
+    },
+    {
+     "text": "twelve",
+     "start": 27.694,
+     "end": 27.902
+    },
+    {
+     "text": "oh",
+     "start": 27.902,
+     "end": 27.985
+    },
+    {
+     "text": "one,",
+     "start": 27.985,
+     "end": 28.276
+    },
+    {
+     "text": "she",
+     "start": 28.284,
+     "end": 28.411
+    },
+    {
+     "text": "sat",
+     "start": 28.419,
+     "end": 28.598
+    },
+    {
+     "text": "up",
+     "start": 28.606,
+     "end": 28.711
+    },
+    {
+     "text": "in",
+     "start": 28.718,
+     "end": 28.764
+    },
+    {
+     "text": "her",
+     "start": 28.771,
+     "end": 28.83
+    },
+    {
+     "text": "sleep",
+     "start": 28.838,
+     "end": 29.137
+    },
+    {
+     "text": "and",
+     "start": 29.145,
+     "end": 29.234
+    },
+    {
+     "text": "said",
+     "start": 29.241,
+     "end": 29.398
+    },
+    {
+     "text": "one",
+     "start": 29.406,
+     "end": 29.586
+    },
+    {
+     "text": "word.",
+     "start": 29.593,
+     "end": 29.884
+    }
+   ]
+  },
+  {
+   "id": "z01",
+   "text": "Ronaldo...",
+   "start": 30.111,
+   "end": 31.265,
+   "words": [
+    {
+     "text": "Ronaldo...",
+     "start": 30.156,
+     "end": 31.199
+    }
+   ]
+  },
+  {
+   "id": "n09",
+   "text": "Every light on our street went out.",
+   "start": 31.561,
+   "end": 32.799,
+   "words": [
+    {
+     "text": "Every",
+     "start": 31.576,
+     "end": 31.722
+    },
+    {
+     "text": "light",
+     "start": 31.728,
+     "end": 31.912
+    },
+    {
+     "text": "on",
+     "start": 31.919,
+     "end": 31.982
+    },
+    {
+     "text": "our",
+     "start": 31.989,
+     "end": 32.04
+    },
+    {
+     "text": "street",
+     "start": 32.046,
+     "end": 32.236
+    },
+    {
+     "text": "went",
+     "start": 32.236,
+     "end": 32.493
+    },
+    {
+     "text": "out.",
+     "start": 32.493,
+     "end": 32.75
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "text": "Far away in the corn field, something laughed. Then the barking started, and it was getting closer.",
+   "start": 32.965,
+   "end": 36.91,
+   "words": [
+    {
+     "text": "Far",
+     "start": 32.983,
+     "end": 33.22
+    },
+    {
+     "text": "away",
+     "start": 33.227,
+     "end": 33.493
+    },
+    {
+     "text": "in",
+     "start": 33.5,
+     "end": 33.569
+    },
+    {
+     "text": "the",
+     "start": 33.578,
+     "end": 33.623
+    },
+    {
+     "text": "corn",
+     "start": 33.623,
+     "end": 33.934
+    },
+    {
+     "text": "field,",
+     "start": 33.934,
+     "end": 34.246
+    },
+    {
+     "text": "something",
+     "start": 34.246,
+     "end": 34.512
+    },
+    {
+     "text": "laughed.",
+     "start": 34.519,
+     "end": 34.892
+    },
+    {
+     "text": "Then",
+     "start": 35.112,
+     "end": 35.271
+    },
+    {
+     "text": "the",
+     "start": 35.279,
+     "end": 35.325
+    },
+    {
+     "text": "barking",
+     "start": 35.333,
+     "end": 35.614
+    },
+    {
+     "text": "started,",
+     "start": 35.622,
+     "end": 35.979
+    },
+    {
+     "text": "and",
+     "start": 35.986,
+     "end": 36.063
+    },
+    {
+     "text": "it",
+     "start": 36.07,
+     "end": 36.115
+    },
+    {
+     "text": "was",
+     "start": 36.122,
+     "end": 36.214
+    },
+    {
+     "text": "getting",
+     "start": 36.222,
+     "end": 36.442
+    },
+    {
+     "text": "closer.",
+     "start": 36.451,
+     "end": 36.861
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "text": "The front door shook. I grabbed Zoe's hand, and we ran out the back.",
+   "start": 37.079,
+   "end": 39.779,
+   "words": [
+    {
+     "text": "The",
+     "start": 37.095,
+     "end": 37.133
+    },
+    {
+     "text": "front",
+     "start": 37.139,
+     "end": 37.349
+    },
+    {
+     "text": "door",
+     "start": 37.357,
+     "end": 37.522
+    },
+    {
+     "text": "shook.",
+     "start": 37.522,
+     "end": 37.98
+    },
+    {
+     "text": "I",
+     "start": 37.98,
+     "end": 38.039
+    },
+    {
+     "text": "grabbed",
+     "start": 38.039,
+     "end": 38.331
+    },
+    {
+     "text": "Zoe's",
+     "start": 38.331,
+     "end": 38.623
+    },
+    {
+     "text": "hand,",
+     "start": 38.623,
+     "end": 38.9
+    },
+    {
+     "text": "and",
+     "start": 38.909,
+     "end": 38.983
+    },
+    {
+     "text": "we",
+     "start": 38.99,
+     "end": 39.05
+    },
+    {
+     "text": "ran",
+     "start": 39.058,
+     "end": 39.251
+    },
+    {
+     "text": "out",
+     "start": 39.26,
+     "end": 39.358
+    },
+    {
+     "text": "the",
+     "start": 39.365,
+     "end": 39.41
+    },
+    {
+     "text": "back.",
+     "start": 39.418,
+     "end": 39.724
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "text": "Speed was right behind us. He was way too fast. Then I remembered the one thing Speed can never stop himself from doing.",
+   "start": 39.946,
+   "end": 45.402,
+   "words": [
+    {
+     "text": "Speed",
+     "start": 39.963,
+     "end": 40.269
+    },
+    {
+     "text": "was",
+     "start": 40.277,
+     "end": 40.407
+    },
+    {
+     "text": "right",
+     "start": 40.414,
+     "end": 40.651
+    },
+    {
+     "text": "behind",
+     "start": 40.659,
+     "end": 41.003
+    },
+    {
+     "text": "us.",
+     "start": 41.011,
+     "end": 41.24
+    },
+    {
+     "text": "He",
+     "start": 41.402,
+     "end": 41.478
+    },
+    {
+     "text": "was",
+     "start": 41.485,
+     "end": 41.593
+    },
+    {
+     "text": "way",
+     "start": 41.6,
+     "end": 41.784
+    },
+    {
+     "text": "too",
+     "start": 41.792,
+     "end": 41.945
+    },
+    {
+     "text": "fast.",
+     "start": 41.952,
+     "end": 42.38
+    },
+    {
+     "text": "Then",
+     "start": 42.572,
+     "end": 42.725
+    },
+    {
+     "text": "I",
+     "start": 42.733,
+     "end": 42.816
+    },
+    {
+     "text": "remembered",
+     "start": 42.823,
+     "end": 43.184
+    },
+    {
+     "text": "the",
+     "start": 43.192,
+     "end": 43.238
+    },
+    {
+     "text": "one",
+     "start": 43.246,
+     "end": 43.467
+    },
+    {
+     "text": "thing",
+     "start": 43.475,
+     "end": 43.643
+    },
+    {
+     "text": "Speed",
+     "start": 43.65,
+     "end": 43.987
+    },
+    {
+     "text": "can",
+     "start": 43.994,
+     "end": 44.117
+    },
+    {
+     "text": "never",
+     "start": 44.125,
+     "end": 44.307
+    },
+    {
+     "text": "stop",
+     "start": 44.315,
+     "end": 44.6
+    },
+    {
+     "text": "himself",
+     "start": 44.607,
+     "end": 44.913
+    },
+    {
+     "text": "from",
+     "start": 44.92,
+     "end": 45.066
+    },
+    {
+     "text": "doing.",
+     "start": 45.074,
+     "end": 45.357
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "text": "When someone scores a goal, he has to do the Siuuu.",
+   "start": 45.572,
+   "end": 47.456,
+   "words": [
+    {
+     "text": "When",
+     "start": 45.587,
+     "end": 45.661
+    },
+    {
+     "text": "someone",
+     "start": 45.668,
+     "end": 45.848
+    },
+    {
+     "text": "scores",
+     "start": 45.856,
+     "end": 46.104
+    },
+    {
+     "text": "a",
+     "start": 46.111,
+     "end": 46.15
+    },
+    {
+     "text": "goal,",
+     "start": 46.137,
+     "end": 46.379
+    },
+    {
+     "text": "he",
+     "start": 46.387,
+     "end": 46.507
+    },
+    {
+     "text": "has",
+     "start": 46.514,
+     "end": 46.621
+    },
+    {
+     "text": "to",
+     "start": 46.628,
+     "end": 46.689
+    },
+    {
+     "text": "do",
+     "start": 46.695,
+     "end": 46.796
+    },
+    {
+     "text": "the",
+     "start": 46.796,
+     "end": 47.102
+    },
+    {
+     "text": "Siuuu.",
+     "start": 47.102,
+     "end": 47.408
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "text": "So I ran into the park, put the ball in front of the open goal, and kicked it in with everything I had.",
+   "start": 47.624,
+   "end": 51.778,
+   "words": [
+    {
+     "text": "So",
+     "start": 47.64,
+     "end": 47.77
+    },
+    {
+     "text": "I",
+     "start": 47.777,
+     "end": 47.837
+    },
+    {
+     "text": "ran",
+     "start": 47.845,
+     "end": 48.08
+    },
+    {
+     "text": "into",
+     "start": 48.088,
+     "end": 48.203
+    },
+    {
+     "text": "the",
+     "start": 48.21,
+     "end": 48.262
+    },
+    {
+     "text": "park,",
+     "start": 48.27,
+     "end": 48.627
+    },
+    {
+     "text": "put",
+     "start": 48.627,
+     "end": 48.801
+    },
+    {
+     "text": "the",
+     "start": 48.801,
+     "end": 48.847
+    },
+    {
+     "text": "ball",
+     "start": 48.854,
+     "end": 49.157
+    },
+    {
+     "text": "in",
+     "start": 49.165,
+     "end": 49.234
+    },
+    {
+     "text": "front",
+     "start": 49.242,
+     "end": 49.401
+    },
+    {
+     "text": "of",
+     "start": 49.408,
+     "end": 49.447
+    },
+    {
+     "text": "the",
+     "start": 49.453,
+     "end": 49.552
+    },
+    {
+     "text": "open",
+     "start": 49.559,
+     "end": 49.847
+    },
+    {
+     "text": "goal,",
+     "start": 49.855,
+     "end": 50.152
+    },
+    {
+     "text": "and",
+     "start": 50.242,
+     "end": 50.341
+    },
+    {
+     "text": "kicked",
+     "start": 50.348,
+     "end": 50.569
+    },
+    {
+     "text": "it",
+     "start": 50.569,
+     "end": 50.683
+    },
+    {
+     "text": "in",
+     "start": 50.683,
+     "end": 50.796
+    },
+    {
+     "text": "with",
+     "start": 50.796,
+     "end": 50.902
+    },
+    {
+     "text": "everything",
+     "start": 50.91,
+     "end": 51.319
+    },
+    {
+     "text": "I",
+     "start": 51.327,
+     "end": 51.373
+    },
+    {
+     "text": "had.",
+     "start": 51.38,
+     "end": 51.73
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "text": "Speed stopped. He jumped. He spun.",
+   "start": 51.947,
+   "end": 53.484,
+   "words": [
+    {
+     "text": "Speed",
+     "start": 51.966,
+     "end": 52.141
+    },
+    {
+     "text": "stopped.",
+     "start": 52.147,
+     "end": 52.389
+    },
+    {
+     "text": "He",
+     "start": 52.395,
+     "end": 52.457
+    },
+    {
+     "text": "jumped.",
+     "start": 52.463,
+     "end": 52.723
+    },
+    {
+     "text": "He",
+     "start": 52.723,
+     "end": 53.077
+    },
+    {
+     "text": "spun.",
+     "start": 53.077,
+     "end": 53.431
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "text": "Siuuuuu!",
+   "start": 53.651,
+   "end": 54.311,
+   "words": [
+    {
+     "text": "Siuuuuu!",
+     "start": 53.675,
+     "end": 54.25
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "text": "And he landed right in the old well behind the goal.",
+   "start": 54.605,
+   "end": 56.604,
+   "words": [
+    {
+     "text": "And",
+     "start": 54.62,
+     "end": 54.696
+    },
+    {
+     "text": "he",
+     "start": 54.702,
+     "end": 54.756
+    },
+    {
+     "text": "landed",
+     "start": 54.764,
+     "end": 55.078
+    },
+    {
+     "text": "right",
+     "start": 55.087,
+     "end": 55.327
+    },
+    {
+     "text": "in",
+     "start": 55.38,
+     "end": 55.454
+    },
+    {
+     "text": "the",
+     "start": 55.462,
+     "end": 55.561
+    },
+    {
+     "text": "old",
+     "start": 55.567,
+     "end": 55.747
+    },
+    {
+     "text": "well",
+     "start": 55.755,
+     "end": 55.957
+    },
+    {
+     "text": "behind",
+     "start": 55.965,
+     "end": 56.228
+    },
+    {
+     "text": "the",
+     "start": 56.235,
+     "end": 56.273
+    },
+    {
+     "text": "goal.",
+     "start": 56.28,
+     "end": 56.558
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "text": "The whole town stopped barking at once. At home, Max said his first word in a year.",
+   "start": 56.772,
+   "end": 60.355,
+   "words": [
+    {
+     "text": "The",
+     "start": 56.789,
+     "end": 56.828
+    },
+    {
+     "text": "whole",
+     "start": 56.835,
+     "end": 57.003
+    },
+    {
+     "text": "town",
+     "start": 57.01,
+     "end": 57.291
+    },
+    {
+     "text": "stopped",
+     "start": 57.291,
+     "end": 57.571
+    },
+    {
+     "text": "barking",
+     "start": 57.571,
+     "end": 57.882
+    },
+    {
+     "text": "at",
+     "start": 57.89,
+     "end": 57.95
+    },
+    {
+     "text": "once.",
+     "start": 57.957,
+     "end": 58.307
+    },
+    {
+     "text": "At",
+     "start": 58.534,
+     "end": 58.64
+    },
+    {
+     "text": "home,",
+     "start": 58.647,
+     "end": 58.958
+    },
+    {
+     "text": "Max",
+     "start": 58.958,
+     "end": 59.193
+    },
+    {
+     "text": "said",
+     "start": 59.193,
+     "end": 59.338
+    },
+    {
+     "text": "his",
+     "start": 59.346,
+     "end": 59.451
+    },
+    {
+     "text": "first",
+     "start": 59.46,
+     "end": 59.695
+    },
+    {
+     "text": "word",
+     "start": 59.702,
+     "end": 59.884
+    },
+    {
+     "text": "in",
+     "start": 59.892,
+     "end": 59.952
+    },
+    {
+     "text": "a",
+     "start": 59.959,
+     "end": 59.998
+    },
+    {
+     "text": "year.",
+     "start": 59.983,
+     "end": 60.294
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "text": "Leo?",
+   "start": 60.523,
+   "end": 61.272,
+   "words": [
+    {
+     "text": "Leo?",
+     "start": 60.545,
+     "end": 61.19
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "text": "We were free. At least, I thought we were.",
+   "start": 61.566,
+   "end": 62.938,
+   "words": [
+    {
+     "text": "We",
+     "start": 61.582,
+     "end": 61.643
+    },
+    {
+     "text": "were",
+     "start": 61.65,
+     "end": 61.71
+    },
+    {
+     "text": "free.",
+     "start": 61.716,
+     "end": 62.016
+    },
+    {
+     "text": "At",
+     "start": 62.023,
+     "end": 62.166
+    },
+    {
+     "text": "least,",
+     "start": 62.173,
+     "end": 62.352
+    },
+    {
+     "text": "I",
+     "start": 62.36,
+     "end": 62.405
+    },
+    {
+     "text": "thought",
+     "start": 62.413,
+     "end": 62.569
+    },
+    {
+     "text": "we",
+     "start": 62.577,
+     "end": 62.636
+    },
+    {
+     "text": "were.",
+     "start": 62.643,
+     "end": 62.884
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "text": "The next night, our dog sat by my bed, looked right at me, and said...",
+   "start": 63.105,
+   "end": 65.766,
+   "words": [
+    {
+     "text": "The",
+     "start": 63.124,
+     "end": 63.161
+    },
+    {
+     "text": "next",
+     "start": 63.169,
+     "end": 63.364
+    },
+    {
+     "text": "night,",
+     "start": 63.372,
+     "end": 63.561
+    },
+    {
+     "text": "our",
+     "start": 63.568,
+     "end": 63.659
+    },
+    {
+     "text": "dog",
+     "start": 63.666,
+     "end": 63.915
+    },
+    {
+     "text": "sat",
+     "start": 63.922,
+     "end": 64.126
+    },
+    {
+     "text": "by",
+     "start": 64.134,
+     "end": 64.224
+    },
+    {
+     "text": "my",
+     "start": 64.231,
+     "end": 64.36
+    },
+    {
+     "text": "bed,",
+     "start": 64.367,
+     "end": 64.676
+    },
+    {
+     "text": "looked",
+     "start": 64.676,
+     "end": 64.94
+    },
+    {
+     "text": "right",
+     "start": 64.94,
+     "end": 65.151
+    },
+    {
+     "text": "at",
+     "start": 65.151,
+     "end": 65.251
+    },
+    {
+     "text": "me,",
+     "start": 65.251,
+     "end": 65.353
+    },
+    {
+     "text": "and",
+     "start": 65.353,
+     "end": 65.453
+    },
+    {
+     "text": "said...",
+     "start": 65.453,
+     "end": 65.716
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "text": "Ronaldo.",
+   "start": 65.934,
+   "end": 67.007,
+   "words": [
+    {
+     "text": "Ronaldo.",
+     "start": 65.954,
+     "end": 67.007
+    }
+   ]
+  }
+ ]
+}

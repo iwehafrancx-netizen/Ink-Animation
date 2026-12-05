@@ -1,0 +1,202 @@
+{
+ "title": "Don't Say His Name After Midnight",
+ "voice": "am_adam+am_puck",
+ "speed": 1.0,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, if you say Ronaldo after midnight, IShowSpeed comes for you.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N",
+   "say": "In this town, if you say Ronaldo after midnight, I Show Speed comes for you."
+  },
+  {
+   "id": "n02",
+   "text": "You see, at night Speed isn't a streamer anymore. His eyes glow red, he grins from ear to ear, and he runs faster than a car.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n03",
+   "text": "Anyone he catches can never talk again. They can only bark.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n04",
+   "text": "That's why our town goes quiet after dark. Nobody even whispers.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n05",
+   "text": "My name is Leo, and I don't laugh at the Speed jokes like the other kids.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n06",
+   "text": "Last summer, Speed caught my big brother Max. Now Max barks at the dinner table, and Mom acts like it's normal.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "m01",
+   "text": "Woof! Woof!",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pause": 0.3,
+   "speaker": "M"
+  },
+  {
+   "id": "n07",
+   "text": "Until one night, my little sister Zoe had a sleepover in the living room.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n08",
+   "text": "At twelve oh one, she sat up in her sleep and said one word.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "z01",
+   "text": "Ronaldo...",
+   "voice": "af_sky",
+   "speed": 0.85,
+   "pause": 0.3,
+   "speaker": "Z"
+  },
+  {
+   "id": "n09",
+   "text": "Every light on our street went out.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n10",
+   "text": "Far away in the corn field, something laughed. Then the barking started, and it was getting closer.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n11",
+   "text": "The front door shook. I grabbed Zoe's hand, and we ran out the back.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n12",
+   "text": "Speed was right behind us. He was way too fast. Then I remembered the one thing Speed can never stop himself from doing.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n13",
+   "text": "When someone scores a goal, he has to do the Siuuu.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N",
+   "say": "When someone scores a goal, he has to do the Sooo."
+  },
+  {
+   "id": "n14",
+   "text": "So I ran into the park, put the ball in front of the open goal, and kicked it in with everything I had.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n15",
+   "text": "Speed stopped. He jumped. He spun.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s01",
+   "text": "Siuuuuu!",
+   "voice": "am_fenrir",
+   "speed": 1.0,
+   "pause": 0.3,
+   "speaker": "S",
+   "say": "Sooooooo!"
+  },
+  {
+   "id": "n16",
+   "text": "And he landed right in the old well behind the goal.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n17",
+   "text": "The whole town stopped barking at once. At home, Max said his first word in a year.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "m02",
+   "text": "Leo?",
+   "voice": "am_michael",
+   "speed": 0.85,
+   "pause": 0.3,
+   "speaker": "M"
+  },
+  {
+   "id": "n18",
+   "text": "We were free. At least, I thought we were.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n19",
+   "text": "The next night, our dog sat by my bed, looked right at me, and said...",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "d01",
+   "text": "Ronaldo.",
+   "voice": "am_fenrir",
+   "speed": 0.7,
+   "pause": 0.3,
+   "speaker": "D"
+  }
+ ]
+}
