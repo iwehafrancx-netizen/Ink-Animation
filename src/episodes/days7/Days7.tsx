@@ -15,6 +15,7 @@ import {InkFrame} from '../../engine/ink/InkCaption';
 import {ALL, cl, END, FPS, LS, SHOTS, TT} from './core';
 import './Home';
 import './School';
+import './LakeDay';
 import FILES from './facefiles.json';
 
 export const D7_FPS = FPS;
