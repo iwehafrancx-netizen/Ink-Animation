@@ -27,7 +27,7 @@ export const GOAL_Z = 58.5;
 export const GOAL_W = 3.6;
 export const GOAL_H = 1.7;
 export const WELL: V3 = [0, 0, 63.5];
-export const WELL_R = 0.95;
+export const WELL_R = 1.75;
 export const WELL_TOP = 0.85;
 export const LAMPS: V3[] = [-32, -18, -4, 10, 24, 38].map((z, i) => [i % 2 ? 4.9 : -4.9, 0, z] as V3);
 export const CORN_Z = -42;
@@ -208,48 +208,117 @@ const Lamp: React.FC<{p: V3; lit: number}> = ({p, lit}) => {
 };
 
 // ---------------------------------------------------------------- corn field (instanced stalks with leaves + tassels)
+/** one corn leaf: a long tapered blade that rises from the stalk then arches and droops, with a slight twist (local +x = out) */
+const leafGeo = (() => {
+	const n = 10;
+	const L = 0.95;
+	const pos: number[] = [];
+	const idx: number[] = [];
+	for (let i = 0; i <= n; i++) {
+		const u = i / n;
+		const x = u * L;
+		const y = L * (0.55 * u - 0.75 * u * u);
+		const w = 0.075 * Math.sin(PI * Math.min(1, u * 1.15 + 0.08)) * (1 - 0.85 * u) + 0.004;
+		const tw = 0.5 * u;
+		const fold = 0.012 * (1 - u);
+		pos.push(x, y + Math.sin(tw) * w, -w * Math.cos(tw), x, y + fold, 0, x, y - Math.sin(tw) * w, w * Math.cos(tw));
+		if (i < n) {
+			const a = i * 3;
+			const b = a + 3;
+			idx.push(a, b, a + 1, a + 1, b, b + 1, a + 1, b + 1, a + 2, a + 2, b + 1, b + 2);
+		}
+	}
+	const g = new THREE.BufferGeometry();
+	g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+	g.setIndex(idx);
+	g.computeVertexNormals();
+	return g;
+})();
+/** tassel: a spray of thin strands at the top of the stalk */
+const tasselGeo = (() => {
+	const parts: THREE.BufferGeometry[] = [];
+	for (let i = 0; i < 7; i++) {
+		const c = new THREE.CylinderGeometry(0.004, 0.009, 0.36, 3);
+		c.translate(0, 0.18, 0);
+		const a = (i / 7) * PI * 2;
+		c.rotateZ(i === 0 ? 0 : 0.55);
+		c.rotateY(a);
+		parts.push(c.toNonIndexed());
+	}
+	const pos = parts.flatMap((p) => Array.from(p.getAttribute('position').array as Float32Array));
+	const g = new THREE.BufferGeometry();
+	g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+	g.computeVertexNormals();
+	return g;
+})();
 const CornField: React.FC<{x0: number; x1: number; z0: number; z1: number}> = ({x0, x1, z0, z1}) => {
 	const meshes = useMemo(() => {
-		const pts: {x: number; z: number; h: number; r: number}[] = [];
+		const pts: {x: number; z: number; h: number; r: number; lean: number}[] = [];
 		let i = 0;
-		for (let z = z0; z > z1; z -= 0.85)
-			for (let x = x0; x < x1; x += 0.8) {
+		for (let z = z0; z > z1; z -= 0.62)
+			for (let x = x0; x < x1; x += 0.55) {
 				i++;
-				if (Math.abs(x) < 1.0 && z > z0 - 4) continue;
-				pts.push({x: x + (hash(i) - 0.5) * 0.35, z: z + (hash(i + 0.5) - 0.5) * 0.3, h: 2.0 + hash(i * 2.1) * 0.7, r: hash(i * 3.7) * PI * 2});
+				if (Math.abs(x) < 1.1 && z > z0 - 5) continue;
+				pts.push({x: x + (hash(i) - 0.5) * 0.3, z: z + (hash(i + 0.5) - 0.5) * 0.25, h: 2.2 + hash(i * 2.1) * 0.6, r: hash(i * 3.7) * PI * 2, lean: (hash(i * 5.3) - 0.5) * 0.08});
 			}
-		const stalk = new THREE.CylinderGeometry(0.035, 0.05, 1, 5);
+		const stalk = new THREE.CylinderGeometry(0.022, 0.04, 1, 6);
 		stalk.translate(0, 0.5, 0);
-		const leaf = new THREE.BoxGeometry(0.9, 0.025, 0.12);
-		const tassel = new THREE.ConeGeometry(0.09, 0.32, 5);
-		const make = (geo: THREE.BufferGeometry, m: THREE.Material, place: (o: THREE.Object3D, p: (typeof pts)[0], k: number) => void, per = 1) => {
+		const node = new THREE.TorusGeometry(0.03, 0.009, 4, 8);
+		node.rotateX(PI / 2);
+		const cob = new THREE.CylinderGeometry(0.03, 0.045, 0.24, 7);
+		cob.translate(0, 0.12, 0);
+		const husk = new THREE.ConeGeometry(0.05, 0.3, 6);
+		husk.translate(0, 0.17, 0);
+		const LEAVES = 6;
+		const make = (geo: THREE.BufferGeometry, m: THREE.Material, place: (o: THREE.Object3D, p: (typeof pts)[0], k: number) => void, per = 1, tint?: (p: (typeof pts)[0], k: number) => THREE.Color) => {
 			const im = new THREE.InstancedMesh(geo, m, pts.length * per);
 			const o = new THREE.Object3D();
 			pts.forEach((p, n) => {
 				for (let k = 0; k < per; k++) {
 					o.position.set(p.x, 0, p.z);
-					o.rotation.set(0, 0, 0);
+					o.rotation.set(p.lean, 0, p.lean * 0.7);
 					o.scale.set(1, 1, 1);
 					place(o, p, k);
 					o.updateMatrix();
 					im.setMatrixAt(n * per + k, o.matrix);
+					if (tint) im.setColorAt(n * per + k, tint(p, k));
 				}
 			});
 			im.castShadow = false;
 			im.receiveShadow = true;
 			return im;
 		};
+		const leafM = new THREE.MeshStandardMaterial({color: '#ffffff', roughness: 0.75, side: THREE.DoubleSide});
+		const green = (p: (typeof pts)[0], k: number) => {
+			const v = hash(p.x * 7.1 + p.z * 3.3 + k);
+			return new THREE.Color().setHSL(0.24 + v * 0.05, 0.45 + v * 0.15, 0.24 + v * 0.1 + (k > 3 ? 0.04 : 0));
+		};
+		const leafAt = (o: THREE.Object3D, p: (typeof pts)[0], k: number) => {
+			const y = 0.35 + (k / LEAVES) * (p.h - 0.6);
+			const a = p.r + k * 2.4;
+			o.position.y = y;
+			o.rotation.set(0, a, 0.15 + (k / LEAVES) * 0.35);
+			const s = 1.05 - (k / LEAVES) * 0.45;
+			o.scale.set(s, s, s);
+		};
 		return [
-			make(stalk, std('#5d8a3a', 0.8), (o, p) => o.scale.set(1, p.h, 1)),
-			make(leaf, std('#4f7d30', 0.8), (o, p, k) => {
-				o.position.y = 0.6 + k * 0.45;
-				o.rotation.set(0, p.r + k * 2.1, -0.35 - k * 0.1);
-				o.position.x += Math.cos(p.r + k * 2.1) * 0.4;
-				o.position.z -= Math.sin(p.r + k * 2.1) * 0.4;
-			}, 3),
-			make(tassel, std('#c9a54a', 0.8), (o, p) => (o.position.y = p.h + 0.12)),
+			make(stalk, std('#6f9440', 0.8), (o, p) => o.scale.set(1, p.h, 1)),
+			make(node, std('#5c7d34', 0.8), (o, p, k) => (o.position.y = 0.35 + (k / 3) * (p.h - 0.6)), 3),
+			make(leafGeo, leafM, leafAt, LEAVES, green),
+			make(cob, std('#e8c34a', 0.6), (o, p) => {
+				o.position.y = p.h * 0.48;
+				o.rotation.set(0, p.r + 1.2, 0.5);
+				o.position.x += Math.cos(p.r + 1.2) * 0.04;
+			}),
+			make(husk, std('#9cb85a', 0.8), (o, p) => {
+				o.position.y = p.h * 0.48 - 0.03;
+				o.rotation.set(0, p.r + 1.2, 0.5);
+				o.position.x += Math.cos(p.r + 1.2) * 0.03;
+			}),
+			make(tasselGeo, std('#d2b064', 0.85), (o, p) => (o.position.y = p.h - 0.02)),
 		];
 	}, [x0, x1, z0, z1]);
+
 	return (
 		<group>
 			{meshes.map((m, i) => (
@@ -442,7 +511,7 @@ export const Town: React.FC<{t: number; night: boolean; lampLit?: number[]; wind
 		<mesh rotation={[-PI / 2, 0, 0]} position={[0, 0.006, -76]} receiveShadow material={std('#5a4630', 0.95)}>
 			<planeGeometry args={[90, 70]} />
 		</mesh>
-		<CornField x0={-42} x1={42} z0={CORN_Z} z1={-110} />
+		<CornField x0={-26} x1={26} z0={CORN_Z} z1={-74} />
 		{/* the park at the south end */}
 		<mesh rotation={[-PI / 2, 0, 0]} position={[0, 0.008, 58.5]} receiveShadow material={tm('spark', grassTex('spark', '#79b851', [10, 7]), 0.95)}>
 			<planeGeometry args={[34, 24]} />

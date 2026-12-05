@@ -30,7 +30,7 @@ import FILES from './facefiles.json';
 export const SPEED_FPS = 60;
 const FPS = SPEED_FPS;
 const TT = TJ as Timings;
-const END = 68.6;
+const END = 76.6;
 export const SPEED_FRAMES = Math.round(END * FPS);
 const tl = makeTimeline({duration: END, lines: []}, FPS);
 const SET = SETS as Record<string, Record<string, string>>;
@@ -187,7 +187,8 @@ const N10 = W('n10');
 const T_LAUGHED = W('n10', 6);
 const T_BARKING = W('n10', 8);
 const N11 = W('n11');
-const spdCorn: Act = {avatar: 'speed_mon', fs: 'speed', start: [0, 0, -44.2], yaw0: 0, vis: [[N10, T_BARKING]], keys: [k(N10, MONSTER), k(T_LAUGHED, {...MONSTER, head: [d(16), 0, d(10)], torso: [d(8), 0, 0]}, 'pop'), k(T_LAUGHED + 0.3, {...MONSTER, head: [d(-4), 0, d(-10)]})], anims: [an(T_LAUGHED, 'laugh', 0.8)], faces: [f(0, 'glow'), f(T_LAUGHED, 'wide')]};
+const T_CLOSER = W('n10', 12);
+const spdCorn: Act = {avatar: 'speed_mon', fs: 'speed', start: [0, 0, -44.2], yaw0: 0, vis: [[N10, T_BARKING]], keys: [k(N10, MONSTER), k(T_LAUGHED, {...MONSTER, head: [d(-18), 0, d(10)], torso: [d(-8), 0, 0]}, 'pop'), k(T_LAUGHED + 0.3, {...MONSTER, head: [d(-4), 0, d(-10)]})], faces: [f(0, 'glow'), f(T_LAUGHED, 'wide')]};
 const barker = (avatar: string, x: number, z0: number, ph: number): Act => ({
 	avatar, fs: 'crowd', start: [x, 0, z0], yaw0: 0, vis: [[T_BARKING - 0.1, N11]],
 	moves: [mv(T_BARKING, N11, [x, 0, z0 + 4.5])],
@@ -195,18 +196,29 @@ const barker = (avatar: string, x: number, z0: number, ph: number): Act => ({
 	faces: [f(0, 'bark')],
 	barks: [[T_BARKING - 0.1, N11]],
 });
-const barkers = {b1: barker('dad', -1.6, -24, 0), b2: barker('gary', 1.4, -25.2, 0.12), b3: barker('ben', 0.0, -27.0, 0.07)};
-const spdWalk: Act = {avatar: 'speed_mon', fs: 'speed', start: [0.2, 0, -31.5], yaw0: 0, vis: [[T_BARKING - 0.1, N11]], moves: [mv(T_BARKING, N11, [0.2, 0, -24.5])], keys: [k(0, MONSTER), k(T_BARKING + 0.6, MONSTER2), k(T_BARKING + 1.2, MONSTER)], faces: [f(0, 'glow')]};
+export const __barker = barker;
+/** he steps out of the corn through the gap in the fence onto the empty road */
+const spdOut: Act = {avatar: 'speed_mon', fs: 'speed', start: [0, 0, -43.0], yaw0: 0, vis: [[T_BARKING - 0.1, T_CLOSER]], moves: [mv(T_BARKING - 0.1, T_CLOSER + 0.3, [0, 0, -36.5])], keys: [k(0, MONSTER), k(T_BARKING + 0.5, MONSTER2), k(T_BARKING + 1.0, MONSTER)], faces: [f(0, 'glow'), f(T_BARKING + 0.6, 'wide')]};
+/** then walks alone down the empty street (everyone is home) and turns towards Leo's house */
+const spdWalk: Act = {avatar: 'speed_mon', fs: 'speed', start: [0, 0, -11.0], yaw0: 0, vis: [[T_CLOSER - 0.05, N11]], moves: [mv(T_CLOSER - 0.05, N11 - 0.5, [0.6, 0, -4.2]), mv(N11 - 0.5, N11 + 0.3, [2.6, 0, -2.6])], turns: [tn(N11 - 0.6, 1.0)], keys: [k(0, MONSTER), k(T_CLOSER + 0.5, MONSTER2), k(T_CLOSER + 1.0, MONSTER)], faces: [f(0, 'glow'), f(T_CLOSER + 0.4, 'r')]};
 
 // --- TOWN, the chase (40.0 - 45.6)
 const N12 = W('n12');
-const T_FAST = W('n12', 5);
-const T_REMEMBER = W('n12', 10);
-const T_ONE = W('n12', 14);
+const T_FIRST = W('n12', 5);
+const N12B = W('n12b');
+const T_MOUTH = W('n12b', 8);
+const T_TEETH = W('n12b', 17);
+const T_CLAWS = W('n12b', 23);
+const N12C = W('n12c');
+const T_FAST = W('n12c', 0);
+const T_REMEMBER = W('n12c', 6);
+const T_ONE = W('n12c', 10);
+const T_IDEA = W('n12c', 15);
 const N13 = W('n13');
-const leoC: Act = {avatar: 'kai', fs: 'leo', start: [-0.6, 0, 11.5], yaw0: 0, vis: [[N12 - 0.1, N13]], moves: [mv(N12 - 0.1, N13, [-0.6, 0, 44.0], true)], faces: [f(0, 'terror'), f(T_REMEMBER + 0.2, 'think'), f(W('n12', 19), 'idea')]};
+const leoC: Act = {avatar: 'kai', fs: 'leo', start: [-0.6, 0, 11.5], yaw0: 0, vis: [[N12 - 0.1, N13]], moves: [mv(N12 - 0.1, N13, [-0.6, 0, 44.0], true)], faces: [f(0, 'terror'), f(T_REMEMBER + 0.2, 'think'), f(T_IDEA, 'idea')]};
 const zoeC: Act = {avatar: 'zoe', fs: 'zoe', start: [0.35, 0, 10.9], yaw0: 0, vis: [[N12 - 0.1, N13]], moves: [mv(N12 - 0.1, N13, [0.35, 0, 43.4], true)], faces: [f(0, 'terror')]};
-const spdC: Act = {avatar: 'speed_mon', fs: 'speed', start: [-0.2, 0, 6.0], yaw0: 0, vis: [[N12 - 0.1, N13]], moves: [mv(N12 - 0.1, N13, [-0.2, 0, 40.6], true)], keys: [k(0, RUN_LEAN)], faces: [f(0, 'wide'), f(T_FAST, 'glow'), f(T_ONE, 'wide')], runMul: 1.7};
+const CLAW_UP: Partial<Pose> = {...RUN_LEAN, la: [d(150), 0, d(-30)], le: [d(40), 0, 0], ra: [d(150), 0, d(30)], re: [d(40), 0, 0], head: [d(-6), 0, 0]};
+const spdC: Act = {avatar: 'speed_mon', fs: 'speed', start: [1.1, 0, 8.0], yaw0: 0, vis: [[N12 - 0.1, N13]], moves: [mv(N12 - 0.1, N13, [1.1, 0, 41.0], true)], keys: [k(0, RUN_LEAN), k(T_CLAWS - 0.1, CLAW_UP, 'pop'), k(N12C, RUN_LEAN)], faces: [f(0, 'wide'), f(T_MOUTH, 'wide'), f(T_TEETH, 'wide'), f(T_CLAWS, 'glow'), f(T_FAST, 'glow'), f(T_ONE, 'wide')], runMul: 1.0};
 
 // --- PARK, day flashback (45.6 - 47.6)
 const T_SCORES = W('n13', 2);
@@ -217,7 +229,7 @@ const SPOT: V3 = [0, 0, 52.5];
 const kicker: Act = {avatar: 'remy', fs: 'crowd', start: [-0.35, 0, 50.6], yaw0: 0, vis: [[N13 - 0.1, N14]], moves: [mv(N13, T_SCORES - 0.05, [-0.25, 0, 52.05], true)], keys: [k(N13, 'idle'), k(T_SCORES - 0.15, KICK_BACK, 'pop'), k(T_SCORES + 0.02, KICK, 'pop'), k(T_GOAL1 + 0.2, 'cheer', 'pop')], anims: [an(T_GOAL1 + 0.2, 'cheer', 0.6)], faces: [f(0, 'neutral'), f(T_GOAL1, 'joy')]};
 const T_JUMP1 = W('n13', 6);
 const speedDay: Act = {
-	avatar: 'speed_mon', fs: 'speedDay', start: [2.7, 0, 56.2], yaw0: -2.5, vis: [[N13 - 0.1, N14]],
+	avatar: 'speed_mon', fs: 'speedDay', size: 0.52, start: [2.7, 0, 56.2], yaw0: -2.5, vis: [[N13 - 0.1, N14]],
 	moves: [mv(T_GOAL1 + 0.05, T_JUMP1, [1.6, 0, 55.0], true)],
 	posFn: (t) => (t >= T_JUMP1 && t < T_SIUUU1 ? [1.6, Math.sin(PI * cl((t - T_JUMP1) / (T_SIUUU1 - T_JUMP1))) * 0.9, 55.0] : undefined),
 	yawFn: (t) => (t >= T_JUMP1 && t < T_SIUUU1 ? -2.4 + 2 * PI * sm((t - T_JUMP1) / (T_SIUUU1 - T_JUMP1)) : t >= T_SIUUU1 ? -PI / 2 - 0.3 : undefined),
@@ -326,7 +338,7 @@ const morning = (avatar: string, p: V3, yaw: number, ph: number, look: number): 
 });
 const mornings = {m1: morning('dad', [-1.3, 0, 2.2], 0.5, 0, d(40)), m2: morning('gary', [0.3, 0, 3.4], 0.1, 0.1, d(-35)), m3: morning('ben', [1.5, 0, 1.7], -0.4, 0.05, d(30))};
 
-const TOWN: Record<string, Act> = {talkA, talkB, spdA, spdRun, victim, spdGrab, rosa, mia1, ben, red, leoDay, gary, ...kids, maxNight, spdMax, spdCorn, ...barkers, spdWalk, leoC, zoeC, spdC, kicker, speedDay, fanA, fanB, leoP, zoeP, spdP, ...mornings};
+const TOWN: Record<string, Act> = {talkA, talkB, spdA, spdRun, victim, spdGrab, rosa, mia1, ben, red, leoDay, gary, ...kids, maxNight, spdMax, spdCorn, spdOut, spdWalk, leoC, zoeC, spdC, kicker, speedDay, fanA, fanB, leoP, zoeP, spdP, ...mornings};
 
 // --- DINING (19.85 - 24.5 night, 58.5 - 63.1 morning)
 const T_NOW = W('n06', 8);
@@ -424,7 +436,7 @@ for (const [pl, cast] of Object.entries(ALL)) {
 const AVATAR_LIST = [...new Set(Object.values(ALL).flatMap((c) => Object.values(c).map((a) => a.avatar)))];
 const NF = SPEED_FRAMES + 2;
 const fr = (t: number) => Math.max(0, Math.min(NF - 1, Math.round(t * FPS)));
-const HEIGHT: Record<string, number> = {dad: 1.2, speed_mon: 1.2, mom: 1.16, fogg: 1.2, gary: 1.15, rosa: 1.16};
+const HEIGHT: Record<string, number> = {dad: 1.2, speed_mon: 2.3, mom: 1.16, fogg: 1.2, gary: 1.15, rosa: 1.16};
 const hOf = (a: Act) => (HEIGHT[a.avatar] ?? 1) * (a.size ?? 1);
 const stateOf = (a: Act, t: number) => {
 	const s = actorState(a, t);
@@ -483,6 +495,23 @@ const Flashlight: React.FC = () => (
 	</group>
 );
 
+/** monster claws: four long curved black claws coming out of the hand (hand-local studs, hand points down) */
+const clawGeo = (() => {
+	const g = new THREE.ConeGeometry(0.11, 1.15, 6);
+	g.translate(0, 0.575, 0);
+	g.rotateX(PI);
+	return g;
+})();
+const clawMat = new THREE.MeshStandardMaterial({color: '#141012', roughness: 0.35, metalness: 0.2});
+const Claws: React.FC = () => (
+	<group position={[0, -0.15, 0]}>
+		{[-0.33, -0.11, 0.11, 0.33].map((x, i) => (
+			<mesh key={i} geometry={clawGeo} material={clawMat} position={[x, 0, -0.12]} rotation={[0.35 + Math.abs(x) * 0.2, 0, x * 0.5]} castShadow />
+		))}
+		<mesh geometry={clawGeo} material={clawMat} position={[0.45, 0.25, 0.1]} rotation={[0.2, 0, 0.9]} scale={0.7} />
+	</group>
+);
+
 const Cast: React.FC<{pl: Place; t: number; hide?: string[]}> = ({pl, t, hide}) => (
 	<>
 		{Object.entries(ALL[pl]).map(([id, a]) => {
@@ -501,7 +530,8 @@ const Cast: React.FC<{pl: Place; t: number; hide?: string[]}> = ({pl, t, hide}) 
 					face={faceFor(a, st.face, t)}
 					size={a.size}
 					ground={a.ground}
-					rHand={a.rHand?.(t)}
+					rHand={a.rHand?.(t) ?? (a.fs === 'speed' ? <Claws /> : undefined)}
+					lHand={a.fs === 'speed' ? <Claws /> : undefined}
 				/>
 			);
 		})}
@@ -533,14 +563,14 @@ const windowsAt = (t: number, day: boolean) => (day ? 0 : t < T_OUT || (t >= N06
 /** red glow at Speed's eyes (night) */
 const speedLights = (t: number) => {
 	const out: React.ReactNode[] = [];
-	for (const id of ['spdA', 'spdGrab', 'spdMax', 'spdCorn', 'spdWalk', 'spdC', 'spdP', 'spdRun']) {
+	for (const id of ['spdA', 'spdGrab', 'spdMax', 'spdCorn', 'spdOut', 'spdWalk', 'spdC', 'spdP', 'spdRun']) {
 		const a = TOWN[id];
 		const s = stateOf(a, t);
 		if (!s.visible) continue;
 		const h = headOf('town', id, t, 0.05);
-		const fw: V3 = [Math.sin(s.yaw) * 0.7, 0, Math.cos(s.yaw) * 0.7];
+		const fw: V3 = [Math.sin(s.yaw) * 1.5, -0.2, Math.cos(s.yaw) * 1.5];
 		const glowing = s.face === 'glow' ? 1 : 0.35;
-		out.push(<pointLight key={id} position={[h[0] + fw[0], h[1], h[2] + fw[2]]} color="#ff2a1a" intensity={(id === 'spdA' && t >= T_GLOW && t < T_GRIN ? 2.6 : id === 'spdCorn' ? 6 : id === 'spdP' ? 1.0 : 2.2) * glowing} distance={4} decay={1.6} />);
+		out.push(<pointLight key={id} position={[h[0] + fw[0], h[1] + fw[1], h[2] + fw[2]]} color="#ff2a1a" intensity={(id === 'spdA' && t >= T_GLOW && t < T_GRIN ? 2.6 : id === 'spdCorn' ? 6 : id === 'spdP' ? 1.0 : 2.2) * glowing} distance={6} decay={1.4} />);
 	}
 	return out;
 };
@@ -668,15 +698,15 @@ S(0, drone([st(0, [4, 1.5, -6], 0.6, 20, 17, {fov: 50, creep: 0.6, drift: -2.5})
 // 2. "if you say Ronaldo after midnight" - a kid whispers it, his friend grabs his head
 S(1.1, drone([st(1.1, [4.22, 1.25, 9.07], -PI / 2, 4, 3.0, {creep: 0.35, drift: 2})]), town([4, 0, 9]));
 // 3. "IShowSpeed comes for you" - at the end of the street, in front of the corn
-S(T_SPEED - 0.06, drone([st(T_SPEED - 0.06, HT('spdA', T_SPEED, -0.2), 0.12, -4, 4.4, {fov: 46}), st(T_SPEED + 0.25, HT('spdA', T_SPEED + 0.5, -0.15), 0.08, -3, 2.9, {fov: 46, fly: 1.1, creep: 0.2})]), town([0, 0, -36]));
+S(T_SPEED - 0.06, drone([st(T_SPEED - 0.06, HT('spdA', T_SPEED, -0.9), 0.12, -6, 8.0, {fov: 46}), st(T_SPEED + 0.25, HT('spdA', T_SPEED + 0.5, -0.3), 0.08, -8, 5.2, {fov: 46, fly: 1.1, creep: 0.2})]), town([0, 0, -36]));
 // 4. "at night Speed isn't a streamer anymore" - he walks towards us
-S(N02, chase({target: (t) => HT('spdA', t, -0.35), yaw: 0.45, pitch: 6, dist: 3.4, fov: 48}), town([0, 0, -33]));
+S(N02, chase({target: (t) => HT('spdA', t, -1.2), yaw: 0.45, pitch: -6, dist: 6.4, fov: 48}), town([0, 0, -33]));
 // 5. "His eyes glow red" - close on the eyes
-S(T_GLOW - 0.04, drone([st(T_GLOW - 0.04, HT('spdA', T_GLOW, -0.02), 0.08, 1, 2.9, {fov: 34, creep: 0.4, drift: 0})]), town([0, 0, -32]));
+S(T_GLOW - 0.04, drone([st(T_GLOW - 0.04, HT('spdA', T_GLOW, -0.05), 0.08, -2, 5.0, {fov: 34, creep: 0.4, drift: 0})]), town([0, 0, -32]));
 // 6. "he grins from ear to ear" - slow orbit round the grin
-S(T_GRIN - 0.04, orbit({target: HT('spdA', T_GRIN, 0.02), t0: T_GRIN - 0.04, dur: T_RUNS - T_GRIN, yaw0: -0.45, turns: 0.12, pitch: -4, dist: 2.7, fov: 40}), town([0, 0, -32]));
+S(T_GRIN - 0.04, orbit({target: HT('spdA', T_GRIN, -0.1), t0: T_GRIN - 0.04, dur: T_RUNS - T_GRIN, yaw0: -0.45, turns: 0.12, pitch: -6, dist: 4.6, fov: 40}), town([0, 0, -32]));
 // 7. "and he runs faster than a car" - side tracking, he overtakes the car
-S(T_RUNS - 0.03, chase({target: (t) => HT('spdRun', t, -0.5), yaw: -PI / 2 + 0.3, pitch: 7, dist: 6.0, fov: 50, smooth: 0.15}), town([0, 0, 0]));
+S(T_RUNS - 0.03, chase({target: (t) => HT('spdRun', t, -1.4), yaw: -PI / 2 + 0.65, pitch: 4, dist: 7.0, fov: 50, smooth: 0.15}), town([0, 0, 0]));
 // 8. "Anyone he catches can never talk again" - Speed behind a man on his phone
 S(N03 - 0.04, drone([st(N03 - 0.04, HT('victim', T_CATCH, -0.25), PI - 0.35, 6, 3.2, {creep: 0.3, drift: -2})]), town([-4.4, 0, 19]));
 // 9. "They can only bark."
@@ -699,7 +729,6 @@ S(W('n06', 11) - 0.04, drone([st(W('n06', 11) - 0.04, [0, 0.9, -0.1], 0.67, 38, 
 S(T_MOM - 0.12, drone([st(T_MOM - 0.12, HD('momD', T_MOM, -0.35), 0.6, 6, 2.9, {creep: 0.3, drift: -2})]), dining);
 // 18. "Woof! Woof!" - Max, then Leo's face
 S(M01 - 0.05, drone([st(M01 - 0.05, HD('maxD', M01, -0.15), 0.97, 4, 2.3, {fov: 44, creep: 0.4})]), dining);
-S(M01 + 0.6, drone([st(M01 + 0.6, HD('leoD', M01 + 0.6, -0.2), -0.97, 6, 2.5, {fov: 46, creep: 0.4})]), dining);
 // 19. "Until one night, my little sister Zoe" - giggling with her friend in their sleeping bags
 S(N07 - 0.04, drone([st(N07 - 0.04, [-0.15, 0.6, 0.2], 0.25, 14, 3.2, {creep: 0.3, drift: 2})]), living);
 // 20. "had a sleepover in the living room" - wide room, TV glow, Leo on the sofa
@@ -717,9 +746,11 @@ S(N09 - 0.03, drone([st(N09 - 0.03, [0, 2, -4], 0.12, 16, 18, {fov: 50, creep: 0
 // 26. "Far away in the corn field" - over the fence, the moonlit corn
 S(N10 - 0.03, drone([st(N10 - 0.03, [0, 1.6, -58], 0.04, 6, 17.5, {fov: 50, creep: 0.6, drift: 0.5})]), town([0, 0, -52], false, ['spdCorn']));
 // 27. "something laughed" - red eyes in the path between the corn
-S(T_LAUGHED - 0.05, drone([st(T_LAUGHED - 0.05, HT('spdCorn', T_LAUGHED, -0.1), 0.05, 0, 3.4, {fov: 40}), st(T_LAUGHED + 0.1, HT('spdCorn', T_LAUGHED, -0.1), 0.05, 0, 2.4, {fov: 40, fly: 0.5, creep: 0.3})]), town([0, 0, -44]));
-// 28. "Then the barking started, and it was getting closer" - barking neighbours coming down the dark street
-S(T_BARKING - 0.05, drone([st(T_BARKING - 0.05, [0, 1.1, -22.5], 0.15, 6, 5.2), st(T_BARKING + 0.2, [0, 1.1, -21.0], 0.1, 4, 4.4, {fly: 1.6, creep: 0.3})]), town([0, 0, -22]));
+S(T_LAUGHED - 0.05, drone([st(T_LAUGHED - 0.05, HT('spdCorn', T_LAUGHED, -0.3), 0.05, -10, 6.4, {fov: 40}), st(T_LAUGHED + 0.1, HT('spdCorn', T_LAUGHED, -0.2), 0.05, -12, 4.6, {fov: 40, fly: 0.5, creep: 0.3})]), town([0, 0, -44]));
+// 28. "Then the barking started" - low on the road: the giant steps out of the corn through the gap in the fence
+S(T_BARKING - 0.05, chase({target: (t) => HT('spdOut', t, -1.3), yaw: 0.12, pitch: -7, dist: 7.5, fov: 48, smooth: 0.25}), town([0, 0, -38]));
+// 28b. "and it was getting closer" - the EMPTY street (everyone is home): he walks alone between the dark houses towards Leo's house
+S(T_CLOSER - 0.05, drone([st(T_CLOSER - 0.05, [1.6, 1.7, -5.5], 0.32, 9, 11.5, {fov: 50, creep: 0.5, drift: 1})]), town([2, 0, -4]));
 // 29. "The front door shook."
 S(N11 - 0.04, SH(drone([st(N11 - 0.04, [-3.9, 1.3, -0.4], PI / 2 + 0.45, 4, 2.9, {fov: 48, creep: 0.5, drift: 0}), st(T_SHOOK + 0.22, [-1.22, 1.25, 1.4], -0.75, 4, 2.9, {fov: 48, fly: 0.45, creep: 0.4})]), 0.04, T_SHOOK - 0.05, T_SHOOK + 0.35), living);
 // 30. "I grabbed Zoe's hand, and we ran out the back"
@@ -729,15 +760,25 @@ S(T_RAN - 0.05, drone([st(T_RAN - 0.05, [1.2, 1.1, -1.6], 0.785, 8.7, 3.3, {fov:
 S(N12 - 0.04, chase({target: (t) => {
 	const a = HT('leoC', t);
 	const b = HT('spdC', t);
-	return [lerp(a[0], b[0], 0.3), a[1] - 0.25, lerp(a[2], b[2], 0.3)];
-}, yaw: 0.28, pitch: 9, dist: 5.4, fov: 50}), town([0, 0, 25]));
+	return [lerp(a[0], b[0], 0.4), a[1] + 0.2, lerp(a[2], b[2], 0.4)];
+}, yaw: 0.55, pitch: 8, dist: 7.5, fov: 50}), town([0, 0, 18]));
+// 31b. "That was the first time I saw IShowSpeed up close" - low in front of the giant, then pushing in
+S(T_FIRST - 0.04, chase({target: (t) => HT('spdC', t, -1.4 + 1.0 * sm((t - T_FIRST) / 2.2)), yaw: 0.75, pitch: -10, dist: 8.0, fov: 50, smooth: 0.25}), town([0, 0, 24]));
+// 31c. "He was twice as tall as my dad" - from the side: tiny kids, giant behind them
+S(N12B - 0.04, chase({target: (t) => { const a = HT('leoC', t); const b = HT('spdC', t); return [lerp(a[0], b[0], 0.5), 1.6, lerp(a[2], b[2], 0.5)]; }, yaw: -PI / 2 + 0.35, pitch: 3, dist: 8.5, fov: 60, smooth: 0.2}), town([0, 0, 27]));
+// 31d. "His mouth went all the way to his ears" - on the grin
+S(T_MOUTH - 0.04, chase({target: (t) => HT('spdC', t, -0.25), yaw: 0.6, pitch: -13, dist: 4.6, fov: 40, smooth: 0.2}), town([0, 0, 30]));
+// 31e. "his teeth were sharp like knives" - closer
+S(T_TEETH - 0.04, chase({target: (t) => HT('spdC', t, -0.3), yaw: 0.35, pitch: -14, dist: 3.8, fov: 34, smooth: 0.2}), town([0, 0, 32]));
+// 31f. "and his claws were huge" - he raises both clawed hands
+S(T_CLAWS - 0.04, chase({target: (t) => HT('spdC', t, -0.5), yaw: 0.45, pitch: -5, dist: 7.0, fov: 46, smooth: 0.2}), town([0, 0, 33]));
 // 32. "He was way too fast." - beside Speed
-S(T_FAST - 0.04, chase({target: (t) => HT('spdC', t, -0.4), yaw: -PI / 2 + 0.55, pitch: 4, dist: 3.4, fov: 48, smooth: 0.2}), town([0, 0, 30]));
+S(T_FAST - 0.04, chase({target: (t) => HT('spdC', t, -1.0), yaw: 0.3, pitch: -4, dist: 6.0, fov: 48, smooth: 0.2}), town([0, 0, 30]));
 // 33. "Then I remembered" - Leo's face, running
 S(T_REMEMBER - 0.04, chase({target: (t) => HT('leoC', t, -0.25), yaw: -0.4, pitch: 4, dist: 2.6, fov: 46, smooth: 0.2}), town([0, 0, 35]));
 // 34. "the one thing Speed can never stop himself from doing" - Speed's grin, then Leo gets the idea
-S(T_ONE - 0.04, chase({target: (t) => HT('spdC', t, -0.3), yaw: 0.95, pitch: 3, dist: 2.8, fov: 46, smooth: 0.2}), town([0, 0, 38]));
-S(W('n12', 19) - 0.04, chase({target: (t) => HT('leoC', t, -0.3), yaw: -0.6, pitch: 3, dist: 2.6, fov: 46, smooth: 0.2}), town([0, 0, 42]));
+S(T_ONE - 0.04, chase({target: (t) => HT('spdC', t, -0.4), yaw: 0.95, pitch: -2, dist: 5.0, fov: 46, smooth: 0.2}), town([0, 0, 38]));
+S(T_IDEA - 0.04, chase({target: (t) => HT('leoC', t, -0.3), yaw: -0.6, pitch: 3, dist: 2.6, fov: 46, smooth: 0.2}), town([0, 0, 42]));
 // 35. FLASHBACK (day): "When someone scores a goal"
 S(N13 - 0.04, drone([st(N13 - 0.04, [0.3, 0.8, 55.0], -PI / 2 - 0.25, 10, 7.2, {fov: 50, creep: 0.3, drift: -1})]), town([0, 0, 55], true), {trans: 'flash', fade: 8});
 // 36. "he has to do the Siuuu"
@@ -751,15 +792,15 @@ S(T_OPEN - 0.04, drone([st(T_OPEN - 0.04, [0, 0.75, GOAL_Z], PI, -1.4, 8.2, {fov
 // 40. "and kicked it in" - side view, the ball flies into the net
 S(T_KICKED - 0.42, chase({target: (t) => { const b = ballAt(t).p; return [b[0] * 0.6 - 0.1, 0.75, b[2]] as V3; }, yaw: 0.85, pitch: 8, dist: 3.6, fov: 50, smooth: 0.25}), town([0, 0, 55]));
 // 41. "with everything I had" - Speed storms in from the gate
-S(T_EVERY - 0.04, chase({target: (t) => HT('spdP', t, -0.35), yaw: 0.5, pitch: 5, dist: 3.4, fov: 48, smooth: 0.2}), town([0, 0, 52]));
+S(T_EVERY - 0.04, chase({target: (t) => HT('spdP', t, -1.0), yaw: 0.5, pitch: 0, dist: 6.2, fov: 48, smooth: 0.2}), town([0, 0, 52]));
 // 42. "Speed stopped." - he stares at the net
-S(N15 - 0.04, drone([st(N15 - 0.04, HT('spdP', N15 + 0.1, -0.2), 0.35, 2, 2.6, {fov: 44, creep: 0.4})]), town([0, 0, 55]));
+S(N15 - 0.04, drone([st(N15 - 0.04, HT('spdP', N15 + 0.1, -0.3), 0.35, -4, 4.6, {fov: 44, creep: 0.4})]), town([0, 0, 55]));
 // 43. "He jumped." - low angle, up over the goal
-S(T_JUMPED - 0.02, chase({target: (t) => HT('spdP', t, -0.6), yaw: -PI / 2 - 0.35, pitch: -8, dist: 5.2, fov: 50, smooth: 0.15}), town([0, 0, 58]));
+S(T_JUMPED - 0.02, chase({target: (t) => HT('spdP', t, -1.3), yaw: 0.7, pitch: -10, dist: 9.0, fov: 50, smooth: 0.15}), town([0, 0, 58]));
 // 44. "He spun." - orbit round him in the air
-S(T_SPUN - 0.04, orbit({target: (t) => HT('spdP', t, -0.6), t0: T_SPUN - 0.04, dur: S01 - T_SPUN, yaw0: -PI / 2 - 0.3, turns: 0.35, dir: 1, pitch: -6, dist: 4.0, fov: 50}), town([0, 0, 59]));
+S(T_SPUN - 0.04, orbit({target: (t) => HT('spdP', t, -1.3), t0: T_SPUN - 0.04, dur: S01 - T_SPUN, yaw0: 0.5, turns: 0.35, dir: 1, pitch: -6, dist: 7.5, fov: 50}), town([0, 0, 59]));
 // 45. "Siuuuuu!" - the Siuuu in mid air, from below
-S(S01 - 0.05, drone([st(S01 - 0.05, HT('spdP', S01 + 0.3, -0.55), PI + 0.15, -14, 4.3, {fov: 50, creep: 0.5, drift: 2})]), town([0, 2, 60]));
+S(S01 - 0.05, drone([st(S01 - 0.05, HT('spdP', S01 + 0.3, -0.9), PI + 0.15, -12, 7.0, {fov: 50, creep: 0.5, drift: 2})]), town([0, 2, 60]));
 // 46. "And he landed right in the old well" - wide: the goal, the well, he drops in
 S(N16 - 0.04, drone([st(N16 - 0.04, [0.2, 1.4, 61.0], -PI / 2 - 0.45, 12, 7.2, {fov: 50, creep: 0.3, drift: 0})]), town([0, 0, 61]));
 // 47. "behind the goal" - looking down into the well: two red eyes far below, fading
@@ -770,7 +811,6 @@ S(N17 - 0.04, orbit({target: [0.15, 1.2, 2.4], t0: N17 - 0.04, dur: T_HOME - N17
 S(T_HOME - 0.04, drone([st(T_HOME - 0.04, [0, 0.9, -0.1], 0.67, 38, 4.8, {creep: 0.2}), st(W('n17', 11) - 0.1, HD('maxD', M02, -0.15), 0.97, 6, 2.5, {fov: 46, fly: 0.9, creep: 0.3})]), dining, {trans: 'flash', fade: 8});
 // 50. "Leo?" - Max speaks, then Leo's face
 S(M02 - 0.04, drone([st(M02 - 0.04, HD('maxD', M02, -0.15), 0.97, 4, 2.3, {fov: 42, creep: 0.4})]), dining);
-S(M02 + 0.55, drone([st(M02 + 0.55, HD('leoD', M02 + 0.6, -0.2), -0.97, 6, 2.4, {fov: 44, creep: 0.4})]), dining);
 // 51. "We were free." - everyone cheers
 S(N18 - 0.04, drone([st(N18 - 0.04, [0, 0.95, -0.2], 0.67, 36, 4.8, {creep: 0.3, drift: 2})]), dining);
 // 52. "At least, I thought we were." - Leo's smile fades... the dog turns to us

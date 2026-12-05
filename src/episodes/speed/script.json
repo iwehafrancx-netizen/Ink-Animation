@@ -49,15 +49,15 @@
    "text": "Last summer, Speed caught my big brother Max. Now Max barks at the dinner table, and Mom acts like it's normal.",
    "voice": "am_adam+am_puck",
    "speed": 1.0,
-   "pause": 0.22,
+   "pause": 0.08,
    "speaker": "N"
   },
   {
    "id": "m01",
    "text": "Woof! Woof!",
    "voice": "am_michael",
-   "speed": 1.0,
-   "pause": 0.3,
+   "speed": 1.2,
+   "pause": 0.15,
    "speaker": "M"
   },
   {
@@ -73,15 +73,15 @@
    "text": "At twelve oh one, she sat up in her sleep and said one word.",
    "voice": "am_adam+am_puck",
    "speed": 1.0,
-   "pause": 0.22,
+   "pause": 0.08,
    "speaker": "N"
   },
   {
    "id": "z01",
-   "text": "Ronaldo...",
+   "text": "Ronaldo.",
    "voice": "af_sky",
-   "speed": 0.85,
-   "pause": 0.3,
+   "speed": 1.05,
+   "pause": 0.2,
    "speaker": "Z"
   },
   {
@@ -110,7 +110,24 @@
   },
   {
    "id": "n12",
-   "text": "Speed was right behind us. He was way too fast. Then I remembered the one thing Speed can never stop himself from doing.",
+   "text": "Speed was right behind us. That was the first time I saw IShowSpeed up close.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N",
+   "say": "Speed was right behind us. That was the first time I saw I Show Speed up close."
+  },
+  {
+   "id": "n12b",
+   "text": "He was twice as tall as my dad. His mouth went all the way to his ears, his teeth were sharp like knives, and his claws were huge.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n12c",
+   "text": "And he was way too fast. Then I remembered the one thing Speed can never stop himself from doing.",
    "voice": "am_adam+am_puck",
    "speed": 1.0,
    "pause": 0.22,
@@ -138,17 +155,17 @@
    "text": "Speed stopped. He jumped. He spun.",
    "voice": "am_adam+am_puck",
    "speed": 1.0,
-   "pause": 0.22,
+   "pause": 0.08,
    "speaker": "N"
   },
   {
    "id": "s01",
-   "text": "Siuuuuu!",
-   "voice": "am_fenrir",
+   "text": "Ronaldo! Siuuuuu!",
+   "voice": "am_puck",
    "speed": 1.0,
-   "pause": 0.3,
+   "pause": 0.25,
    "speaker": "S",
-   "say": "Sooooooo!"
+   "say": "Ronaldoooo! Soooooooo!"
   },
   {
    "id": "n16",
@@ -163,15 +180,15 @@
    "text": "The whole town stopped barking at once. At home, Max said his first word in a year.",
    "voice": "am_adam+am_puck",
    "speed": 1.0,
-   "pause": 0.22,
+   "pause": 0.08,
    "speaker": "N"
   },
   {
    "id": "m02",
    "text": "Leo?",
    "voice": "am_michael",
-   "speed": 0.85,
-   "pause": 0.3,
+   "speed": 1.15,
+   "pause": 0.2,
    "speaker": "M"
   },
   {
@@ -187,16 +204,17 @@
    "text": "The next night, our dog sat by my bed, looked right at me, and said...",
    "voice": "am_adam+am_puck",
    "speed": 1.0,
-   "pause": 0.22,
+   "pause": 0.1,
    "speaker": "N"
   },
   {
    "id": "d01",
-   "text": "Ronaldo.",
-   "voice": "am_fenrir",
-   "speed": 0.7,
+   "text": "Ronaldo!",
+   "voice": "am_puck",
+   "speed": 1.0,
    "pause": 0.3,
-   "speaker": "D"
+   "speaker": "D",
+   "say": "Ronaldooo!"
   }
  ]
 }

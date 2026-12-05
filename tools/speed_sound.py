@@ -19,7 +19,7 @@ def at(a):
     if "@" in a:
         i, w = a.split("@"); return L[i]["words"][int(w)]["start"]
     return L[a]["start"]
-dur = 68.6
+dur = 76.6
 n = int(dur * SR)
 out = np.zeros(n)
 rng = np.random.default_rng(5)
@@ -123,7 +123,12 @@ put(at("n10@7") - 0.05, "1660", -18, rate=0.62, length=1.5, fade=0.2)
 # barking getting closer
 for i, dt in enumerate([0.0, 0.32, 0.7, 0.95, 1.3, 1.55, 1.85]):
     dog(at("n10@10") + dt, -34 + i * 2.2, i)
-steps(at("n10@10"), at("n11"), "concrete", -30, every=0.3)
+# the giant's heavy footsteps: out of the corn, alone down the empty street
+def stomps(t0, t1, vol, every=0.55):
+    t = t0; k = 0
+    while t < t1:
+        put(t, f"bodyfall_{k % 5}", vol + rng.uniform(-1.5, 1), rate=0.62, length=0.5, fade=0.03); t += every; k += 1
+stomps(at("n10@8"), at("n11") - 0.2, -24)
 # the front door shakes: hard knocks
 for i, dt in enumerate([-0.3, -0.12, 0.05, 0.22, 0.38, 0.55, 0.7]):
     put(at("n11@3") + dt, f"wood_knock_{i % 5}", -11 + rng.uniform(-2, 1))
@@ -134,8 +139,9 @@ steps(at("n11@10"), at("n12") - 0.1, "wood", -20, every=0.18)
 put(at("n11@10") + 0.2, "door_open_1", -18)
 # the chase: two kids running + the monster's heavy feet + heartbeat
 put(at("n12"), "1318", -16, start=4.0, length=at("n13") - at("n12"), fade=0.1)
-put(at("n12@5"), "1318", -22, start=1.0, length=1.6, fade=0.1, rate=0.8)
-put(at("n12@10"), "0218", -14, length=3.0)
+stomps(at("n12"), at("n13") - 0.1, -26, every=0.42)
+put(at("n12@5"), "0218", -15, length=3.0)
+put(at("n12c@6"), "0218", -14, length=3.0)
 # flashback: kick, net, the crowd cheers, Siuuu landing
 put(at("n13@2") - 0.02, "punch_light_2", -16)
 put(at("n13@4") + 0.05, "cloth_4", -20)

@@ -82,35 +82,87 @@ def save(im, name):
 	print('wrote', name)
 
 
-def monster(name, look=(0, 0), open_=1.0, glow=False, brows=True):
+def demon_eye(d, cx, cy, side, look=(0, 0), glow=False):
+	"""angry slanted almond eye: black socket, glowing red iris, thin vertical slit pupil."""
+	pts = []
+	for i in range(41):
+		u = -1 + 2 * i / 40
+		pts.append((cx + u * 62, cy - side * u * 16 - 30 * (1 - u * u) ** 0.8))
+	for i in range(41):
+		u = 1 - 2 * i / 40
+		pts.append((cx + u * 62, cy - side * u * 16 + 22 * (1 - u * u) ** 0.8))
+	d.polygon([P(*p) for p in pts], fill=(8, 0, 0, 255))
+	ix, iy = cx + look[0], cy + look[1] - 2
+	r = 24 if glow else 21
+	ell(d, ix, iy, r + 6, r + 6, (120, 0, 0, 255))
+	ell(d, ix, iy, r, r, (255, 50, 20, 255) if glow else (230, 25, 15, 255))
+	ell(d, ix, iy, r * 0.55, r * 0.55, (255, 190, 80, 255) if glow else (255, 120, 50, 255))
+	d.ellipse([P(ix - 4, iy - r + 2), P(ix + 4, iy + r - 2)], fill=K)
+	d.line([P(cx - side * 70, cy - 52), P(cx + side * 66, cy - 30)], fill=K, width=18 * SS)
+
+
+def ear_grin(d, open_=1.0, cy=330):
+	"""mouth torn from ear to ear: corners curl up toward the ears, sharp triangle teeth."""
+	w = 500
+	N = 61
+	top, bot = [], []
+	for i in range(N):
+		u = -1 + 2 * i / (N - 1)
+		x = 256 + u * w / 2
+		curl = 95 * abs(u) ** 3.2
+		yt = cy - 6 - curl + 6 * (1 - u * u)
+		h = (62 * open_) * (1 - abs(u) ** 2.4) + 8
+		top.append((x, yt))
+		bot.append((x, yt + h))
+	d.polygon([P(*p) for p in top + bot[::-1]], fill=(20, 0, 2, 255))
+	inner = [(x, y + 6) for x, y in top[6:-6]] + [(x, y - 6) for x, y in bot[6:-6]][::-1]
+	d.polygon([P(*p) for p in inner], fill=(90, 4, 8, 255))
+	def teeth(row, down, n):
+		for j in range(n):
+			u0 = -0.94 + 1.88 * j / n
+			u1 = -0.94 + 1.88 * (j + 1) / n
+			i0 = int((u0 + 1) / 2 * (N - 1)); i1 = int((u1 + 1) / 2 * (N - 1))
+			im = (i0 + i1) // 2
+			(xa, ya), (xb, yb) = row[i0], row[i1]
+			gap = bot[im][1] - top[im][1]
+			L = gap * (0.62 if abs(u0) < 0.7 else 0.5)
+			tip = (row[im][0], row[im][1] + (L if down else -L))
+			d.polygon([P(xa, ya), P(xb, yb), P(*tip)], fill=(245, 240, 222, 255), outline=(150, 140, 120, 255))
+	teeth(top, True, 11)
+	teeth(bot, False, 10)
+	d.line([P(*p) for p in top], fill=K, width=6 * SS, joint='curve')
+	d.line([P(*p) for p in bot], fill=K, width=6 * SS, joint='curve')
+
+
+def monster(name, look=(0, 0), open_=1.0, glow=False):
 	im, d = canvas()
-	rnd = random.Random(7)
-	for cx in (176, 336):
-		bloodshot_eye(d, cx, 200, 50, look, rnd, iris=(255, 40, 30, 255) if glow else (200, 20, 20, 255))
-	if brows:
-		# heavy brows pressing the eyes (inner end low)
-		for side in (-1, 1):
-			cx = 256 + side * 80
-			a = (cx - side * 52, 140)
-			b = (cx + side * 52, 128)
-			d.line([P(*a), P(*b)], fill=K, width=16 * SS)
-	grin(d, open_=open_)
+	for side, cx in ((-1, 166), (1, 346)):
+		demon_eye(d, cx, 196, side, look, glow)
+	ear_grin(d, open_=open_)
 	save(im, name)
 
 
 monster('speed_grin')
-monster('speed_grin_l', look=(-14, 2))
-monster('speed_grin_r', look=(14, 2))
+monster('speed_grin_l', look=(-16, 2))
+monster('speed_grin_r', look=(16, 2))
 monster('speed_glow', glow=True)
-monster('speed_grin_wide', open_=1.35)
+monster('speed_grin_wide', open_=1.55)
 
-# siuuu: eyes squeezed shut in joy + big round shouting mouth
+# siuuu: eyes squeezed shut + huge round shouting mouth full of sharp teeth
 im, d = canvas()
 for side in (-1, 1):
-	cx = 256 + side * 80
-	pts = [(cx - 44, 205), (cx, 180), (cx + 44, 205)]
-	d.line([P(*p) for p in pts], fill=K, width=14 * SS, joint='curve')
-shout(d)
+	cx = 256 + side * 86
+	d.line([P(cx - 50, 210), P(cx, 182), P(cx + 50, 210)], fill=K, width=16 * SS, joint='curve')
+	d.line([P(cx - side * 60, 150), P(cx + side * 56, 168)], fill=K, width=16 * SS)
+cx, cy, rx, ry = 256, 345, 120, 92
+ell(d, cx, cy, rx, ry, (20, 0, 2, 255))
+ell(d, cx, cy + 20, rx * 0.75, ry * 0.6, (110, 6, 12, 255))
+for j in range(14):
+	a0 = math.pi + math.pi * j / 14; a1 = math.pi + math.pi * (j + 1) / 14; am = (a0 + a1) / 2
+	d.polygon([P(cx + rx * math.cos(a0), cy + ry * math.sin(a0)), P(cx + rx * math.cos(a1), cy + ry * math.sin(a1)), P(cx + rx * 0.55 * math.cos(am), cy + ry * 0.55 * math.sin(am))], fill=(245, 240, 222, 255))
+for j in range(12):
+	a0 = math.pi * 0.08 + math.pi * 0.84 * j / 12; a1 = math.pi * 0.08 + math.pi * 0.84 * (j + 1) / 12; am = (a0 + a1) / 2
+	d.polygon([P(cx + rx * math.cos(a0), cy + ry * math.sin(a0)), P(cx + rx * math.cos(a1), cy + ry * math.sin(a1)), P(cx + rx * 0.62 * math.cos(am), cy + ry * 0.62 * math.sin(am))], fill=(245, 240, 222, 255))
 save(im, 'speed_siuuu')
 
 # barking person: small worried eyes, open square barking mouth
