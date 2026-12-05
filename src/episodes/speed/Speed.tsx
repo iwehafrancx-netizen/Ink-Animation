@@ -713,7 +713,7 @@ S(T_GLOW - 0.04, drone([st(T_GLOW - 0.04, HT('spdA', T_GLOW, -0.05), 0.08, -2, 5
 // 6. "he grins from ear to ear" - slow orbit round the grin
 S(T_GRIN - 0.04, orbit({target: HT('spdA', T_GRIN, -0.1), t0: T_GRIN - 0.04, dur: T_RUNS - T_GRIN, yaw0: -0.45, turns: 0.12, pitch: -6, dist: 4.6, fov: 40}), town([0, 0, -32]));
 // 7. "and he runs faster than a car" - side tracking, he overtakes the car
-S(T_RUNS - 0.03, chase({target: (t) => HT('spdRun', t, -1.4), yaw: -PI / 2 + 0.65, pitch: 4, dist: 7.0, fov: 50, smooth: 0.15}), town([0, 0, 0]));
+S(T_RUNS - 0.03, chase({target: (t) => HT('spdRun', t, -1.4), yaw: 0.5, pitch: 4, dist: 7.0, fov: 50, smooth: 0.15}), town([0, 0, 0]));
 // 8. "Anyone he catches can never talk again" - Speed behind a man on his phone
 S(N03 - 0.04, drone([st(N03 - 0.04, HT('victim', T_CATCH, -0.25), PI - 0.35, 6, 3.2, {creep: 0.3, drift: -2})]), town([-4.4, 0, 19]));
 // 9. "They can only bark."
@@ -809,7 +809,7 @@ S(T_SPUN - 0.04, orbit({target: (t) => HT('spdP', t, -1.3), t0: T_SPUN - 0.04, d
 // 45. "Siuuuuu!" - the Siuuu in mid air, from below
 S(S01 - 0.05, drone([st(S01 - 0.05, HT('spdP', S01 + 0.3, -0.9), PI + 0.15, -12, 7.0, {fov: 50, creep: 0.5, drift: 2})]), town([0, 2, 60]));
 // 46. "And he landed right in the old well" - wide: the goal, the well, he drops in
-S(N16 - 0.04, drone([st(N16 - 0.04, [0.2, 1.4, 61.0], -PI / 2 - 0.45, 12, 7.2, {fov: 50, creep: 0.3, drift: 0})]), town([0, 0, 61]));
+S(N16 - 0.04, drone([st(N16 - 0.04, [0.3, 1.6, 61.8], -PI / 2 - 0.45, 8, 9.5, {fov: 50, creep: 0.3, drift: 0})]), town([0, 0, 61]));
 // 47. "behind the goal" - looking down into the well: two red eyes far below, fading
 S(T_WELL - 0.04, drone([st(T_WELL - 0.04, [WELL[0], 0.1, WELL[2]], 0.12, 38, 3.0, {fov: 46, creep: 0.5, drift: 2})]), town([0, 0, 63]));
 // 48. "The whole town stopped barking at once." (morning)
