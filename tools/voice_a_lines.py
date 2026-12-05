@@ -4,7 +4,7 @@ Rebuilds public/<ep>/voice.wav from voice_normal.wav line by line: the narrator 
 (pitch x1.4, speed x1.3); listed lines get their own gentle (pitch, speed), e.g. mom = natural speed.
 Uses the aligned word times already in timings.json (scaled back by 1.3), so run it AFTER tools/voice_a.py, any number of times.
 usage: python3 tools/voice_a_lines.py <ep> m01=1.05,1.0 m02=1.05,1.0"""
-import json, subprocess, sys
+import json, os, subprocess, sys
 import numpy as np, soundfile as sf
 ep = sys.argv[1]
 P = f'public/{ep}'
@@ -37,7 +37,7 @@ cut0 = 0.0
 for i, L in enumerate(lines):
     s0 = 0.0 if i == 0 else L['start']
     s1 = lines[i + 1]['start'] if i + 1 < len(lines) else N['duration']
-    pitch, speed = OWN.get(L['id'], (PI, SP))
+    pitch, speed = OWN.get(L['id'], (PI, float(os.environ.get('VA_DEFAULT_SPEED', SP))))  # long-form: slower narrator
     seg = proc(a[int(s0 * sr):int(s1 * sr)], pitch, speed)
     k = (len(seg) / sr) / max(1e-6, s1 - s0)  # real time factor of this piece
     def m(x): return round(t_new + (x - s0) * k, 3)

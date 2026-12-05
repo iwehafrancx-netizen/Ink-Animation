@@ -1,0 +1,1427 @@
+{
+ "title": "IShowSpeed Gives You 7 Days",
+ "voice": "am_adam+am_puck",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "n001",
+   "text": "Remember me? I'm Leo. A week ago, I tricked IShowSpeed into jumping down the old well, and everyone in my town could talk again.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N",
+   "say": "Remember me? I'm Leo. A week ago, I tricked I Show Speed into jumping down the old well, and everyone in my town could talk again."
+  },
+  {
+   "id": "n002",
+   "text": "Then our dog looked right at me and said one word.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "d001",
+   "text": "Ronaldo!",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "D",
+   "say": "Ronaldooo!"
+  },
+  {
+   "id": "n003",
+   "text": "That night I didn't sleep at all. In the morning, there was something written on my bedroom wall in red marker.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n004",
+   "text": "Seven days. Seven people. Then you.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n005",
+   "text": "Under it there was a little drawing of a football goal, and a big number seven, like the one on a Ronaldo shirt.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n006",
+   "text": "Mom said I must have written it myself in my sleep. Max barked at the wall. My little sister Zoe just held my hand and didn't let go.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n006b",
+   "text": "At breakfast nobody talked about it. Max ate his cereal straight out of the bowl with no spoon, and Mom pretended not to see. Zoe put her toast down and whispered to me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "z001",
+   "text": "Is he coming back, Leo?",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "Z"
+  },
+  {
+   "id": "n006c",
+   "text": "I told her no. That was the first lie I told that week. It wasn't the last.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n007",
+   "text": "You see, the well behind the park was dry. There was no water in it. So it never really held him. It only made him angry.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n008",
+   "text": "And when Speed is angry, he doesn't come for you first. He comes for everybody you like, one by one, and he saves you for last.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n009",
+   "text": "So this is the story of the longest week of my life. Seven days. Here's how I survived them.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n009b",
+   "text": "And if you ever hear somebody in your town say Ronaldo after midnight, you might want to remember this.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 1.6,
+   "speaker": "N"
+  },
+  {
+   "id": "n101",
+   "text": "Day one. School.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n102",
+   "text": "I told my best friend Jay everything at the lockers. He laughed so hard he dropped his backpack.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n102b",
+   "text": "I told him about the well, and the dog, and the red writing on my wall. I even showed him the picture on my phone.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "j101",
+   "text": "Bro, he's not real. He's a streamer. He's probably asleep right now.",
+   "voice": "am_echo",
+   "speed": 1.05,
+   "pause": 0.2,
+   "speaker": "J"
+  },
+  {
+   "id": "n103",
+   "text": "Jay is the fastest kid in our class, and he never lets anybody forget it. He has a medal from sports day, and he wears it on his backpack.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n103b",
+   "text": "In gym class he beat everyone in the hundred meters again, and then he ran an extra lap just to show off.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n104",
+   "text": "In math, Mr. Brooks was writing numbers on the board when the air vent above us started to rattle.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n105",
+   "text": "Just a little at first. Like somebody tapping on it with one finger.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n106",
+   "text": "Jay leaned over and whispered, loud enough for the whole room to hear.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "j102",
+   "text": "Even if he was real, Speed is slow. I'd beat him in a race.",
+   "voice": "am_echo",
+   "speed": 1.05,
+   "pause": 0.2,
+   "speaker": "J"
+  },
+  {
+   "id": "n107",
+   "text": "The rattling stopped. Everybody went quiet. Even Mr. Brooks stopped writing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n108",
+   "text": "Then the vent cover fell on the floor with a loud clang, and two red eyes looked down at us from the dark.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s101",
+   "text": "Who said slow?",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "S"
+  },
+  {
+   "id": "n109",
+   "text": "Nobody moved. Then Jay ran. Of course he ran. He's the fastest kid in school.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n110",
+   "text": "He was out the door before anybody screamed. And Speed came out of that vent like water out of a pipe, landed on all fours, and went after him.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.9,
+   "speaker": "N"
+  },
+  {
+   "id": "n111",
+   "text": "I ran to the window. Jay was halfway across the football field when Speed caught up with him and grabbed him by the hood.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n112",
+   "text": "They didn't come back. The bell rang, and Mr. Brooks just kept teaching, like nothing had happened.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n112b",
+   "text": "At lunch, Jay's seat was empty. His mom called the school. The office said he must have gone home early.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n112c",
+   "text": "I knew he didn't go home early. I sat there with my sandwich and couldn't eat a single bite.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n113",
+   "text": "Jay came back the next morning. He sat down at his desk, looked right at me, and opened his mouth.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "x101",
+   "text": "Woof!",
+   "voice": "am_michael",
+   "speed": 1.2,
+   "pause": 0.2,
+   "speaker": "X"
+  },
+  {
+   "id": "n114",
+   "text": "That's when I learned the first thing. Speed can't stand being called slow. Whoever says it, he has to race them. He can't help it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n115",
+   "text": "I wrote it in my notebook. Clue number one.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 1.6,
+   "speaker": "N"
+  },
+  {
+   "id": "n201",
+   "text": "Day two. The lake.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n202",
+   "text": "Mom said we all needed some fresh air, so she drove us to Willow Lake. Max barked at every duck he saw.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n202b",
+   "text": "Zoe sang in the back seat the whole way there. Max stuck his head out of the window like a dog, with his tongue out. Mom didn't say anything about it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n203",
+   "text": "I didn't want to go anywhere near the water. But Zoe wanted to build a sandcastle, so I sat on the beach and watched the trees.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n204",
+   "text": "The lifeguard was a big guy named Tony. He had a whistle and a red shirt, and he'd been the lifeguard there for twenty years. Nothing scared Tony.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n204b",
+   "text": "He told us the rules of the beach himself. No running on the pier. No swimming past the yellow ropes. And no bringing food near the seagulls.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "t201",
+   "text": "You kids stay where I can see you, alright?",
+   "voice": "am_onyx",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "T"
+  },
+  {
+   "id": "n205",
+   "text": "Around noon, I saw it. Something dark, moving through the trees on the other side of the lake. Hunched over. Way too tall.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n206",
+   "text": "Speed came out of the woods and ran straight at the beach. People grabbed their towels and screamed.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.8,
+   "speaker": "N"
+  },
+  {
+   "id": "n207",
+   "text": "But Tony didn't run. He blew his whistle and walked right into the water, up to his knees.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n208",
+   "text": "And Speed stopped. Right at the edge of the sand. He paced up and down like a dog behind a fence. He wouldn't put one foot in the water.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n208b",
+   "text": "Tony stood there in the water with his arms crossed, like a bouncer at a club. The waves were splashing around his legs, and Speed couldn't get any closer.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s201",
+   "text": "Get out of the water. Get out right now.",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "S"
+  },
+  {
+   "id": "n209",
+   "text": "Tony just laughed at him. That was a mistake.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n210",
+   "text": "When Tony's whistle fell off and landed on the sand, he stepped out to pick it up. Just one step. That's all it took.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n211",
+   "text": "That night, Tony sat up on his lifeguard chair, barking at the waves.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n212",
+   "text": "Clue number two. Speed won't touch water. That's why the dry well didn't stop him. A full one would have.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n212b",
+   "text": "On the drive home, Zoe fell asleep holding her bucket and spade. I kept looking out of the back window the whole way. Nothing followed us. Not that I could see.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 1.6,
+   "speaker": "N"
+  },
+  {
+   "id": "n301",
+   "text": "Day three. The ice cream truck.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n302",
+   "text": "Every afternoon at four, Mr. Lou's ice cream truck plays its little song down our street. Even on the worst days, everybody still comes out for it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n303",
+   "text": "I bought Zoe a strawberry cone and got myself a chocolate one. I don't even like chocolate. I just needed something normal.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n303b",
+   "text": "Zoe got strawberry all over her face, and for one minute, standing there in the sun with everyone laughing, it felt like a normal summer.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n304",
+   "text": "A girl from my street, Ava, was filming everything for her channel, like she always does. She was showing her phone the ice cream.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n304b",
+   "text": "She has about two hundred followers, and she talks to them like they're her best friends.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "a301",
+   "text": "Hey guys, it's Ava, and today we're getting ice cream, because life is short!",
+   "voice": "af_nova",
+   "speed": 1.05,
+   "pause": 0.2,
+   "speaker": "A"
+  },
+  {
+   "id": "n305",
+   "text": "Then the music from the truck slowed down. It went lower and lower, like a toy with dead batteries.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n306",
+   "text": "Speed was standing on the roof of the truck. Nobody saw him get up there.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n307",
+   "text": "Everyone ran. Mr. Lou ducked inside the truck and locked the door.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n308",
+   "text": "But Ava turned around, and her phone was still pointing right at Speed. And he froze.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n309",
+   "text": "He stood up straight, looked into her camera, and smiled.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s301",
+   "text": "What's up, chat?",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "S"
+  },
+  {
+   "id": "n310",
+   "text": "For three whole seconds he just stood there posing. He did a little dance. He even made a heart with his claws.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n311",
+   "text": "Ava didn't wait around. She ran, and the moment her phone wasn't pointing at him anymore, he jumped.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n312",
+   "text": "He didn't take Ava. He went in through the truck's window and took Mr. Lou instead. The truck's music kept playing all night, all by itself.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n312b",
+   "text": "The next day the ice cream truck was parked in the same spot, and Mr. Lou was in the window, barking at every customer. People still bought ice cream. Nobody knew what else to do.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n313",
+   "text": "Clue number three. If a camera points at him, he has to stop and perform. Deep down, he's still a streamer.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 1.6,
+   "speaker": "N"
+  },
+  {
+   "id": "n401",
+   "text": "Day four. Mom finally believed me. Not because of anything I said, but because half the town was barking now.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n402",
+   "text": "She packed the car in the middle of the night and drove us to Grandma's village up in the mountains. Three hours away.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n402b",
+   "text": "Max sat in the front, barking at every truck that went past. Zoe slept on my shoulder. I watched the mountains get closer and the trees get whiter.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n403",
+   "text": "It was snowing up there. In the middle of summer. Grandma said she'd never seen anything like it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g401",
+   "text": "Snow in July. That's not weather. That's a warning.",
+   "voice": "bf_emma",
+   "speed": 0.9,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n404",
+   "text": "Grandma knew about Speed. Everybody old knows. She said when she was a girl there was a different one, but the rules were the same.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n404b",
+   "text": "Grandma's house is small and made of wood, and it always smells like cinnamon. There are pictures of all of us on the walls, and a big clock in the hall that ticks really loud.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g402",
+   "text": "They always come for the loudest fans. And they always hate the other guy.",
+   "voice": "bf_emma",
+   "speed": 0.9,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n405",
+   "text": "I didn't understand what she meant. Not yet.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n406",
+   "text": "That night, we sat by her fire while the snow piled up against the windows. Then we heard footsteps on the roof. Big ones.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n407",
+   "text": "Mom stood up and grabbed the fire poker. She told us to hide under the stairs.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n408",
+   "text": "Speed came down the chimney in a cloud of black dust and snow, and the fire went out.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n409",
+   "text": "Mom swung the poker. She missed. He grabbed her arm.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n410",
+   "text": "And Grandma, who is eighty-one years old, put down her tea and said one word, very calmly.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g403",
+   "text": "Messi.",
+   "voice": "bf_emma",
+   "speed": 0.9,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n411",
+   "text": "Speed let go of Mom like her arm was on fire. He spun around and screamed at Grandma.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s401",
+   "text": "Don't you say that name in front of me!",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "S"
+  },
+  {
+   "id": "n412",
+   "text": "He started arguing with her. Pointing his claws, shouting about goals and trophies and who's the greatest of all time. Grandma just sipped her tea.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n413",
+   "text": "It gave us maybe ten seconds. Mom grabbed Zoe and ran up the stairs. I went the wrong way.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n414",
+   "text": "When it was over, Mom was sitting on the kitchen floor, barking at the snow. He got her on the stairs.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n415",
+   "text": "Clue number four. Say Messi, and he has to stop and argue. Even when he's winning.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n415b",
+   "text": "I sat on the stairs all night and wrote everything down. Slow, water, cameras, and now Messi. Four clues. Three days left.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 1.6,
+   "speaker": "N"
+  },
+  {
+   "id": "n501",
+   "text": "Day five. We stayed at Grandma's. I didn't know where else to go.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n502",
+   "text": "Grandma made pancakes like nothing was wrong. Mom sat at the table and barked at the syrup. Max barked back at her. Honestly, they got along better than ever.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n503",
+   "text": "Zoe wanted to make a snowman, so we went outside and built one together. She gave it my scarf and a carrot for a nose.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n503b",
+   "text": "For a little while it was fun. Zoe was laughing. I was laughing. I forgot, just for a minute, that it was day five.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n504",
+   "text": "That's when I noticed something about the barking.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n505",
+   "text": "Every time Speed came close, all of them started barking at the same time. Mom, Max, even the dog next door.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n506",
+   "text": "They weren't barking at nothing. They were warning us. They could still see. They could still think. They just couldn't talk.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n507",
+   "text": "So when Max started barking at the snowman, I didn't wait. I grabbed Zoe and pulled her back.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n508",
+   "text": "The snowman's eyes turned red. The snow cracked and fell off, and Speed stood up out of the middle of it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.7,
+   "speaker": "N"
+  },
+  {
+   "id": "n509",
+   "text": "I yelled the first thing I could think of.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l501",
+   "text": "You're slow!",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "n510",
+   "text": "He stopped. His head turned all the way round to look at me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s501",
+   "text": "What did you just say?",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "S"
+  },
+  {
+   "id": "n511",
+   "text": "And I ran. I ran across the field and into the trees, and he came after me on all fours, just like with Jay.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.9,
+   "speaker": "N"
+  },
+  {
+   "id": "n512",
+   "text": "I thought I'd saved her. I thought I was being so smart.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n513",
+   "text": "But Speed is faster than anyone. He caught me in about six seconds, lifted me up by my hood, and looked at me for a long time.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s502",
+   "text": "Not you. You're last. That's the rule.",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "S"
+  },
+  {
+   "id": "n514",
+   "text": "He dropped me in the snow and ran back. When I got to the house, Zoe was sitting on the porch, barking softly at the snowman.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n515",
+   "text": "That was the worst day. I'm not going to lie. I sat in the snow for an hour, and I didn't even feel cold.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n515b",
+   "text": "Grandma came out and put a blanket around me. She didn't say anything. She just sat next to me until the sun went down.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 1.6,
+   "speaker": "N"
+  },
+  {
+   "id": "n601",
+   "text": "Day six. Grandma came out and sat down next to me with two cups of hot chocolate and my notebook.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g601",
+   "text": "You've been writing things down, haven't you? Good boy.",
+   "voice": "bf_emma",
+   "speed": 0.9,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n602",
+   "text": "I showed her my clues. Slow. Water. Cameras. Messi. And she added one more at the bottom, the one I already knew.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g602",
+   "text": "And when somebody scores, he can't stop himself. He has to celebrate.",
+   "voice": "bf_emma",
+   "speed": 0.9,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n603",
+   "text": "So that was five things. Five things he can't help doing. And tomorrow, he was coming for me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n604",
+   "text": "We drove back home that afternoon. Grandma drove, and she was terrible at it. The whole car barked at every turn.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n605",
+   "text": "That night I went from house to house. Everybody in my town was barking, but they could still nod.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n606",
+   "text": "I told every one of them the plan. And they all nodded.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n606b",
+   "text": "Mrs. Patel from number nine brought cookies. Mr. Brooks brought a whistle and a clipboard. Even the mayor came, barking quietly and shaking everyone's hand.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n606c",
+   "text": "We practiced it again and again on the beach until it was dark. Who hides where. Who goes first. What happens if it goes wrong.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n607",
+   "text": "Jay brought his football. Ava brought her phone, and every other phone she could find. Tony brought his whistle and his boat. Mr. Lou brought his truck.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n608",
+   "text": "We set everything up at Willow Lake, on the beach, right next to the water.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n609",
+   "text": "At the end of the long wooden pier, there was a little goal, for kids' beach football.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n610",
+   "text": "And behind it, the deepest part of the lake.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n610b",
+   "text": "I took the ball and kicked it into that little goal a hundred times, until I could do it with my eyes closed. Zoe sat on the sand and counted every single one, by barking.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 1.6,
+   "speaker": "N"
+  },
+  {
+   "id": "n701",
+   "text": "Day seven.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n702",
+   "text": "I stood on the beach alone, with the ball at my feet. Behind every tree, every bin and every boat, somebody from my town was hiding.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n703",
+   "text": "At exactly midnight, the lights on the pier went out, one by one.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n704",
+   "text": "Speed came out of the woods slowly. He wasn't in a hurry anymore. He knew it was my turn.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s701",
+   "text": "Seven days, Leo. You lasted longer than I thought you would.",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "S"
+  },
+  {
+   "id": "n705",
+   "text": "My legs were shaking. But I had a plan, and I'd made a promise to my sister.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n705b",
+   "text": "Somewhere behind the ice cream truck, I heard Zoe bark, just once, really quietly. Like she was saying, you can do this.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n706",
+   "text": "Step one.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l701",
+   "text": "You know what everybody says about you, Speed? You're slow.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "n707",
+   "text": "He screamed and ran at me. And I ran too. Not away from him. Along the beach, towards the pier.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.8,
+   "speaker": "N"
+  },
+  {
+   "id": "n708",
+   "text": "He was fast. So fast. I could hear his claws in the sand right behind me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.6,
+   "speaker": "N"
+  },
+  {
+   "id": "n709",
+   "text": "Step two. Ava jumped out from behind a boat, and fifty phones lit up at the same time, all pointing at him.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n710",
+   "text": "Speed slammed on the brakes. He stood up straight. He fixed his hair.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s702",
+   "text": "What's up, chat? Speed is back!",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "S"
+  },
+  {
+   "id": "n711",
+   "text": "He danced, and posed, and blew kisses, and I got twenty steps ahead.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n712",
+   "text": "Then the phones went dark, and he was coming again.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n713",
+   "text": "Step three. Grandma stood up at the start of the pier with her hands on her hips.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g701",
+   "text": "Messi is the greatest of all time!",
+   "voice": "bf_emma",
+   "speed": 0.9,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n714",
+   "text": "Speed stopped dead in front of her. He was so angry he was shaking.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s703",
+   "text": "Take that back! He's not even close!",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "S"
+  },
+  {
+   "id": "n715",
+   "text": "And while he argued with an eighty-one-year-old woman, I ran down the pier with the ball.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n716",
+   "text": "The pier went right out over the water. He had to follow me, and he hated it. Every board creaked under him. He kept looking down at the water the whole way.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n717",
+   "text": "Step four. I stopped right in front of the little goal at the end of the pier.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n718",
+   "text": "He was right behind me. His claws were about to close around my hood. I could feel his breath on my neck.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n719",
+   "text": "Then Jay, who was hiding under the pier in Tony's boat, barked as loud as he could, and Tony blew his whistle.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n720",
+   "text": "Speed turned around to look. Just for one second.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n721",
+   "text": "One second was enough. I kicked the ball into the goal.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.8,
+   "speaker": "N"
+  },
+  {
+   "id": "n722",
+   "text": "Speed saw it go in, and his whole body started to shake. He couldn't stop it. Nobody can stop the Siuuu.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N",
+   "say": "Speed saw it go in, and his whole body started to shake. He couldn't stop it. Nobody can stop the Sooo."
+  },
+  {
+   "id": "n723",
+   "text": "He ran. He jumped. He spun in the air, high above the end of the pier.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.4,
+   "speaker": "N"
+  },
+  {
+   "id": "s704",
+   "text": "Ronaldo! Siuuuuu!",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.6,
+   "speaker": "S",
+   "say": "Ronaldoooo! Soooooooo!"
+  },
+  {
+   "id": "n724",
+   "text": "And he came down right in the deepest part of Willow Lake.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n725",
+   "text": "Step five. The water.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n726",
+   "text": "The lake hissed and bubbled like a pot on the stove. A red light glowed under the water for a long time. Then it went out.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 1.0,
+   "speaker": "N"
+  },
+  {
+   "id": "n727",
+   "text": "And then, from all around the beach, I heard something I hadn't heard in a whole week.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "z701",
+   "text": "Leo! Leo, you did it!",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "Z"
+  },
+  {
+   "id": "n728",
+   "text": "Zoe was talking. Mom was talking. Max was talking, and he wouldn't stop. Jay was shouting that he always knew I could do it, which wasn't true.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n729",
+   "text": "The whole town ran onto the beach. Mr. Lou gave everyone free ice cream. Even Grandma had two.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n729b",
+   "text": "Tony picked me up and put me on his shoulders. Ava was filming everything, of course. Her video got ten million views by the morning.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n730",
+   "text": "That night, for the first time in seven days, I slept.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 1.6,
+   "speaker": "N"
+  },
+  {
+   "id": "n801",
+   "text": "In the morning, the red marker on my wall was gone. Somebody had washed it off.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n802",
+   "text": "Mom said it was her. Maybe it was.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n803",
+   "text": "Our dog was asleep at the end of my bed. I waited for him to wake up and say something. He just licked my hand.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n804",
+   "text": "I thought it was over. I really did.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n805",
+   "text": "Then Zoe came into my room in her pajamas, rubbing her eyes, still half asleep.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n806",
+   "text": "She sat on my bed, looked out of the window towards the lake, and said one word.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.5,
+   "speaker": "N"
+  },
+  {
+   "id": "z801",
+   "text": "Messi.",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.8,
+   "speaker": "Z"
+  },
+  {
+   "id": "n807",
+   "text": "And out in the middle of Willow Lake, something blue and white started to glow.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 2.0,
+   "speaker": "N"
+  }
+ ]
+}

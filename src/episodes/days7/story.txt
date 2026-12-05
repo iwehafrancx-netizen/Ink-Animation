@@ -1,0 +1,179 @@
+# IShowSpeed Gives You 7 Days (long-form sequel to "Don't Say His Name After Midnight")
+# id|speaker|text   (N narrator Leo, L Leo speaking, S Speed, Z Zoe, G Grandma, J Jay, X barking person, D dog, U Mr. Lou, T Tony, A Ava)
+n001|N|Remember me? I'm Leo. A week ago, I tricked IShowSpeed into jumping down the old well, and everyone in my town could talk again.
+n002|N|Then our dog looked right at me and said one word.
+d001|D|Ronaldo!
+n003|N|That night I didn't sleep at all. In the morning, there was something written on my bedroom wall in red marker.
+n004|N|Seven days. Seven people. Then you.
+n005|N|Under it there was a little drawing of a football goal, and a big number seven, like the one on a Ronaldo shirt.
+n006|N|Mom said I must have written it myself in my sleep. Max barked at the wall. My little sister Zoe just held my hand and didn't let go.
+n006b|N|At breakfast nobody talked about it. Max ate his cereal straight out of the bowl with no spoon, and Mom pretended not to see. Zoe put her toast down and whispered to me.
+z001|Z|Is he coming back, Leo?
+n006c|N|I told her no. That was the first lie I told that week. It wasn't the last.
+n007|N|You see, the well behind the park was dry. There was no water in it. So it never really held him. It only made him angry.
+n008|N|And when Speed is angry, he doesn't come for you first. He comes for everybody you like, one by one, and he saves you for last.
+n009|N|So this is the story of the longest week of my life. Seven days. Here's how I survived them.
+n009b|N|And if you ever hear somebody in your town say Ronaldo after midnight, you might want to remember this.
+n101|N|Day one. School.
+n102|N|I told my best friend Jay everything at the lockers. He laughed so hard he dropped his backpack.
+n102b|N|I told him about the well, and the dog, and the red writing on my wall. I even showed him the picture on my phone.
+j101|J|Bro, he's not real. He's a streamer. He's probably asleep right now.
+n103|N|Jay is the fastest kid in our class, and he never lets anybody forget it. He has a medal from sports day, and he wears it on his backpack.
+n103b|N|In gym class he beat everyone in the hundred meters again, and then he ran an extra lap just to show off.
+n104|N|In math, Mr. Brooks was writing numbers on the board when the air vent above us started to rattle.
+n105|N|Just a little at first. Like somebody tapping on it with one finger.
+n106|N|Jay leaned over and whispered, loud enough for the whole room to hear.
+j102|J|Even if he was real, Speed is slow. I'd beat him in a race.
+n107|N|The rattling stopped. Everybody went quiet. Even Mr. Brooks stopped writing.
+n108|N|Then the vent cover fell on the floor with a loud clang, and two red eyes looked down at us from the dark.
+s101|S|Who said slow?
+n109|N|Nobody moved. Then Jay ran. Of course he ran. He's the fastest kid in school.
+n110|N|He was out the door before anybody screamed. And Speed came out of that vent like water out of a pipe, landed on all fours, and went after him.
+n111|N|I ran to the window. Jay was halfway across the football field when Speed caught up with him and grabbed him by the hood.
+n112|N|They didn't come back. The bell rang, and Mr. Brooks just kept teaching, like nothing had happened.
+n112b|N|At lunch, Jay's seat was empty. His mom called the school. The office said he must have gone home early.
+n112c|N|I knew he didn't go home early. I sat there with my sandwich and couldn't eat a single bite.
+n113|N|Jay came back the next morning. He sat down at his desk, looked right at me, and opened his mouth.
+x101|X|Woof!
+n114|N|That's when I learned the first thing. Speed can't stand being called slow. Whoever says it, he has to race them. He can't help it.
+n115|N|I wrote it in my notebook. Clue number one.
+n201|N|Day two. The lake.
+n202|N|Mom said we all needed some fresh air, so she drove us to Willow Lake. Max barked at every duck he saw.
+n202b|N|Zoe sang in the back seat the whole way there. Max stuck his head out of the window like a dog, with his tongue out. Mom didn't say anything about it.
+n203|N|I didn't want to go anywhere near the water. But Zoe wanted to build a sandcastle, so I sat on the beach and watched the trees.
+n204|N|The lifeguard was a big guy named Tony. He had a whistle and a red shirt, and he'd been the lifeguard there for twenty years. Nothing scared Tony.
+n204b|N|He told us the rules of the beach himself. No running on the pier. No swimming past the yellow ropes. And no bringing food near the seagulls.
+t201|T|You kids stay where I can see you, alright?
+n205|N|Around noon, I saw it. Something dark, moving through the trees on the other side of the lake. Hunched over. Way too tall.
+n206|N|Speed came out of the woods and ran straight at the beach. People grabbed their towels and screamed.
+n207|N|But Tony didn't run. He blew his whistle and walked right into the water, up to his knees.
+n208|N|And Speed stopped. Right at the edge of the sand. He paced up and down like a dog behind a fence. He wouldn't put one foot in the water.
+n208b|N|Tony stood there in the water with his arms crossed, like a bouncer at a club. The waves were splashing around his legs, and Speed couldn't get any closer.
+s201|S|Get out of the water. Get out right now.
+n209|N|Tony just laughed at him. That was a mistake.
+n210|N|When Tony's whistle fell off and landed on the sand, he stepped out to pick it up. Just one step. That's all it took.
+n211|N|That night, Tony sat up on his lifeguard chair, barking at the waves.
+n212|N|Clue number two. Speed won't touch water. That's why the dry well didn't stop him. A full one would have.
+n212b|N|On the drive home, Zoe fell asleep holding her bucket and spade. I kept looking out of the back window the whole way. Nothing followed us. Not that I could see.
+n301|N|Day three. The ice cream truck.
+n302|N|Every afternoon at four, Mr. Lou's ice cream truck plays its little song down our street. Even on the worst days, everybody still comes out for it.
+n303|N|I bought Zoe a strawberry cone and got myself a chocolate one. I don't even like chocolate. I just needed something normal.
+n303b|N|Zoe got strawberry all over her face, and for one minute, standing there in the sun with everyone laughing, it felt like a normal summer.
+n304|N|A girl from my street, Ava, was filming everything for her channel, like she always does. She was showing her phone the ice cream.
+n304b|N|She has about two hundred followers, and she talks to them like they're her best friends.
+a301|A|Hey guys, it's Ava, and today we're getting ice cream, because life is short!
+n305|N|Then the music from the truck slowed down. It went lower and lower, like a toy with dead batteries.
+n306|N|Speed was standing on the roof of the truck. Nobody saw him get up there.
+n307|N|Everyone ran. Mr. Lou ducked inside the truck and locked the door.
+n308|N|But Ava turned around, and her phone was still pointing right at Speed. And he froze.
+n309|N|He stood up straight, looked into her camera, and smiled.
+s301|S|What's up, chat?
+n310|N|For three whole seconds he just stood there posing. He did a little dance. He even made a heart with his claws.
+n311|N|Ava didn't wait around. She ran, and the moment her phone wasn't pointing at him anymore, he jumped.
+n312|N|He didn't take Ava. He went in through the truck's window and took Mr. Lou instead. The truck's music kept playing all night, all by itself.
+n312b|N|The next day the ice cream truck was parked in the same spot, and Mr. Lou was in the window, barking at every customer. People still bought ice cream. Nobody knew what else to do.
+n313|N|Clue number three. If a camera points at him, he has to stop and perform. Deep down, he's still a streamer.
+n401|N|Day four. Mom finally believed me. Not because of anything I said, but because half the town was barking now.
+n402|N|She packed the car in the middle of the night and drove us to Grandma's village up in the mountains. Three hours away.
+n402b|N|Max sat in the front, barking at every truck that went past. Zoe slept on my shoulder. I watched the mountains get closer and the trees get whiter.
+n403|N|It was snowing up there. In the middle of summer. Grandma said she'd never seen anything like it.
+g401|G|Snow in July. That's not weather. That's a warning.
+n404|N|Grandma knew about Speed. Everybody old knows. She said when she was a girl there was a different one, but the rules were the same.
+n404b|N|Grandma's house is small and made of wood, and it always smells like cinnamon. There are pictures of all of us on the walls, and a big clock in the hall that ticks really loud.
+g402|G|They always come for the loudest fans. And they always hate the other guy.
+n405|N|I didn't understand what she meant. Not yet.
+n406|N|That night, we sat by her fire while the snow piled up against the windows. Then we heard footsteps on the roof. Big ones.
+n407|N|Mom stood up and grabbed the fire poker. She told us to hide under the stairs.
+n408|N|Speed came down the chimney in a cloud of black dust and snow, and the fire went out.
+n409|N|Mom swung the poker. She missed. He grabbed her arm.
+n410|N|And Grandma, who is eighty-one years old, put down her tea and said one word, very calmly.
+g403|G|Messi.
+n411|N|Speed let go of Mom like her arm was on fire. He spun around and screamed at Grandma.
+s401|S|Don't you say that name in front of me!
+n412|N|He started arguing with her. Pointing his claws, shouting about goals and trophies and who's the greatest of all time. Grandma just sipped her tea.
+n413|N|It gave us maybe ten seconds. Mom grabbed Zoe and ran up the stairs. I went the wrong way.
+n414|N|When it was over, Mom was sitting on the kitchen floor, barking at the snow. He got her on the stairs.
+n415|N|Clue number four. Say Messi, and he has to stop and argue. Even when he's winning.
+n415b|N|I sat on the stairs all night and wrote everything down. Slow, water, cameras, and now Messi. Four clues. Three days left.
+n501|N|Day five. We stayed at Grandma's. I didn't know where else to go.
+n502|N|Grandma made pancakes like nothing was wrong. Mom sat at the table and barked at the syrup. Max barked back at her. Honestly, they got along better than ever.
+n503|N|Zoe wanted to make a snowman, so we went outside and built one together. She gave it my scarf and a carrot for a nose.
+n503b|N|For a little while it was fun. Zoe was laughing. I was laughing. I forgot, just for a minute, that it was day five.
+n504|N|That's when I noticed something about the barking.
+n505|N|Every time Speed came close, all of them started barking at the same time. Mom, Max, even the dog next door.
+n506|N|They weren't barking at nothing. They were warning us. They could still see. They could still think. They just couldn't talk.
+n507|N|So when Max started barking at the snowman, I didn't wait. I grabbed Zoe and pulled her back.
+n508|N|The snowman's eyes turned red. The snow cracked and fell off, and Speed stood up out of the middle of it.
+n509|N|I yelled the first thing I could think of.
+l501|L|You're slow!
+n510|N|He stopped. His head turned all the way round to look at me.
+s501|S|What did you just say?
+n511|N|And I ran. I ran across the field and into the trees, and he came after me on all fours, just like with Jay.
+n512|N|I thought I'd saved her. I thought I was being so smart.
+n513|N|But Speed is faster than anyone. He caught me in about six seconds, lifted me up by my hood, and looked at me for a long time.
+s502|S|Not you. You're last. That's the rule.
+n514|N|He dropped me in the snow and ran back. When I got to the house, Zoe was sitting on the porch, barking softly at the snowman.
+n515|N|That was the worst day. I'm not going to lie. I sat in the snow for an hour, and I didn't even feel cold.
+n515b|N|Grandma came out and put a blanket around me. She didn't say anything. She just sat next to me until the sun went down.
+n601|N|Day six. Grandma came out and sat down next to me with two cups of hot chocolate and my notebook.
+g601|G|You've been writing things down, haven't you? Good boy.
+n602|N|I showed her my clues. Slow. Water. Cameras. Messi. And she added one more at the bottom, the one I already knew.
+g602|G|And when somebody scores, he can't stop himself. He has to celebrate.
+n603|N|So that was five things. Five things he can't help doing. And tomorrow, he was coming for me.
+n604|N|We drove back home that afternoon. Grandma drove, and she was terrible at it. The whole car barked at every turn.
+n605|N|That night I went from house to house. Everybody in my town was barking, but they could still nod.
+n606|N|I told every one of them the plan. And they all nodded.
+n606b|N|Mrs. Patel from number nine brought cookies. Mr. Brooks brought a whistle and a clipboard. Even the mayor came, barking quietly and shaking everyone's hand.
+n606c|N|We practiced it again and again on the beach until it was dark. Who hides where. Who goes first. What happens if it goes wrong.
+n607|N|Jay brought his football. Ava brought her phone, and every other phone she could find. Tony brought his whistle and his boat. Mr. Lou brought his truck.
+n608|N|We set everything up at Willow Lake, on the beach, right next to the water.
+n609|N|At the end of the long wooden pier, there was a little goal, for kids' beach football.
+n610|N|And behind it, the deepest part of the lake.
+n610b|N|I took the ball and kicked it into that little goal a hundred times, until I could do it with my eyes closed. Zoe sat on the sand and counted every single one, by barking.
+n701|N|Day seven.
+n702|N|I stood on the beach alone, with the ball at my feet. Behind every tree, every bin and every boat, somebody from my town was hiding.
+n703|N|At exactly midnight, the lights on the pier went out, one by one.
+n704|N|Speed came out of the woods slowly. He wasn't in a hurry anymore. He knew it was my turn.
+s701|S|Seven days, Leo. You lasted longer than I thought you would.
+n705|N|My legs were shaking. But I had a plan, and I'd made a promise to my sister.
+n705b|N|Somewhere behind the ice cream truck, I heard Zoe bark, just once, really quietly. Like she was saying, you can do this.
+n706|N|Step one.
+l701|L|You know what everybody says about you, Speed? You're slow.
+n707|N|He screamed and ran at me. And I ran too. Not away from him. Along the beach, towards the pier.
+n708|N|He was fast. So fast. I could hear his claws in the sand right behind me.
+n709|N|Step two. Ava jumped out from behind a boat, and fifty phones lit up at the same time, all pointing at him.
+n710|N|Speed slammed on the brakes. He stood up straight. He fixed his hair.
+s702|S|What's up, chat? Speed is back!
+n711|N|He danced, and posed, and blew kisses, and I got twenty steps ahead.
+n712|N|Then the phones went dark, and he was coming again.
+n713|N|Step three. Grandma stood up at the start of the pier with her hands on her hips.
+g701|G|Messi is the greatest of all time!
+n714|N|Speed stopped dead in front of her. He was so angry he was shaking.
+s703|S|Take that back! He's not even close!
+n715|N|And while he argued with an eighty-one-year-old woman, I ran down the pier with the ball.
+n716|N|The pier went right out over the water. He had to follow me, and he hated it. Every board creaked under him. He kept looking down at the water the whole way.
+n717|N|Step four. I stopped right in front of the little goal at the end of the pier.
+n718|N|He was right behind me. His claws were about to close around my hood. I could feel his breath on my neck.
+n719|N|Then Jay, who was hiding under the pier in Tony's boat, barked as loud as he could, and Tony blew his whistle.
+n720|N|Speed turned around to look. Just for one second.
+n721|N|One second was enough. I kicked the ball into the goal.
+n722|N|Speed saw it go in, and his whole body started to shake. He couldn't stop it. Nobody can stop the Siuuu.
+n723|N|He ran. He jumped. He spun in the air, high above the end of the pier.
+s704|S|Ronaldo! Siuuuuu!
+n724|N|And he came down right in the deepest part of Willow Lake.
+n725|N|Step five. The water.
+n726|N|The lake hissed and bubbled like a pot on the stove. A red light glowed under the water for a long time. Then it went out.
+n727|N|And then, from all around the beach, I heard something I hadn't heard in a whole week.
+z701|Z|Leo! Leo, you did it!
+n728|N|Zoe was talking. Mom was talking. Max was talking, and he wouldn't stop. Jay was shouting that he always knew I could do it, which wasn't true.
+n729|N|The whole town ran onto the beach. Mr. Lou gave everyone free ice cream. Even Grandma had two.
+n729b|N|Tony picked me up and put me on his shoulders. Ava was filming everything, of course. Her video got ten million views by the morning.
+n730|N|That night, for the first time in seven days, I slept.
+n801|N|In the morning, the red marker on my wall was gone. Somebody had washed it off.
+n802|N|Mom said it was her. Maybe it was.
+n803|N|Our dog was asleep at the end of my bed. I waited for him to wake up and say something. He just licked my hand.
+n804|N|I thought it was over. I really did.
+n805|N|Then Zoe came into my room in her pajamas, rubbing her eyes, still half asleep.
+n806|N|She sat on my bed, looked out of the window towards the lake, and said one word.
+z801|Z|Messi.
+n807|N|And out in the middle of Willow Lake, something blue and white started to glow.

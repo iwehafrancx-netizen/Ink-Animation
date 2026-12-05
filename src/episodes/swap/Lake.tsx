@@ -339,7 +339,7 @@ const Duck: React.FC<{p: V3; t: number; ph: number}> = ({p, t, ph}) => (
 	</group>
 );
 /** the whole lake street */
-export const LakeStreet: React.FC<{t: number; night: number; samDoor?: number; mayorDoor?: number; children?: React.ReactNode}> = ({t, night, samDoor = 0, mayorDoor = 0, children}) => (
+export const LakeStreet: React.FC<{t: number; night: number; samDoor?: number; mayorDoor?: number; sign?: string[]; children?: React.ReactNode}> = ({t, night, samDoor = 0, mayorDoor = 0, sign = ['WILLOW LAKE', 'whose body are you today?'], children}) => (
 	<group>
 		{/* water, beach, grass, road, sidewalks */}
 		<mesh rotation={[-PI / 2, 0, 0]} position={[-80, -0.22, 0]} material={mat(`water`, () => new THREE.MeshStandardMaterial({color: '#ffffff', roughness: 0.15, metalness: 0.1}))} receiveShadow>
@@ -412,7 +412,7 @@ export const LakeStreet: React.FC<{t: number; night: number; samDoor?: number; m
 			{[-1, 1].map((s) => (
 				<B key={s} p={[s * 1.1, 0.8, 0]} s={[0.12, 1.6, 0.12]} m={std('#6a4a2a', 0.8)} />
 			))}
-			<mesh position={[0, 1.55, 0.08]} material={mat('wsign', () => new THREE.MeshStandardMaterial({map: signTex('wsign', ['WILLOW LAKE', 'whose body are you today?'], '#2f6b4a', '#fff6d8')}))}>
+			<mesh position={[0, 1.55, 0.08]} material={mat(`wsign${sign.join()}`, () => new THREE.MeshStandardMaterial({map: signTex(`wsign${sign.join()}`, sign, '#2f6b4a', '#fff6d8')}))}>
 				<planeGeometry args={[2.6, 1.3]} />
 			</mesh>
 			<B p={[0, 1.55, 0]} s={[2.7, 1.4, 0.1]} m={std('#2f6b4a', 0.8)} />
