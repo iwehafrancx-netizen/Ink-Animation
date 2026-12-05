@@ -506,7 +506,7 @@ S(S501 - 0.05, onA('snow', 'spdSnow', S501, {dist: 2.4, yaw: PI / 2 + 0.4, pitch
 S(N511 - 0.05, drone([st(N511 - 0.05, [-9.5, 1.0, 13], 0.4, 10, 9.0, {fov: 50, drift: 1})]), 'snow', SN(0, [-12, 0, 18]));
 S(N511 + 2.6, run('snow', 'spdSnow', {off: 0.0, dist: 4.6, pitch: 12}), 'snow', SN(0, [-12, 0, 18]));
 S(T_TREES - 0.05, run('snow', 'leoSnow', {off: 0.5, dist: 3.6, pitch: 6}), 'snow', SN(0, [-18, 0, 24]));
-S(N512 - 0.05, drone([st(N512 - 0.05, [-9.5, 1.0, 13], 0.4, 10, 9.0, {fov: 50, drift: 1})]), 'snow', SN(0, [-12, 0, 18]));
+S(N512 - 1.5, drone([st(N512 - 1.5, [-9.5, 1.0, 13], 0.4, 10, 9.0, {fov: 50, drift: 1})]), 'snow', SN(0, [-12, 0, 18]));
 S(N512 + 1.9, onP([-15.5, 1.2, 21.8], 0.8, 12, 7.5, N512, {fov: 50}), 'snow', SN(0, [-18, 0, 24]));
 S(N513 - 0.05, onA('snow', 'leoSnow', N513 + 0.4, {dist: 3.0, yaw: PI + 0.6, pitch: 4}), 'snow', SN(0, [-19, 0, 25]));
 S(T_LIFT - 0.05, onTwo('snow', 'spdSnow', 'leoHeld', T_LIFT + 0.3, {dist: 4.6, pitch: 2, yaw: PI / 2 + 0.9}), 'snow', SN(0, [-19, 0, 25]));
