@@ -63,9 +63,13 @@ const BARK2: Partial<Pose> = {...BARK, torso: [d(-28), 0, 0], head: [d(44), 0, d
 const BARK_SIT: Partial<Pose> = SIT({torso: [d(-10), 0, 0], head: [d(14), 0, 0], la: [d(75), 0, d(-10)], le: [d(70), 0, 0], ra: [d(75), 0, d(10)], re: [d(70), 0, 0]});
 const BARK_SIT2: Partial<Pose> = SIT({torso: [d(-14), 0, 0], head: [d(22), 0, d(-6)], la: [d(80), 0, d(-10)], le: [d(70), 0, 0], ra: [d(80), 0, d(10)], re: [d(70), 0, 0]});
 const DOG_EAT: Partial<Pose> = SIT({torso: [d(-38), 0, 0], head: [d(-18), 0, 0], la: [d(60), 0, d(-14)], le: [d(40), 0, 0], ra: [d(60), 0, d(14)], re: [d(40), 0, 0]});
-const MONSTER: Partial<Pose> = {la: [d(30), 0, d(-14)], le: [d(40), 0, 0], ra: [d(30), 0, d(14)], re: [d(40), 0, 0], head: [d(-8), 0, d(14)], torso: [d(-6), 0, 0]};
-const MONSTER2: Partial<Pose> = {...MONSTER, head: [d(-6), 0, d(-12)]};
-const GRAB: Partial<Pose> = {la: [d(85), 0, d(10)], le: [d(25), 0, 0], ra: [d(85), 0, d(-10)], re: [d(25), 0, 0], torso: [d(-12), 0, 0], head: [d(-10), 0, d(10)]};
+/** the monster stands HUNCHED: back bent forward, knees bent, head up, long arms dangling with the claws */
+const HUNCH: Partial<Pose> = {waist: [d(-40), 0, 0], torso: [d(-4), 0, 0], ll: [d(18), 0, d(-4)], rl: [d(18), 0, d(4)], lk: [d(-30), 0, 0], rk: [d(-30), 0, 0], rootY: -0.3};
+const MONSTER: Partial<Pose> = {...HUNCH, la: [d(58), 0, d(-14)], le: [d(35), 0, 0], ra: [d(58), 0, d(14)], re: [d(35), 0, 0], head: [d(36), 0, d(14)]};
+const MONSTER2: Partial<Pose> = {...MONSTER, head: [d(38), 0, d(-12)]};
+const GRAB: Partial<Pose> = {...HUNCH, la: [d(95), 0, d(10)], le: [d(25), 0, 0], ra: [d(95), 0, d(-10)], re: [d(25), 0, 0], head: [d(30), 0, d(10)]};
+/** running on ALL FOURS: upper body bent flat, hands reaching the ground, head up looking forward */
+const FOURS: Partial<Pose> = {waist: [d(-72), 0, 0], torso: [d(-8), 0, 0], head: [d(68), 0, 0], la: [d(80), 0, d(-8)], le: [d(12), 0, 0], ra: [d(80), 0, d(8)], re: [d(12), 0, 0], ll: [d(30), 0, d(-6)], rl: [d(30), 0, d(6)], lk: [d(-45), 0, 0], rk: [d(-45), 0, 0], rootY: -0.75};
 const RUN_LEAN: Partial<Pose> = {torso: [d(-18), 0, 0], head: [d(14), 0, 0]};
 const SKID: Partial<Pose> = {torso: [d(12), 0, 0], head: [d(14), 0, 0], la: [d(40), 0, d(-40)], ra: [d(40), 0, d(40)], ll: [d(-25), 0, 0], rl: [d(30), 0, 0], rootY: -0.3};
 const TUCK: Partial<Pose> = {ll: [d(70), 0, d(-6)], rl: [d(70), 0, d(6)], lk: [d(-90), 0, 0], rk: [d(-90), 0, 0], la: [d(40), 0, d(-20)], ra: [d(40), 0, d(20)], le: [d(80), 0, 0], re: [d(80), 0, 0]};
@@ -115,13 +119,13 @@ const T_RUNS = W('n02', 19);
 const spdA: Act = {
 	avatar: 'speed_mon', fs: 'speed', start: [0, 0, -36], yaw0: 0, vis: [[0, T_RUNS]],
 	moves: [mv(N02, T_GLOW - 0.1, [0, 0, -32])],
-	keys: [k(0, MONSTER), k(0.9, MONSTER2), k(1.8, MONSTER), k(T_SPEED, {...MONSTER, head: [d(-4), 0, d(18)]}, 'pop'), k(N02 + 0.6, MONSTER2), k(T_GLOW, {...MONSTER, head: [d(4), 0, d(8)]}, 'pop'), k(T_GRIN, {...MONSTER2, head: [d(8), 0, d(-16)]}, 'pop'), k(T_GRIN + 0.6, MONSTER)],
+	keys: [k(0, MONSTER), k(0.9, MONSTER2), k(1.8, MONSTER), k(T_SPEED, {...MONSTER, head: [d(32), 0, d(18)]}, 'pop'), k(N02 + 0.6, MONSTER2), k(T_GLOW, {...MONSTER, head: [d(40), 0, d(8)]}, 'pop'), k(T_GRIN, {...MONSTER2, head: [d(44), 0, d(-16)]}, 'pop'), k(T_GRIN + 0.6, MONSTER)],
 	anims: [an(T_GRIN, 'laugh', 0.5)],
 	faces: [f(0, 'neutral'), f(1.0, 'l'), f(T_SPEED - 0.05, 'neutral'), f(N02 + 0.7, 'r'), f(N02 + 1.4, 'neutral'), f(T_GLOW - 0.02, 'glow'), f(T_GRIN - 0.02, 'wide')],
 };
 const CAR = {t0: T_RUNS, t1: W('n03'), z0: -14, z1: 6};
 const carZ = (t: number) => lerp(CAR.z0, CAR.z1, (t - CAR.t0) / (CAR.t1 - CAR.t0));
-const spdRun: Act = {avatar: 'speed_mon', fs: 'speed', start: [-1.4, 0, -24], yaw0: 0, vis: [[T_RUNS, W('n03')]], moves: [mv(T_RUNS, W('n03'), [-1.4, 0, 12], true)], keys: [k(T_RUNS, RUN_LEAN)], faces: [f(0, 'wide')], runMul: 1.9};
+const spdRun: Act = {avatar: 'speed_mon', fs: 'speed', start: [-1.4, 0, -24], yaw0: 0, vis: [[T_RUNS, W('n03')]], moves: [mv(T_RUNS, W('n03'), [-1.4, 0, 12], true)], keys: [k(T_RUNS, FOURS)], faces: [f(0, 'wide')], runMul: 1.9};
 const N03 = W('n03');
 const T_CATCH = W('n03', 2);
 const T_BARK = W('n03', 7);
@@ -178,7 +182,7 @@ const maxNight: Act = {
 	faces: [f(0, 'smile'), f(T_CAUGHT - 0.05, 'terror'), f(T_MAX - 0.15, 'bark')],
 	barks: [[T_MAX - 0.15, N06b]],
 };
-const spdMax: Act = {avatar: 'speed_mon', fs: 'speed', start: [0.3, 0, -40], yaw0: 0, vis: [[N06 - 0.1, N06b]], moves: [mv(N06 + 0.05, T_CAUGHT + 0.15, [0.95, 0, -32.0], true)], keys: [k(0, RUN_LEAN), k(T_CAUGHT + 0.15, GRAB, 'pop')], faces: [f(0, 'wide'), f(T_CAUGHT + 0.3, 'glow')], runMul: 1.5};
+const spdMax: Act = {avatar: 'speed_mon', fs: 'speed', start: [0.3, 0, -40], yaw0: 0, vis: [[N06 - 0.1, N06b]], moves: [mv(N06 + 0.05, T_CAUGHT + 0.15, [0.95, 0, -32.0], true)], keys: [k(0, FOURS), k(T_CAUGHT + 0.15, GRAB, 'pop')], faces: [f(0, 'wide'), f(T_CAUGHT + 0.3, 'glow')], runMul: 1.5};
 
 // --- TOWN, lights out, the corn field, barking getting closer (31.6 - 37.1)
 const N09 = W('n09');
@@ -188,7 +192,7 @@ const T_LAUGHED = W('n10', 6);
 const T_BARKING = W('n10', 8);
 const N11 = W('n11');
 const T_CLOSER = W('n10', 12);
-const spdCorn: Act = {avatar: 'speed_mon', fs: 'speed', start: [0, 0, -44.2], yaw0: 0, vis: [[N10, T_BARKING]], keys: [k(N10, MONSTER), k(T_LAUGHED, {...MONSTER, head: [d(-18), 0, d(10)], torso: [d(-8), 0, 0]}, 'pop'), k(T_LAUGHED + 0.3, {...MONSTER, head: [d(-4), 0, d(-10)]})], faces: [f(0, 'glow'), f(T_LAUGHED, 'wide')]};
+const spdCorn: Act = {avatar: 'speed_mon', fs: 'speed', start: [0, 0, -44.2], yaw0: 0, vis: [[N10, T_BARKING]], keys: [k(N10, MONSTER), k(T_LAUGHED, {...MONSTER, head: [d(18), 0, d(10)], torso: [d(-8), 0, 0]}, 'pop'), k(T_LAUGHED + 0.3, {...MONSTER, head: [d(32), 0, d(-10)]})], faces: [f(0, 'glow'), f(T_LAUGHED, 'wide')]};
 const barker = (avatar: string, x: number, z0: number, ph: number): Act => ({
 	avatar, fs: 'crowd', start: [x, 0, z0], yaw0: 0, vis: [[T_BARKING - 0.1, N11]],
 	moves: [mv(T_BARKING, N11, [x, 0, z0 + 4.5])],
@@ -217,8 +221,8 @@ const T_IDEA = W('n12c', 15);
 const N13 = W('n13');
 const leoC: Act = {avatar: 'kai', fs: 'leo', start: [-0.6, 0, 11.5], yaw0: 0, vis: [[N12 - 0.1, N13]], moves: [mv(N12 - 0.1, N13, [-0.6, 0, 44.0], true)], faces: [f(0, 'terror'), f(T_REMEMBER + 0.2, 'think'), f(T_IDEA, 'idea')]};
 const zoeC: Act = {avatar: 'zoe', fs: 'zoe', start: [0.35, 0, 10.9], yaw0: 0, vis: [[N12 - 0.1, N13]], moves: [mv(N12 - 0.1, N13, [0.35, 0, 43.4], true)], faces: [f(0, 'terror')]};
-const CLAW_UP: Partial<Pose> = {...RUN_LEAN, la: [d(150), 0, d(-30)], le: [d(40), 0, 0], ra: [d(150), 0, d(30)], re: [d(40), 0, 0], head: [d(-6), 0, 0]};
-const spdC: Act = {avatar: 'speed_mon', fs: 'speed', start: [1.1, 0, 8.0], yaw0: 0, vis: [[N12 - 0.1, N13]], moves: [mv(N12 - 0.1, N13, [1.1, 0, 41.0], true)], keys: [k(0, RUN_LEAN), k(T_CLAWS - 0.1, CLAW_UP, 'pop'), k(N12C, RUN_LEAN)], faces: [f(0, 'wide'), f(T_MOUTH, 'wide'), f(T_TEETH, 'wide'), f(T_CLAWS, 'glow'), f(T_FAST, 'glow'), f(T_ONE, 'wide')], runMul: 1.0};
+const CLAW_UP: Partial<Pose> = {waist: [d(-5), 0, 0], torso: [d(2), 0, 0], la: [d(150), 0, d(-30)], le: [d(40), 0, 0], ra: [d(150), 0, d(30)], re: [d(40), 0, 0], head: [d(-6), 0, 0]};
+const spdC: Act = {avatar: 'speed_mon', fs: 'speed', start: [1.1, 0, 8.0], yaw0: 0, vis: [[N12 - 0.1, N13]], moves: [mv(N12 - 0.1, N13, [1.1, 0, 41.0], true)], keys: [k(0, FOURS), k(T_CLAWS - 0.1, CLAW_UP, 'pop'), k(N12C, FOURS)], faces: [f(0, 'wide'), f(T_MOUTH, 'wide'), f(T_TEETH, 'wide'), f(T_CLAWS, 'glow'), f(T_FAST, 'glow'), f(T_ONE, 'wide')], runMul: 1.0};
 
 // --- PARK, day flashback (45.6 - 47.6)
 const T_SCORES = W('n13', 2);
@@ -318,7 +322,7 @@ const spdP: Act = {
 	moves: [mv(T_KICKED - 0.3, N15, [0.6, 0, 55.5], true)],
 	posFn: jumpPos,
 	yawFn: (t) => (t < J0 ? undefined : t < T_SPUN ? 0 : t < SP_SIU ? 0 + 3 * 2 * PI * sm((t - T_SPUN) / (SP_SIU - T_SPUN)) + (PI * (t - T_SPUN)) / (SP_SIU - T_SPUN) : PI),
-	keys: [k(0, RUN_LEAN), k(N15, SKID, 'pop'), k(J0, TUCK, 'pop'), k(T_SPUN, SPIN, 'pop'), k(SP_SIU, SIUUU, 'pop'), k(J2, FALL, 'pop')],
+	keys: [k(0, FOURS), k(N15, SKID, 'pop'), k(J0, TUCK, 'pop'), k(T_SPUN, SPIN, 'pop'), k(SP_SIU, SIUUU, 'pop'), k(J2, FALL, 'pop')],
 	anims: [an(J0, 'jump', 0.5), an(J2, 'fall', 0.7)],
 	faces: [f(0, 'wide'), f(N15, 'glow'), f(J0, 'wide'), f(SP_SIU, 'siuuu'), f(J2 + 0.05, 'wide')],
 	ground: false,
@@ -448,7 +452,10 @@ const headOf = (pl: Place, id: string, t: number, up = 0): V3 => {
 	const a = ALL[pl][id];
 	const s = stateOf(a, t);
 	const P = POSES[pl][id][fr(t)];
-	return [s.pos[0], s.pos[1] + STUD * hOf(a) * (4.5 + P.rootY) + up, s.pos[2]];
+	const w = Math.abs(P.waist?.[0] ?? 0);
+	const k = STUD * hOf(a) * 2.0;
+	const fwd = k * Math.sin(w);
+	return [s.pos[0] + Math.sin(s.yaw) * fwd, s.pos[1] + STUD * hOf(a) * (4.5 + P.rootY) - k * (1 - Math.cos(w)) + up, s.pos[2] + Math.cos(s.yaw) * fwd];
 };
 const mouthAt = (t: number) => (MOUTH as number[])[Math.floor(t * 30)] ?? 0;
 const lineAt = (t: number) => TT.lines.find((l) => t >= l.start && t < l.end + 0.05);
@@ -763,7 +770,7 @@ S(N12 - 0.04, chase({target: (t) => {
 	return [lerp(a[0], b[0], 0.4), a[1] + 0.2, lerp(a[2], b[2], 0.4)];
 }, yaw: 0.55, pitch: 8, dist: 7.5, fov: 50}), town([0, 0, 18]));
 // 31b. "That was the first time I saw IShowSpeed up close" - low in front of the giant, then pushing in
-S(T_FIRST - 0.04, chase({target: (t) => HT('spdC', t, -1.4 + 1.0 * sm((t - T_FIRST) / 2.2)), yaw: 0.75, pitch: -10, dist: 8.0, fov: 50, smooth: 0.25}), town([0, 0, 24]));
+S(T_FIRST - 0.04, chase({target: (t) => HT('spdC', t, -1.4 + 1.0 * sm((t - T_FIRST) / 2.2)), yaw: 0.35, pitch: 7, dist: 7.0, fov: 50, smooth: 0.25}), town([0, 0, 24]));
 // 31c. "He was twice as tall as my dad" - from the side: tiny kids, giant behind them
 S(N12B - 0.04, chase({target: (t) => { const a = HT('leoC', t); const b = HT('spdC', t); return [lerp(a[0], b[0], 0.5), 1.6, lerp(a[2], b[2], 0.5)]; }, yaw: -PI / 2 + 0.35, pitch: 3, dist: 8.5, fov: 60, smooth: 0.2}), town([0, 0, 27]));
 // 31d. "His mouth went all the way to his ears" - on the grin
