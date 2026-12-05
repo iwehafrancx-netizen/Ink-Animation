@@ -57,7 +57,7 @@ const SIT = (o: Partial<Pose> = {}): Partial<Pose> => ({ll: [d(90), 0, d(-4)], r
 /** sitting on the floor / in bed, legs straight forward */
 const FLOOR = (o: Partial<Pose> = {}): Partial<Pose> => ({ll: [d(88), 0, d(-3)], rl: [d(88), 0, d(3)], rootY: -2.05, la: [d(20), 0, d(-6)], ra: [d(20), 0, d(6)], ...o});
 /** lying on the back (from the floor-sitting pose: torso back) */
-const LIE = (o: Partial<Pose> = {}): Partial<Pose> => FLOOR({torso: [d(84), 0, 0], head: [d(-4), 0, 0], la: [d(-70), 0, d(-8)], ra: [d(-70), 0, d(8)], ...o});
+const LIE = (o: Partial<Pose> = {}): Partial<Pose> => FLOOR({torso: [d(84), 0, 0], ll: [d(2), 0, d(-3)], rl: [d(2), 0, d(3)], head: [d(-4), 0, 0], la: [d(-70), 0, d(-8)], ra: [d(-70), 0, d(8)], ...o});
 const BARK: Partial<Pose> = {torso: [d(-22), 0, 0], head: [d(34), 0, 0], la: [d(70), 0, d(-12)], le: [d(75), 0, 0], ra: [d(70), 0, d(12)], re: [d(75), 0, 0], lk: [d(-18), 0, 0], rk: [d(-18), 0, 0], rootY: -0.25};
 const BARK2: Partial<Pose> = {...BARK, torso: [d(-28), 0, 0], head: [d(44), 0, d(6)]};
 const BARK_SIT: Partial<Pose> = SIT({torso: [d(-10), 0, 0], head: [d(14), 0, 0], la: [d(75), 0, d(-10)], le: [d(70), 0, 0], ra: [d(75), 0, d(10)], re: [d(70), 0, 0]});
@@ -776,7 +776,7 @@ S(N18 - 0.04, drone([st(N18 - 0.04, [0, 0.95, -0.2], 0.67, 36, 4.8, {creep: 0.3,
 // 52. "At least, I thought we were." - Leo's smile fades... the dog turns to us
 S(W('n18', 3) - 0.04, drone([st(W('n18', 3) - 0.04, HD('leoD', T_THOUGHT, -0.2), -0.97, 6, 3.0, {fov: 42, creep: 0.15}), st(T_THOUGHT + 0.25, [DOG_DINE[0] - 0.1, 0.82, DOG_DINE[2] + 0.1], 0.18, 6, 2.3, {fov: 44, fly: 0.35, creep: 0.4})]), dining);
 // 53. "The next night, our dog sat by my bed"
-S(N19 - 0.04, drone([st(N19 - 0.04, [-0.1, 0.7, -2.0], -0.45, 18, 3.4, {fov: 50, creep: 0.35, drift: 1.5})]), bed);
+S(N19 - 0.04, drone([st(N19 - 0.04, [-0.3, 0.7, -2.0], 1.07, 20, 3.2, {fov: 50, creep: 0.35, drift: 1.5})]), bed);
 // 54. "looked right at me, and said..." - Leo's view: the dog stares at us
 S(T_LOOKED - 0.04, drone([st(T_LOOKED - 0.04, [BED_DOG[0] - 0.25, 0.85, BED_DOG[2]], -1.15, 12, 2.6, {fov: 42, creep: 0.4, drift: 0})]), bed);
 // 55. "Ronaldo." - red eyes, push in
