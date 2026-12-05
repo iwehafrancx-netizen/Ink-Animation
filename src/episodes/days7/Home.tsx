@@ -53,7 +53,7 @@ export const WallWriting: React.FC = () => (
 	</mesh>
 );
 const BED_DOG: V3 = [0.95, 0, -1.95];
-const BedScene: React.FC<{t: number; night: boolean; writing: boolean; dog?: 'nice' | 'creepy' | 'sleep' | 'none'; dogLook?: number}> = ({t, night, writing, dog = 'none', dogLook = 0}) => (
+export const BedScene: React.FC<{t: number; night: boolean; writing: boolean; dog?: 'nice' | 'creepy' | 'sleep' | 'none'; dogLook?: number}> = ({t, night, writing, dog = 'none', dogLook = 0}) => (
 	<>
 		<RoomLights night={night} focus={[-0.4, 1, -1.4]} lamp={night ? 0.7 : 0.5} />
 		{night && <pointLight position={[1.6, 2.2, -1.2]} color="#8aa0f0" intensity={4} distance={7} decay={1.3} />}

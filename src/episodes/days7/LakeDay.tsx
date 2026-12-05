@@ -211,7 +211,7 @@ const T_MOMSAY = WT('n202b', 'mom');
 const N203 = LS('n203');
 const T_ZOECASTLE = WT('n203', 'but');
 const N204 = LS('n204');
-const T_WHISTLE = WT('n204', 'he', 9);
+const T_WHISTLE = WT('n204', 'whistle');
 const T_NOTHING = WT('n204', 'nothing');
 const N204B = LS('n204b');
 const T_PIER = WT('n204b', 'running');
@@ -329,7 +329,7 @@ const seatCam = (pl: Place, id: string, yaw: number, dist: number, pitch = 4, fo
 S(N201 - 2.4, drone([st(N201 - 2.4, [-16, 0.5, 8], -PI / 2 - 0.9, 14, 22, {fov: 52, drift: 1})]), 'lake', LK);
 S(N202 - 0.05, carCam(drive1, -PI / 2 - 0.75, 6.5, 8), 'lake', LK);
 S(T_DUCK - 0.05, seatCam('lake', 'maxCar', -PI / 2 - 0.55, 2.4, 4, 44), 'lake', LK);
-S(T_DUCK + 1.4, onP([-22, -0.1, 18.8], PI / 2 + 0.3, 10, 4.5, T_DUCK + 1.4, {fov: 44}), 'lake', LK);
+S(T_DUCK + 0.9, onP([-22, -0.1, 18.8], PI / 2 + 0.3, 10, 4.5, T_DUCK + 0.9, {fov: 44}), 'lake', LK);
 S(N202B - 0.05, seatCam('lake', 'zoeCar', PI / 2 + 0.5, 2.3, 4, 42), 'lake', LK);
 S(T_HEADOUT - 0.05, seatCam('lake', 'maxCar', -PI / 2 - 0.25, 2.2, 6, 44), 'lake', LK);
 S(T_MOMSAY - 0.05, seatCam('lake', 'momCar', PI + 0.3, 2.9, 4, 44), 'lake', LK);
