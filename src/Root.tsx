@@ -32,6 +32,7 @@ import {Cards, CARDS_FPS, CARDS_FRAMES} from './episodes/cards/Cards';
 import {Cards2, CARDS2_FPS, CARDS2_FRAMES} from './episodes/cards2/Cards2';
 import {Funk, FUNK_FPS, FUNK_FRAMES} from './episodes/funk/Funk';
 import {FreePeriod, FREE_FPS, FREE_FRAMES} from './episodes/freeperiod/Free';
+import {SpeedShort, SPEED_FPS, SPEED_FRAMES} from './episodes/speed/Speed';
 import {RBTEST_FRAMES, RbTest} from './episodes/rbtest/RbTest';
 import {AVTEST_FRAMES, AvatarTest} from './episodes/inkstory/AvatarTest';
 import {INKSTORY_FRAMES, InkStory} from './episodes/inkstory/InkStory';
@@ -71,6 +72,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="Cards2" component={Cards2} durationInFrames={CARDS2_FRAMES} fps={CARDS2_FPS} width={1080} height={1920} />
 		<Composition id="Funk" component={Funk} durationInFrames={FUNK_FRAMES} fps={FUNK_FPS} width={1080} height={1920} />
 			<Composition id="FreePeriod" component={FreePeriod} durationInFrames={FREE_FRAMES} fps={FREE_FPS} width={1080} height={1920} />
+			<Composition id="SpeedShort" component={SpeedShort} durationInFrames={SPEED_FRAMES} fps={SPEED_FPS} width={1080} height={1920} />
 		<Composition id="RbTest" component={RbTest} durationInFrames={RBTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="RbTest2" component={RbTest2} durationInFrames={RBTEST2_FRAMES} fps={30} width={1080} height={1920} />
 	<Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1080} height={1920} />
