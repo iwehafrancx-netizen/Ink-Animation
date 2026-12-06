@@ -1,0 +1,144 @@
+{
+ "title": "IShowSpeed Gives You 7 Days",
+ "voice": "am_adam+am_puck",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "n000",
+   "text": "In this town, there's one rule every kid learns before they can even ride a bike. Never say Ronaldo after midnight. Because if you do, IShowSpeed comes to find you.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n000b",
+   "text": "He's twice as tall as a grown man. His mouth is stretched so wide it reaches his ears, and it's full of sharp teeth. His eyes glow red in the dark, and his nails are as long as kitchen knives.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n000c",
+   "text": "And whoever he catches never talks again. They can only bark, like a dog.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n001",
+   "text": "My name is Leo. A week ago, I tricked him into jumping down the old well behind the park, and everyone he caught could talk again.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n002",
+   "text": "Then our dog looked right at me and said one word.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "d001",
+   "text": "Ronaldo!",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "D",
+   "say": "Ronaldooo!"
+  },
+  {
+   "id": "n003",
+   "text": "That night I didn't sleep at all. In the morning, there was something written on my bedroom wall in red marker.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n004",
+   "text": "Seven days. Seven people. Then you.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n005",
+   "text": "Under it there was a little drawing of a football goal, and a big number seven, like the one on a Ronaldo shirt.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n006",
+   "text": "Mom said I must have written it myself in my sleep. Max barked at the wall. My little sister Zoe just held my hand and didn't let go.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n006b",
+   "text": "At breakfast nobody talked about it. Max ate his cereal straight out of the bowl with no spoon, and Mom pretended not to see. Zoe put her toast down and whispered to me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "z001",
+   "text": "Is he coming back, Leo?",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "Z"
+  },
+  {
+   "id": "n006c",
+   "text": "I told her no. That was the first lie I told that week. It wasn't the last.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n007",
+   "text": "You see, the well behind the park was dry. There was no water in it. So it never really held him. It only made him angry.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n008",
+   "text": "And when Speed is angry, he doesn't come for you first. He comes for everybody you like, one by one, and he saves you for last.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n009",
+   "text": "So this is the story of the longest week of my life. Seven days. Here's how I survived them.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n009b",
+   "text": "And if you ever hear somebody in your town say Ronaldo after midnight, you might want to remember this.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 1.6,
+   "speaker": "N"
+  }
+ ]
+}

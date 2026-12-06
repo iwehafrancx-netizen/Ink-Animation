@@ -4,13 +4,36 @@
  "speed": 0.92,
  "lines": [
   {
-   "id": "n001",
-   "text": "Remember me? I'm Leo. A week ago, I tricked IShowSpeed into jumping down the old well, and everyone in my town could talk again.",
+   "id": "n000",
+   "text": "In this town, there's one rule every kid learns before they can even ride a bike. Never say Ronaldo after midnight. Because if you do, IShowSpeed comes to find you.",
    "voice": "am_adam+am_puck",
    "speed": 0.92,
    "pause": 0.22,
-   "speaker": "N",
-   "say": "Remember me? I'm Leo. A week ago, I tricked I Show Speed into jumping down the old well, and everyone in my town could talk again."
+   "speaker": "N"
+  },
+  {
+   "id": "n000b",
+   "text": "He's twice as tall as a grown man. His mouth is stretched so wide it reaches his ears, and it's full of sharp teeth. His eyes glow red in the dark, and his nails are as long as kitchen knives.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n000c",
+   "text": "And whoever he catches never talks again. They can only bark, like a dog.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n001",
+   "text": "My name is Leo. A week ago, I tricked him into jumping down the old well behind the park, and everyone he caught could talk again.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
   },
   {
    "id": "n002",

@@ -85,9 +85,16 @@ def wind(t0, t1, vol=-31, start=40): bed(t0, t1, "0904", vol, start=start, fade=
 def fire(t0, t1, vol=-29): bed(t0, t1, "0030", vol, start=4, fade=0.3)
 def kick(t0, vol=-14): put(t0, "1044", vol, start=0.0, length=0.6, fade=0.01)
 
-# ================================================================ INTRO (0 - 74.8): bedroom, breakfast, the well
-house(0, LS("n007"))
-night(0, LS("n003"), -36)
+# ================================================================ INTRO (0 - 99): bedroom, breakfast, the well
+# new opening (Dec 6): "In this town..." rule over an empty night street, Speed under a lamp, a barking neighbour
+night(0, LS("n001"), -30)
+wind(0, LS("n001"), -34)
+heart(W("n000", "ishowspeed") - 0.05, -12, 2.4)
+stomps(W("n000", "ishowspeed") + 0.3, LS("n000b") + 2.4, -25, every=0.62)
+put(W("n000b", "nails") + 0.1, "0218", -18, length=1.6)
+barks(W("n000c", "bark") - 0.6, LS("n001") - 0.15, -24, every=0.7)
+house(LS("n001"), LS("n007"))
+night(LS("n002"), LS("n003"), -36)
 heart(W("n001", "ronaldo") if False else LS("d001") - 0.05, -10, 2.2)
 put(LS("d001") + 0.1, "cloth_1", -24)
 put(W("n003", "red"), "0218", -16, length=1.4)

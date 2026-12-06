@@ -8,7 +8,7 @@ import {FACES, V3} from '../../engine/roblox/Rbx';
 import {B, ctex, glow, mat, std} from '../town1/Sets';
 import {BED, Bedroom, Dining, Dog, RoomLights, Sky, TABLE_TOP, Town, WELL, LAMPS} from '../speed/SpeedSets';
 import {
-	ALL, BARK, BARK_SIT, Cast, MONSTER2, CHEER, circle, cl, d, drone, f, FLOOR, FPS, HANDS_HIPS, HOLD_HAND_L, HOLD_HAND_R, HUG_SELF, HUNCH, k, LIE, LOOK_DOWN, LOOK_UP,
+	ALL, BARK, BARK2, BARK_SIT, Cast, MONSTER2, CHEER, circle, cl, d, drone, f, FLOOR, FPS, HANDS_HIPS, HOLD_HAND_L, HOLD_HAND_R, HUG_SELF, HUNCH, k, LIE, LOOK_DOWN, LOOK_UP,
 	LS, mv, onA, onP, onTwo, PI, POINT, Post, reg, S, SCARED, SIT, sm, st, tn, W, WAVE, WE, WT, MONSTER, GRAB, LE, SH,
 	ROOM_BOX, run,
 } from './core';
@@ -114,6 +114,16 @@ TOWN_EXTRAS.push((t, day) =>
 );
 
 // ---------------------------------------------------------------- INTRO
+// new opening (user, Dec 6): "In this town..." rule over the empty night street, Speed described under a lamp,
+// a neighbour who can only bark, then Leo in the day.
+const T_NEVER = WT('n000', 'never');
+const T_ISS = WT('n000', 'ishowspeed');
+const N000B = LS('n000b');
+const T_MOUTH = WT('n000b', 'mouth');
+const T_EYES0 = WT('n000b', 'eyes');
+const T_NAILS = WT('n000b', 'nails');
+const N000C = LS('n000c');
+const T_BARKW = WT('n000c', 'bark');
 const N001 = LS('n001');
 const T_WEEK = WT('n001', 'week');
 const T_EVERY = WT('n001', 'everyone');
@@ -145,9 +155,19 @@ const N009B = LS('n009b');
 const END_INTRO = LS('n101') - 0.05;
 
 // town, day: Leo in front of his house waving at us, then neighbours cheering
-reg('town', 'leoHi', {avatar: 'kai', fs: 'leo', start: [6.3, 0, 1.2], yaw0: -PI / 2 + 0.25, vis: [[0, T_WEEK]], keys: [k(0, 'idle'), k(0.25, WAVE, 'pop'), k(1.4, 'idle'), k(WT('n001', 'leo') - 0.1, {...HANDS_HIPS, head: [d(8), 0, d(-6)]}, 'pop')], faces: [f(0, 'happy'), f(WT('n001', 'leo'), 'smile')]}, 'stand');
+reg('town', 'leoHi', {avatar: 'kai', fs: 'leo', start: [6.3, 0, 1.2], yaw0: -PI / 2 + 0.25, vis: [[N001 - 0.2, T_WEEK]], keys: [k(0, 'idle'), k(N001 + 0.25, WAVE, 'pop'), k(N001 + 1.4, 'idle'), k(WT('n001', 'leo') - 0.1, {...HANDS_HIPS, head: [d(8), 0, d(-6)]}, 'pop')], faces: [f(0, 'happy'), f(WT('n001', 'leo'), 'smile')]}, 'stand');
 const CHEERS: [string, string, V3, number][] = [['dex', 'crowd', [-4.6, 0.12, 6], PI / 2 - 0.4], ['milo', 'crowd', [-4.4, 0.12, 8.2], PI / 2 + 0.2], ['mia', 'girl', [4.5, 0.12, 4.0], -PI / 2 + 0.3], ['gary', 'crowd', [4.4, 0.12, 6.4], -PI / 2 - 0.2], ['tess', 'crowd', [-4.5, 0.12, 3.4], PI / 2]];
 CHEERS.forEach(([av, fs, p, y], i) => reg('town', `cheer${i}`, {avatar: av, fs, start: p, yaw0: y, vis: [[T_EVERY - 0.3, N002]], keys: [k(0, 'idle'), k(T_EVERY + i * 0.07, CHEER, 'pop'), k(T_EVERY + 0.9 + i * 0.05, {...CHEER, la: [d(140), 0, d(-30)]}), k(T_EVERY + 1.4, CHEER)], faces: [f(0, 'joy')]}));
+// night street: Speed walks out of the dark and stops under the lamp at z -18; a neighbour across the road barks
+const SPD_LAMP: V3 = [3.3, 0, 11.8];
+reg('town', 'spdIntro', {
+	avatar: 'speed_mon', fs: 'speed', start: [2.2, 0, 23.5], yaw0: PI - 0.05, vis: [[T_ISS - 0.4, N001 - 0.05]],
+	moves: [mv(T_ISS - 0.3, N000B + 2.0, SPD_LAMP)],
+	keys: [k(0, MONSTER), k(T_MOUTH - 0.2, {...MONSTER2, head: [d(20), 0, d(-6)]}), k(T_EYES0 - 0.1, {...MONSTER, head: [d(40), 0, d(6)]}, 'pop'), k(T_NAILS - 0.15, {...MONSTER, la: [d(80), 0, d(-30)], le: [d(20), 0, 0], ra: [d(80), 0, d(30)], re: [d(20), 0, 0], head: [d(24), 0, 0]}, 'pop')],
+	faces: [f(0, 'glow')],
+});
+reg('town', 'barkIntro', {avatar: 'gary', fs: 'crowd', start: [-7.6, 0, -12.6], yaw0: PI / 2 + 0.2, vis: [[N000C - 0.3, N001 - 0.05]], keys: [k(0, 'idle'), k(T_BARKW - 0.6, BARK, 'pop'), k(T_BARKW, BARK2), k(T_BARKW + 0.5, BARK), k(T_BARKW + 1.0, BARK2)], faces: [f(0, 'shock')], barks: [[T_BARKW - 0.6, N001 - 0.1]]});
+reg('town', 'barkIntro2', {avatar: 'mia', fs: 'girl', start: [-7.0, 0, -14.2], yaw0: PI / 2 - 0.3, vis: [[N000C - 0.3, N001 - 0.05]], keys: [k(0, SCARED), k(T_BARKW - 0.2, BARK, 'pop'), k(T_BARKW + 0.7, BARK2)], faces: [f(0, 'terror')], barks: [[T_BARKW - 0.2, N001 - 0.1]]});
 // park, day: the dry well; night: Speed's eyes in it, then Speed on the rim
 reg('town', 'spdRim', {avatar: 'speed_mon', fs: 'speed', start: [WELL[0], 0.0, WELL[2] + 2.1], yaw0: 0, vis: [[N008 - 0.1, T_EVERYB]], keys: [k(0, MONSTER), k(WT('n008', 'he') + 0.3, MONSTER2)], faces: [f(0, 'glow')]});
 // bedroom, night: Leo in bed, the dog at the end of the bed
@@ -179,7 +199,16 @@ reg('bed', 'leo9', {avatar: 'kai', fs: 'leo', start: [0.3, 0, -0.9], yaw0: PI - 
 
 // shots ---------------------------------------------------------------
 const TW = town(true, [6, 1, 0]);
-S(0, onA('town', 'leoHi', 0, {dist: 3.3, off: 0.15, pitch: 4}), 'town', TW);
+const TNI = town(false, [2, 1, 14]);
+S(0, drone([st(0, [1.5, 1.2, 16], PI - 0.35, 16, 13, {fov: 50, creep: 1.2, drift: 1.5})]), 'town', TNI);
+S(T_NEVER - 0.05, onP([2.5, 1.4, 24], PI - 0.12, 3, 11, T_NEVER, {fov: 46, push: -0.25}), 'town', TNI);
+S(T_ISS - 0.05, onA('town', 'spdIntro', T_ISS + 0.8, {dist: 6.0, yaw: PI - 0.15, pitch: -6, fov: 46}), 'town', TNI);
+S(N000B - 0.05, onA('town', 'spdIntro', N000B + 1.4, {dist: 5.4, yaw: PI - 0.2, pitch: -14, fov: 50}), 'town', TNI);
+S(T_MOUTH - 0.05, onA('town', 'spdIntro', T_MOUTH, {dist: 2.8, yaw: PI - 0.1, pitch: -8, fov: 36}), 'town', TNI);
+S(T_EYES0 - 0.05, onA('town', 'spdIntro', T_EYES0, {dist: 2.6, yaw: PI + 0.2, pitch: -24, fov: 30, up: 0, push: -0.15}), 'town', TNI);
+S(T_NAILS - 0.05, onA('town', 'spdIntro', T_NAILS, {dist: 2.8, yaw: PI + 0.9, pitch: 4, up: -0.6, fov: 42}), 'town', TNI);
+S(N000C - 0.05, onTwo('town', 'barkIntro', 'barkIntro2', N000C, {dist: 3.4, pitch: 6, yaw: PI / 2 + 0.25}), 'town', TNI);
+S(N001 - 0.05, onA('town', 'leoHi', N001, {dist: 3.3, off: 0.15, pitch: 4}), 'town', TW);
 S(T_WEEK - 0.05, drone([st(T_WEEK - 0.05, [WELL[0], 0.6, WELL[2]], 0.5, 22, 9, {creep: 0.8, drift: 3})]), 'town', town(true, WELL));
 S(T_EVERY - 0.05, onP([0, 1.6, 6], PI, 10, 9.5, T_EVERY, {drift: 0.04, fov: 50}), 'town', TW);
 S(N002 - 0.05, onP([-0.1, 0.9, -2.0], 0.35, 22, 3.6, N002, {fov: 46}), 'bed', (t) => <BedScene t={t} night writing={false} dog="nice" dogLook={t < WT('n002', 'looked') ? 0.4 : 0.4 - 0.4 * sm((t - WT('n002', 'looked')) / 0.25)} />);
