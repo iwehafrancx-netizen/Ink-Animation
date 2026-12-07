@@ -512,6 +512,7 @@ const MZ = (focus: V3, area = 14, tod?: Tod) => (t: number) =>
 		),
 	})(t);
 
+const nearC = (near: number, pos: V3, look: V3, fov: number, slide: V3, t0: number): CamFn => (t) => ({...fixed(pos, look, fov, slide, t0)(t), near});
 const fixed = (pos: V3, look: V3 | ((t: number) => V3), fov = 46, slide: V3 = [0, 0, 0], t0 = 0): CamFn => (t) => {
 	const dt = t - t0;
 	return {pos: [pos[0] + slide[0] * dt, pos[1] + slide[1] * dt, pos[2] + slide[2] * dt], look: typeof look === 'function' ? look(t) : look, fov};
@@ -595,34 +596,34 @@ S(T_ANOTHER - 0.05, fixed([-8.7, 3.0, -64.3], [-9.2, 0.6, -68.6], 50, [0, 0, 0],
 S(T_MOVED - 0.05, (t) => lookFrom([-9, 0, -67.3], 0.25, 74 - (t - T_MOVED) * 2, 12 + (t - T_MOVED) * 1.5, 46), 'farm', MZ([-9, 0, -67], 16));
 // n119: I backed into the corner; and the corn in front of me split open
 S(N119 - 0.05, (t) => lookFrom(hd('leoD8', -0.2)(t), 0.25, 14, 2.6, 44), 'farm', MZ([-9, 0, -67], 10));
-S(T_SPLIT - 0.05, fixed([-8.4, 3.4, -69.1], [-9.0, 0.8, -65.6], 54, [0, -0.04, 0], T_SPLIT), 'farm', MZ([-9, 0, -67], 10));
+S(T_SPLIT - 0.05, nearC(3.7, [-4.6, 1.9, -66.2], [-9.3, 1.5, -67.6], 40, [0, 0, -0.06], T_SPLIT), 'farm', MZ([-9, 0, -67], 10));
 // n120: IShowSpeed crawled out on all fours; straw out of his sleeves; mouth way too wide; eyes so bright, my own shadow behind me
 S(N120 - 0.05, fixed([-8.35, 0.55, -68.6], hd('spdRise8', -0.2), 50, [0, 0, 0], N120), 'farm', MZ([-9, 0, -67], 10));
-S(T_SLEEVES - 0.05, fixed([-8.3, 2.8, -69.1], [-9.3, 0.6, -66.0], 46, [0, 0, 0.04], T_SLEEVES), 'farm', MZ([-9, 0, -67], 10));
-S(T_MOUTH - 0.05, (t) => lookFrom(hd('spdRise8')(t), PI - 0.15, 6, 3.1 - (t - T_MOUTH) * 0.1, 44), 'farm', MZ([-9, 0, -67], 10));
-S(T_EYES - 0.05, fixed([-7.9, 4.6, -64.6], [-9.5, 0.6, -68.9], 48, [0, 0, 0], T_EYES), 'farm', MZ([-9, 0, -67], 10));
+S(T_SLEEVES - 0.05, nearC(3.7, [-4.6, 1.6, -69.4], [-9.3, 1.8, -67.4], 42, [0, 0, 0.06], T_SLEEVES), 'farm', MZ([-9, 0, -67], 10));
+S(T_MOUTH - 0.05, (t) => { const h = hd('spdRise8', -0.2)(t); return {pos: [-4.6, 1.5, -66.6], look: h, fov: 30, near: 3.7}; }, 'farm', MZ([-9, 0, -67], 10));
+S(T_EYES - 0.05, (t) => { const h = hd('leoD8', -0.15)(t); return {pos: [-4.6, 1.4, -69.0], near: 3.7, look: h, fov: 22}; }, 'farm', MZ([-9, 0, -67], 10));
 // n121: then he stood up; slowly; and kept standing up, twice as tall as me, bent over, fingers by my head
 S(N121 - 0.05, fixed([-8.3, 0.4, -69.1], hd('spdRise8'), 62, [0, 0, 0], N121), 'farm', MZ([-9, 0, -67], 10));
-S(T_KEPTUP - 0.05, (t) => lookFrom([-9.2, 1.1, -67.8], PI / 2 + 0.1, 36, 4.2 + (t - T_KEPTUP) * 0.12, 48), 'farm', MZ([-9, 0, -67], 10));
-S(T_FINGERS - 0.05, (t) => lookFrom(hd('leoD8', -0.05)(t), PI / 2, 50, 3.6, 46), 'farm', MZ([-9, 0, -67], 10));
+S(T_KEPTUP - 0.05, nearC(3.7, [-4.6, 1.9, -66.2], [-9.3, 1.5, -67.6], 40, [0, 0, -0.06], T_KEPTUP), 'farm', MZ([-9, 0, -67], 10));
+S(T_FINGERS - 0.05, nearC(3.7, [-4.6, 1.6, -69.4], [-9.3, 1.8, -67.4], 42, [0, 0, 0.06], T_FINGERS), 'farm', MZ([-9, 0, -67], 10));
 // n122: he sniffed me: long, slow sniffs; just like at my window
 S(N122 - 0.05, (t) => { const h = hd('spdRise8')(t); return {pos: [h[0] + 0.55, h[1] - 0.95, h[2] - 1.6], look: h, fov: 44}; }, 'farm', MZ([-9, 0, -67], 10));
-S(T_WINDOW - 0.05, (t) => lookFrom(hd('leoD8', -0.05)(t), PI / 2 - 0.3, 40, 3.4, 44), 'farm', MZ([-9, 0, -67], 10));
+S(T_WINDOW - 0.05, (t) => { const h = hd('leoD8', -0.15)(t); return {pos: [-4.6, 1.4, -69.0], near: 3.7, look: h, fov: 22}; }, 'farm', MZ([-9, 0, -67], 10));
 // n123: he reached down; and then he stopped
-S(N123 - 0.05, (t) => lookFrom([-9.2, 1.0, -67.8], -PI / 2 + 0.3, 38, 4.0, 48), 'farm', MZ([-9, 0, -67], 10));
+S(N123 - 0.05, nearC(3.7, [-4.6, 1.6, -69.4], [-9.3, 1.8, -67.4], 42, [0, 0, 0.06], N123), 'farm', MZ([-9, 0, -67], 10));
 S(T_HESTOP - 0.05, (t) => { const h = hd('spdRise8')(t); return {pos: [h[0] + 0.5, h[1] - 0.9, h[2] - 1.7], look: h, fov: 42}; }, 'farm', MZ([-9, 0, -67], 10));
 // n124: he was looking at my chest
 S(N124 - 0.05, (t) => { const h = hd('spdRise8')(t); return {pos: [h[0] + 0.6, h[1] - 1.1, h[2] - 1.5], look: h, fov: 38}; }, 'farm', MZ([-9, 0, -67], 10));
 // n125: I looked down too: not my hoodie; Grandad's shirt; white; number seven; Ronaldo
-S(N125 - 0.05, (t) => lookFrom(hd('leoD8', -0.1)(t), PI / 2 - 0.2, 40, 3.4, 44), 'farm', MZ([-9, 0, -67], 10));
+S(N125 - 0.05, (t) => { const h = hd('leoD8', -0.15)(t); return {pos: [-4.6, 1.4, -69.0], near: 3.7, look: h, fov: 26}; }, 'farm', MZ([-9, 0, -67], 10));
 S(T_THING - 0.05, (t) => { const h = hd('leoD8', -0.6)(t); return {pos: [h[0] + 0.25, h[1] + 0.9, h[2] + 1.25], look: h, fov: 40}; }, 'farm', MZ([-9, 0, -67], 10));
 S(T_WHITE - 0.05, (t) => { const h = hd('leoD8', -0.55)(t); return {pos: [h[0] + 0.2, h[1] + 0.2, h[2] + 1.5 - (t - T_WHITE) * 0.2], look: h, fov: 36}; }, 'farm', MZ([-9, 0, -67], 10));
 // n126: IShowSpeed's eyes went huge; not scary huge; happy huge; a tiny noise, like a puppy
 S(N126 - 0.05, (t) => { const h = hd('spdRise8')(t); return {pos: [h[0] + 0.45, h[1] - 0.9, h[2] - 1.75 + (t - N126) * 0.1], look: h, fov: 38}; }, 'farm', MZ([-9, 0, -67], 10));
-S(T_PUPPY - 0.05, (t) => lookFrom([-9.2, 1.1, -67.8], -PI / 2 + 0.25, 38, 4.0, 46), 'farm', MZ([-9, 0, -67], 10));
+S(T_PUPPY - 0.05, nearC(3.7, [-4.6, 1.9, -66.2], [-9.3, 1.5, -67.6], 40, [0, 0, -0.06], T_PUPPY), 'farm', MZ([-9, 0, -67], 10));
 // n127: so I took the shirt off, very slowly; held it over my head like a flag; and I walked
-S(N127 - 0.05, (t) => lookFrom(hd('leoD8', -0.3)(t), PI / 2 - 0.2, 40, 3.4, 44), 'farm', MZ([-9, 0, -67], 10));
-S(T_HELD - 0.05, (t) => lookFrom([-9.2, 1.1, -67.6], -PI / 2 + 0.2, 38, 4.6, 48), 'farm', MZ([-9, 0, -67], 10));
+S(N127 - 0.05, (t) => { const h = hd('leoD8', -0.15)(t); return {pos: [-4.6, 1.4, -69.0], near: 3.7, look: h, fov: 30}; }, 'farm', MZ([-9, 0, -67], 10));
+S(T_HELD - 0.05, nearC(3.7, [-4.6, 1.6, -69.4], [-9.3, 1.8, -67.4], 42, [0, 0, 0.06], T_HELD), 'farm', MZ([-9, 0, -67], 10));
 S(T_WALKED - 0.05, front('leoE8', {dist: 4.6, pitch: 20, off: 0.15, up: 0}), 'farm', MZ([-8.5, 0, -66], 10));
 // n128: IShowSpeed followed it; out of the dead end; left; right; past Gary, still standing in the path
 S(N128 - 0.05, (t) => lookFrom(hd('spdF8', -0.6)(t), yw('spdF8')(t) + 0.1, 16, 3.4, 48), 'farm', MZ([-8.5, 0, -65], 10));
@@ -641,7 +642,7 @@ OTHERS.slice(0, 4).forEach((o, i) => {
 S(T_ALL - 0.05, (t) => lookFrom([17, 0, -47], 0.2 + (t - T_ALL) * 0.04, 56, 13, 48), 'farm', MZ([17, 0, -47], 18));
 // n130: every single one of them turned their heads to watch the shirt go by
 S(N130 - 0.05, front('leoE8', {dist: 4.6, pitch: 26, off: 0.1, up: 0}), 'farm', MZ([16, 0, -47], 12));
-S(T_TURN + 0.3, (t) => lookFrom([OTHER_P[5][0] - 0.8, 1.0, -47], -PI / 2 + 0.1, 50, 5.0, 46), 'farm', MZ([14, 0, -47], 12));
+S(T_TURN + 0.3, fixed([OTHER_P[5][0] - 6.5, 1.7, -47], [OTHER_P[5][0], 1.4, -47], 44, [0.15, 0, 0], T_TURN + 0.3), 'farm', MZ([14, 0, -47], 16));
 // n131: we walked all the way out of the corn, across the field, to his pole
 S(N131 - 0.05, fixed([3.5, 2.4, -26.5], (t) => { const p = leoOut(t); return [p[0], 1.4, p[2] - 0.8]; }, 46, [0, 0, 0], N131), 'farm', MZ([0, 0, -28], 16));
 S(T_POLE - 0.05, (t) => lookFrom([0, 1.6, -24.4], 0.5 + (t - T_POLE) * 0.05, 18, 5.2, 46), 'farm', MZ(POLE, 14));

@@ -12,6 +12,8 @@ export interface CamKey {
 	pos: V3;
 	look: V3;
 	fov?: number;
+	/** optional near clip (m): hides everything closer, e.g. corn between the lens and the actors */
+	near?: number;
 	/** 0..1 position of this key inside the shot; default = evenly spread */
 	t?: number;
 	/** or: reach this key exactly when a line/word is spoken (e.g. 'ammo@1') */
@@ -22,6 +24,7 @@ export interface CamPose {
 	pos: V3;
 	look: V3;
 	fov: number;
+	near?: number;
 }
 
 /**
@@ -74,7 +77,7 @@ export const CameraRig: React.FC<{keys: CamKey[]; dur: number; shake?: number; c
 	camera.fov = pose.fov;
 	// near plane follows the shot distance so huge pull-backs keep crisp depth, close-ups keep 5 cm
 	const dist = Math.hypot(pose.pos[0] - pose.look[0], pose.pos[1] - pose.look[1], pose.pos[2] - pose.look[2]);
-	camera.near = Math.min(3, Math.max(0.05, dist * 0.008));
+	camera.near = keys.length === 1 && keys[0].near ? keys[0].near : Math.min(3, Math.max(0.05, dist * 0.008));
 	camera.far = Math.max(2400, Math.min(4000, dist * 10));
 	camera.updateProjectionMatrix();
 	camera.lookAt(pose.look[0] + sx, pose.look[1] + sy, pose.look[2]);

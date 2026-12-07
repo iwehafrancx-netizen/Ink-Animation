@@ -605,7 +605,7 @@ S(878.6, onTwo('farm', 'gChair9', 'leoPorch9', 878.6, {dist: 3.4, fov: 46, yaw: 
 S(N145 - 0.05, onTwo('farm', 'bride9', 'gWed9', N145, {dist: 4.5, fov: 46}), 'farm', POLE9('gold', [ARCH[0], 0, -15], 16));
 S(T_MARRIED - 0.05, (t) => lookFrom([ARCH[0], 1.2, ARCH[2] + 2.5], PI - 0.15, 20, 9 - (t - T_MARRIED) * 0.3, 48), 'farm', POLE9('gold', [ARCH[0], 0, -15], 16));
 S(T_GAVE - 0.05, onTwo('farm', 'bride9', 'gWed9', T_GAVE, {dist: 4.4, fov: 46}), 'farm', POLE9('gold', [ARCH[0], 0, -16], 14));
-S(T_RINGS - 0.05, onA('farm', 'leoRing9', T_RINGS + 0.6, {dist: 3.4, off: 0.3, pitch: 28, fov: 44}), 'farm', POLE9('gold', [ARCH[0], 0, -16], 14));
+S(T_RINGS - 0.05, (t) => ({...onA('farm', 'leoRing9', T_RINGS + 0.6, {dist: 3.2, off: 0.3, pitch: 10, fov: 44})(t), near: 2.0}), 'farm', POLE9('gold', [ARCH[0], 0, -16], 14));
 // n146: IShowSpeed watched the whole thing from his pole; he cried; some straw came out of his eyes
 S(N146 - 0.05, (t) => lookFrom([2.5, 1.5, -19], -0.9, 14, 9 + (t - N146) * 0.3, 48), 'farm', POLE9('gold', [2, 0, -19], 16));
 S(T_CRIED - 0.05, (t) => lookFrom(SPH(t), 0.1, -4, 3.0 - (t - T_CRIED) * 0.12, 40), 'farm', POLE9('gold'));
