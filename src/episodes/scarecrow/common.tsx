@@ -73,7 +73,7 @@ reg('farm', 'dougCrow', {
 	fs: 'sack',
 	start: DOUG_POLE,
 	posFn: dougPos,
-	yawFn: (t) => (t < T_AFTER ? 0 : -PI / 2 + 0.3),
+	yawFn: (t) => (t < T_AFTER ? 0 : 0.35),
 	yaw0: 0,
 	vis: [[T_DOUG_ON, FIELD_END]],
 	ground: false,

@@ -24,7 +24,7 @@ export const MAZE = {x0: -30, x1: 30, z0: -94, z1: -34};
 export const MAZE_C: V3 = [0, 0, -64];
 export const ROAD_Z = 22;
 export const TRACK_X = 34;
-export const LINE = {x0: -13.5, x1: -6, z: -8, h: 2.05};
+export const LINE = {x0: -13.5, x1: -6, z: -8, h: 1.62};
 export const COOP: V3 = [9, 0, -8];
 export const PORCH_CHAIR: V3 = [2.3, HOUSE.floor, 6.3];
 export const TRACTOR_HOME: V3 = [6.5, 0, 5];
@@ -732,6 +732,12 @@ export const Washing: React.FC<{t: number; items: LineItem[]; wind?: number; fli
 	);
 };
 export const LINE_X = (u: number) => LINE.x0 + u * (LINE.x1 - LINE.x0);
+/** one piece of washing as a flat sheet (metres), hanging down from its top edge: held in a hand, a photo, ... */
+export const ClothSheet: React.FC<{kind: Cloth; s?: number}> = ({kind, s = SIZE[kind]}) => (
+	<mesh position={[0, -s / 2, 0]} material={clothTex(kind)} castShadow>
+		<planeGeometry args={[s, s, 1, 1]} />
+	</mesh>
+);
 
 // ---------------------------------------------------------------- maze + corn
 let MAZE_MASK: {w: number; h: number; d: Uint8ClampedArray} | null = null;

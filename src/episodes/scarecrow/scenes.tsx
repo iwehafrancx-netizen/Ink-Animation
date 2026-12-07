@@ -16,6 +16,13 @@ const T_VEST = WT('n064', 'hung');
 const T_VEST7 = WT('n064', 'drew');
 const T_VESTR = WT('n066', 'wrote');
 const T_GRAB = WT('n100', 'pulled');
+const T_SHIRTS = WT('n053', 'shirts') + 0.15;
+const T_SOCKS = WT('n053', 'socks') + 0.15;
+const T_GIANT = WT('n053', 'giant') + 0.15;
+/** Leo pegs the Ronaldo shirt ("his old football shirt"), takes it off ("took"), hangs it back ("hung") */
+export const T_HANG7 = WT('n053', 'his') + 0.25;
+export const T_OFF7 = WT('n057', 'took') + 0.35;
+export const T_ON7 = WT('n057', 'hung') + 0.35;
 const T_PRINTS = LS('n031');
 const T_TRAIN_GONE = LS('n032');
 const T_TRAIN_BACK = LS('n141');
@@ -35,12 +42,12 @@ export const washingAt = (t: number): LineItem[] => {
 		const gone = Math.floor((t - T_WIND - 1.5) / 0.6);
 		return base.map((b, i) => ({...b, gone: i <= gone}));
 	}
-	const out: LineItem[] = [
-		{kind: 'shirt', u: 0.1},
-		{kind: 'socks', u: 0.24},
-		{kind: 'pants', u: 0.36},
-	];
-	if (t < T_GRAB) out.push({kind: 'ronaldo', u: 0.5});
+	// hung back up one by one as the voice names them; Leo takes the Ronaldo shirt off and puts it back (n057)
+	const out: LineItem[] = [];
+	if (t >= T_SHIRTS) out.push({kind: 'shirt', u: 0.1});
+	if (t >= T_SOCKS) out.push({kind: 'socks', u: 0.24});
+	if (t >= T_GIANT) out.push({kind: 'pants', u: 0.36});
+	if (t >= T_HANG7 && t < T_GRAB && !(t >= T_OFF7 && t < T_ON7)) out.push({kind: 'ronaldo', u: 0.5});
 	out.push({kind: 'towel', u: 0.64});
 	if (t >= T_VEST && t < LS('n089')) out.push({kind: t < T_VEST7 ? 'vest' : t < T_VESTR ? 'vest7' : 'vestR', u: 0.8});
 	return out;
