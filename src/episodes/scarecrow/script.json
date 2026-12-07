@@ -1,0 +1,1600 @@
+{
+ "title": "IShowSpeed Lives in Grandad's Corn",
+ "voice": "am_adam+am_puck",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "n001",
+   "text": "In this town, there's a farm at the very end of Mill Road, and every kid knows the rule. If you're still in the corn when the sun goes down, IShowSpeed comes for you.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n002",
+   "text": "All day, he hangs on a pole in the middle of the field. Straw hat, red checked shirt, arms out wide. Crows sit on his head, and he doesn't move.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n003",
+   "text": "But the second the sun touches the hills, his head turns. His fingers twitch. And he drops off the pole onto all fours.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n004",
+   "text": "Up close, he's twice as tall as a grown man. His mouth is stitched so wide it reaches his ears, with straw poking out between his teeth. His eyes glow like tractor headlights, and his fingers are as long as garden rakes.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n005",
+   "text": "If you're still in the maze, you hear him before you see him. Barking. Closer. Closer.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n006",
+   "text": "Then the corn next to you splits open. And the next morning, there's a new scarecrow in the field, wearing your clothes.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n007",
+   "text": "My name is Leo. This summer, Mum sent me to my grandad's farm. The one at the end of Mill Road.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n008",
+   "text": "For three whole weeks. No WiFi. And right in the middle of those three weeks, GTA 6 was coming out.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n009",
+   "text": "I argued the whole way there.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "m001",
+   "text": "You'll love it, Leo. Grandad has cows!",
+   "voice": "af_nova",
+   "speed": 1.05,
+   "pause": 0.2,
+   "speaker": "M"
+  },
+  {
+   "id": "l001",
+   "text": "Cows don't have WiFi, Mum.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "n010",
+   "text": "She dropped me at the bus stop on the edge of town, and Grandad picked me up on his tractor.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n011",
+   "text": "Grandad goes everywhere on his tractor. The shops. The doctor. Church. Even the toilet at the bottom of the garden. He parks right outside the door and leaves the engine running.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g001",
+   "text": "Hop on, Leo! Hold on to the seat, not the wheel. The wheel's mine.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n012",
+   "text": "On the way in, we drove past the field, and that's when I saw the maze.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n013",
+   "text": "Grandad cuts it himself every summer, with a tiny mower. This year, he'd cut it in the shape of the GTA 6 logo.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g002",
+   "text": "So the planes going to Vice City can see it. That's marketing, Leo.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n014",
+   "text": "I looked up. A plane really was going over. I'm pretty sure the pilot waved.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n015",
+   "text": "Then Grandad stopped at the fence and pointed into the middle of the corn.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g003",
+   "text": "And that's IShowSpeed. Don't touch him, don't talk to him, and don't ever let the sun go down while you're in that corn.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n016",
+   "text": "He looked like a normal scarecrow. A bit too tall, maybe. His hat was pulled down low, and a crow was sitting on his shoulder, pecking straw out of his neck.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l002",
+   "text": "Grandad, what if I'm still in the corn when the sun goes down?",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "n017",
+   "text": "He didn't answer. He just pointed at the field behind the maze.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n018",
+   "text": "There were nine scarecrows in it. One was wearing a postman's uniform, with the bag still full of letters. One was wearing a football kit and shin pads. One was wearing a wedding dress.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n019",
+   "text": "And one of them had a phone in its pocket that was ringing. It rang the whole time we were there. Nobody picked up.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g004",
+   "text": "That's Gary. His mum still calls every night.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n020",
+   "text": "Then Grandad drove us home like nothing had happened.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n021",
+   "text": "The farmhouse was old and creaky. My room was in the attic, with one round window that looked straight out over the field.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n022",
+   "text": "From my bed, I could see IShowSpeed's hat sticking out of the corn. I turned over and faced the wall.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n023",
+   "text": "At dinner, I met Doug. Doug is Grandad's farmhand. He wears a big brown cowboy hat, and he's scared of absolutely nothing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "d001",
+   "text": "Scarecrow stories! Your grandad's been telling those since I was your age. That's a sack full of straw, little man.",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "D"
+  },
+  {
+   "id": "g005",
+   "text": "Doug. Eat your peas.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n024",
+   "text": "Doug winked at me and put his hat on the table. He loved that hat. He told me it was real leather, all the way from Texas, and it cost him three months' wages.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n025",
+   "text": "That night, I couldn't sleep. The farm is quiet. Too quiet. No cars, no neighbours. Just crickets, and the wind going through the corn.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n026",
+   "text": "And then the crickets stopped.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n027",
+   "text": "Something outside was sniffing. Slow, long sniffs, like a dog looking for something it dropped.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n028",
+   "text": "It was coming from under my window. Then it was coming from the window.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n029",
+   "text": "I pulled the blanket over my head and left a tiny gap for one eye. Two lights were looking in through the glass. Round and yellow, like headlights. And under them, a grin that went all the way across.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n030",
+   "text": "I closed my eye and counted to a hundred. When I opened it again, the window was empty.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n031",
+   "text": "In the morning, there were handprints on the outside of the glass. Long ones, with straw stuck in the mud. My room is on the second floor.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n032",
+   "text": "And my trainers, the ones I left on the porch, were gone.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l003",
+   "text": "Grandad. Something was at my window last night.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "g006",
+   "text": "Did you go in the corn yesterday?",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "l004",
+   "text": "No!",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "g007",
+   "text": "Then he was just looking. He likes to know who's new. Eat your eggs.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n033",
+   "text": "He said it like he was talking about the weather.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n034",
+   "text": "That afternoon, a big wind came over the hills. It blew the washing off the line, it blew the chickens across the yard, and it blew Doug's hat right off his head and into the maze.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "d002",
+   "text": "My hat! No, no, no, no!",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "D"
+  },
+  {
+   "id": "n035",
+   "text": "He watched it roll away between the corn. It was six o'clock, and the sky was already going orange.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g008",
+   "text": "Leave it, Doug. Get it in the morning.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "d003",
+   "text": "It's two minutes, boss! In and out. It's Texas leather!",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "D"
+  },
+  {
+   "id": "n036",
+   "text": "And he jogged off into the maze, whistling.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n037",
+   "text": "Grandad and I stood at the gate. He didn't say a word. He just looked at the sun, then at his watch, then at the sun again.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n038",
+   "text": "Two minutes went by. Then five. Then the sun slid down behind the hills, and the whole field went blue.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n039",
+   "text": "Out in the middle of the corn, IShowSpeed's pole was empty.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n040",
+   "text": "Then we heard it. Barking. Deep, loud barking, moving fast through the corn.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n041",
+   "text": "Then a scream. Doug's scream.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n042",
+   "text": "And then a much happier bark.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n043",
+   "text": "Grandad took off his cap and held it against his chest for a second. Then he put it back on.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g009",
+   "text": "Well. Who's going to milk the cows now?",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n044",
+   "text": "The next morning, there were ten scarecrows in the field. The new one had a green checked shirt, big boots, and Doug's hat on its head.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l005",
+   "text": "Grandad! That's Doug!",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "g010",
+   "text": "Doug's fine. He's just helping out for a while.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "l006",
+   "text": "Helping with what?",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "g011",
+   "text": "Scaring crows. It's in the name, Leo.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n045",
+   "text": "I walked right up to the fence and looked at Doug's face. It was sack and straw now, with a stitched-on mouth. But the eyes were his. And they were looking at me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l007",
+   "text": "Doug? If that's you, blink.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "n046",
+   "text": "Doug blinked.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n047",
+   "text": "Then a crow landed on his head, and he went back to staring at nothing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n048",
+   "text": "So now I knew. They weren't just scarecrows. They were all still in there. The postman. The footballer. The bride. Gary with his phone. And now Doug. All of them, waiting.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n049",
+   "text": "That's also when I found my trainers.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n050",
+   "text": "They were on IShowSpeed's feet. Both of them. Laces done up in a double knot, the way I always do them.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l008",
+   "text": "Grandad! He's wearing my trainers!",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "g012",
+   "text": "Then he likes you. That's good. Probably.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n051",
+   "text": "They didn't even fit him. His toes stuck out of the front, long and brown and knobbly, like tree roots.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n052",
+   "text": "I had to find a way to get them back.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n053",
+   "text": "That afternoon, Grandad and I hung the washing back up. Shirts, socks, Grandad's giant underpants. And right in the middle of the line, his old football shirt. White. Number seven. Ronaldo.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g013",
+   "text": "Real Madrid, 2009. Your grandmother bought me that. Signed, too. Don't you dare touch it.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n054",
+   "text": "The wind was flapping it left and right. And out of the corner of my eye, I saw something move in the field.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n055",
+   "text": "IShowSpeed's head. It was turning. Slowly. Following the shirt. Left. Right. Left. Right.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n056",
+   "text": "In the daytime. He never moves in the daytime.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n057",
+   "text": "I took the shirt off the line, and his head stopped. I hung it back up, and his head started again.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n058",
+   "text": "I didn't tell Grandad. I didn't know what it meant yet.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n059",
+   "text": "That night, I couldn't sleep again, so I went exploring in the attic with the torch on my phone. No WiFi, but the torch still worked.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n060",
+   "text": "Under the old bed, there was a box full of photos. Grandad when he was young. The barn when it was still new. And Grandma.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n061",
+   "text": "In one photo, Grandma was standing on the fence in the middle of the field, hanging something white on the scarecrow pole. On the back, she'd written, Summer 2009. He was good this year.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n062",
+   "text": "Number seven. The same shirt.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n063",
+   "text": "I didn't understand it yet. But I put the photo in my pocket.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n064",
+   "text": "The next morning, I tried an experiment. I found one of Grandad's plain white vests, drew a big seven on the back with a marker, and hung it on the line.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n065",
+   "text": "IShowSpeed didn't even look at it. A crow sat on his head, and he let it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n066",
+   "text": "Then I wrote RONALDO across the top, in capital letters. Still nothing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n067",
+   "text": "So it wasn't any shirt. It was that shirt. Grandma's shirt.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n068",
+   "text": "And there was something else. Every morning, the scarecrows were a little bit closer to the house.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n069",
+   "text": "The first morning, Doug was standing in the middle of the field. The next morning, he was by the fence. The morning after that, he was next to the chicken coop, with an egg in his hand.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g014",
+   "text": "He always did collect the eggs.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n070",
+   "text": "Grandad took the egg out of Doug's hand and put it in his basket, like that was completely normal.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n071",
+   "text": "The next day, Mum called the farm phone. The one on the kitchen wall with the curly cable.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "m002",
+   "text": "Leo! Guess what? I've ordered GTA 6 for you, and they're sending it by drone, so it lands at the farm the second it comes out!",
+   "voice": "af_nova",
+   "speed": 1.05,
+   "pause": 0.2,
+   "speaker": "M"
+  },
+  {
+   "id": "l009",
+   "text": "When does it come out?",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "m003",
+   "text": "Friday! At sunset!",
+   "voice": "af_nova",
+   "speed": 1.05,
+   "pause": 0.2,
+   "speaker": "M"
+  },
+  {
+   "id": "n072",
+   "text": "Of course it did.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "m004",
+   "text": "Don't worry, the drone drops it right at the front door. Love you!",
+   "voice": "af_nova",
+   "speed": 1.05,
+   "pause": 0.2,
+   "speaker": "M"
+  },
+  {
+   "id": "n073",
+   "text": "I didn't trust a drone to find a front door. Nothing on this farm went where it was supposed to go.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n074",
+   "text": "On Thursday, Grandad drove me into town on the tractor to buy chicken feed.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n075",
+   "text": "At the shop, the lady behind the counter looked at me for a long time.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "w001",
+   "text": "You're Walt's grandson? The one staying at the farm?",
+   "voice": "af_sarah",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "W"
+  },
+  {
+   "id": "l010",
+   "text": "Yeah.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "w002",
+   "text": "Be out of that corn before dark, sweetheart. My brother went in after a frisbee in 1998.",
+   "voice": "af_sarah",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "W"
+  },
+  {
+   "id": "l011",
+   "text": "Did he come back?",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "w003",
+   "text": "Every morning I see him. He's the one with the shin pads.",
+   "voice": "af_sarah",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "W"
+  },
+  {
+   "id": "n076",
+   "text": "On the way home, the sky was going pink, and the tractor started making a noise.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n077",
+   "text": "A cough. Then a bigger cough. Then nothing. The engine died, right next to the maze.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g015",
+   "text": "Come on, old girl. Come on.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n078",
+   "text": "He turned the key. Click. Click. Nothing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n079",
+   "text": "The sun was touching the hills. I could see it going down, like a coin into a slot.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n080",
+   "text": "Then the corn next to the road started to rustle. Not like wind. Wind moves all the corn. This was one line of corn, moving, coming towards us.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n081",
+   "text": "And from somewhere in the middle of the field, a bark.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g016",
+   "text": "Leo. Get off and push.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n082",
+   "text": "I have never pushed anything so hard in my life. Grandad steered, I pushed, and the barking got closer and closer, and the corn was shaking right next to my arm.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n083",
+   "text": "Then the tractor rolled down the little hill, Grandad popped the clutch, and the engine roared. I jumped on the back.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n084",
+   "text": "When I looked back, something long and thin was standing at the edge of the corn, right where we'd been. It watched us all the way home.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n085",
+   "text": "That night, Grandad didn't tell anyone to eat anything. He just checked all the locks twice.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n086",
+   "text": "I knew what was going to happen on Friday. The drone would come at sunset. The drone would get lost. And I'd have to go and get it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n087",
+   "text": "So I trained. Sprints round the barn. Sprints round the silo. Sprints up and down the yard until even the chickens got bored of watching me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n088",
+   "text": "I learned the maze from my attic window, too. From up there, you can see the whole logo. Left at the G. Right at the T. Straight through the middle of the A. And stay away from the 6. The 6 is full of dead ends.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n089",
+   "text": "The night before the drone came, I watched the field from my window for a long time.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n090",
+   "text": "At midnight, IShowSpeed climbed down and walked the maze. Not running. Not barking. Just walking, slowly, down every single path. Like he was learning it too.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n091",
+   "text": "At one corner, he stopped, pushed the corn together with his long hands, and closed the gap. Then he went back to his pole and spread his arms out, like nothing had happened.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n092",
+   "text": "I didn't sleep much after that.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n093",
+   "text": "On Friday, I sat on the porch all day with my eyes on the sky.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n094",
+   "text": "Grandad sat next to me in his rocking chair, pretending to read the newspaper. He'd been on the same page for three hours.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n095",
+   "text": "At seven o'clock, I heard it. A buzzing, coming over the hill.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n096",
+   "text": "The drone came over the barn with a little box hanging underneath. I could even see the logo on the side. GTA 6.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l012",
+   "text": "Here! Over here! Front door! Front door!",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "n097",
+   "text": "It flew over the house. It flew over the barn. Then it saw the giant GTA 6 logo cut into the corn, and it got very, very excited.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n098",
+   "text": "It flew straight to the middle of the maze, dropped the box in the dirt, and flew away home.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g017",
+   "text": "Leo. No.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n099",
+   "text": "The sun was already halfway behind the hills. I had maybe five minutes.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n100",
+   "text": "So I ran. I pulled the first thing off the washing line over my head, because it was getting cold, and I ran into the maze.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g018",
+   "text": "Leo! Leo, come back!",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n101",
+   "text": "Left at the G. Right at the T. Straight through the A.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n102",
+   "text": "The corn was taller than I remembered. Up close, it was way over my head, and it whispered every time the wind moved.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n103",
+   "text": "Then I turned a corner, and I stopped.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n104",
+   "text": "Gary was standing in the path. The scarecrow with the phone. He wasn't in the field anymore. He was right there in the maze, arms out, facing me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n105",
+   "text": "His phone was still ringing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n106",
+   "text": "I squeezed past him. I didn't look at his face. When I looked back, he'd turned around to watch me go.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n107",
+   "text": "And then I found it. In the very middle, sitting in the dirt. A cardboard box. GTA 6.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n108",
+   "text": "I picked it up. And the sun went down.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n109",
+   "text": "Everything went quiet. No crickets. No wind. Even the corn stopped whispering.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n110",
+   "text": "I looked over the corn, towards the pole in the middle of the field. It was empty.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n111",
+   "text": "Then I heard the bark. And it was coming from everywhere at once.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n112",
+   "text": "The corn shook. The crows flew up, all of them, black and screaming. And I ran.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n113",
+   "text": "The barking was on my left. Then on my right. Then right behind me. I could hear his hands slapping the dirt, fast, like a dog running across a wooden floor.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n114",
+   "text": "I dived under the corn and lay flat, with the box against my chest. Two long legs went past my face. Straw fingers dragged through the dirt, right next to my nose.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n115",
+   "text": "Then they stopped. And slowly, they turned around.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n116",
+   "text": "I didn't wait. I crawled out the other side and kept running.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n117",
+   "text": "Right at the A. Left at the T. Except the T was a dead end. It wasn't a dead end this morning.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n118",
+   "text": "I turned around. Another dead end. The corn had moved. Or someone had moved it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n119",
+   "text": "I backed into the corner. And the corn in front of me split open.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n120",
+   "text": "IShowSpeed crawled out on all fours. Straw falling out of his sleeves. His mouth way too wide. His eyes so bright, I could see my own shadow on the corn behind me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n121",
+   "text": "Then he stood up. Slowly. And he kept standing up, until he was twice as tall as me, bent over, with his long fingers hanging down by my head.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n122",
+   "text": "He sniffed me. Long, slow sniffs. Just like at my window.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n123",
+   "text": "He reached down. And then he stopped.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n124",
+   "text": "He was looking at my chest.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n125",
+   "text": "I looked down too. The thing I'd pulled off the washing line wasn't my hoodie. It was Grandad's shirt. White. Number seven. Ronaldo.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n126",
+   "text": "IShowSpeed's eyes went huge. Not scary huge. Happy huge. And he made a tiny noise, like a puppy.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n127",
+   "text": "So I took the shirt off, very slowly. I held it up over my head like a flag. And I walked.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n128",
+   "text": "IShowSpeed followed it. Out of the dead end. Left. Right. Past Gary, who was still standing in the path.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n129",
+   "text": "And when we came around the last corner, there were the others. The postman. The footballer. The bride. Doug. All standing in the maze with their arms out, waiting.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n130",
+   "text": "Every single one of them turned their heads to watch the shirt go by.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n131",
+   "text": "We walked all the way out of the corn, across the field, to his pole.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n132",
+   "text": "Grandad was standing at the gate with a torch, shaking. When he saw what I was holding, his mouth fell open.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g019",
+   "text": "Is that my signed shirt?",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "l013",
+   "text": "Not now, Grandad!",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.2,
+   "speaker": "L"
+  },
+  {
+   "id": "n133",
+   "text": "I climbed onto the fence and hung the shirt on top of the pole. IShowSpeed climbed up after it. Long arms, long legs, like a spider.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n134",
+   "text": "He pulled the shirt on. It was way too small. He spread his arms out wide. And he screamed.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "i001",
+   "text": "SIUUUUU!",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "I",
+   "say": "Siiiiuuuuuuu!"
+  },
+  {
+   "id": "n135",
+   "text": "So loud that every crow for three miles came back and landed on him.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n136",
+   "text": "And then he didn't move again. All night.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n137",
+   "text": "The next morning, I woke up to Grandad shouting in the yard. I ran down in my pyjamas.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n138",
+   "text": "The scarecrows were climbing down. All ten of them. Shaking the straw out of their sleeves, rubbing their eyes, and walking home across the field.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n139",
+   "text": "The postman delivered his letters. A few years late, but he did it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n140",
+   "text": "Gary finally answered his phone.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "x001",
+   "text": "Hi, Mum. Yeah. Sorry. I'm on my way.",
+   "voice": "am_echo",
+   "speed": 1.05,
+   "pause": 0.2,
+   "speaker": "X"
+  },
+  {
+   "id": "n141",
+   "text": "My trainers were on the porch, full of straw, laces still in a double knot.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n142",
+   "text": "Doug got his hat back.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "d004",
+   "text": "Boss? What happened? Why am I covered in crows?",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pause": 0.2,
+   "speaker": "D"
+  },
+  {
+   "id": "g020",
+   "text": "Long story, Doug. Go milk the cows.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n143",
+   "text": "I showed Grandad the photo from the attic. He looked at it for a long time.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "g021",
+   "text": "Your grandmother hung that shirt on his pole every summer. Said it kept him happy. After she passed, I put it in a drawer. I forgot why she did it.",
+   "voice": "am_santa",
+   "speed": 0.95,
+   "pause": 0.2,
+   "speaker": "G"
+  },
+  {
+   "id": "n144",
+   "text": "Then he smiled, and wiped his eyes, and said I could keep the photo.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n145",
+   "text": "And the lady in the wedding dress? Her wedding had been waiting for her the whole time. She got married that afternoon, right there in Grandad's field. Grandad gave her away. I carried the rings.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n146",
+   "text": "IShowSpeed watched the whole thing from his pole. I'm pretty sure he cried. Some straw came out of his eyes, anyway.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n147",
+   "text": "And me and Grandad? We played GTA 6 on his tiny TV all weekend. He's actually really good. He drives everywhere in the game on a tractor.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n148",
+   "text": "Now, every evening, Grandad hangs a new football shirt on the pole. Ronaldo. Ronaldo. Ronaldo. And IShowSpeed stays up there all night, arms out, happy.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n149",
+   "text": "But Grandad's running out of Ronaldo shirts.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n150",
+   "text": "Last week, he ran out completely. So he hung up the only shirt he had left.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n151",
+   "text": "So if you ever drive down Mill Road at night, and the scarecrow in the field is wearing a Messi shirt.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n152",
+   "text": "Don't stop the car.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  }
+ ]
+}

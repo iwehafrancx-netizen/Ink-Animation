@@ -9,3 +9,7 @@ public/phonecam/clean.wav
 __pycache__/
 public/days7/mix_raw.wav
 public/days7i/
+public/scarecrow/ph/
+build/
+public/scarecrow/voice_pre.wav
+public/scarecrow/voice_normal.wav
