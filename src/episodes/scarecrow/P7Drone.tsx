@@ -286,7 +286,7 @@ reg('farm', 'gPorch', {
 });
 // Grandad on his feet at the top of the porch steps, then at the gate
 reg('farm', 'gStand', {
-	avatar: 'grandad', fs: 'grandad', start: [0.9, F, HOUSE.z1 + 2.2], yaw0: PI - 0.3, ground: false, hat: 'flat', vis: [[G017 - 0.3, N100 + 0.6]],
+	avatar: 'grandad', fs: 'grandad', start: [0.9, F, HOUSE.z1 + 2.2], yaw0: -0.15, ground: false, hat: 'flat', vis: [[G017 - 0.3, N100 + 0.6]],
 	keys: [k(0, STAND_STERN)], faces: [f(0, 'sus'), f(N099, 'worried')], talk: ['g017'],
 });
 reg('farm', 'gGate7', {
@@ -335,30 +335,30 @@ const WIN_OUT = (t0: number, fov = 36): CamFn => fixed([0.15, ROUND_WIN[1] - 0.2
 // n086: awake (attic); imagined: the drone at sunset; lost over the maze; Leo at the edge of the corn
 S(N086 - 0.05, AT(fixed([-0.6, A + 1.7, -2.6], BED_HEAD, 46, [0, -0.02, 0], N086)), 'farm', ATTIC7('night'));
 S(T_DRONE1 - 0.05, (t) => lookFrom([-24 + (t - T_DRONE1) * 9, 11, -4 - (t - T_DRONE1) * 2], PI / 2 + 0.9, -4, 9, 46), 'farm', IMAG('gold', [-16, 0, -6]));
-S(T_LOST - 0.05, onP([0, 10, -64], 0.2, 22, 34, T_LOST, {fov: 50, push: -1}), 'farm', IMAG('gold', [0, 0, -64]));
+S(T_LOST - 0.05, (t) => ({pos: [0, 16, -51], look: [Math.sin(t * 0.9) * 9, 12.4, -64 + Math.cos(t * 0.9) * 9], fov: 50}), 'farm', IMAG('gold', [0, 0, -64]));
 S(T_GETIT - 0.05, fixed([0.2, 1.4, -38.4], H('farm', 'leoImag', -0.2), 44, [0, 0, 0.25], T_GETIT), 'farm', farm('dusk', [0, 0, -36], {area: 12}));
 // n087: sprints round the barn, round the silo, up and down the yard; the chickens get bored
 S(N087 - 0.05, onP([-12, 1.3, -4], PI / 2 - 0.2, 6, 9, N087, {fov: 46, drift: 0.05}), 'farm', DAY7([-14, 0, 0]));
 S(T_BARN - 0.05, (t) => { const h = headOf(ALL.farm.leoBarn, t, -0.3); return lookFrom(h, 0.55, 8, 4.0, 46); }, 'farm', DAY7([-14, 0, 0]));
-S(T_SILO - 0.05, (t) => { const h = headOf(ALL.farm.leoSilo, t, -0.3); return lookFrom(h, 0.3, 8, 5.0, 48); }, 'farm', DAY7(SILO));
-S(T_YARD - 0.05, (t) => { const h = headOf(ALL.farm.leoYard, t, -0.3); return lookFrom(h, 0.25, 6, 5.0, 46); }, 'farm', DAY7([0, 0, 8]));
+S(T_SILO - 0.05, (t) => { const h = headOf(ALL.farm.leoSilo, t, -0.3); return lookFrom(h, -PI / 2 + 0.5, 8, 5.0, 48); }, 'farm', DAY7(SILO));
+S(T_YARD - 0.05, (t) => { const h = headOf(ALL.farm.leoYard, t, -0.3); return lookFrom(h, -PI / 2 + 0.55, 6, 5.0, 46); }, 'farm', DAY7([0, 0, 8]));
 S(T_HENS - 0.05, onP([COOP[0] - 1.6, 0.4, COOP[2] + 2.6], 0.6, 8, 3.2, T_HENS, {fov: 46, push: -0.1}), 'farm', DAY7([COOP[0], 0, COOP[2] + 2]));
 S(T_HENS + 1.2, onP([0, 1.2, 8.4], 0.1, 6, 10, T_HENS + 1.2, {fov: 50, push: -0.2}), 'farm', DAY7([0, 0, 8]));
 // n088: from the attic window: the whole logo; left at the G, right at the T, through the A; never the 6
 S(N088 - 0.05, onP([0, 6, -5], PI - 0.05, -4, 9, N088, {fov: 44, push: -0.6}), 'farm', ATTIC7('day'));
 S(T_WINDOW - 0.05, WIN_OUT(T_WINDOW), 'farm', ATTIC7('day'));
-S(T_LOGO - 0.05, drone([st(T_LOGO - 0.05, [0, 0, -64], PI, 34, 52, {fov: 50}), st(T_G - 0.1, [0, 0, -64], PI, 70, 58, {fov: 50, fly: 0.3})]), 'farm', ATTIC7('day'));
-S(T_G - 0.05, top(-20.8, -64, 34, 46, PI), 'farm', ATTIC7('day'));
-S(T_T - 0.05, top(-6.8, -64, 34, 46, PI), 'farm', ATTIC7('day'));
-S(T_A - 0.05, top(7.2, -64, 34, 46, PI), 'farm', ATTIC7('day'));
-S(T_6 - 0.05, top(21.2, -64, 30, 46, PI), 'farm', ATTIC7('day'));
+S(T_LOGO - 0.05, drone([st(T_LOGO - 0.05, [0, 0, -64], 0, 34, 52, {fov: 50}), st(T_G - 0.1, [0, 0, -64], 0, 70, 58, {fov: 50, fly: 0.3})]), 'farm', ATTIC7('day'));
+S(T_G - 0.05, top(-20.8, -64, 34, 46, 0), 'farm', ATTIC7('day'));
+S(T_T - 0.05, top(-6.8, -64, 34, 46, 0), 'farm', ATTIC7('day'));
+S(T_A - 0.05, top(7.2, -64, 34, 46, 0), 'farm', ATTIC7('day'));
+S(T_6 - 0.05, top(21.2, -64, 30, 46, 0), 'farm', ATTIC7('day'));
 S(T_DEAD - 0.05, WIN_OUT(T_DEAD, 32), 'farm', ATTIC7('day'));
 // n089: the night before: watching the field from the window
 S(N089 - 0.05, onP([0, ROUND_WIN[1], ROUND_WIN[2]], PI - 0.05, 4, 6, N089, {fov: 40, push: -0.8}), 'farm', ATTIC7('night'));
 // n090: midnight: IShowSpeed climbs down; walks the maze, slowly, every path; like he was learning it too
 S(N090 - 0.05, onP([SP[0], 2.2, SP[2]], 0.15, 4, 9, N090, {fov: 44, push: -0.8}), 'farm', MID(POLE));
 S(T_CLIMB - 0.05, onA('farm', 'spdClimb', T_CLIMB, {dist: 4.6, off: 0.3, pitch: 4, fov: 44}), 'farm', MID(POLE));
-S(T_WALKED - 0.05, (t) => { const h = headOf(ALL.farm.spdMaze, t); return lookFrom([h[0], 0, h[2]], 0.2, 74, 28, 46); }, 'farm', MID([0, 0, RING_Z]));
+S(T_WALKED - 0.05, (t) => { const h = headOf(ALL.farm.spdMaze, t); return lookFrom([h[0], 0, h[2]], 0.2, 62, 14, 46); }, 'farm', MID([0, 0, RING_Z]));
 S(T_NOTRUN - 0.05, (t) => { const h = headOf(ALL.farm.spdMaze, t, -0.3); return lookFrom(h, -PI / 2, 6, 6.5, 44); }, 'farm', MID([0, 0, RING_Z]));
 S(T_JUST - 0.05, (t) => { const h = headOf(ALL.farm.spdMaze, t, -0.3); return lookFrom(h, -PI / 2 + 0.6, 22, 7.5, 46); }, 'farm', MID([0, 0, RING_Z]));
 S(T_LIKE - 0.05, WIN_OUT(T_LIKE), 'farm', ATTIC7('night'));
@@ -369,7 +369,7 @@ S(T_CLOSED - 0.05, (t) => lookFrom([GAP[0], 0.8, RING_Z], -PI / 2 - 0.2, 40, 9 -
 S(T_BACK - 0.05, onP([SP[0], 2.2, SP[2]], 0.1, 4, 8, T_BACK, {fov: 44, push: -0.4}), 'farm', MID(POLE));
 S(T_SPREAD - 0.05, onA('farm', 'spd7', T_SPREAD, {dist: 4.8, off: -0.2, pitch: 2, fov: 44, push: -0.1}), 'farm', MID(POLE));
 // n092: I didn't sleep much after that
-S(N092 - 0.05, AT(fixed([-1.0, A + 1.5, -3.2], BED_HEAD, 34, [0, 0, 0.02], N092)), 'farm', ATTIC7('night'));
+S(N092 - 0.05, AT(fixed([-0.4, A + 1.8, -1.6], BED_HEAD, 40, [0, 0, 0.02], N092)), 'farm', ATTIC7('night'));
 // n093: Friday: the porch, eyes on the sky
 S(N093 - 0.05, onP([0.5, 1.4, HOUSE.z1 + 2.4], 0.2, 6, 8, N093, {fov: 46, push: -0.3}), 'farm', PORCH7('day'));
 S(N093 + 1.6, onA('farm', 'leoPorch', N093 + 1.6, {dist: 2.6, off: 0.3, pitch: 4, fov: 40}), 'farm', PORCH7('day'));
@@ -389,23 +389,23 @@ S(L012 - 0.05, onA('farm', 'leoYell', L012, {dist: 3.0, off: 0.2, pitch: -2, fov
 S(T_FRONT - 0.05, (t) => ({pos: [1.4, 1.2, HOUSE.z1 + 7.5], look: dr(t), fov: 50}), 'farm', PORCH7('gold'));
 // n097: over the house; over the barn; it sees the giant logo; very, very excited
 S(N097 - 0.05, (t) => ({pos: [-1.5, 1.4, HOUSE.z1 + 6], look: dr(t), fov: 56}), 'farm', PORCH7('gold'));
-S(T_OVERBARN - 0.05, (t) => lookFrom(dr(t), -0.4, 4, 10, 50), 'farm', SKY7('gold', [-14, 0, 0]));
+S(T_OVERBARN - 0.05, (t) => lookFrom(dr(t), -0.4, 22, 12, 50), 'farm', SKY7('gold', [-14, 0, 0]));
 S(T_SAW - 0.05, (t) => { const p = dr(t); return {pos: [p[0] + 0.4, p[1] + 0.6, p[2] + 2.2], look: [0, 0, -64], fov: 50}; }, 'farm', SKY7('gold', [0, 0, -50], 30));
-S(T_EXCITED - 0.05, (t) => lookFrom(dr(t), 0.3, 10, 9, 50), 'farm', SKY7('gold', [0, 0, -54], 30));
+S(T_EXCITED - 0.05, (t) => lookFrom(dr(t), 0.3, 10, 5.5, 50), 'farm', SKY7('gold', [0, 0, -54], 30));
 // n098: straight to the middle of the maze, drops the box in the dirt, flies away home
-S(N098 - 0.05, (t) => lookFrom(dr(t), 0.5, 18, 12, 50), 'farm', SKY7('gold', [0, 0, -60], 30));
+S(N098 - 0.05, (t) => lookFrom(dr(t), 0.5, 16, 6.5, 50), 'farm', SKY7('gold', [0, 0, -60], 30));
 S(T_DROP - 0.05, fixed([BOX_P[0] + 3.8, 2.0, BOX_P[2] + 3.2], [BOX_P[0], 1.8, BOX_P[2]], 46, [0, 0, 0], T_DROP), 'farm', SKY7('gold', BOX_P, 14));
 S(T_AWAY - 0.05, (t) => ({pos: [BOX_P[0] + 6, 4.5, BOX_P[2] + 8], look: dr(t), fov: 48}), 'farm', SKY7('gold', BOX_P, 20));
 // g017: Leo. No.
 S(G017 - 0.05, onA('farm', 'gStand', G017, {dist: 2.8, off: 0.2, pitch: -2, fov: 40}), 'farm', PORCH7('gold'));
 // n099: the sun halfway behind the hills; maybe five minutes
-S(N099 - 0.05, fixed([-6, 2.5, -10], [-100, 6, -110], 40, [0, 0.05, 0], N099), 'farm', SKY7('pink', [-8, 0, -8]));
+S(N099 - 0.05, fixed([-14, 4.5, -15], [-100, 6, -110], 40, [0, 0.05, 0], N099), 'farm', SKY7('pink', [-8, 0, -8]));
 S(T_FIVE - 0.05, onA('farm', 'leoRun', T_FIVE, {dist: 2.6, off: 0.3, pitch: 2, fov: 40}), 'farm', SKY7('pink', [-8, 0, -8]));
 // n100: so I ran; the shirt off the line over my head; it was getting cold; into the maze
 S(N100 - 0.05, (t) => { const h = headOf(ALL.farm.leoRun, t, -0.3); return lookFrom(h, PI - 0.9, 8, 4.5, 46); }, 'farm', SKY7('pink', [-9, 0, -8]));
 S(T_GRAB - 0.05, onA('farm', 'leoShirt', T_GRAB + 0.45, {dist: 2.8, yaw: PI - 0.7, pitch: 8, fov: 42}), 'farm', SKY7('pink', [-9, 0, -8]));
 S(T_COLD - 0.05, (t) => { const h = headOf(ALL.farm.leoShirt, t, -0.3); return lookFrom(h, PI + 0.4, 8, 5.0, 46); }, 'farm', SKY7('pink', [-1, 0, -18]));
-S(T_INTO - 0.05, onP([0, 1.6, -34.5], 0.12, 8, 9, T_INTO, {fov: 48, push: -0.3}), 'farm', SKY7('pink', [0, 0, -30]));
+S(T_INTO - 0.05, onP([0, 1.4, -34.5], PI + 0.05, 8, 8.5, T_INTO, {fov: 48, push: -0.3}), 'farm', SKY7('pink', [0, 0, -30]));
 // g018: Leo! Leo, come back! (Grandad at the gate)
 S(G018 - 0.05, onA('farm', 'gGate7', G018, {dist: 2.8, off: 0.2, pitch: 2, fov: 40}), 'farm', SKY7('pink', [-2, 0, -12]));
 S(G018 + 1.0, fixed([0.3, 1.5, -40.5], H('farm', 'leoShirt', -0.25), 46, [0, 0, -0.4], G018 + 1.0), 'farm', SKY7('pink', [0, 0, -38], 14));
