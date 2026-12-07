@@ -84,6 +84,7 @@ pants = PANTS & (v < 60)
 b2 = paint(b, shirt, check((50, 120, 55), (225, 222, 200), (20, 50, 25), 56, 18))
 b2 = paint(b2, pants, np.zeros((H, W, 3)) + (52, 72, 110), 0.6)
 copy('pizza_guy', 'doug'); save(b2, 'doug')
+jd = json.load(open(f'{A}/doug/avatar.json')); jd['accessories'] = [x for x in jd['accessories'] if 'Cap' not in x.get('name', '')]; json.dump(jd, open(f'{A}/doug/avatar.json', 'w'))  # bald under the cowboy hat
 # ---- leo_shirt: Leo (kai) in Grandad's white 7 shirt
 b = load('kai'); v, s = hsv(b[..., :3])
 yel = SHIRT & (b[..., 0] > 150) & (b[..., 1] > 110) & (b[..., 2] < 90)
