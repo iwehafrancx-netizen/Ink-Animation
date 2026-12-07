@@ -259,7 +259,7 @@ const photoTex = (side: 'front' | 'back') => {
 	return tx;
 };
 const PHOTO_TEX: Partial<Record<'front' | 'back', THREE.Texture>> = {};
-const Photo: React.FC<{p: V3; yaw: number; pitch?: number; flip: number}> = ({p, yaw, pitch = -0.5, flip}) => {
+export const Photo: React.FC<{p: V3; yaw: number; pitch?: number; flip: number}> = ({p, yaw, pitch = -0.5, flip}) => {
 	PHOTO_TEX.front ??= photoTex('front');
 	PHOTO_TEX.back ??= photoTex('back');
 	return (
@@ -278,7 +278,7 @@ const Photo: React.FC<{p: V3; yaw: number; pitch?: number; flip: number}> = ({p,
 	);
 };
 /** a white photo border fixed in front of the camera (so a faded flashback reads as an old photograph) */
-const PhotoBorder: React.FC<{cam: CamFn; t: number}> = ({cam, t}) => {
+export const PhotoBorder: React.FC<{cam: CamFn; t: number}> = ({cam, t}) => {
 	const c = cam(t);
 	const pos = new THREE.Vector3(...c.pos);
 	const look = new THREE.Vector3(...c.look);
@@ -340,7 +340,7 @@ reg('farm', 'gLine', {
 });
 // IShowSpeed in daylight (Leo's trainers): his head follows the flapping shirt, stops when it is gone
 reg('farm', 'spd5', {
-	avatar: 'speed_crow_tr', fs: 'crow', start: SP, yaw0: -0.35, ground: false, vis: [[N053 - 0.1, N074]],
+	avatar: 'speed_crow_tr', fs: 'crow', start: SP, yaw0: -0.35, ground: false, vis: [[N053 - 0.1, N074]], hat: 'straw', straw: true, fingers: true, pole: true,
 	keys: [k(0, ARMS(6)), k(N054, ARMS(4, -10)), ...follow(T_IT - 0.1, T_STOP), k(T_STOP + 0.05, ARMS(4, 0), 'pop'), ...follow(T_AGAIN - 0.05, N058 + 2.5), k(N058 + 2.6, ARMS(6)), k(N064, ARMS(6)), k(T_CROW + 0.3, ARMS(9))],
 	faces: [f(0, 'neutral'), ...followFaces(T_IT - 0.1, T_STOP), f(T_STOP + 0.05, 'neutral'), ...followFaces(T_AGAIN - 0.05, N058 + 2.5), f(N058 + 2.6, 'neutral')],
 });

@@ -803,11 +803,13 @@ export const isPath = (x: number, z: number) => {
 	return m.d[(pz * m.w + px) * 4] > 100;
 };
 let PLANTS: Plant[] | null = null;
+/** flattened spots inside the maze corn (where Leo hides under the corn in the chase) */
+export const CORN_CLEAR: [number, number, number][] = [[-6.85, -61.0, 1.05]];
 /** every corn plant on the farm: the maze, the corn round the scarecrow field, and the big fields at the sides */
 export const allCorn = () => {
 	if (PLANTS) return PLANTS;
 	const out: Plant[] = [];
-	out.push(...plantGrid(MAZE.x0, MAZE.x1, MAZE.z0, MAZE.z1, 0.85, (x, z) => !isPath(x, z), 3));
+	out.push(...plantGrid(MAZE.x0, MAZE.x1, MAZE.z0, MAZE.z1, 0.85, (x, z) => !isPath(x, z) && !CORN_CLEAR.some(([cx, cz, r]) => Math.hypot(x - cx, z - cz) < r), 3));
 	// corn either side of the scarecrow field (the field itself is open stubble)
 	out.push(...plantGrid(-40, -15.5, -32.5, -13, 0.9, () => true, 5));
 	out.push(...plantGrid(15.5, TRACK_X - 3, -32.5, -13, 0.9, () => true, 7));

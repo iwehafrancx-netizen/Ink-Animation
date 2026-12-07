@@ -7,3 +7,5 @@ import './P4Doug';
 import './P5Clues';
 import './P6Town';
 import './P7Drone';
+import './P8Maze';
+import './P9End';

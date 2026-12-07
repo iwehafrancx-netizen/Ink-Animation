@@ -9,14 +9,14 @@
  */
 import React from 'react';
 import * as THREE from 'three';
-import {d, drone, f, k, LS, lookFrom, mv, onA, onP, onTwo, PI, reg, S, SH, st, tn, WT, H, ALL, headOf, stateOf, SIT, POINT, LOOK_UP, CHEER, WAVE, SCARED} from './core';
+import {Pole, d, drone, f, k, LS, lookFrom, mv, onA, onP, onTwo, PI, reg, S, SH, st, tn, WT, H, ALL, headOf, stateOf, SIT, POINT, LOOK_UP, CHEER, WAVE, SCARED} from './core';
 import {ARMS, CLING, PUSH} from './common';
 import {farm} from './scenes';
 import {HOUSE, LINE, MAZE_C, POLE, ROUND_WIN, SILO, BARN, COOP, FENCE_Z} from './World';
 import {Drone, GtaBox} from './props';
 import {G, Corn, Plant} from './Glb';
 import {CamFn} from '../../engine/roblox/Drone';
-import {Pose} from '../../engine/roblox/Rbx';
+import {Pose, STUD} from '../../engine/roblox/Rbx';
 
 type V3 = [number, number, number];
 type P = Partial<Pose>;
@@ -90,7 +90,7 @@ const WIN_LEO: V3 = [0, A + 0.5, ROUND_WIN[2] + 0.45];
 const PORCH_LEO: V3 = [-0.3, -0.05, HOUSE.z1 + 2.75];
 const CHAIR_G: V3 = [2.3, F, HOUSE.z1 + 1.45];
 /** the drop clearing in the middle of the maze, and the gap IShowSpeed closes on the outer ring path */
-export const BOX_P: V3 = [MAZE_C[0] + 0.6, 0.3, MAZE_C[2] + 0.4];
+export const BOX_P: V3 = [MAZE_C[0] + 0.6, 0, MAZE_C[2] + 0.4];
 export const GAP: V3 = [-12.4, 0, -47];
 const RING_Z = -47;
 
@@ -248,19 +248,19 @@ reg('farm', 'leoWin', {
 reg('farm', 'leoWinN', {avatar: 'kai', fs: 'leo', start: WIN_LEO, yaw0: PI, ground: false, vis: [[T_LIKE - 0.1, N091 - 0.05], [T_BACK - 0.1, N092 - 0.05]], keys: [k(0, {...WIN_LOOK, head: [d(-24), 0, 0]})], faces: [f(0, 'terror')]});
 // IShowSpeed: on his pole by day; at midnight he climbs down, walks the maze, closes the gap, goes back
 reg('farm', 'spd7', {
-	avatar: 'speed_crow_tr', fs: 'crow', start: SP, yaw0: 0, ground: false, vis: [[N086 - 0.1, T_CLIMB - 0.05], [T_BACK - 0.05, N101 + 0.2]],
+	avatar: 'speed_crow_tr', fs: 'crow', start: SP, yaw0: 0, ground: false, hat: 'straw', straw: true, fingers: true, pole: true, vis: [[N086 - 0.1, T_CLIMB - 0.05], [T_BACK - 0.05, N101 + 0.2]],
 	keys: [k(0, ARMS(6)), k(T_BACK, {la: [d(10), 0, d(-10)], ra: [d(10), 0, d(10)], head: [d(-20), 0, 0]}), k(T_SPREAD - 0.1, ARMS(4), 'pop'), k(N093, ARMS(6)), k(T_DROP + 0.4, ARMS(0, -20)), k(N100, ARMS(4, -10))],
 	faces: [f(0, 'neutral'), f(T_BACK, 'glow'), f(T_SPREAD + 0.8, 'neutral'), f(N093, 'neutral'), f(T_DROP + 0.4, 'l'), f(N100, 'neutral')],
 });
 reg('farm', 'spdClimb', {
-	avatar: 'speed_crow_tr', fs: 'crowN', start: SP, yaw0: 0, ground: false, vis: [[T_CLIMB - 0.1, T_WALKED - 0.05]],
+	avatar: 'speed_crow_tr', fs: 'crowN', start: SP, yaw0: 0, ground: false, hat: 'straw', straw: true, fingers: true, eyes: 1, vis: [[T_CLIMB - 0.1, T_WALKED - 0.05]],
 	posFn: (t) => { const u = sm((t - T_CLIMB) / (T_WALKED - T_CLIMB)); return [SP[0], SP[1] * (1 - u), SP[2] + 0.35 * u]; },
 	keys: [k(0, ARMS(2)), k(T_CLIMB + 0.1, CLING, 'pop')], faces: [f(0, 'glow')],
 });
 const WALK_A: V3 = [3.5, 0, RING_Z];
 const WALK_B: V3 = [GAP[0] + 1.3, 0, RING_Z];
 reg('farm', 'spdMaze', {
-	avatar: 'speed_crow_tr', fs: 'crowN', start: WALK_A, yaw0: -PI / 2, vis: [[T_WALKED - 0.1, T_BACK - 0.05]],
+	avatar: 'speed_crow_tr', fs: 'crowN', start: WALK_A, yaw0: -PI / 2, hat: 'straw', straw: true, fingers: true, eyes: 1, vis: [[T_WALKED - 0.1, T_BACK - 0.05]],
 	moves: [mv(T_WALKED, N091 + 0.9, WALK_B)],
 	keys: [k(0, {la: [d(6), 0, d(-6)], ra: [d(6), 0, d(6)], head: [d(-10), 0, d(6)]}), k(T_PUSHED - 0.2, PUSH_CORN, 'pop'), k(T_CLOSED - 0.4, CLOSE_CORN), k(T_CLOSED + 0.6, {la: [d(10), 0, d(-6)], ra: [d(10), 0, d(6)], head: [d(-6), d(20), 0]})],
 	faces: [f(0, 'glow'), f(T_LIKE, 'glow'), f(N091, 'glow')],
@@ -313,7 +313,7 @@ reg('farm', 'leoShirt', {
 const ATTIC7 = (tod: 'night' | 'day') => (t: number) => farm(tod, [-1.5, A, -2.5], {area: 10, house: {lamps: tod === 'night' ? 0.25 : 0.4, attic: <G id="wooden_crate_01" p={[0, A, ROUND_WIN[2] + 0.45]} />}})(t);
 const IMAG = (tod: 'gold' | 'dusk', focus: V3) => (t: number) => farm(tod, focus, {area: 18, extra: (tt) => <ImagDrone t={tt} />})(t);
 const DAY7 = (focus: V3, area = 18) => (t: number) => farm('day', focus, {area})(t);
-const MID = (focus: V3) => (t: number) => farm('night', focus, {area: 16, extra: (tt) => <GapCorn t={tt} />})(t);
+const MID = (focus: V3) => (t: number) => farm('night', focus, {area: 16, extra: (tt) => <><GapCorn t={tt} />{tt >= T_CLIMB - 0.1 && tt < T_BACK && <Pole p={SP} yaw={0} h={STUD * 2.3 * 5} />}</>})(t);
 const PORCH7 = (tod: 'day' | 'gold') => (t: number) => farm(tod, [0, 0, HOUSE.z1 + 2], {area: 16, extra: (tt) => <><DroneNow t={tt} /><BoxDown t={tt} /><GapCorn t={tt} />{tt < G017 - 0.3 && <Newspaper t={tt} />}</>})(t);
 const SKY7 = (tod: 'gold' | 'pink', focus: V3, area = 24) => (t: number) => farm(tod, focus, {area, extra: (tt) => <><DroneNow t={tt} /><BoxDown t={tt} /><GapCorn t={tt} /></>})(t);
 
