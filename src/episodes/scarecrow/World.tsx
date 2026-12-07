@@ -34,7 +34,7 @@ export const OUTHOUSE: V3 = [11, 0, 9];
 /** victims' poles in the field, in the order they were taken: postman, footballer, bride, Gary, 5 others, then Doug */
 export const VICTIM_POLES: V3[] = [
 	[-7.5, 0, -18], [7.2, 0, -19.5], [-5, 0, -27], [5.5, 0, -27.5], [-10.5, 0, -24], [10, 0, -24.5], [-2.8, 0, -31], [3.2, 0, -16], [-12.5, 0, -16.5],
-	[2.6, 0, -24.8],
+	[-3.2, 0, -14.4],
 ];
 
 // ---------------------------------------------------------------- sky + light

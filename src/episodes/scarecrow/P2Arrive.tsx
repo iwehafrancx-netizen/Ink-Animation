@@ -240,7 +240,7 @@ const TownSigns: React.FC = () => (
 );
 const HomeCar: React.FC = () => <G id="car_NormalCar1" p={HOME_CAR} yaw={-PI / 2} />;
 /** the postman's bag full of letters + Gary's phone glowing in his pocket (ringing) */
-const FieldBits: React.FC<{t: number; ring?: boolean}> = ({t, ring}) => {
+export const FieldBits: React.FC<{t: number; ring?: boolean}> = ({t, ring}) => {
 	const pp = headOf(ALL.farm.vPost, t, 0);
 	const gp = headOf(ALL.farm.vGary, t, 0);
 	const on = ring && Math.floor(t * 2.4) % 3 !== 2;
