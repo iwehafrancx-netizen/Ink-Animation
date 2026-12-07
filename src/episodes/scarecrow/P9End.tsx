@@ -578,7 +578,7 @@ S(N138 - 0.05, (t) => lookFrom([0, 1, -21], 0.0, 26, 15, 50), 'farm', POLE9('day
 S(T_TEN - 0.05, (t) => lookFrom([VICTIM_POLES[2][0], 0.9, VICTIM_POLES[2][2]], 0.4, 10, 3.6, 46), 'farm', POLE9('day', VICTIM_POLES[2], 14));
 S(T_SHAKING - 0.05, (t) => lookFrom([VICTIM_POLES[0][0], 1.0, VICTIM_POLES[0][2] + 0.5], 0.3, 8, 3.2, 46), 'farm', POLE9('day', VICTIM_POLES[0], 14));
 S(T_RUB - 0.05, (t) => lookFrom([VICTIM_POLES[1][0], 1.0, VICTIM_POLES[1][2] + 0.5], -0.25, 8, 3.0, 44), 'farm', POLE9('day', VICTIM_POLES[1], 14));
-S(T_HOME - 0.05, (t) => lookFrom([0, 0.8, -17 + (t - T_HOME) * 1.0], 0.2, 20, 12, 50), 'farm', POLE9('day', [0, 0, -16], 22));
+S(T_HOME - 0.05, (t) => lookFrom([0, 0.8, -17 - (t - T_HOME) * 0.8], -0.4, 24, 12, 50), 'farm', POLE9('day', [0, 0, -16], 22));
 // n139: the postman delivered his letters; a few years late, but he did it
 S(N139 - 0.05, (t) => lookFrom(hd('post9', -0.1)(t), 0.3, 8, 3.4, 44), 'farm', farm('day', MAILBOX, {area: 12}));
 // n140: Gary finally answered his phone; x001: "Hi, Mum. Yeah. Sorry. I'm on my way."

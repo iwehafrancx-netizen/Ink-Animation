@@ -338,7 +338,7 @@ S(T_DRONE1 - 0.05, (t) => lookFrom([-24 + (t - T_DRONE1) * 9, 11, -4 - (t - T_DR
 S(T_LOST - 0.05, (t) => ({pos: [0, 16, -51], look: [Math.sin(t * 0.9) * 9, 12.4, -64 + Math.cos(t * 0.9) * 9], fov: 50}), 'farm', IMAG('gold', [0, 0, -64]));
 S(T_GETIT - 0.05, fixed([0.2, 1.4, -38.4], H('farm', 'leoImag', -0.2), 44, [0, 0, 0.25], T_GETIT), 'farm', farm('dusk', [0, 0, -36], {area: 12}));
 // n087: sprints round the barn, round the silo, up and down the yard; the chickens get bored
-S(N087 - 0.05, onP([-12, 1.3, -4], PI / 2 - 0.2, 6, 9, N087, {fov: 46, drift: 0.05}), 'farm', DAY7([-14, 0, 0]));
+S(N087 - 0.05, (t) => { const h = headOf(ALL.farm.leoBarn, t, -0.3); return lookFrom(h, 0.3 + (t - N087) * 0.05, 10, 6.5, 46); }, 'farm', DAY7([-14, 0, 0]));
 S(T_BARN - 0.05, (t) => { const h = headOf(ALL.farm.leoBarn, t, -0.3); return lookFrom(h, 0.55, 8, 4.0, 46); }, 'farm', DAY7([-14, 0, 0]));
 S(T_SILO - 0.05, (t) => { const h = headOf(ALL.farm.leoSilo, t, -0.3); return lookFrom(h, -PI / 2 + 0.5, 8, 5.0, 48); }, 'farm', DAY7(SILO));
 S(T_YARD - 0.05, (t) => { const h = headOf(ALL.farm.leoYard, t, -0.3); return lookFrom(h, -PI / 2 + 0.55, 6, 5.0, 46); }, 'farm', DAY7([0, 0, 8]));

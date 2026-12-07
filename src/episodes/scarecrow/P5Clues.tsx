@@ -484,8 +484,8 @@ S(T_HIS - 0.05, onA('farm', 'leoLine', T_HIS, {dist: 2.9, off: -0.7, pitch: 14, 
 S(T_WHITE - 0.05, (t) => lookFrom(SHIRT, PI - 0.15 + (t - T_WHITE) * 0.06, 2, 2.4 - (t - T_WHITE) * 0.12, 40), 'farm', LINE_DAY);
 // g013: Real Madrid 2009, your grandmother, signed; don't you dare touch it
 S(G013 - 0.05, onTwo('farm', 'gLine', 'leoLine', G013, {dist: 4.4, fov: 46, yaw: PI - 0.05, pitch: 12}), 'farm', LINE_DAY);
-S(T_YOUR - 0.05, onA('farm', 'gLine', T_YOUR, {dist: 2.8, off: 0.2, pitch: 22, fov: 42}), 'farm', LINE_DAY);
-S(T_DONT - 0.05, onA('farm', 'gLine', T_DONT, {dist: 2.6, off: -0.3, pitch: 14, fov: 38, push: -0.08}), 'farm', LINE_DAY);
+S(T_YOUR - 0.05, ((c) => (t: number) => ({...c(t), near: 1.4}))(onA('farm', 'gLine', T_YOUR, {dist: 2.8, off: 0.2, pitch: 22, fov: 42})), 'farm', LINE_DAY);
+S(T_DONT - 0.05, ((c) => (t: number) => ({...c(t), near: 1.4}))(onA('farm', 'gLine', T_DONT, {dist: 2.6, off: -0.3, pitch: 14, fov: 38, push: -0.08})), 'farm', LINE_DAY);
 // n054: the wind flapping it; out of the corner of my eye
 S(N054 - 0.05, (t) => lookFrom(SHIRT, PI - 0.6 + (t - N054) * 0.08, 6, 3.0, 44), 'farm', LINE_DAY);
 S(T_OUT - 0.05, onA('farm', 'leoLine', T_OUT, {dist: 2.8, off: 0.3, pitch: 8, fov: 40}), 'farm', LINE_DAY);

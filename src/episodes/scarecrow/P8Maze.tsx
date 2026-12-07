@@ -629,7 +629,7 @@ S(T_WALKED - 0.05, front('leoE8', {dist: 4.6, pitch: 20, off: 0.15, up: 0}), 'fa
 S(N128 - 0.05, (t) => lookFrom(hd('spdF8', -0.6)(t), yw('spdF8')(t) + 0.1, 16, 3.4, 48), 'farm', MZ([-8.5, 0, -65], 10));
 S(T_OUT - 0.05, (t) => lookFrom(hd('leoE8')(t), 0.6, 60, 9, 46), 'farm', MZ([-7, 0, -64], 14));
 S(T_LR - 0.05, (t) => lookFrom([2, 0, -64], 0, 78, 30, 46), 'farm', MZ([2, 0, -62], 24));
-S(T_GARY - 0.05, (t) => lookFrom(hd('gary8', -0.1)(t), -PI / 2 - 0.25, 22, 3.2, 46), 'farm', MZ(GARY, 10));
+S(T_GARY - 0.05, nearC(1.0, [22.6, 7.6, -52.8], [21.2, 1.0, -58.3], 46, [0.12, 0, 0], T_GARY), 'farm', MZ(GARY, 10));
 // n129: round the last corner: the others; the postman; the footballer; the bride; Doug; arms out, waiting
 S(N129 - 0.05, front('leoE8', {dist: 3.4, pitch: 14, off: 0.12, up: 0}), 'farm', MZ([26, 0, -49], 12));
 S(T_OTHERS - 0.05, (t) => lookFrom([18, 0.8, -47], -PI / 2 + 0.1, 16, 10.5 + (t - T_OTHERS) * 0.4, 46), 'farm', MZ([18, 0, -47], 16));
