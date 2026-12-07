@@ -178,6 +178,7 @@ export const faceFor = (a: Act, face: string, t: number) => {
 	const line = lineAt(t);
 	if (a.barks?.some(([b0, b1]) => t >= b0 && t < b1)) {
 		const open = Math.floor((t + a.start[0]) / 0.17) % 2 === 0;
+		if (a.fs === 'crow' || a.fs === 'crowN') return open ? set.siuuu : set.glow;
 		return open ? set.bark ?? 'bark_open' : set.barkS ?? 'bark_shut';
 	}
 	if (a.fs === 'crow' || a.fs === 'crowN') return set[face] ?? set.neutral;

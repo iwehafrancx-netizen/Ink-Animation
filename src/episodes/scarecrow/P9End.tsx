@@ -557,13 +557,13 @@ const SPH = (t: number) => headOf(ALL.farm[t < SHIRT_ON ? 'spdC9' : 'spdS9'], t)
 S(N133 - 0.05, (t) => lookFrom([0, 2.0, -23.0], -0.9 + (t - N133) * 0.04, 10, 5.0, 46), 'farm', POLE9('dusk'));
 S(T_HUNG - 0.05, fixed([1.9, 2.7, -25.8], [0, 3.1, -22.4], 44, [0, 0, 0], T_HUNG), 'farm', POLE9('dusk'));
 S(T_SPD - 0.05, (t) => lookFrom(hd('spdC9', -0.3)(t), -0.35, 10, 4.2, 46), 'farm', POLE9('dusk'));
-S(T_LONG - 0.05, (t) => lookFrom([0.2, 1.7, -22.3], 0.6 + (t - T_LONG) * 0.12, 6, 4.6, 48), 'farm', POLE9('dusk'));
+S(T_LONG - 0.05, (t) => lookFrom([0.2, 3.0, -22.3], 0.6 + (t - T_LONG) * 0.12, 10, 7.0, 48), 'farm', POLE9('dusk'));
 // n134: pulled the shirt on; way too small; arms out wide; and he screamed
 S(N134 - 0.05, (t) => lookFrom(SPH(t), 0.15, -6, 3.6, 44), 'farm', POLE9('dusk'));
-S(T_SMALL - 0.05, (t) => lookFrom(hd('leoF9')(t), 2.6, 6, 2.8, 42), 'farm', POLE9('dusk'));
+S(T_SMALL - 0.05, (t) => lookFrom([0, 2.6, -22], 0.5, 4, 6.2, 46), 'farm', POLE9('dusk'));
 S(T_SPREAD - 0.05, (t) => lookFrom([0, 2.4, -22], 0.1, -8, 6.8 - (t - T_SPREAD) * 0.6, 48), 'farm', POLE9('dusk'));
 // i001: SIUUUUU!
-S(I001 - 0.12, SH((t) => lookFrom(SPH(t), 0.05, -10, 3.4 - (t - I001) * 0.8, 46), 0.09, I001 - 0.1, I001 + 0.9), 'farm', POLE9('dusk'));
+S(I001 - 0.12, SH((t) => lookFrom(SPH(t), 0.05, 14, 4.4 - (t - I001) * 0.8, 46), 0.09, I001 - 0.1, I001 + 0.9), 'farm', POLE9('dusk'));
 // n135: every crow for three miles came back and landed on him
 S(N135 - 0.05, (t) => lookFrom([0, 4, -22], 0.6, 18, 22 - (t - N135) * 1.5, 52), 'farm', POLE9('dusk', POLE, 24));
 S(T_CROWS + 0.6, (t) => lookFrom([0, 3.0, -22], -0.3, 4, 5.0, 46), 'farm', POLE9('dusk'));
@@ -580,32 +580,32 @@ S(T_SHAKING - 0.05, (t) => lookFrom([VICTIM_POLES[0][0], 1.0, VICTIM_POLES[0][2]
 S(T_RUB - 0.05, (t) => lookFrom([VICTIM_POLES[1][0], 1.0, VICTIM_POLES[1][2] + 0.5], -0.25, 8, 3.0, 44), 'farm', POLE9('day', VICTIM_POLES[1], 14));
 S(T_HOME - 0.05, (t) => lookFrom([0, 0.8, -17 + (t - T_HOME) * 1.0], 0.2, 20, 12, 50), 'farm', POLE9('day', [0, 0, -16], 22));
 // n139: the postman delivered his letters; a few years late, but he did it
-S(N139 - 0.05, onA('farm', 'post9', N139, {dist: 3.2, off: 0.5, pitch: 6, fov: 44}), 'farm', farm('day', MAILBOX, {area: 12}));
+S(N139 - 0.05, (t) => lookFrom(hd('post9', -0.1)(t), 0.3, 8, 3.4, 44), 'farm', farm('day', MAILBOX, {area: 12}));
 // n140: Gary finally answered his phone; x001: "Hi, Mum. Yeah. Sorry. I'm on my way."
 S(N140 - 0.05, onA('farm', 'gary9', N140, {dist: 2.8, off: 0.3, pitch: 4, fov: 42}), 'farm', POLE9('day', [3.6, 0, -15], 12));
 // n141: my trainers on the porch, full of straw, laces still in a double knot
 S(N141 - 0.05, fixed([-1.0, F + 0.75, HOUSE.z1 + 1.7], [-1.6, F + 0.05, HOUSE.z1 + 0.6], 40, [0, -0.02, -0.03], N141), 'farm', farm('day', [-1.6, F, HOUSE.z1 + 1], {area: 10}));
 // n142: Doug got his hat back. d004: "Boss? What happened? Why am I covered in crows?" g020: "Long story, Doug. Go milk the cows."
-S(N142 - 0.05, onA('farm', 'doug9', N142, {dist: 2.9, off: 0.2, pitch: 6, fov: 42}), 'farm', YARD9(DOUG_Y));
+S(N142 - 0.05, onTwo('farm', 'doug9', 'gYard9', N142, {dist: 4.4, fov: 46, off: -0.35}), 'farm', YARD9(DOUG_Y));
 S(T_COVERED - 0.05, onTwo('farm', 'doug9', 'gYard9', T_COVERED, {dist: 4.2, fov: 46}), 'farm', YARD9(DOUG_Y));
-S(G020 - 0.05, onA('farm', 'gYard9', G020, {dist: 2.9, off: -0.2, pitch: 4, fov: 42}), 'farm', YARD9(YARD_G));
-S(G020 + 1.4, onA('farm', 'doug9', G020 + 1.4, {dist: 2.9, off: 0.3, pitch: 6, fov: 42}), 'farm', YARD9(DOUG_Y));
+S(G020 - 0.05, onTwo('farm', 'gYard9', 'doug9', G020, {dist: 4.2, fov: 44, off: 0.4}), 'farm', YARD9(YARD_G));
+S(G020 + 1.4, onTwo('farm', 'doug9', 'gYard9', G020 + 1.4, {dist: 4.0, fov: 44, off: 0.45}), 'farm', YARD9(DOUG_Y));
 // n143: I showed Grandad the photo from the attic; he looked at it for a long time
 S(N143 - 0.05, onTwo('farm', 'gChair9', 'leoPorch9', N143, {dist: 3.6, fov: 46, yaw: 0.3}), 'farm', PORCH9);
-S(T_LOOKED - 0.05, onA('farm', 'gChair9', T_LOOKED, {dist: 2.6, off: 0.4, pitch: 6, fov: 40}), 'farm', PORCH9);
+S(T_LOOKED - 0.05, onTwo('farm', 'gChair9', 'leoPorch9', T_LOOKED, {dist: 3.2, fov: 42, off: -0.2}), 'farm', PORCH9);
 // g021: your grandmother hung that shirt on his pole every summer (sepia memory); after she passed... I forgot why
 const CAM_MEM: CamFn = (t) => lookFrom([POLE[0] + 0.5, 1.4, POLE[2] + 0.2], 0.45 + (t - G021) * 0.03, 6, 4.2, 44);
 S(G021 + 0.25, CAM_MEM, 'farm', memory(CAM_MEM));
 S(T_PASSED - 0.05, onA('farm', 'gChair9', T_PASSED, {dist: 2.6, off: 0.25, pitch: 4, fov: 38}), 'farm', PORCH9);
-S(T_FORGOT - 0.05, onA('farm', 'leoPorch9', T_FORGOT, {dist: 2.6, off: -0.3, pitch: 4, fov: 40}), 'farm', PORCH9);
+S(T_FORGOT - 0.05, onTwo('farm', 'leoPorch9', 'gChair9', T_FORGOT, {dist: 3.4, fov: 44, off: -0.3}), 'farm', PORCH9);
 // n144: he smiled, wiped his eyes, said I could keep the photo
 S(N144 - 0.05, onA('farm', 'gChair9', N144, {dist: 2.6, off: 0.3, pitch: 6, fov: 40}), 'farm', PORCH9);
 S(878.6, onTwo('farm', 'gChair9', 'leoPorch9', 878.6, {dist: 3.4, fov: 46, yaw: 0.35}), 'farm', PORCH9);
 // n145: the bride: married that afternoon in Grandad's field; Grandad gave her away; I carried the rings
-S(N145 - 0.05, onA('farm', 'bride9', N145, {dist: 2.9, off: 0.3, pitch: 4, fov: 42}), 'farm', POLE9('gold', [ARCH[0], 0, -15], 16));
+S(N145 - 0.05, onTwo('farm', 'bride9', 'gWed9', N145, {dist: 4.5, fov: 46}), 'farm', POLE9('gold', [ARCH[0], 0, -15], 16));
 S(T_MARRIED - 0.05, (t) => lookFrom([ARCH[0], 1.2, ARCH[2] + 2.5], PI - 0.15, 20, 9 - (t - T_MARRIED) * 0.3, 48), 'farm', POLE9('gold', [ARCH[0], 0, -15], 16));
-S(T_GAVE - 0.05, onTwo('farm', 'bride9', 'gWed9', T_GAVE, {dist: 3.8, fov: 46, yaw: 0.4}), 'farm', POLE9('gold', [ARCH[0], 0, -16], 14));
-S(T_RINGS - 0.05, onA('farm', 'leoRing9', T_RINGS + 0.6, {dist: 2.8, off: 0.3, pitch: 8, fov: 42}), 'farm', POLE9('gold', [ARCH[0], 0, -16], 14));
+S(T_GAVE - 0.05, onTwo('farm', 'bride9', 'gWed9', T_GAVE, {dist: 4.4, fov: 46}), 'farm', POLE9('gold', [ARCH[0], 0, -16], 14));
+S(T_RINGS - 0.05, onA('farm', 'leoRing9', T_RINGS + 0.6, {dist: 3.4, off: 0.3, pitch: 28, fov: 44}), 'farm', POLE9('gold', [ARCH[0], 0, -16], 14));
 // n146: IShowSpeed watched the whole thing from his pole; he cried; some straw came out of his eyes
 S(N146 - 0.05, (t) => lookFrom([2.5, 1.5, -19], -0.9, 14, 9 + (t - N146) * 0.3, 48), 'farm', POLE9('gold', [2, 0, -19], 16));
 S(T_CRIED - 0.05, (t) => lookFrom(SPH(t), 0.1, -4, 3.0 - (t - T_CRIED) * 0.12, 40), 'farm', POLE9('gold'));
@@ -615,13 +615,13 @@ S(T_TINY - 0.05, inRoom(fixed([0.2, F + 1.2, 2.3], [0.2, F + 1.0, 0.6], 40, [0, 
 S(T_GOOD - 0.05, inRoom(fixed([0.25, F + 1.25, 1.05], hd('gCouch9', -0.1), 46, [0, 0, 0], T_GOOD)), 'farm', ROOM9);
 S(T_TRACTOR - 0.05, inRoom(fixed([0.2, F + 1.05, 1.5], [0.2, F + 1.0, 0.6], 34, [0, 0, -0.05], T_TRACTOR)), 'farm', ROOM9);
 // n148: every evening Grandad hangs a new football shirt on the pole: Ronaldo, Ronaldo, Ronaldo; arms out all night, happy
-S(N148 - 0.05, onA('farm', 'gEve9', N148, {dist: 3.0, off: 0.3, pitch: 8, fov: 44}), 'farm', POLE9('gold'));
+S(N148 - 0.05, (t) => lookFrom([0, 2.0, -22], 0.5, 6, 6.0, 46), 'farm', POLE9('gold'));
 S(R1 - 0.05, () => lookFrom([0, 2.6, -22], 0.3, -4, 5.5, 44), 'farm', POLE9('gold'));
 S(R2 - 0.05, () => lookFrom([0, 2.6, -22], -0.4, -2, 5.0, 44), 'farm', POLE9('pink'));
 S(R3 - 0.05, () => lookFrom([0, 2.6, -22], 0.05, -6, 4.6, 44), 'farm', POLE9('dusk'));
 S(T_STAYS - 0.05, (t) => lookFrom([0, 2.6, -22], 0.2, 4, 7 + (t - T_STAYS) * 0.4, 46), 'farm', POLE9('night'));
 // n149: but Grandad's running out of Ronaldo shirts; n150: last week he ran out completely
-S(N149 - 0.05, onA('farm', 'gBox9', N149, {dist: 2.6, off: 0.3, pitch: 14, fov: 42}), 'farm', BOX9);
+S(N149 - 0.05, onA('farm', 'gBox9', N149, {dist: 3.0, off: -0.6, pitch: 14, fov: 44}), 'farm', BOX9);
 // so he hung up the only shirt he had left
 S(T_ONLY - 0.05, (t) => lookFrom([0.4, 2.0, -22.6], 0.6, 6, 5.5, 46), 'farm', POLE9('dusk'));
 // n151: so if you ever drive down Mill Road at night, and the scarecrow in the field is wearing a Messi shirt
