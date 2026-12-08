@@ -345,7 +345,7 @@ const Pad: React.FC = () => (
 /** the shirt on top of the pole (before he pulls it on) */
 const TopShirt: React.FC<{t: number}> = ({t}) => (t >= T_HUNG && t < SHIRT_ON ? (
 	<group position={[0, BAR_Y + 0.3, SP[2] - 0.14]} rotation={[0, PI, 0]}>
-		<ClothSheet kind="ronaldo" s={0.78} />
+		<ClothSheet kind="ronaldo" s={0.95} />
 	</group>
 ) : null);
 const Ladder: React.FC<{t: number}> = ({t}) => (t < N137 ? <G id="wooden_ladder" p={LADDER} yaw={0} tilt={[0.28, 0]} s={0.62} /> : null);
@@ -517,7 +517,7 @@ const POLE9 = (tod: Tod, focus: V3 = POLE, area = 14, extra?: (t: number) => Rea
 const YARD9 = (focus: V3) => (t: number) => farm('day', focus, {area: 14, extra: (tt) => <><CrowsOn t={tt} id="doug9" n={5} from={0} /><CrowsOn t={tt} id="spdS9" from={0} /></>})(t);
 const SEPIA = -0.62;
 const memory = (cam: CamFn) => (t: number) =>
-	farm('gold', POLE, {area: 14, sat: SEPIA, hide: ['spdS9', 'leoF9', 'gGate9'], extra: (tt) => <><PhotoBorder cam={cam} t={tt} /><G id="scarecrow_deco" p={[POLE[0], 0, POLE[2]]} yaw={0} /><group position={[POLE[0] + 0.45, 1.55, POLE[2] + 0.42]} rotation={[0, 0.15, 0]}><ClothSheet kind="ronaldo" s={0.62} /></group></>})(t);
+	farm('gold', POLE, {area: 14, sat: SEPIA, hide: ['spdS9', 'leoF9', 'gGate9'], extra: (tt) => <><PhotoBorder cam={cam} t={tt} /><G id="scarecrow_deco" p={[POLE[0], 0, POLE[2]]} yaw={0} /><group position={[POLE[0] + 0.45, 1.55, POLE[2] + 0.42]} rotation={[0, 0.15, 0]}><ClothSheet kind="ronaldo" s={0.78} /></group></>})(t);
 const PORCH9 = (t: number) => {
 	const a = ALL.farm.gChair9;
 	const h = headOf(a, t);

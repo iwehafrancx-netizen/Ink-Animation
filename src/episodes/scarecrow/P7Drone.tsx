@@ -14,7 +14,7 @@ import {ARMS, CLING, PUSH} from './common';
 import {farm} from './scenes';
 import {HOUSE, LINE, MAZE_C, POLE, ROUND_WIN, SILO, BARN, COOP, FENCE_Z} from './World';
 import {Drone, GtaBox} from './props';
-import {G, Corn, Plant} from './Glb';
+import {G, Corn, Plant, RealShirt} from './Glb';
 import {CamFn} from '../../engine/roblox/Drone';
 import {Pose, STUD} from '../../engine/roblox/Rbx';
 
@@ -315,7 +315,23 @@ const IMAG = (tod: 'gold' | 'dusk', focus: V3) => (t: number) => farm(tod, focus
 const DAY7 = (focus: V3, area = 18) => (t: number) => farm('day', focus, {area})(t);
 const MID = (focus: V3) => (t: number) => farm('night', focus, {area: 16, extra: (tt) => <><GapCorn t={tt} />{tt >= T_CLIMB - 0.1 && tt < T_BACK && <Pole p={SP} yaw={0} h={STUD * 2.3 * 5} />}</>})(t);
 const PORCH7 = (tod: 'day' | 'gold') => (t: number) => farm(tod, [0, 0, HOUSE.z1 + 2], {area: 16, extra: (tt) => <><DroneNow t={tt} /><BoxDown t={tt} /><GapCorn t={tt} />{tt < G017 - 0.3 && <Newspaper t={tt} />}</>})(t);
-const SKY7 = (tod: 'gold' | 'pink', focus: V3, area = 24) => (t: number) => farm(tod, focus, {area, extra: (tt) => <><DroneNow t={tt} /><BoxDown t={tt} /><GapCorn t={tt} /></>})(t);
+/** Leo pulls the Ronaldo shirt off the line and up over his head (n100 'pulled') */
+const PullShirt: React.FC<{t: number}> = ({t}) => {
+	if (t < T_GRAB - 0.12 || t >= T_GRAB + 0.42) return null;
+	const a = ALL.farm.leoRun;
+	const s = stateOf(a, t);
+	const h = headOf(a, t, 0);
+	const k = Math.min(1, Math.max(0, (t - T_GRAB + 0.12) / 0.5));
+	const e = k * k * (3 - 2 * k);
+	const fwd = 0.42 - e * 0.32;
+	const y = LINE.h + 0.05 + e * (h[1] + 0.55 - LINE.h - 0.05);
+	return (
+		<group position={[h[0] + Math.sin(s.yaw) * fwd, y, h[2] + Math.cos(s.yaw) * fwd]} rotation={[-0.2 * e, s.yaw + PI, 0]}>
+			<RealShirt s={0.82} />
+		</group>
+	);
+};
+const SKY7 = (tod: 'gold' | 'pink', focus: V3, area = 24) => (t: number) => farm(tod, focus, {area, extra: (tt) => <><DroneNow t={tt} /><BoxDown t={tt} /><GapCorn t={tt} /><PullShirt t={tt} /></>})(t);
 
 const fixed = (pos: V3, look: V3 | ((t: number) => V3), fov = 46, slide: V3 = [0, 0, 0], t0 = 0): CamFn => (t) => {
 	const dt = t - t0;
@@ -403,7 +419,7 @@ S(N099 - 0.05, fixed([-14, 4.5, -15], [-100, 6, -110], 40, [0, 0.05, 0], N099), 
 S(T_FIVE - 0.05, onA('farm', 'leoRun', T_FIVE, {dist: 2.6, off: 0.3, pitch: 2, fov: 40}), 'farm', SKY7('pink', [-8, 0, -8]));
 // n100: so I ran; the shirt off the line over my head; it was getting cold; into the maze
 S(N100 - 0.05, (t) => { const h = headOf(ALL.farm.leoRun, t, -0.3); return lookFrom(h, PI - 0.9, 8, 4.5, 46); }, 'farm', SKY7('pink', [-9, 0, -8]));
-S(T_GRAB - 0.05, onA('farm', 'leoShirt', T_GRAB + 0.45, {dist: 2.8, yaw: PI - 0.7, pitch: 8, fov: 42}), 'farm', SKY7('pink', [-9, 0, -8]));
+S(T_GRAB - 0.05, onA('farm', 'leoShirt', T_GRAB + 0.45, {dist: 3.0, yaw: PI + 0.6, pitch: 8, fov: 44}), 'farm', SKY7('pink', [-9, 0, -8]));
 S(T_COLD - 0.05, (t) => { const h = headOf(ALL.farm.leoShirt, t, -0.3); return lookFrom(h, PI + 0.4, 8, 5.0, 46); }, 'farm', SKY7('pink', [-1, 0, -18]));
 S(T_INTO - 0.05, onP([0, 1.4, -34.5], PI + 0.05, 8, 8.5, T_INTO, {fov: 48, push: -0.3}), 'farm', SKY7('pink', [0, 0, -30]));
 // g018: Leo! Leo, come back! (Grandad at the gate)

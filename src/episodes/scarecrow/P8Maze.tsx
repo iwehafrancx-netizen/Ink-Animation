@@ -419,7 +419,7 @@ const Flag: React.FC<{t: number}> = ({t}) => {
 	const sw = Math.sin(t * 3.1) * 0.05;
 	return (
 		<group position={[h[0] + Math.sin(s.yaw) * back, y, h[2] + Math.cos(s.yaw) * back]} rotation={[sw, s.yaw + (up ? PI : 0), 0]}>
-			<ClothSheet kind="ronaldo" s={up ? 0.8 : 0.62} />
+			<ClothSheet kind="ronaldo" s={up ? 0.95 : 0.82} />
 		</group>
 	);
 };
@@ -623,7 +623,7 @@ S(N126 - 0.05, (t) => { const h = hd('spdRise8')(t); return {pos: [h[0] + 0.45, 
 S(T_PUPPY - 0.05, nearC(3.7, [-4.6, 1.9, -66.2], [-9.3, 1.5, -67.6], 40, [0, 0, -0.06], T_PUPPY), 'farm', MZ([-9, 0, -67], 10));
 // n127: so I took the shirt off, very slowly; held it over my head like a flag; and I walked
 S(N127 - 0.05, (t) => { const h = hd('leoD8', -0.15)(t); return {pos: [-4.6, 1.4, -69.0], near: 3.7, look: h, fov: 30}; }, 'farm', MZ([-9, 0, -67], 10));
-S(T_HELD - 0.05, nearC(3.7, [-4.6, 1.6, -69.4], [-9.3, 1.8, -67.4], 42, [0, 0, 0.06], T_HELD), 'farm', MZ([-9, 0, -67], 10));
+S(T_HELD - 0.05, nearC(1.9, [-9.85, 2.75, -71.3], [-9.2, 2.3, -67.6], 46, [0, 0.04, 0.05], T_HELD), 'farm', MZ([-9, 0, -67], 10));
 S(T_WALKED - 0.05, front('leoE8', {dist: 4.6, pitch: 20, off: 0.15, up: 0}), 'farm', MZ([-8.5, 0, -66], 10));
 // n128: IShowSpeed followed it; out of the dead end; left; right; past Gary, still standing in the path
 S(N128 - 0.05, (t) => lookFrom(hd('spdF8', -0.6)(t), yw('spdF8')(t) + 0.1, 16, 3.4, 48), 'farm', MZ([-8.5, 0, -65], 10));

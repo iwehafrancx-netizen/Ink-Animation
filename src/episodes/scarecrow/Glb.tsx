@@ -134,6 +134,8 @@ export const SPEC: Record<string, Spec> = {
 	vintage_oil_lamp: {h: 0.32, url: P('vintage_oil_lamp')},
 	wooden_barrels_01: {h: 1.0, url: P('wooden_barrels_01')},
 	CashRegister_01: {h: 0.35, url: P('CashRegister_01')},
+	// a real 3D T-shirt (Sketchfab CC-BY 'Shirt' by storyboardwithlee): Grandad's Ronaldo 7 shirt, washing
+	shirt: {h: 1},
 };
 
 interface Built {
@@ -395,4 +397,163 @@ export const plantGrid = (x0: number, x1: number, z0: number, z1: number, sp: nu
 			out.push({x: jx, z: jz, s: 0.85 + hash(i * 3.1 + seed) * 0.3, r: hash(i * 5.3 + seed) * PI * 2, lean: (hash(i * 7.7 + seed) - 0.5) * 0.12});
 		}
 	return out;
+};
+
+// ---------------------------------------------------------------- the real 3D shirt (Grandad's Ronaldo 7)
+type ShirtKind = 'ronaldo' | 'messi' | 'shirt';
+const SHIRT_GEO: {geo?: THREE.BufferGeometry} = {};
+/** the shirt mesh as one geometry, 1 m tall, top at y = 0, BACK facing +z, planar UVs; group 0 = back panel, 1 = front panel */
+const shirtGeo = () => {
+	if (SHIRT_GEO.geo) return SHIRT_GEO.geo;
+	const b = BUILT.get('shirt');
+	if (!b) return undefined;
+	b.root.updateMatrixWorld(true);
+	const parts: THREE.BufferGeometry[] = [];
+	b.root.traverse((o) => {
+		const m = o as THREE.Mesh;
+		if (!m.isMesh) return;
+		const g = (m.geometry.index ? m.geometry.toNonIndexed() : m.geometry.clone());
+		for (const k of Object.keys(g.attributes)) if (k !== 'position') g.deleteAttribute(k);
+		g.applyMatrix4(m.matrixWorld);
+		parts.push(g);
+	});
+	// merge + turn round (the model's front faces +z; we want the printed back towards +z like the old cloth sheet)
+	const pos: number[] = [];
+	for (const g of parts) pos.push(...Array.from(g.attributes.position.array as ArrayLike<number>));
+	const P = new Float32Array(pos);
+	for (let i = 0; i < P.length; i += 3) {
+		P[i] = -P[i];
+		P[i + 2] = -P[i + 2];
+	}
+	let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9, z0 = 1e9, z1 = -1e9;
+	for (let i = 0; i < P.length; i += 3) {
+		x0 = Math.min(x0, P[i]); x1 = Math.max(x1, P[i]);
+		y0 = Math.min(y0, P[i + 1]); y1 = Math.max(y1, P[i + 1]);
+		z0 = Math.min(z0, P[i + 2]); z1 = Math.max(z1, P[i + 2]);
+	}
+	const cx = (x0 + x1) / 2, cz = (z0 + z1) / 2, H = y1 - y0;
+	// sort triangles into back (+z normal) and front (-z normal) panels
+	const tri = P.length / 9;
+	const back: number[] = [], front: number[] = [];
+	const a = new THREE.Vector3(), bb = new THREE.Vector3(), c = new THREE.Vector3();
+	for (let t = 0; t < tri; t++) {
+		const o = t * 9;
+		a.set(P[o], P[o + 1], P[o + 2]); bb.set(P[o + 3], P[o + 4], P[o + 5]); c.set(P[o + 6], P[o + 7], P[o + 8]);
+		const n = bb.clone().sub(a).cross(c.clone().sub(a));
+		const mid = (a.z + bb.z + c.z) / 3;
+		// the tube's outer side: decide by which half of the shirt the triangle sits in (works for inner faces too)
+		(mid > cz ? back : front).push(t);
+		void n;
+	}
+	const order = [...back, ...front];
+	const out = new Float32Array(P.length);
+	const uv = new Float32Array((P.length / 3) * 2);
+	order.forEach((t, i) => {
+		for (let v = 0; v < 3; v++) {
+			const src = t * 9 + v * 3, dst = i * 9 + v * 3;
+			const x = (P[src] - cx) / H, y = (P[src + 1] - y1) / H, z = (P[src + 2] - cz) / H;
+			out[dst] = x; out[dst + 1] = y; out[dst + 2] = z;
+			const vi = (i * 3 + v) * 2;
+			uv[vi] = (P[src] - x0) / (x1 - x0);
+			uv[vi + 1] = (P[src + 1] - y0) / H;
+		}
+	});
+	const geo = new THREE.BufferGeometry();
+	geo.setAttribute('position', new THREE.BufferAttribute(out, 3));
+	geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+	geo.addGroup(0, back.length * 3, 0);
+	geo.addGroup(back.length * 3, front.length * 3, 1);
+	geo.computeVertexNormals();
+	SHIRT_GEO.geo = geo;
+	return geo;
+};
+const SHIRT_MATS = new Map<string, THREE.Material[]>();
+const shirtMats = (kind: ShirtKind) => {
+	let r = SHIRT_MATS.get(kind);
+	if (r) return r;
+	const make = (side: 'back' | 'front') => {
+		const c = document.createElement('canvas');
+		c.width = c.height = 512;
+		const g = c.getContext('2d')!;
+		const base = kind === 'shirt' ? '#4a6fa8' : '#f7f7f3';
+		g.fillStyle = base;
+		g.fillRect(0, 0, 512, 512);
+		// woven fabric noise
+		for (let i = 0; i < 2600; i++) {
+			g.fillStyle = `rgba(${i % 2 ? '0,0,0' : '255,255,255'},0.035)`;
+			g.fillRect((i * 97) % 512, (i * 211) % 512, 3, 1);
+		}
+		if (kind === 'shirt') {
+			g.fillStyle = 'rgba(230,232,240,0.45)';
+			for (let i = 0; i < 512; i += 46) {
+				g.fillRect(i, 0, 16, 512);
+				g.fillRect(0, i, 512, 16);
+			}
+		}
+		if (kind === 'messi') {
+			g.fillStyle = '#7cc0ea';
+			for (let x = 150; x < 380; x += 56) g.fillRect(x, 0, 28, 512);
+		}
+		const ink = kind === 'shirt' ? '#1d2c4a' : '#1c1e3e';
+		const gold = '#c4a046';
+		// sleeve cuffs + hem line + collar
+		g.fillStyle = ink;
+		g.fillRect(0, 0, 14, 512);
+		g.fillRect(498, 0, 14, 512);
+		g.fillRect(0, 498, 512, 14);
+		g.beginPath();
+		g.ellipse(256, 0, 78, side === 'front' ? 58 : 26, 0, 0, PI);
+		g.lineWidth = 12;
+		g.strokeStyle = ink;
+		g.stroke();
+		// canvas top = top of the shirt (CanvasTexture flipY)
+		g.save();
+		if (kind !== 'shirt') {
+			const name = kind === 'messi' ? 'MESSI' : 'RONALDO';
+			const num = kind === 'messi' ? '10' : '7';
+			g.textAlign = 'center';
+			g.textBaseline = 'middle';
+			g.lineJoin = 'round';
+			if (side === 'back') {
+				g.font = 'bold 50px "DejaVu Sans", Arial, sans-serif';
+				g.lineWidth = 5;
+				g.strokeStyle = gold;
+				g.strokeText(name, 256, 122);
+				g.fillStyle = ink;
+				g.fillText(name, 256, 122);
+				g.font = 'bold 230px "DejaVu Sans", Arial, sans-serif';
+				g.lineWidth = 9;
+				g.strokeText(num, 256, 285);
+				g.fillText(num, 256, 285);
+			} else {
+				// seen from the front the canvas is mirrored (planar UVs): mirror the drawing back
+				g.translate(512, 0);
+				g.scale(-1, 1);
+				const cx = 322, cy = 128, r = 26;
+				g.fillStyle = gold;
+				g.beginPath(); g.arc(cx, cy, r, 0, PI * 2); g.fill();
+				g.fillStyle = '#fafaf8';
+				g.beginPath(); g.arc(cx, cy, r - 6, 0, PI * 2); g.fill();
+				g.fillStyle = ink;
+				g.fillRect(cx - 12, cy - 3, 24, 6);
+				g.fillRect(cx - 3, cy - 14, 6, 28);
+				g.font = 'bold 64px "DejaVu Sans", Arial, sans-serif';
+				g.fillText(num, 190, 140);
+			}
+		}
+		g.restore();
+		const t = new THREE.CanvasTexture(c);
+		t.colorSpace = THREE.SRGBColorSpace;
+		t.anisotropy = 8;
+		return new THREE.MeshStandardMaterial({map: t, side: THREE.DoubleSide, roughness: 0.92});
+	};
+	r = [make('back'), make('front')];
+	SHIRT_MATS.set(kind, r);
+	return r;
+};
+/** the real 3D shirt, s metres tall, hanging down from y = 0, its printed BACK facing +z */
+export const RealShirt: React.FC<{kind?: ShirtKind; s?: number}> = ({kind = 'ronaldo', s = 0.8}) => {
+	const geo = shirtGeo();
+	if (!geo) return null;
+	return <mesh geometry={geo} material={shirtMats(kind)} scale={s} castShadow receiveShadow />;
 };

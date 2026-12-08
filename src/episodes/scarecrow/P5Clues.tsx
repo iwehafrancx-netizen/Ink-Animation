@@ -164,7 +164,7 @@ const HeldSheet: React.FC<{id: string; t: number; kind: 'ronaldo' | 'vest' | 've
 	const h = headOf(a, t, 0);
 	return (
 		<group position={[h[0] + Math.sin(s.yaw) * fwd, h[1] + up, h[2] + Math.cos(s.yaw) * fwd]} rotation={[-0.08, s.yaw, 0]}>
-			<ClothSheet kind={kind} s={0.62} />
+			<ClothSheet kind={kind} s={kind === "ronaldo" ? 0.82 : 0.62} />
 		</group>
 	);
 };
@@ -448,7 +448,7 @@ const ATTIC5 = (t: number) => {
 const SEPIA = -0.62;
 const photo = (focus: V3, cam: CamFn, extra?: (t: number) => React.ReactNode) => (t: number) =>
 	farm('gold', focus, {area: 16, sat: SEPIA, hide: [...VICTIMS.map((v) => v.id), 'dougCrow', 'spd5', 'leoAt5'], extra: (tt) => <><PhotoBorder cam={cam} t={tt} />{extra?.(tt)}</>})(t);
-const OLD_CROW = ({t}: {t: number}) => <><G id="scarecrow_deco" p={[POLE[0], 0, POLE[2]]} yaw={0} /><group position={[POLE[0] + 0.45, 1.55, POLE[2] + 0.42]} rotation={[0, 0.15, 0]}><ClothSheet kind="ronaldo" s={0.62} /></group></>;
+const OLD_CROW = ({t}: {t: number}) => <><G id="scarecrow_deco" p={[POLE[0], 0, POLE[2]]} yaw={0} /><group position={[POLE[0] + 0.45, 1.55, POLE[2] + 0.42]} rotation={[0, 0.15, 0]}><ClothSheet kind="ronaldo" s={0.78} /></group></>;
 const COOP_DAY = (t: number) => farm('day', [COOP[0] - 2, 0, COOP[2] + 1], {area: 14, hens: 0})(t);
 const KITCHEN5 = (t: number) => {
 	const a = ALL.farm.leoPhone;

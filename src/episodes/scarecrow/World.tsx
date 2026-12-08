@@ -9,7 +9,7 @@ import React, {useMemo} from 'react';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
 import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
-import {Corn, G, hash, Plant, plantGrid, tex, CAM} from './Glb';
+import {Corn, G, RealShirt, hash, Plant, plantGrid, tex, CAM} from './Glb';
 
 type V3 = [number, number, number];
 const PI = Math.PI;
@@ -719,9 +719,7 @@ export const Washing: React.FC<{t: number; items: LineItem[]; wind?: number; fli
 					const twist = Math.sin(t * 1.7 + i) * (0.05 + wind * 0.25);
 					return (
 						<group key={i} position={[x, L.h + 0.05 - sag, L.z]} rotation={[flap, twist, 0]}>
-							<mesh position={[0, -s / 2, 0]} material={clothTex(it.kind)} castShadow>
-								<planeGeometry args={[s, s, 1, 1]} />
-							</mesh>
+							<ClothSheet kind={it.kind} s={s} />
 							{[-0.3, 0.3].map((px) => (
 								<Box key={px} p={[px * s, 0, 0]} s={[0.025, 0.07, 0.02]} m={col('#c9a678', 0.8)} shadow={false} />
 							))}
@@ -733,11 +731,27 @@ export const Washing: React.FC<{t: number; items: LineItem[]; wind?: number; fli
 };
 export const LINE_X = (u: number) => LINE.x0 + u * (LINE.x1 - LINE.x0);
 /** one piece of washing as a flat sheet (metres), hanging down from its top edge: held in a hand, a photo, ... */
-export const ClothSheet: React.FC<{kind: Cloth; s?: number}> = ({kind, s = SIZE[kind]}) => (
-	<mesh position={[0, -s / 2, 0]} material={clothTex(kind)} castShadow>
-		<planeGeometry args={[s, s, 1, 1]} />
-	</mesh>
-);
+export const ClothSheet: React.FC<{kind: Cloth; s?: number}> = ({kind, s = SIZE[kind]}) =>
+	kind === 'ronaldo' || kind === 'messi' || kind === 'shirt' ? (
+		<RealShirt kind={kind} s={s} />
+	) : (
+		<mesh position={[0, -s / 2, 0]} material={clothTex(kind)} geometry={wavyPlane(s)} castShadow />
+	);
+/** a cloth sheet that is not perfectly flat: soft folds */
+const WAVY = new Map<number, THREE.BufferGeometry>();
+const wavyPlane = (s: number) => {
+	let g = WAVY.get(s);
+	if (g) return g;
+	g = new THREE.PlaneGeometry(s, s, 12, 12);
+	const p = g.attributes.position;
+	for (let i = 0; i < p.count; i++) {
+		const x = p.getX(i) / s, y = p.getY(i) / s;
+		p.setZ(i, (Math.sin(x * 11 + y * 2) * 0.018 + Math.sin(x * 5.3) * 0.02) * s * (0.6 + (0.5 - y) * 0.8));
+	}
+	g.computeVertexNormals();
+	WAVY.set(s, g);
+	return g;
+};
 
 // ---------------------------------------------------------------- maze + corn
 let MAZE_MASK: {w: number; h: number; d: Uint8ClampedArray} | null = null;

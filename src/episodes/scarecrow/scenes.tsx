@@ -47,7 +47,7 @@ export const washingAt = (t: number): LineItem[] => {
 	if (t >= T_SHIRTS) out.push({kind: 'shirt', u: 0.1});
 	if (t >= T_SOCKS) out.push({kind: 'socks', u: 0.24});
 	if (t >= T_GIANT) out.push({kind: 'pants', u: 0.36});
-	if (t >= T_HANG7 && t < T_GRAB && !(t >= T_OFF7 && t < T_ON7)) out.push({kind: 'ronaldo', u: 0.5});
+	if (t >= T_HANG7 && t < T_GRAB - 0.12 && !(t >= T_OFF7 && t < T_ON7)) out.push({kind: 'ronaldo', u: 0.5});
 	out.push({kind: 'towel', u: 0.64});
 	if (t >= T_VEST && t < LS('n089')) out.push({kind: t < T_VEST7 ? 'vest' : t < T_VESTR ? 'vest7' : 'vestR', u: 0.8});
 	return out;
