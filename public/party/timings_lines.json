@@ -1,0 +1,1496 @@
+{
+ "duration": 67.349,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, when you turn ten, you can only blow out nine candles.",
+   "start": 0.191,
+   "end": 3.242,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.191,
+     "end": 0.283
+    },
+    {
+     "text": "this",
+     "start": 0.29,
+     "end": 0.427
+    },
+    {
+     "text": "town,",
+     "start": 0.435,
+     "end": 0.725
+    },
+    {
+     "text": "when",
+     "start": 0.732,
+     "end": 0.816
+    },
+    {
+     "text": "you",
+     "start": 0.823,
+     "end": 0.884
+    },
+    {
+     "text": "turn",
+     "start": 0.891,
+     "end": 1.129
+    },
+    {
+     "text": "ten,",
+     "start": 1.137,
+     "end": 1.457
+    },
+    {
+     "text": "you",
+     "start": 1.624,
+     "end": 1.723
+    },
+    {
+     "text": "can",
+     "start": 1.731,
+     "end": 1.822
+    },
+    {
+     "text": "only",
+     "start": 1.83,
+     "end": 2.035
+    },
+    {
+     "text": "blow",
+     "start": 2.035,
+     "end": 2.234
+    },
+    {
+     "text": "out",
+     "start": 2.234,
+     "end": 2.432
+    },
+    {
+     "text": "nine",
+     "start": 2.432,
+     "end": 2.691
+    },
+    {
+     "text": "candles.",
+     "start": 2.698,
+     "end": 3.194
+    }
+   ]
+  },
+  {
+   "id": "n02",
+   "text": "You see, the tenth candle belongs to IShowSpeed. If you blow it out, he comes for his birthday present. And the present is you.",
+   "start": 3.41,
+   "end": 8.993,
+   "words": [
+    {
+     "text": "You",
+     "start": 3.428,
+     "end": 3.535
+    },
+    {
+     "text": "see,",
+     "start": 3.543,
+     "end": 3.749
+    },
+    {
+     "text": "the",
+     "start": 3.757,
+     "end": 3.826
+    },
+    {
+     "text": "tenth",
+     "start": 3.833,
+     "end": 4.071
+    },
+    {
+     "text": "candle",
+     "start": 4.071,
+     "end": 4.439
+    },
+    {
+     "text": "belongs",
+     "start": 4.439,
+     "end": 4.845
+    },
+    {
+     "text": "to",
+     "start": 4.853,
+     "end": 4.937
+    },
+    {
+     "text": "IShowSpeed.",
+     "start": 4.937,
+     "end": 5.934
+    },
+    {
+     "text": "If",
+     "start": 5.934,
+     "end": 6.027
+    },
+    {
+     "text": "you",
+     "start": 6.032,
+     "end": 6.111
+    },
+    {
+     "text": "blow",
+     "start": 6.118,
+     "end": 6.34
+    },
+    {
+     "text": "it",
+     "start": 6.348,
+     "end": 6.394
+    },
+    {
+     "text": "out,",
+     "start": 6.401,
+     "end": 6.586
+    },
+    {
+     "text": "he",
+     "start": 6.593,
+     "end": 6.677
+    },
+    {
+     "text": "comes",
+     "start": 6.685,
+     "end": 6.915
+    },
+    {
+     "text": "for",
+     "start": 6.923,
+     "end": 7.031
+    },
+    {
+     "text": "his",
+     "start": 7.037,
+     "end": 7.129
+    },
+    {
+     "text": "birthday",
+     "start": 7.138,
+     "end": 7.451
+    },
+    {
+     "text": "present.",
+     "start": 7.459,
+     "end": 7.835
+    },
+    {
+     "text": "And",
+     "start": 8.057,
+     "end": 8.157
+    },
+    {
+     "text": "the",
+     "start": 8.165,
+     "end": 8.211
+    },
+    {
+     "text": "present",
+     "start": 8.219,
+     "end": 8.557
+    },
+    {
+     "text": "is",
+     "start": 8.563,
+     "end": 8.731
+    },
+    {
+     "text": "you.",
+     "start": 8.74,
+     "end": 8.939
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "text": "Today is Leo's tenth birthday. Ten candles. Nine to blow out, and one to leave burning.",
+   "start": 9.162,
+   "end": 13.248,
+   "words": [
+    {
+     "text": "Today",
+     "start": 9.176,
+     "end": 9.458
+    },
+    {
+     "text": "is",
+     "start": 9.466,
+     "end": 9.573
+    },
+    {
+     "text": "Leo's",
+     "start": 9.58,
+     "end": 9.885
+    },
+    {
+     "text": "tenth",
+     "start": 9.893,
+     "end": 10.099
+    },
+    {
+     "text": "birthday.",
+     "start": 10.106,
+     "end": 10.532
+    },
+    {
+     "text": "Ten",
+     "start": 10.723,
+     "end": 10.906
+    },
+    {
+     "text": "candles.",
+     "start": 10.914,
+     "end": 11.408
+    },
+    {
+     "text": "Nine",
+     "start": 11.538,
+     "end": 11.812
+    },
+    {
+     "text": "to",
+     "start": 11.82,
+     "end": 11.889
+    },
+    {
+     "text": "blow",
+     "start": 11.896,
+     "end": 12.109
+    },
+    {
+     "text": "out,",
+     "start": 12.118,
+     "end": 12.315
+    },
+    {
+     "text": "and",
+     "start": 12.315,
+     "end": 12.406
+    },
+    {
+     "text": "one",
+     "start": 12.406,
+     "end": 12.559
+    },
+    {
+     "text": "to",
+     "start": 12.567,
+     "end": 12.635
+    },
+    {
+     "text": "leave",
+     "start": 12.642,
+     "end": 12.818
+    },
+    {
+     "text": "burning.",
+     "start": 12.825,
+     "end": 13.198
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "text": "Make a wish, sweetie! Just nine, okay?",
+   "start": 13.416,
+   "end": 15.499,
+   "words": [
+    {
+     "text": "Make",
+     "start": 13.439,
+     "end": 13.594
+    },
+    {
+     "text": "a",
+     "start": 13.604,
+     "end": 13.653
+    },
+    {
+     "text": "wish,",
+     "start": 13.641,
+     "end": 13.914
+    },
+    {
+     "text": "sweetie!",
+     "start": 13.924,
+     "end": 14.374
+    },
+    {
+     "text": "Just",
+     "start": 14.382,
+     "end": 14.646
+    },
+    {
+     "text": "nine,",
+     "start": 14.656,
+     "end": 14.978
+    },
+    {
+     "text": "okay?",
+     "start": 14.987,
+     "end": 15.425
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "text": "Leo took a deep breath, and very carefully blew out nine.",
+   "start": 15.717,
+   "end": 18.153,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 15.734,
+     "end": 15.95
+    },
+    {
+     "text": "took",
+     "start": 15.958,
+     "end": 16.1
+    },
+    {
+     "text": "a",
+     "start": 16.108,
+     "end": 16.146
+    },
+    {
+     "text": "deep",
+     "start": 16.137,
+     "end": 16.37
+    },
+    {
+     "text": "breath,",
+     "start": 16.377,
+     "end": 16.714
+    },
+    {
+     "text": "and",
+     "start": 16.721,
+     "end": 16.848
+    },
+    {
+     "text": "very",
+     "start": 16.856,
+     "end": 17.035
+    },
+    {
+     "text": "carefully",
+     "start": 17.042,
+     "end": 17.385
+    },
+    {
+     "text": "blew",
+     "start": 17.385,
+     "end": 17.621
+    },
+    {
+     "text": "out",
+     "start": 17.621,
+     "end": 17.859
+    },
+    {
+     "text": "nine.",
+     "start": 17.859,
+     "end": 18.096
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "text": "But his cousin Jax thinks the rule is for babies.",
+   "start": 18.322,
+   "end": 20.36,
+   "words": [
+    {
+     "text": "But",
+     "start": 18.338,
+     "end": 18.557
+    },
+    {
+     "text": "his",
+     "start": 18.557,
+     "end": 18.775
+    },
+    {
+     "text": "cousin",
+     "start": 18.775,
+     "end": 18.992
+    },
+    {
+     "text": "Jax",
+     "start": 18.992,
+     "end": 19.211
+    },
+    {
+     "text": "thinks",
+     "start": 19.211,
+     "end": 19.39
+    },
+    {
+     "text": "the",
+     "start": 19.396,
+     "end": 19.458
+    },
+    {
+     "text": "rule",
+     "start": 19.465,
+     "end": 19.713
+    },
+    {
+     "text": "is",
+     "start": 19.72,
+     "end": 19.802
+    },
+    {
+     "text": "for",
+     "start": 19.809,
+     "end": 19.891
+    },
+    {
+     "text": "babies.",
+     "start": 19.898,
+     "end": 20.31
+    }
+   ]
+  },
+  {
+   "id": "j01",
+   "text": "Ten years old and still scared of a candle? Watch this.",
+   "start": 20.529,
+   "end": 23.28,
+   "words": [
+    {
+     "text": "Ten",
+     "start": 20.545,
+     "end": 20.708
+    },
+    {
+     "text": "years",
+     "start": 20.716,
+     "end": 20.912
+    },
+    {
+     "text": "old",
+     "start": 20.921,
+     "end": 21.185
+    },
+    {
+     "text": "and",
+     "start": 21.192,
+     "end": 21.305
+    },
+    {
+     "text": "still",
+     "start": 21.313,
+     "end": 21.517
+    },
+    {
+     "text": "scared",
+     "start": 21.527,
+     "end": 21.825
+    },
+    {
+     "text": "of",
+     "start": 21.834,
+     "end": 21.902
+    },
+    {
+     "text": "a",
+     "start": 21.91,
+     "end": 21.953
+    },
+    {
+     "text": "candle?",
+     "start": 21.935,
+     "end": 22.43
+    },
+    {
+     "text": "Watch",
+     "start": 22.584,
+     "end": 22.926
+    },
+    {
+     "text": "this.",
+     "start": 22.934,
+     "end": 23.215
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "text": "And he blew out the tenth one.",
+   "start": 23.469,
+   "end": 24.515,
+   "words": [
+    {
+     "text": "And",
+     "start": 23.486,
+     "end": 23.552
+    },
+    {
+     "text": "he",
+     "start": 23.56,
+     "end": 23.609
+    },
+    {
+     "text": "blew",
+     "start": 23.614,
+     "end": 23.736
+    },
+    {
+     "text": "out",
+     "start": 23.742,
+     "end": 23.833
+    },
+    {
+     "text": "the",
+     "start": 23.84,
+     "end": 23.882
+    },
+    {
+     "text": "tenth",
+     "start": 23.888,
+     "end": 24.058
+    },
+    {
+     "text": "one.",
+     "start": 24.058,
+     "end": 24.46
+    }
+   ]
+  },
+  {
+   "id": "n07",
+   "text": "The lights went out. Then someone knocked on the front door. Three times.",
+   "start": 24.681,
+   "end": 27.548,
+   "words": [
+    {
+     "text": "The",
+     "start": 24.699,
+     "end": 24.745
+    },
+    {
+     "text": "lights",
+     "start": 24.752,
+     "end": 25.032
+    },
+    {
+     "text": "went",
+     "start": 25.039,
+     "end": 25.161
+    },
+    {
+     "text": "out.",
+     "start": 25.168,
+     "end": 25.41
+    },
+    {
+     "text": "Then",
+     "start": 25.516,
+     "end": 25.644
+    },
+    {
+     "text": "someone",
+     "start": 25.652,
+     "end": 25.916
+    },
+    {
+     "text": "knocked",
+     "start": 25.923,
+     "end": 26.173
+    },
+    {
+     "text": "on",
+     "start": 26.181,
+     "end": 26.256
+    },
+    {
+     "text": "the",
+     "start": 26.264,
+     "end": 26.302
+    },
+    {
+     "text": "front",
+     "start": 26.309,
+     "end": 26.521
+    },
+    {
+     "text": "door.",
+     "start": 26.529,
+     "end": 26.71
+    },
+    {
+     "text": "Three",
+     "start": 26.777,
+     "end": 26.997
+    },
+    {
+     "text": "times.",
+     "start": 27.004,
+     "end": 27.496
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "text": "The door slowly opened, and there he was.",
+   "start": 27.716,
+   "end": 29.539,
+   "words": [
+    {
+     "text": "The",
+     "start": 27.732,
+     "end": 27.784
+    },
+    {
+     "text": "door",
+     "start": 27.792,
+     "end": 27.972
+    },
+    {
+     "text": "slowly",
+     "start": 27.979,
+     "end": 28.302
+    },
+    {
+     "text": "opened,",
+     "start": 28.31,
+     "end": 28.686
+    },
+    {
+     "text": "and",
+     "start": 28.774,
+     "end": 28.888
+    },
+    {
+     "text": "there",
+     "start": 28.895,
+     "end": 29.022
+    },
+    {
+     "text": "he",
+     "start": 29.03,
+     "end": 29.121
+    },
+    {
+     "text": "was.",
+     "start": 29.128,
+     "end": 29.488
+    }
+   ]
+  },
+  {
+   "id": "n09",
+   "text": "IShowSpeed. Twice as tall as Leo's dad, crawling on all fours. His mouth was torn all the way to his ears, full of sharp teeth, and his eyes were glowing red.",
+   "start": 29.706,
+   "end": 37.531,
+   "words": [
+    {
+     "text": "IShowSpeed.",
+     "start": 29.724,
+     "end": 30.668
+    },
+    {
+     "text": "Twice",
+     "start": 30.668,
+     "end": 30.928
+    },
+    {
+     "text": "as",
+     "start": 30.935,
+     "end": 31.032
+    },
+    {
+     "text": "tall",
+     "start": 31.04,
+     "end": 31.27
+    },
+    {
+     "text": "as",
+     "start": 31.279,
+     "end": 31.352
+    },
+    {
+     "text": "Leo's",
+     "start": 31.36,
+     "end": 31.665
+    },
+    {
+     "text": "dad,",
+     "start": 31.672,
+     "end": 31.994
+    },
+    {
+     "text": "crawling",
+     "start": 31.999,
+     "end": 32.38
+    },
+    {
+     "text": "on",
+     "start": 32.387,
+     "end": 32.461
+    },
+    {
+     "text": "all",
+     "start": 32.468,
+     "end": 32.61
+    },
+    {
+     "text": "fours.",
+     "start": 32.617,
+     "end": 33.102
+    },
+    {
+     "text": "His",
+     "start": 33.451,
+     "end": 33.57
+    },
+    {
+     "text": "mouth",
+     "start": 33.577,
+     "end": 33.853
+    },
+    {
+     "text": "was",
+     "start": 33.861,
+     "end": 33.988
+    },
+    {
+     "text": "torn",
+     "start": 33.993,
+     "end": 34.27
+    },
+    {
+     "text": "all",
+     "start": 34.277,
+     "end": 34.426
+    },
+    {
+     "text": "the",
+     "start": 34.433,
+     "end": 34.478
+    },
+    {
+     "text": "way",
+     "start": 34.486,
+     "end": 34.641
+    },
+    {
+     "text": "to",
+     "start": 34.649,
+     "end": 34.768
+    },
+    {
+     "text": "his",
+     "start": 34.775,
+     "end": 34.865
+    },
+    {
+     "text": "ears,",
+     "start": 34.872,
+     "end": 35.252
+    },
+    {
+     "text": "full",
+     "start": 35.259,
+     "end": 35.483
+    },
+    {
+     "text": "of",
+     "start": 35.49,
+     "end": 35.535
+    },
+    {
+     "text": "sharp",
+     "start": 35.543,
+     "end": 35.877
+    },
+    {
+     "text": "teeth,",
+     "start": 35.885,
+     "end": 36.153
+    },
+    {
+     "text": "and",
+     "start": 36.264,
+     "end": 36.367
+    },
+    {
+     "text": "his",
+     "start": 36.375,
+     "end": 36.502
+    },
+    {
+     "text": "eyes",
+     "start": 36.51,
+     "end": 36.815
+    },
+    {
+     "text": "were",
+     "start": 36.821,
+     "end": 36.889
+    },
+    {
+     "text": "glowing",
+     "start": 36.897,
+     "end": 37.209
+    },
+    {
+     "text": "red.",
+     "start": 37.216,
+     "end": 37.484
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "text": "Who blew out my candle?",
+   "start": 37.7,
+   "end": 38.84,
+   "words": [
+    {
+     "text": "Who",
+     "start": 37.734,
+     "end": 37.902
+    },
+    {
+     "text": "blew",
+     "start": 37.902,
+     "end": 38.07
+    },
+    {
+     "text": "out",
+     "start": 38.07,
+     "end": 38.238
+    },
+    {
+     "text": "my",
+     "start": 38.238,
+     "end": 38.332
+    },
+    {
+     "text": "candle?",
+     "start": 38.332,
+     "end": 38.764
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "text": "Jax pointed straight at Leo.",
+   "start": 39.056,
+   "end": 40.281,
+   "words": [
+    {
+     "text": "Jax",
+     "start": 39.073,
+     "end": 39.451
+    },
+    {
+     "text": "pointed",
+     "start": 39.451,
+     "end": 39.675
+    },
+    {
+     "text": "straight",
+     "start": 39.682,
+     "end": 39.861
+    },
+    {
+     "text": "at",
+     "start": 39.868,
+     "end": 39.914
+    },
+    {
+     "text": "Leo.",
+     "start": 39.919,
+     "end": 40.227
+    }
+   ]
+  },
+  {
+   "id": "j02",
+   "text": "It was him! It's his birthday!",
+   "start": 40.448,
+   "end": 42.103,
+   "words": [
+    {
+     "text": "It",
+     "start": 40.468,
+     "end": 40.517
+    },
+    {
+     "text": "was",
+     "start": 40.524,
+     "end": 40.671
+    },
+    {
+     "text": "him!",
+     "start": 40.671,
+     "end": 41.01
+    },
+    {
+     "text": "It's",
+     "start": 41.01,
+     "end": 41.158
+    },
+    {
+     "text": "his",
+     "start": 41.164,
+     "end": 41.303
+    },
+    {
+     "text": "birthday!",
+     "start": 41.309,
+     "end": 41.755
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "text": "IShowSpeed crawled closer. Leo's knees were shaking. But then, he had an idea.",
+   "start": 42.29,
+   "end": 46.093,
+   "words": [
+    {
+     "text": "IShowSpeed",
+     "start": 42.29,
+     "end": 42.771
+    },
+    {
+     "text": "crawled",
+     "start": 42.771,
+     "end": 43.015
+    },
+    {
+     "text": "closer.",
+     "start": 43.024,
+     "end": 43.459
+    },
+    {
+     "text": "Leo's",
+     "start": 43.633,
+     "end": 43.91
+    },
+    {
+     "text": "knees",
+     "start": 43.919,
+     "end": 44.124
+    },
+    {
+     "text": "were",
+     "start": 44.132,
+     "end": 44.195
+    },
+    {
+     "text": "shaking.",
+     "start": 44.204,
+     "end": 44.654
+    },
+    {
+     "text": "But",
+     "start": 44.78,
+     "end": 44.9
+    },
+    {
+     "text": "then,",
+     "start": 44.907,
+     "end": 45.2
+    },
+    {
+     "text": "he",
+     "start": 45.208,
+     "end": 45.343
+    },
+    {
+     "text": "had",
+     "start": 45.351,
+     "end": 45.485
+    },
+    {
+     "text": "an",
+     "start": 45.493,
+     "end": 45.557
+    },
+    {
+     "text": "idea.",
+     "start": 45.564,
+     "end": 46.038
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "text": "He lit the tenth candle again, held up the cake, and started to sing.",
+   "start": 46.262,
+   "end": 48.952,
+   "words": [
+    {
+     "text": "He",
+     "start": 46.29,
+     "end": 46.351
+    },
+    {
+     "text": "lit",
+     "start": 46.351,
+     "end": 46.5
+    },
+    {
+     "text": "the",
+     "start": 46.5,
+     "end": 46.552
+    },
+    {
+     "text": "tenth",
+     "start": 46.56,
+     "end": 46.778
+    },
+    {
+     "text": "candle",
+     "start": 46.778,
+     "end": 47.1
+    },
+    {
+     "text": "again,",
+     "start": 47.1,
+     "end": 47.416
+    },
+    {
+     "text": "held",
+     "start": 47.475,
+     "end": 47.67
+    },
+    {
+     "text": "up",
+     "start": 47.678,
+     "end": 47.767
+    },
+    {
+     "text": "the",
+     "start": 47.774,
+     "end": 47.835
+    },
+    {
+     "text": "cake,",
+     "start": 47.843,
+     "end": 48.143
+    },
+    {
+     "text": "and",
+     "start": 48.15,
+     "end": 48.225
+    },
+    {
+     "text": "started",
+     "start": 48.225,
+     "end": 48.488
+    },
+    {
+     "text": "to",
+     "start": 48.488,
+     "end": 48.54
+    },
+    {
+     "text": "sing.",
+     "start": 48.547,
+     "end": 48.893
+    }
+   ]
+  },
+  {
+   "id": "l01",
+   "text": "Happy birthday, dear IShowSpeed!",
+   "start": 49.12,
+   "end": 50.55,
+   "words": [
+    {
+     "text": "Happy",
+     "start": 49.138,
+     "end": 49.31
+    },
+    {
+     "text": "birthday,",
+     "start": 49.316,
+     "end": 49.639
+    },
+    {
+     "text": "dear",
+     "start": 49.646,
+     "end": 49.788
+    },
+    {
+     "text": "IShowSpeed!",
+     "start": 49.788,
+     "end": 50.501
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "text": "IShowSpeed froze. Nobody had ever sung for him before. He leaned down, and blew out his own candle.",
+   "start": 50.717,
+   "end": 55.315,
+   "words": [
+    {
+     "text": "IShowSpeed",
+     "start": 50.733,
+     "end": 51.469
+    },
+    {
+     "text": "froze.",
+     "start": 51.469,
+     "end": 51.957
+    },
+    {
+     "text": "Nobody",
+     "start": 51.994,
+     "end": 52.326
+    },
+    {
+     "text": "had",
+     "start": 52.335,
+     "end": 52.407
+    },
+    {
+     "text": "ever",
+     "start": 52.415,
+     "end": 52.577
+    },
+    {
+     "text": "sung",
+     "start": 52.585,
+     "end": 52.785
+    },
+    {
+     "text": "for",
+     "start": 52.792,
+     "end": 52.896
+    },
+    {
+     "text": "him",
+     "start": 52.903,
+     "end": 53.029
+    },
+    {
+     "text": "before.",
+     "start": 53.037,
+     "end": 53.443
+    },
+    {
+     "text": "He",
+     "start": 53.709,
+     "end": 53.79
+    },
+    {
+     "text": "leaned",
+     "start": 53.798,
+     "end": 53.982
+    },
+    {
+     "text": "down,",
+     "start": 53.99,
+     "end": 54.265
+    },
+    {
+     "text": "and",
+     "start": 54.27,
+     "end": 54.352
+    },
+    {
+     "text": "blew",
+     "start": 54.36,
+     "end": 54.538
+    },
+    {
+     "text": "out",
+     "start": 54.544,
+     "end": 54.655
+    },
+    {
+     "text": "his",
+     "start": 54.663,
+     "end": 54.766
+    },
+    {
+     "text": "own",
+     "start": 54.773,
+     "end": 54.907
+    },
+    {
+     "text": "candle.",
+     "start": 54.914,
+     "end": 55.27
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "text": "Siuuu!",
+   "start": 55.484,
+   "end": 56.019,
+   "words": [
+    {
+     "text": "Siuuu!",
+     "start": 55.51,
+     "end": 55.947
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "text": "Then he turned to Jax. Because the rule is the rule. Whoever blows out the tenth candle is the present.",
+   "start": 56.233,
+   "end": 60.669,
+   "words": [
+    {
+     "text": "Then",
+     "start": 56.256,
+     "end": 56.37
+    },
+    {
+     "text": "he",
+     "start": 56.377,
+     "end": 56.453
+    },
+    {
+     "text": "turned",
+     "start": 56.461,
+     "end": 56.719
+    },
+    {
+     "text": "to",
+     "start": 56.728,
+     "end": 56.787
+    },
+    {
+     "text": "Jax.",
+     "start": 56.787,
+     "end": 57.319
+    },
+    {
+     "text": "Because",
+     "start": 57.319,
+     "end": 57.578
+    },
+    {
+     "text": "the",
+     "start": 57.585,
+     "end": 57.645
+    },
+    {
+     "text": "rule",
+     "start": 57.652,
+     "end": 57.98
+    },
+    {
+     "text": "is",
+     "start": 57.988,
+     "end": 58.093
+    },
+    {
+     "text": "the",
+     "start": 58.101,
+     "end": 58.155
+    },
+    {
+     "text": "rule.",
+     "start": 58.162,
+     "end": 58.52
+    },
+    {
+     "text": "Whoever",
+     "start": 58.739,
+     "end": 58.983
+    },
+    {
+     "text": "blows",
+     "start": 58.99,
+     "end": 59.264
+    },
+    {
+     "text": "out",
+     "start": 59.271,
+     "end": 59.385
+    },
+    {
+     "text": "the",
+     "start": 59.394,
+     "end": 59.453
+    },
+    {
+     "text": "tenth",
+     "start": 59.461,
+     "end": 59.689
+    },
+    {
+     "text": "candle",
+     "start": 59.697,
+     "end": 60.061
+    },
+    {
+     "text": "is",
+     "start": 60.069,
+     "end": 60.175
+    },
+    {
+     "text": "the",
+     "start": 60.182,
+     "end": 60.236
+    },
+    {
+     "text": "present.",
+     "start": 60.243,
+     "end": 60.624
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "text": "Jax was never seen again. And now, every year, Leo leaves one slice of cake by the front door.",
+   "start": 60.838,
+   "end": 65.248,
+   "words": [
+    {
+     "text": "Jax",
+     "start": 60.863,
+     "end": 61.363
+    },
+    {
+     "text": "was",
+     "start": 61.363,
+     "end": 61.465
+    },
+    {
+     "text": "never",
+     "start": 61.473,
+     "end": 61.669
+    },
+    {
+     "text": "seen",
+     "start": 61.676,
+     "end": 61.901
+    },
+    {
+     "text": "again.",
+     "start": 61.908,
+     "end": 62.207
+    },
+    {
+     "text": "And",
+     "start": 62.454,
+     "end": 62.555
+    },
+    {
+     "text": "now,",
+     "start": 62.562,
+     "end": 62.861
+    },
+    {
+     "text": "every",
+     "start": 62.868,
+     "end": 63.108
+    },
+    {
+     "text": "year,",
+     "start": 63.115,
+     "end": 63.318
+    },
+    {
+     "text": "Leo",
+     "start": 63.325,
+     "end": 63.559
+    },
+    {
+     "text": "leaves",
+     "start": 63.566,
+     "end": 63.819
+    },
+    {
+     "text": "one",
+     "start": 63.827,
+     "end": 63.994
+    },
+    {
+     "text": "slice",
+     "start": 64.001,
+     "end": 64.227
+    },
+    {
+     "text": "of",
+     "start": 64.234,
+     "end": 64.285
+    },
+    {
+     "text": "cake",
+     "start": 64.292,
+     "end": 64.524
+    },
+    {
+     "text": "by",
+     "start": 64.531,
+     "end": 64.648
+    },
+    {
+     "text": "the",
+     "start": 64.655,
+     "end": 64.705
+    },
+    {
+     "text": "front",
+     "start": 64.713,
+     "end": 64.909
+    },
+    {
+     "text": "door.",
+     "start": 64.917,
+     "end": 65.192
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "text": "Because IShowSpeed never misses a birthday.",
+   "start": 65.417,
+   "end": 67.182,
+   "words": [
+    {
+     "text": "Because",
+     "start": 65.431,
+     "end": 65.598
+    },
+    {
+     "text": "IShowSpeed",
+     "start": 65.598,
+     "end": 66.217
+    },
+    {
+     "text": "never",
+     "start": 66.217,
+     "end": 66.405
+    },
+    {
+     "text": "misses",
+     "start": 66.412,
+     "end": 66.646
+    },
+    {
+     "text": "a",
+     "start": 66.654,
+     "end": 66.693
+    },
+    {
+     "text": "birthday.",
+     "start": 66.684,
+     "end": 67.152
+    }
+   ]
+  }
+ ]
+}
