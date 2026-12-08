@@ -33,6 +33,7 @@ import {Cards2, CARDS2_FPS, CARDS2_FRAMES} from './episodes/cards2/Cards2';
 import {Funk, FUNK_FPS, FUNK_FRAMES} from './episodes/funk/Funk';
 import {FreePeriod, FREE_FPS, FREE_FRAMES} from './episodes/freeperiod/Free';
 import {SpeedShort, SPEED_FPS, SPEED_FRAMES} from './episodes/speed/Speed';
+import {PartyShort, PARTY_FPS, PARTY_FRAMES} from './episodes/party/Party';
 import {Days7, D7_FPS, D7_FRAMES} from './episodes/days7/Days7';
 import {ScModelTest, SC_TEST_FRAMES} from './episodes/scarecrow/ModelTest';
 import {Scarecrow, SC_FPS, SC_FRAMES} from './episodes/scarecrow/Scarecrow';
@@ -79,6 +80,7 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="ScModelTest" component={ScModelTest} durationInFrames={SC_TEST_FRAMES} fps={30} width={1600} height={500} />
 			<Composition id="Scarecrow" component={Scarecrow} durationInFrames={SC_FRAMES} fps={SC_FPS} width={1280} height={720} />
 			<Composition id="SpeedShort" component={SpeedShort} durationInFrames={SPEED_FRAMES} fps={SPEED_FPS} width={1080} height={1920} />
+			<Composition id="PartyShort" component={PartyShort} durationInFrames={PARTY_FRAMES} fps={PARTY_FPS} width={1080} height={1920} />
 		<Composition id="RbTest" component={RbTest} durationInFrames={RBTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="RbTest2" component={RbTest2} durationInFrames={RBTEST2_FRAMES} fps={30} width={1080} height={1920} />
 	<Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1080} height={1920} />

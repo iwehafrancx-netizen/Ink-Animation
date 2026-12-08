@@ -1,0 +1,183 @@
+{
+ "title": "IShowSpeed Crashes Your Birthday Party",
+ "voice": "am_adam+am_puck",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, when you turn ten, you can only blow out nine candles.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n02",
+   "text": "You see, the tenth candle belongs to IShowSpeed. If you blow it out, he comes for his birthday present. And the present is you.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n03",
+   "text": "Today is Leo's tenth birthday. Ten candles. Nine to blow out, and one to leave burning.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "m01",
+   "text": "Make a wish, sweetie! Just nine, okay?",
+   "voice": "af_nova",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "M"
+  },
+  {
+   "id": "n04",
+   "text": "Leo took a deep breath, and very carefully blew out nine.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n05",
+   "text": "But his cousin Jax thinks the rule is for babies.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "j01",
+   "text": "Ten years old and still scared of a candle? Watch this.",
+   "voice": "am_echo",
+   "speed": 1.05,
+   "pause": 0.22,
+   "speaker": "J"
+  },
+  {
+   "id": "n06",
+   "text": "And he blew out the tenth one.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n07",
+   "text": "The lights went out. Then someone knocked on the front door. Three times.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n08",
+   "text": "The door slowly opened, and there he was.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n09",
+   "text": "IShowSpeed. Twice as tall as Leo's dad, crawling on all fours. His mouth was torn all the way to his ears, full of sharp teeth, and his eyes were glowing red.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s01",
+   "text": "Who blew out my candle?",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "S"
+  },
+  {
+   "id": "n10",
+   "text": "Jax pointed straight at Leo.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "j02",
+   "text": "It was him! It's his birthday!",
+   "voice": "am_echo",
+   "speed": 1.05,
+   "pause": 0.22,
+   "speaker": "J"
+  },
+  {
+   "id": "n11",
+   "text": "IShowSpeed crawled closer. Leo's knees were shaking. But then, he had an idea.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n12",
+   "text": "He lit the tenth candle again, held up the cake, and started to sing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l01",
+   "text": "Happy birthday, dear IShowSpeed!",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "n13",
+   "text": "IShowSpeed froze. Nobody had ever sung for him before. He leaned down, and blew out his own candle.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s02",
+   "text": "Siuuu!",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "S"
+  },
+  {
+   "id": "n14",
+   "text": "Then he turned to Jax. Because the rule is the rule. Whoever blows out the tenth candle is the present.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n15",
+   "text": "Jax was never seen again. And now, every year, Leo leaves one slice of cake by the front door.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n16",
+   "text": "Because IShowSpeed never misses a birthday.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  }
+ ]
+}
