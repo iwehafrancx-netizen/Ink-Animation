@@ -368,7 +368,7 @@ S(L001 - 0.05, onA('town', 'leoStop', L001, {dist: 2.8, off: 0.35, fov: 42}), 't
 S(N010 - 0.05, onP([BUS_STOP[0] - 3, 1.2, 2.5], -0.55, 6, 9.5, N010, {fov: 48, drift: -0.03}), 'town', TOWN());
 S(T_GRANDAD - 0.05, (t) => {
 	const p = driveAt(TRT, t).p;
-	return lookFrom([p[0] + 1.4, 1.5, p[2]], 1.15 - (t - T_GRANDAD) * 0.12, 6, 7.0, 46);
+	return lookFrom([p[0] + 1.4, 1.5, p[2]], 0.55 - (t - T_GRANDAD) * 0.12, 6, 7.0, 46);
 }, 'town', TOWN());
 // n011: everywhere on his tractor: waving at the bus stop, the shop, the doctor, the church, the toilet
 S(N011 - 0.05, onA('town', 'gTown', N011, {dist: 4.2, off: 0.5, pitch: 6, fov: 44}), 'town', TOWN());
@@ -376,7 +376,7 @@ S(T_SHOPS - 0.05, onP([0.5, 1.8, -5], 0.45, 6, 11, T_SHOPS, {fov: 48, drift: 0.0
 S(T_DOCTOR - 0.05, onP([DOCTOR[0] + 0.5, 1.8, -5.5], -0.4, 6, 12, T_DOCTOR, {fov: 48, drift: -0.05}), 'town', TOWN('doctor'));
 S(T_CHURCH - 0.05, onP([CHURCH[0] + 1, 3.0, -7], 0.35, 4, 16, T_CHURCH, {fov: 50, drift: 0.05}), 'town', TOWN('church'));
 S(T_TOILET - 0.05, onP([OUTHOUSE[0] - 1.2, 1.4, OUTHOUSE[2] + 1.0], 1.15, 8, 10, T_TOILET, {fov: 48, push: -0.6}), 'farm', TOILET);
-S(T_PARKS - 0.05, onP([OUTHOUSE[0] - 1.6, 1.6, OUTHOUSE[2] + 1.4], 1.6, 4, 4.8, T_PARKS, {fov: 42, drift: 0.06}), 'farm', TOILET);
+S(T_PARKS - 0.05, onP([OUTHOUSE[0] - 3.2, 1.5, OUTHOUSE[2] + 1.4], 1.6, 8, 8.5, T_PARKS, {fov: 44, drift: 0.06}), 'farm', TOILET);
 // g001: hop on, Leo
 S(G001 - 0.05, onA('town', 'gTown', G001, {dist: 3.4, off: 0.9, pitch: 0, fov: 42}), 'town', TOWN());
 S(T_HOLD - 0.05, onTwo('town', 'gTown', 'leoTown', T_HOLD, {dist: 4.4, fov: 46, side: -1}), 'town', TOWN());
@@ -392,15 +392,15 @@ S(T_THIS - 0.05, drone([st(T_THIS - 0.05, [MAZE_C[0], 0, MAZE_C[2]], 0.0, 70, 70
 // g002: planes to Vice City (front of the tractor, moving)
 S(G002 - 0.05, run('farm', 'gRide', {off: 0.45, dist: 5.2, pitch: 4, fov: 46, up: -0.5}), 'farm', RIDE());
 // n014: Leo looks up; the plane; the pilot waves (wings rock)
-S(N014 - 0.05, onA('farm', 'leoRide', N014, {dist: 2.8, off: -0.6, pitch: -12, fov: 42, up: 0.1}), 'farm', PLANE_SC);
+S(N014 - 0.05, onA('farm', 'leoRide', N014, {dist: 2.8, off: -1.0, pitch: -8, fov: 44, up: 0.1}), 'farm', PLANE_SC);
 S(T_PLANE - 0.05, lookAtFn([TRACK_X - 6, 1.6, FZ + 0.5], (t) => planeAt(t), 30), 'farm', PLANE_SC);
 // n015: stop at the fence, point into the corn
 S(N015 - 0.05, onP([STOP_X + 6, 1.4, FZ], 1.25, 6, 9, N015, {fov: 48, drift: 0.04}), 'farm', RIDE());
-S(T_POINT - 0.05, drone([st(T_POINT - 0.05, [STOP_X - 0.6, 2.0, FZ - 1.6], 0.55, 8, 4.0, {fov: 50}), st(G003 - 0.1, [STOP_X - 1.2, 2.2, FZ - 5], 0.4, 6, 7, {fov: 50, fly: 0.4})]), 'farm', RIDE());
+S(T_POINT - 0.05, drone([st(T_POINT - 0.05, [STOP_X - 0.6, 2.0, FZ - 1.6], 0.55, 18, 5.0, {fov: 50}), st(G003 - 0.1, [STOP_X - 1.2, 2.2, FZ - 5], 0.4, 6, 7, {fov: 50, fly: 0.4})]), 'farm', RIDE());
 // g003: "and that's IShowSpeed" -> him on the pole; the rules
-S(G003 - 0.05, onA('farm', 'gRide', G003, {dist: 3.0, off: -1.4, pitch: 2, fov: 42}), 'farm', RIDE());
+S(G003 - 0.05, onA('farm', 'gRide', G003, {dist: 3.2, off: -0.2, pitch: 10, fov: 42}), 'farm', RIDE());
 S(T_ISS - 0.05, onP([SP[0], 3.0, SP[2]], 0.05, -2, 8.5, T_ISS, {fov: 40, push: -0.8}), 'farm', FIELD());
-S(T_DONT - 0.05, onA('farm', 'gRide', T_DONT, {dist: 2.6, off: -1.45, pitch: 0, fov: 40, push: -0.05}), 'farm', RIDE());
+S(T_DONT - 0.05, onA('farm', 'gRide', T_DONT, {dist: 3.0, off: -0.2, pitch: 9, fov: 40, push: -0.05}), 'farm', RIDE());
 S(T_SUN - 0.05, onA('farm', 'leoRide', T_SUN, {dist: 2.8, off: -1.0, pitch: 2, fov: 42}), 'farm', RIDE());
 // n016: by daylight: normal scarecrow, a bit too tall, hat low, crow on the shoulder pecking straw
 S(N016 - 0.05, onP([SP[0], 2.6, SP[2]], -0.2, 4, 7.5, N016, {fov: 44, drift: 0.05}), 'farm', FIELD({crow: true}));
@@ -408,9 +408,9 @@ S(T_TALL - 0.05, onP([SP[0], 1.8, SP[2]], 0.35, -22, 5.2, T_TALL, {fov: 48, drif
 S(T_HAT - 0.05, onA('farm', 'spdD', T_HAT, {dist: 3.2, off: 0.15, pitch: -8, up: 0.05, fov: 36, push: -0.1}), 'farm', FIELD({crow: true}));
 S(T_CROW - 0.05, (t) => lookFrom(H('farm', 'spdD', -0.3)(t).map((v, i) => v + (i === 0 ? 0.8 : 0)) as V3, 0.5 + (t - T_CROW) * 0.04, 4, 2.6, 38), 'farm', FIELD({crow: true}));
 // l002 / n017: Leo asks; Grandad doesn't answer, points at the field
-S(L002 - 0.05, onA('farm', 'leoRide', L002, {dist: 2.8, off: -1.0, pitch: 2, fov: 42}), 'farm', RIDE());
-S(N017 - 0.05, onA('farm', 'gRide', N017, {dist: 2.8, off: -1.4, pitch: 2, fov: 42}), 'farm', RIDE());
-S(T_POINT2 - 0.05, drone([st(T_POINT2 - 0.05, [STOP_X - 0.8, 2.0, FZ - 2.5], 0.45, 10, 4.8, {fov: 52}), st(N018 - 0.1, [0, 2.0, -22], 0.15, 14, 13, {fov: 52, fly: 1.2})]), 'farm', FIELD());
+S(L002 - 0.05, onA('farm', 'leoRide', L002, {dist: 2.8, off: -1.0, pitch: 4, fov: 42}), 'farm', RIDE());
+S(N017 - 0.05, onA('farm', 'leoRide', N017, {dist: 2.9, off: -1.0, pitch: 4, fov: 42, up: 0.1}), 'farm', RIDE());
+S(T_POINT2 - 0.05, drone([st(T_POINT2 - 0.05, [STOP_X - 0.8, 2.0, FZ - 2.5], 0.45, 20, 5.6, {fov: 52}), st(N018 - 0.1, [0, 2.0, -22], 0.15, 14, 13, {fov: 52, fly: 1.2})]), 'farm', FIELD());
 // n018: nine scarecrows; postman + bag; footballer; bride
 S(N018 - 0.05, drone([st(N018 - 0.05, [0, 1.6, -23], -0.4, 22, 22, {fov: 50}), st(T_POST - 0.1, [0, 1.6, -23], 0.3, 18, 20, {fov: 50, fly: 0.3})]), 'farm', FIELD());
 S(T_POST - 0.05, onA('farm', 'vPost', T_POST, {dist: 3.2, off: 0.3, pitch: 2, fov: 42}), 'farm', FIELD());
@@ -422,9 +422,9 @@ S(N019 - 0.05, onP([VICTIM_POLES[3][0] + 0.2, 1.45, VICTIM_POLES[3][2] + 0.2], -
 S(T_RANG - 0.05, onA('farm', 'vGary', T_RANG, {dist: 3.4, off: 0.4, pitch: 2, fov: 42}), 'farm', FIELD({ring: true}));
 S(T_NOBODY - 0.05, onP([2, 1.6, -24], -0.3, 6, 16, T_NOBODY, {fov: 46, push: -0.3}), 'farm', FIELD({ring: true}));
 // g004: That's Gary.
-S(G004 - 0.05, onA('farm', 'gRide', G004, {dist: 2.8, off: -1.4, pitch: 2, fov: 42}), 'farm', RIDE('day', {ring: true}));
+S(G004 - 0.05, onA('farm', 'leoRide', G004, {dist: 2.9, off: -1.0, pitch: 4, fov: 42, up: 0.1}), 'farm', RIDE('day', {ring: true}));
 // n020: drives home like nothing happened
-S(N020 - 0.05, onP([STOP_X - 4, 1.4, FZ], -1.2, 4, 10, N020, {fov: 48, drift: 0.05}), 'farm', RIDE('gold'));
+S(N020 - 0.05, onP([STOP_X - 4, 1.4, FZ], -1.0, 10, 12, N020, {fov: 48, drift: 0.05}), 'farm', RIDE('gold'));
 
 function circle0(id: string, t0: number, dur: number): CamFn {
 	const a = ALL.farm[id];

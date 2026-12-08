@@ -250,9 +250,9 @@ S(N036 + 1.1, onP([1.2, 2.6, -24], 0.6, 6, 7.5, N036 + 1.1, {fov: 48, drift: 0.0
 S(N037 - 0.05, onTwo('farm', 'gGate', 'leoGate', N037, {dist: 4.2, fov: 46, yaw: PI}), 'farm', GATE('pink'));
 S(T_NOWORD - 0.05, onA('farm', 'gGate', T_NOWORD, {dist: 2.6, off: -0.3, pitch: 2, fov: 40}), 'farm', GATE('pink'));
 S(T_WATCH - 0.05, onA('farm', 'gGate', T_WATCH, {dist: 2.4, off: -0.7, pitch: 10, fov: 36, up: -0.4}), 'farm', GATE('pink'));
-S(T_SUN2 - 0.05, onP([12, 8, -60], 0, -8, 40, T_SUN2, {fov: 46, push: -0.5}), 'farm', GATE('pink'));
+S(T_SUN2 - 0.05, onA('farm', 'gGate', T_SUN2, {dist: 5.5, off: PI - 0.6, pitch: 6, fov: 52, up: -0.6}), 'farm', GATE('pink'));
 // n038: two minutes, five; the sun slides; the field goes blue
-S(N038 - 0.05, onP([0, 1.2, -34], 0.0, 2, 8, N038, {fov: 44, push: -0.3}), 'farm', GATE('pink'));
+S(N038 - 0.05, onP([0, 1.2, -34], -0.25, 2, 8, N038, {fov: 44, push: -0.3}), 'farm', GATE('pink'));
 S(T_SLID - 0.05, onP([-2, 1.6, FENCE_Z + 1.4], PI + 0.1, 6, 6, T_SLID, {fov: 52, push: 0.4}), 'farm', GATE('pink'));
 S(T_BLUE - 0.05, drone([st(T_BLUE - 0.05, [0, 2, -24], 0.2, 14, 22, {fov: 52}), st(N039 - 0.1, [0, 2, -24], 0.05, 16, 20, {fov: 52, fly: 0.3})]), 'farm', GATE('dusk'));
 // n039: the empty pole

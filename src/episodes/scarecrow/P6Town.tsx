@@ -332,7 +332,7 @@ S(T_ROAR - 0.05, tracTo(TR_HOME, -0.4, 6, 5.5, 46, 2.2), 'farm', ROAD6('dusk'));
 S(T_JUMP - 0.3, tracTo(TR_HOME, PI / 2 + 0.8, 24, 7.5, 48, 1.2), 'farm', ROAD6('dusk'));
 // n084: looking back: something long and thin at the edge of the corn, right where we'd been; it watched us go
 S(N084 - 0.05, (t) => { const h = headOf(ALL.farm.leoStep6, t); return lookFrom([h[0], h[1] - 0.2, h[2]], driveAt(TR_HOME, t).yaw + PI - 0.25, 6, 2.6, 40); }, 'farm', ROAD6('dusk'));
-S(T_SOMETHING - 0.05, (t) => { const h = headOf(ALL.farm.leoStep6, t); return {pos: [h[0] + 0.4, h[1] + 0.1, h[2] - 0.3], look: [THING[0], 2.1, THING[2]], fov: 14}; }, 'farm', ROAD6('dusk'));
+S(T_SOMETHING - 0.05, (t) => { const h = headOf(ALL.farm.leoStep6, t); return {pos: [h[0] + 0.4, h[1] + 0.1, h[2] - 0.3], look: [THING[0], 2.1, THING[2]], fov: 6}; }, 'farm', ROAD6('dusk'));
 S(T_RIGHT - 0.05, onA('farm', 'thing', T_RIGHT, {dist: 5.0, off: 0.15, pitch: 4, up: -0.4, fov: 40, push: -0.2}), 'farm', ROAD6('dusk'));
 S(T_WATCHED - 0.05, (t) => { const p = tr(t); return {pos: [p[0] + 0.6, 3.2, p[2] + 2.5], look: [THING[0], 1.8, THING[2]], fov: 26}; }, 'farm', ROAD6('dusk'));
 // n085: that night: Grandad checks all the locks, twice

@@ -151,7 +151,7 @@ reg('farm', 'spdNight', {
 	keys: [k(0, SNIFF), k(T_SLOW, SNIFF2), k(T_SLOW + 0.9, SNIFF), k(T_DOG, SNIFF2), k(T_DOG + 1.0, SNIFF), k(T_FROMWIN - 0.1, CLING, 'pop'), k(T_FROMWIN + 0.5, {...CLING, la: [d(120), 0, d(20)], ra: [d(150), 0, d(-30)]}), k(T_FROMWIN + 1.0, CLING),
 		k(N029 - 0.1, {la: [d(150), 0, d(-40)], le: [d(30), 0, 0], ra: [d(150), 0, d(40)], re: [d(30), 0, 0], head: [d(-4), 0, d(8)], ll: [d(20), 0, 0], lk: [d(-30), 0, 0]}), k(T_GRIN, {la: [d(150), 0, d(-40)], le: [d(30), 0, 0], ra: [d(150), 0, d(40)], re: [d(30), 0, 0], head: [d(-2), 0, d(-12)]})],
 	faces: [f(0, 'sniff'), f(T_FROMWIN, 'glow'), f(T_GRIN - 0.1, 'glow')],
-	hat: 'straw', straw: true, fingers: true, eyes: (t) => (t > T_FROMWIN ? 1 : 0.4),
+	hat: 'straw', straw: true, fingers: true, eyes: (t) => (t > T_FROMWIN ? 0.45 : 0.3),
 });
 // morning on the porch: Leo looks at the empty spot where his trainers were
 reg('farm', 'leoPorch', {avatar: 'kai', fs: 'leo', start: [-1.5, F, HOUSE.z1 + 1.5], yaw0: PI + 0.2, ground: false, vis: [[N032 - 0.1, L003]], keys: [k(0, LOOK_FLOOR), k(N032 + 1.2, {...LOOK_FLOOR, head: [d(-20), d(40), 0]})], faces: [f(0, 'shock'), f(N032 + 1.2, 'worried')]});
@@ -248,20 +248,20 @@ const fixed = (pos: V3, look: V3 | ((t: number) => V3), fov = 46, slide: V3 = [0
 // ---------------------------------------------------------------- shots
 // n021: the old house at sunset, Grandad + Leo walk up; the attic; the round window; out over the field
 S(N021 - 0.05, onP([0, 2.2, HOUSE.z1 + 2], 0.45, 8, 15, N021, {fov: 48, push: -0.6}), 'farm', farm('pink', [0, 0, HOUSE.z1], {area: 16, house: {door: 0.7}}));
-S(T_ROOM - 0.05, AT(fixed([-1.85, A + 1.5, 0.3], H('farm', 'leoAttic', -0.3), 52, [0.06, 0, -0.06], T_ROOM)), 'farm', ATTIC('pink', 0.6));
+S(T_ROOM - 0.05, AT(fixed([-0.9, A + 1.6, -3.3], H('farm', 'leoAttic', -0.3), 52, [0.06, 0, 0.06], T_ROOM)), 'farm', ATTIC('pink', 0.6));
 S(T_ROUND - 0.05, AT(fixed([0.2, A + 1.8, -2.2], [0, ROUND_WIN[1], ROUND_WIN[2]], 48, [0, 0, -0.28], T_ROUND)), 'farm', ATTIC('pink', 0.6));
 S(T_LOOKED - 0.05, fixed([0, ROUND_WIN[1] - 0.05, ROUND_WIN[2] + 0.35], [0, 2.4, -24], 44, [0, 0, 0], T_LOOKED), 'farm', ATTIC('pink', 0.6));
 // n022: from the bed: the hat sticking out of the corn; turns to the wall
 S(N022 - 0.05, AT(fixed([0.6, A + 2.0, -1.2], BED_HEAD, 50, [0.05, 0, 0], N022)), 'farm', ATTIC('pink', 0.5));
 S(T_HAT - 0.05, fixed([0.22, ROUND_WIN[1] + 0.2, ROUND_WIN[2] + 0.4], H('farm', 'spdEve', 0.35), 7.5, [0, 0, 0], T_HAT), 'farm', ATTIC('pink', 0.5));
-S(T_TURN - 0.05, AT(fixed([-1.0, A + 1.5, -3.2], BED_HEAD, 44, [0, 0, 0.03], T_TURN)), 'farm', ATTIC('pink', 0.5));
+S(T_TURN - 0.05, AT(fixed([0.4, A + 2.15, -1.6], BED_HEAD, 46, [0, 0, 0.03], T_TURN)), 'farm', ATTIC('pink', 0.5));
 // n023: dinner with Doug: wide; Doug; the hat; scared of nothing
-S(N023 - 0.05, K(fixed([3.3, 2.4, -0.45], [0.8, 1.2, -2.3], 54, [0, 0, 0], N023)), 'farm', KITCHEN('dusk'));
+S(N023 - 0.05, K(fixed([3.3, 2.75, -0.45], [0.8, 1.0, -2.3], 54, [0, 0, 0], N023)), 'farm', KITCHEN('dusk'));
 S(T_DOUG - 0.05, K(fixed([-1.5, 1.75, -2.85], H('farm', 'dougTable', -0.15), 46, [0, 0, 0.04], T_DOUG)), 'farm', KITCHEN('dusk'));
-S(T_COWBOY - 0.05, K(fixed([-1.6, 1.55, -2.5], H('farm', 'dougTable', 0.2), 32, [0, 0.02, 0], T_COWBOY)), 'farm', KITCHEN('dusk'));
-S(T_SCARED - 0.05, K(fixed([-1.7, 1.9, -2.2], H('farm', 'dougTable', -0.2), 44, [0, 0, 0.05], T_SCARED)), 'farm', KITCHEN('dusk'));
+S(T_COWBOY - 0.05, K(fixed([-1.6, 1.75, -2.5], H('farm', 'dougTable', 0.2), 24, [0, 0.02, 0], T_COWBOY)), 'farm', KITCHEN('dusk'));
+S(T_SCARED - 0.05, K(fixed([-1.7, 2.3, -2.2], H('farm', 'dougTable', -0.2), 40, [0, 0, 0.05], T_SCARED)), 'farm', KITCHEN('dusk'));
 // d001 / g005
-S(D001 - 0.05, K(fixed([-0.6, 1.75, -3.95], H('farm', 'dougTable', -0.2), 44, [0.03, 0, 0], D001)), 'farm', KITCHEN('dusk'));
+S(D001 - 0.05, K(fixed([-0.6, 2.1, -3.95], H('farm', 'dougTable', -0.2), 40, [0.03, 0, 0], D001)), 'farm', KITCHEN('dusk'));
 S(T_SACK - 0.05, K(fixed([-2.6, 1.9, -1.0], [0.6, 1.25, -2.4], 50, [0, 0, -0.05], T_SACK)), 'farm', KITCHEN('dusk'));
 S(G005 - 0.05, K(fixed([2.9, 1.65, -1.0], H('farm', 'gTable', -0.15), 42, [0, 0, 0], G005)), 'farm', KITCHEN('dusk'));
 // n024: the wink, the hat on the table, the hat close-up (orbit)
@@ -277,7 +277,7 @@ S(T_CRICK - 0.05, drone([st(T_CRICK - 0.05, [-12, 1.6, -36], 0.3, 4, 4.5, {fov: 
 S(N026 - 0.05, AT(fixed([-1.25, A + 1.45, -3.45], BED_HEAD, 38, [0, 0, 0], N026)), 'farm', ATTIC('night'));
 // n027: sniffing under the window
 S(N027 - 0.05, onP([1.2, 0.6, HOUSE.z0 - 1.4], PI - 0.7, 2, 5.5, N027, {fov: 44, push: -0.3}), 'farm', NIGHT_OUT([1, 0, HOUSE.z0 - 1]));
-S(T_SLOW - 0.05, onA('farm', 'spdNight', T_SLOW, {dist: 3.2, off: 0.6, pitch: 8, up: 0, fov: 42}), 'farm', NIGHT_OUT([1, 0, HOUSE.z0 - 1]));
+S(T_SLOW - 0.05, onP([1.0, 1.3, HOUSE.z0 - 1.0], PI - 1.0, 6, 4.0, T_SLOW, {fov: 44, drift: 0.04}), 'farm', NIGHT_OUT([1, 0, HOUSE.z0 - 1]));
 S(T_DOG - 0.05, onP([0.4, 0.7, HOUSE.z0 - 1.2], 2.4, 4, 4.2, T_DOG, {fov: 44, drift: 0.05}), 'farm', NIGHT_OUT([1, 0, HOUSE.z0 - 1]));
 // n028: Leo listens; it comes from the window (he climbs)
 S(N028 - 0.05, AT(fixed([-0.4, A + 1.7, -1.6], [-1.2, A + 1.3, -4.0], 50, [0, 0, 0], N028)), 'farm', ATTIC('night'));

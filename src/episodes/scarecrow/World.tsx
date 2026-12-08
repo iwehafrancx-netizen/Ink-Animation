@@ -320,6 +320,66 @@ const Window: React.FC<{p: V3; yaw: number; night: boolean; lit?: boolean; w?: n
 		))}
 	</group>
 );
+/** a muddy handprint drawn on a canvas: palm, four long fingers, a thumb, smudged edges and drips */
+let _hpm: THREE.Material | null = null;
+const handPrintMat = (): THREE.Material => {
+	if (_hpm) return _hpm;
+	const c = document.createElement('canvas');
+	c.width = 256;
+	c.height = 320;
+	const g = c.getContext('2d')!;
+	let seed = 7;
+	const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+	g.fillStyle = 'rgba(74,50,32,1)';
+	g.strokeStyle = 'rgba(74,50,32,1)';
+	g.lineCap = 'round';
+	// palm
+	g.beginPath();
+	g.ellipse(128, 210, 62, 70, 0, 0, Math.PI * 2);
+	g.fill();
+	// fingers (long, a little bent)
+	const fingers: [number, number, number, number][] = [[84, 160, 62, 30], [114, 150, 112, 10], [144, 150, 150, 12], [172, 162, 194, 44]];
+	fingers.forEach(([x0, y0, x1, y1], i) => {
+		g.lineWidth = i === 0 || i === 3 ? 22 : 26;
+		g.beginPath();
+		g.moveTo(x0, y0);
+		g.quadraticCurveTo((x0 + x1) / 2 + (i - 1.5) * 4, (y0 + y1) / 2, x1, y1);
+		g.stroke();
+	});
+	// thumb
+	g.lineWidth = 26;
+	g.beginPath();
+	g.moveTo(80, 230);
+	g.quadraticCurveTo(40, 210, 28, 168);
+	g.stroke();
+	// smudges + drips
+	for (let i = 0; i < 40; i++) {
+		g.globalAlpha = 0.25 + rnd() * 0.4;
+		g.beginPath();
+		g.arc(70 + rnd() * 120, 150 + rnd() * 130, 3 + rnd() * 9, 0, Math.PI * 2);
+		g.fill();
+	}
+	g.globalAlpha = 0.8;
+	[[110, 278, 34], [150, 276, 22]].forEach(([x, y, l]) => {
+		g.lineWidth = 7;
+		g.beginPath();
+		g.moveTo(x, y);
+		g.lineTo(x + 2, y + l);
+		g.stroke();
+	});
+	// lighter dry patches inside the palm
+	g.globalCompositeOperation = 'destination-out';
+	g.globalAlpha = 0.35;
+	for (let i = 0; i < 12; i++) {
+		g.beginPath();
+		g.arc(100 + rnd() * 60, 185 + rnd() * 60, 4 + rnd() * 8, 0, Math.PI * 2);
+		g.fill();
+	}
+	const tx = new THREE.CanvasTexture(c);
+	tx.colorSpace = THREE.SRGBColorSpace;
+	_hpm = new THREE.MeshStandardMaterial({map: tx, transparent: true, roughness: 1, depthWrite: false, side: THREE.DoubleSide});
+	return _hpm;
+};
 /** the round attic window (the one IShowSpeed looks in through); prints = muddy handprints on the outside */
 export const RoundWindow: React.FC<{night: boolean; prints?: boolean}> = ({night, prints}) => (
 	<group position={[ROUND_WIN[0], ROUND_WIN[1], ROUND_WIN[2]]}>
@@ -336,16 +396,8 @@ export const RoundWindow: React.FC<{night: boolean; prints?: boolean}> = ({night
 		{prints &&
 			[[-0.22, 0.05, 0.3], [0.2, 0.12, -0.25], [0.02, -0.25, 0.1]].map(([x, y, r], i) => (
 				<group key={i} position={[x, y, -0.03]} rotation={[0, PI, r]}>
-					<mesh material={mt('mudprint', () => new THREE.MeshStandardMaterial({color: '#4a3220', roughness: 1, transparent: true, opacity: 0.85}))}>
-						<circleGeometry args={[0.075, 12]} />
-					</mesh>
-					{[-0.06, -0.02, 0.02, 0.06].map((fx, j) => (
-						<mesh key={j} position={[fx, 0.15, 0]} material={mt('mudprint', () => new THREE.MeshStandardMaterial({color: '#4a3220', roughness: 1}))}>
-							<planeGeometry args={[0.025, 0.2]} />
-						</mesh>
-					))}
-					<mesh position={[0.02, 0.06, -0.002]} material={col('#e2bd5a', 0.9)} rotation={[0, 0, 0.7]}>
-						<planeGeometry args={[0.012, 0.12]} />
+					<mesh material={handPrintMat()}>
+						<planeGeometry args={[0.34, 0.42]} />
 					</mesh>
 				</group>
 			))}
@@ -875,7 +927,7 @@ const hillGeo = (() => {
 	return g;
 })();
 const Hills: React.FC<{night: boolean}> = ({night}) => (
-	<mesh geometry={hillGeo} material={mt(`hills${night}`, () => new THREE.MeshStandardMaterial({map: tex('grass', 60, 2), color: night ? '#3a4a3a' : '#9aae78', roughness: 1, side: THREE.DoubleSide}))} receiveShadow />
+	<mesh geometry={hillGeo} material={mt(`hills${night}`, () => new THREE.MeshStandardMaterial({map: tex('grass', 60, 2), color: night ? '#3a4a3a' : '#a9bf86', emissive: night ? '#000000' : '#4f6338', roughness: 1, side: THREE.DoubleSide, fog: night}))} receiveShadow />
 );
 const trunkM = () => col('#5a4130', 0.95);
 const leafM = (i: number) => mt(`leaf${i % 3}`, () => new THREE.MeshStandardMaterial({color: ['#4f7a34', '#5d8a3a', '#466e2e'][i % 3], roughness: 0.95, flatShading: true}));

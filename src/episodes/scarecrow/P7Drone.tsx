@@ -395,7 +395,7 @@ S(T_PRETEND - 0.05, onA('farm', 'gPorch', T_PRETEND, {dist: 2.6, off: 0.6, pitch
 S(T_PAGE - 0.05, (t) => { const h = headOf(ALL.farm.gPorch, t); return lookFrom([h[0], h[1] - 0.2, h[2] + 0.4], 0.35, 6, 1.7, 40); }, 'farm', PORCH7('day'));
 // n095: seven o'clock: a buzzing, over the hill
 S(N095 - 0.05, onA('farm', 'leoPorch', N095, {dist: 2.6, off: -0.3, pitch: 2, fov: 40}), 'farm', PORCH7('gold'));
-S(T_BUZZ - 0.05, (t) => ({pos: [-8, 3.0, 14], look: dr(t), fov: 40}), 'farm', SKY7('gold', [-10, 0, 6]));
+S(T_BUZZ - 0.05, (t) => ({pos: [-8, 3.0, 14], look: dr(t), fov: 7}), 'farm', SKY7('gold', [-10, 0, 6]));
 // n096: over the barn with the box hanging underneath; Leo sees the logo: GTA 6
 S(N096 - 0.05, (t) => lookFrom(dr(t), PI / 2 + 0.6, -6, 9, 48), 'farm', SKY7('gold', [-16, 0, 2]));
 S(T_SEE - 0.05, onA('farm', 'leoYell', T_SEE, {dist: 2.8, off: 0.4, pitch: -4, fov: 42}), 'farm', PORCH7('gold'));
