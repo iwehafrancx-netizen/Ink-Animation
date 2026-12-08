@@ -367,6 +367,24 @@ export const Pole: React.FC<{p: V3; yaw: number; h: number; arm?: number}> = ({p
 );
 const POLE_MAT = new THREE.MeshStandardMaterial({color: '#6e5232', roughness: 0.95});
 const valOr = <X,>(v: X | ((t: number) => X) | undefined, t: number): X | undefined => (typeof v === 'function' ? (v as (t: number) => X)(t) : v);
+/** when IShowSpeed wears Leo's white trainers (set by scenes.tsx) */
+export const SHOE_WIN = {t0: -1, t1: -1};
+const SHOE_W = new THREE.MeshStandardMaterial({color: '#f4f4f0', roughness: 0.6});
+const SHOE_R = new THREE.MeshStandardMaterial({color: '#c83a30', roughness: 0.6});
+const TWIG = new THREE.MeshStandardMaterial({color: '#6b4a2a', roughness: 0.9});
+/** Leo's white trainers on a scarecrow foot (studs), twig toes poking out of the front */
+const Shoe: React.FC = () => (
+	<group position={[0, 0.25, -0.12]}>
+		<mesh position={[0, 0, 0]} material={SHOE_W} castShadow><boxGeometry args={[1.12, 0.62, 1.5]} /></mesh>
+		<mesh position={[0, -0.3, 0]} material={SHOE_R}><boxGeometry args={[1.18, 0.14, 1.56]} /></mesh>
+		{[-0.3, -0.05, 0.2].map((z, i) => <mesh key={i} position={[0, 0.32, z - 0.25]} material={SHOE_R}><boxGeometry args={[0.7, 0.05, 0.07]} /></mesh>)}
+		{[-0.32, -0.1, 0.12, 0.34].map((x, i) => (
+			<mesh key={x} position={[x, -0.08, -0.95 - (i % 2) * 0.08]} rotation={[PI / 2 - 0.15, 0, (x * 0.6)]} material={TWIG} castShadow>
+				<cylinderGeometry args={[0.07, 0.09, 0.55, 5]} />
+			</mesh>
+		))}
+	</group>
+);
 export const Cast: React.FC<{pl: Place; t: number; hide?: string[]; night?: boolean}> = ({pl, t, hide, night}) => (
 	<>
 		{Object.entries(ALL[pl]).map(([id, a]) => {
@@ -379,6 +397,7 @@ export const Cast: React.FC<{pl: Place; t: number; hide?: string[]; night?: bool
 			const eyes = valOr<number | boolean>(a.eyes as never, t);
 			const eyeK = typeof eyes === 'number' ? eyes : eyes ? (night ? 1 : 0) : 0;
 			const h = eyeK > 0 ? headOf(a, t, 0.05) : null;
+			const shoe = t >= SHOE_WIN.t0 && t < SHOE_WIN.t1 && a.avatar.startsWith('speed_') ? <Shoe /> : undefined;
 			const tuftR = a.straw ? <Tuft p={[0, 0.35, 0]} r={[0, 0, 0]} n={6} len={0.7} /> : null;
 			return (
 				<group key={id}>
@@ -393,6 +412,8 @@ export const Cast: React.FC<{pl: Place; t: number; hide?: string[]; night?: bool
 						ground={a.ground}
 						rHand={a.rHand?.(t) ?? (fing ? <Fingers /> : tuftR)}
 						lHand={a.lHand?.(t) ?? (fing ? <Fingers /> : tuftR)}
+						lFoot={shoe}
+						rFoot={shoe}
 						headProp={
 							<>
 								{hat && <Hat kind={hat} />}

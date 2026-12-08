@@ -222,7 +222,7 @@ const Newspaper: React.FC<{t: number}> = ({t}) => {
 	const s = stateOf(a, t);
 	const h = headOf(a, t, 0);
 	return (
-		<group position={[h[0] + Math.sin(s.yaw) * 0.42, h[1] - 0.28, h[2] + Math.cos(s.yaw) * 0.42]} rotation={[-0.25, s.yaw + PI, 0]}>
+		<group position={[h[0] + Math.sin(s.yaw) * 0.42, h[1] - 0.28, h[2] + Math.cos(s.yaw) * 0.42]} rotation={[-0.25, s.yaw, 0]}>
 			<mesh>
 				<planeGeometry args={[0.62, 0.44]} />
 				<meshStandardMaterial map={PAPER} side={THREE.DoubleSide} roughness={0.9} />

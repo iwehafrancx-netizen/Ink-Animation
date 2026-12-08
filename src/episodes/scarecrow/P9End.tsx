@@ -345,7 +345,7 @@ const Pad: React.FC = () => (
 /** the shirt on top of the pole (before he pulls it on) */
 const TopShirt: React.FC<{t: number}> = ({t}) => (t >= T_HUNG && t < SHIRT_ON ? (
 	<group position={[0, BAR_Y + 0.3, SP[2] - 0.14]} rotation={[0, PI, 0]}>
-		<ClothSheet kind="ronaldo" s={0.95} />
+		<ClothSheet kind="ronaldo" s={1.2} />
 	</group>
 ) : null);
 const Ladder: React.FC<{t: number}> = ({t}) => (t < N137 ? <G id="wooden_ladder" p={LADDER} yaw={0} tilt={[0.28, 0]} s={0.62} /> : null);
@@ -498,9 +498,10 @@ const NightCar: React.FC<{t: number}> = ({t}) => {
 };
 
 // ---------------------------------------------------------------- scenes
-const POLE9 = (tod: Tod, focus: V3 = POLE, area = 14, extra?: (t: number) => React.ReactNode) => (t: number) =>
+const POLE9 = (tod: Tod, focus: V3 = POLE, area = 14, extra?: (t: number) => React.ReactNode, hide?: string[]) => (t: number) =>
 	farm(tod, focus, {
 		area,
+		hide,
 		extra: (tt) => (
 			<>
 				<Ladder t={tt} />
@@ -514,7 +515,7 @@ const POLE9 = (tod: Tod, focus: V3 = POLE, area = 14, extra?: (t: number) => Rea
 			</>
 		),
 	})(t);
-const YARD9 = (focus: V3) => (t: number) => farm('day', focus, {area: 14, extra: (tt) => <><CrowsOn t={tt} id="doug9" n={5} from={0} /><CrowsOn t={tt} id="spdS9" from={0} /></>})(t);
+const YARD9 = (focus: V3, hide?: string[]) => (t: number) => farm('day', focus, {area: 14, hide, extra: (tt) => <><CrowsOn t={tt} id="doug9" n={5} from={0} /><CrowsOn t={tt} id="spdS9" from={0} /></>})(t);
 const SEPIA = -0.62;
 const memory = (cam: CamFn) => (t: number) =>
 	farm('gold', POLE, {area: 14, sat: SEPIA, hide: ['spdS9', 'leoF9', 'gGate9'], extra: (tt) => <><PhotoBorder cam={cam} t={tt} /><G id="scarecrow_deco" p={[POLE[0], 0, POLE[2]]} yaw={0} /><group position={[POLE[0] + 0.45, 1.55, POLE[2] + 0.42]} rotation={[0, 0.15, 0]}><ClothSheet kind="ronaldo" s={0.78} /></group></>})(t);
@@ -584,12 +585,12 @@ S(N139 - 0.05, (t) => lookFrom(hd('post9', -0.1)(t), 0.3, 8, 3.4, 44), 'farm', f
 // n140: Gary finally answered his phone; x001: "Hi, Mum. Yeah. Sorry. I'm on my way."
 S(N140 - 0.05, onA('farm', 'gary9', N140, {dist: 2.8, off: 0.3, pitch: 4, fov: 42}), 'farm', POLE9('day', [3.6, 0, -15], 12));
 // n141: my trainers on the porch, full of straw, laces still in a double knot
-S(N141 - 0.05, fixed([-1.0, F + 0.75, HOUSE.z1 + 1.7], [-1.6, F + 0.05, HOUSE.z1 + 0.6], 40, [0, -0.02, -0.03], N141), 'farm', farm('day', [-1.6, F, HOUSE.z1 + 1], {area: 10}));
+S(N141 - 0.05, fixed([-2.5, F + 0.95, HOUSE.z1 + 0.28], [-1.35, F + 0.1, HOUSE.z1 + 1.05], 44, [0.03, 0, 0], N141), 'farm', farm('day', [-1.6, F, HOUSE.z1 + 1], {area: 10, extra: () => <><pointLight position={[-1.3, F + 1.6, HOUSE.z1 + 1.4]} intensity={4} distance={5} decay={1.4} color="#fff1dc" /><hemisphereLight args={['#fff6e6', '#b8a890', 0.6]} /></>}));
 // n142: Doug got his hat back. d004: "Boss? What happened? Why am I covered in crows?" g020: "Long story, Doug. Go milk the cows."
-S(N142 - 0.05, onTwo('farm', 'doug9', 'gYard9', N142, {dist: 4.4, fov: 46, off: -0.35}), 'farm', YARD9(DOUG_Y));
-S(T_COVERED - 0.05, onTwo('farm', 'doug9', 'gYard9', T_COVERED, {dist: 4.2, fov: 46}), 'farm', YARD9(DOUG_Y));
-S(G020 - 0.05, onTwo('farm', 'gYard9', 'doug9', G020, {dist: 4.2, fov: 44, off: 0.4}), 'farm', YARD9(YARD_G));
-S(G020 + 1.4, onTwo('farm', 'doug9', 'gYard9', G020 + 1.4, {dist: 4.0, fov: 44, off: 0.45}), 'farm', YARD9(DOUG_Y));
+S(N142 - 0.05, onTwo('farm', 'doug9', 'gYard9', N142, {dist: 4.4, fov: 46, off: -0.35}), 'farm', YARD9(DOUG_Y, ['leoPj9']));
+S(T_COVERED - 0.05, onTwo('farm', 'doug9', 'gYard9', T_COVERED, {dist: 4.2, fov: 46}), 'farm', YARD9(DOUG_Y, ['leoPj9']));
+S(G020 - 0.05, onTwo('farm', 'gYard9', 'doug9', G020, {dist: 4.2, fov: 44, off: 0.4}), 'farm', YARD9(YARD_G, ['leoPj9']));
+S(G020 + 1.4, onTwo('farm', 'doug9', 'gYard9', G020 + 1.4, {dist: 4.0, fov: 44, off: 0.45}), 'farm', YARD9(DOUG_Y, ['leoPj9']));
 // n143: I showed Grandad the photo from the attic; he looked at it for a long time
 S(N143 - 0.05, onTwo('farm', 'gChair9', 'leoPorch9', N143, {dist: 3.6, fov: 46, yaw: 0.3}), 'farm', PORCH9);
 S(T_LOOKED - 0.05, onTwo('farm', 'gChair9', 'leoPorch9', T_LOOKED, {dist: 3.2, fov: 42, off: -0.2}), 'farm', PORCH9);
@@ -602,10 +603,10 @@ S(T_FORGOT - 0.05, onTwo('farm', 'leoPorch9', 'gChair9', T_FORGOT, {dist: 3.4, f
 S(N144 - 0.05, onA('farm', 'gChair9', N144, {dist: 2.6, off: 0.3, pitch: 6, fov: 40}), 'farm', PORCH9);
 S(878.6, onTwo('farm', 'gChair9', 'leoPorch9', 878.6, {dist: 3.4, fov: 46, yaw: 0.35}), 'farm', PORCH9);
 // n145: the bride: married that afternoon in Grandad's field; Grandad gave her away; I carried the rings
-S(N145 - 0.05, onTwo('farm', 'bride9', 'gWed9', N145, {dist: 4.5, fov: 46}), 'farm', POLE9('gold', [ARCH[0], 0, -15], 16));
-S(T_MARRIED - 0.05, (t) => lookFrom([ARCH[0], 1.2, ARCH[2] + 2.5], PI - 0.15, 20, 9 - (t - T_MARRIED) * 0.3, 48), 'farm', POLE9('gold', [ARCH[0], 0, -15], 16));
-S(T_GAVE - 0.05, onTwo('farm', 'bride9', 'gWed9', T_GAVE, {dist: 4.4, fov: 46}), 'farm', POLE9('gold', [ARCH[0], 0, -16], 14));
-S(T_RINGS - 0.05, (t) => ({...onA('farm', 'leoRing9', T_RINGS + 0.6, {dist: 3.2, off: 0.3, pitch: 10, fov: 44})(t), near: 2.0}), 'farm', POLE9('gold', [ARCH[0], 0, -16], 14));
+S(N145 - 0.05, onTwo('farm', 'bride9', 'gWed9', N145, {dist: 4.5, fov: 46}), 'farm', POLE9('gold', [ARCH[0], 0, -15], 16, undefined, ['guest0', 'guest2', 'guest5', 'guest7']));
+S(T_MARRIED - 0.05, (t) => lookFrom([ARCH[0], 1.2, ARCH[2] + 2.5], PI - 0.15, 18, 6.8 - (t - T_MARRIED) * 0.3, 48), 'farm', POLE9('gold', [ARCH[0], 0, -15], 16));
+S(T_GAVE - 0.05, onTwo('farm', 'bride9', 'gWed9', T_GAVE, {dist: 4.4, fov: 46}), 'farm', POLE9('gold', [ARCH[0], 0, -16], 14, undefined, ['guest0', 'guest2', 'guest5', 'guest7']));
+S(T_RINGS - 0.05, (t) => ({...onA('farm', 'leoRing9', T_RINGS + 0.6, {dist: 3.2, off: 0.3, pitch: 10, fov: 44})(t), near: 2.0}), 'farm', POLE9('gold', [ARCH[0], 0, -16], 14, undefined, ['guest0', 'guest2', 'guest5', 'guest7']));
 // n146: IShowSpeed watched the whole thing from his pole; he cried; some straw came out of his eyes
 S(N146 - 0.05, (t) => lookFrom([2.5, 1.5, -19], -0.9, 14, 9 + (t - N146) * 0.3, 48), 'farm', POLE9('gold', [2, 0, -19], 16));
 S(T_CRIED - 0.05, (t) => lookFrom(SPH(t), 0.1, -4, 3.0 - (t - T_CRIED) * 0.12, 40), 'farm', POLE9('gold'));

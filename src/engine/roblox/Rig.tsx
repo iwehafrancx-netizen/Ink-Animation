@@ -331,10 +331,13 @@ export const RigAvatar: React.FC<{
 	lHand?: React.ReactNode;
 	/** things worn on the head (head-local studs, head centre at origin, face towards -z): headphones, glasses */
 	headProp?: React.ReactNode;
+	/** things worn on the feet (foot-local studs, sole near y = -0.5 from the held point, toes towards -z): shoes */
+	lFoot?: React.ReactNode;
+	rFoot?: React.ReactNode;
 	/** keep feet on the ground (default: when standing) */
 	ground?: boolean;
 	children?: React.ReactNode;
-}> = ({name, pos, yaw, pose: P, anim: A, face, size = 1, tilt, label, rHand, lHand, headProp, ground, children}) => {
+}> = ({name, pos, yaw, pose: P, anim: A, face, size = 1, tilt, label, rHand, lHand, headProp, lFoot, rFoot, ground, children}) => {
 	const B = AVATARS.get(name);
 	if (!B) return null;
 	const D = B.data.parts;
@@ -406,8 +409,8 @@ export const RigAvatar: React.FC<{
 					{/* root = lower torso (hips): clip translation + spring pose */}
 					<group position={[A.rootPos.x, 3 + P.rootY + A.rootPos.y + lift, A.rootPos.z]} quaternion={comb(P.torso, q.root)}>
 						{m(T.lower, 'lt')}
-						{limb('Left Leg', comb(P.ll, q.lhip), comb(P.lk, q.lkn), q.lan, CUT.leg.knee, CUT.leg.ankle)}
-						{limb('Right Leg', comb(P.rl, q.rhip), comb(P.rk, q.rkn), q.ran, CUT.leg.knee, CUT.leg.ankle)}
+						{limb('Left Leg', comb(P.ll, q.lhip), comb(P.lk, q.lkn), q.lan, CUT.leg.knee, CUT.leg.ankle, lFoot)}
+						{limb('Right Leg', comb(P.rl, q.rhip), comb(P.rk, q.rkn), q.ran, CUT.leg.knee, CUT.leg.ankle, rFoot)}
 						<group position={[0, waistY, 0]}>
 							<mesh geometry={T.j1} material={M} quaternion={half(comb(P.waist, q.waist))} castShadow />
 							<group quaternion={comb(P.waist, q.waist)}>

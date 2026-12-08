@@ -3,7 +3,7 @@
  * porch, the gate), so every shot only says time of day + where to look.
  */
 import React from 'react';
-import {Cast, LS, Post, WT, cl, sm} from './core';
+import {Cast, LS, Post, WT, cl, sm, SHOE_WIN} from './core';
 import {Farm, FarmOpts, isNight, LineItem, Tod, HOUSE} from './World';
 import {G} from './Glb';
 import {Town, TownOpts} from './Town';
@@ -26,6 +26,8 @@ export const T_ON7 = WT('n057', 'hung') + 0.35;
 const T_PRINTS = LS('n031');
 const T_TRAIN_GONE = LS('n032');
 const T_TRAIN_BACK = LS('n141');
+SHOE_WIN.t0 = T_TRAIN_GONE;
+SHOE_WIN.t1 = T_TRAIN_BACK;
 
 /** what hangs on the washing line at time t */
 export const washingAt = (t: number): LineItem[] => {
@@ -48,7 +50,7 @@ export const washingAt = (t: number): LineItem[] => {
 	if (t >= T_SOCKS) out.push({kind: 'socks', u: 0.24});
 	if (t >= T_GIANT) out.push({kind: 'pants', u: 0.36});
 	if (t >= T_HANG7 && t < T_GRAB - 0.12 && !(t >= T_OFF7 && t < T_ON7)) out.push({kind: 'ronaldo', u: 0.5});
-	out.push({kind: 'towel', u: 0.64});
+	out.push({kind: 'towel', u: 0.95});
 	if (t >= T_VEST && t < LS('n089')) out.push({kind: t < T_VEST7 ? 'vest' : t < T_VESTR ? 'vest7' : 'vestR', u: 0.8});
 	return out;
 };

@@ -96,7 +96,7 @@ export const LIGHT: Record<Tod, Light> = {
 	gold: {sky: 'sunset', skyI: 1, bg: '#e7a46e', fog: '#d9a47e', fogN: 55, fogF: 280, sun: SUN_SET, sunC: '#ffbf78', sunI: 2.6, hemi: ['#ffd2a8', '#6a5a3c', 0.75], amb: 0.2, exp: 1.0},
 	pink: {sky: 'sunset', skyI: 0.8, bg: '#c88a86', fog: '#b98886', fogN: 45, fogF: 240, sun: dirOf(WANT.sunset, 0.05), sunC: '#ff9a80', sunI: 1.5, hemi: ['#e6b0b4', '#4a4058', 0.7], amb: 0.2, exp: 1.0},
 	dusk: {sky: 'sunset', skyI: 0.36, bg: '#36406e', fog: '#2e3964', fogN: 30, fogF: 190, sun: MOON, sunC: '#9aaef0', sunI: 1.0, hemi: ['#7a8cd4', '#262a44', 0.75], amb: 0.2, exp: 1.0},
-	night: {sky: null, skyI: 0, bg: '#0a1230', fog: '#0b1433', fogN: 25, fogF: 150, sun: MOON, sunC: '#a8bcff', sunI: 0.95, hemi: ['#5468b0', '#141828', 0.42], amb: 0.1, exp: 1.0},
+	night: {sky: null, skyI: 0, bg: '#0d1638', fog: '#101a3c', fogN: 30, fogF: 160, sun: MOON, sunC: '#b4c6ff', sunI: 1.45, hemi: ['#6276c4', '#1c2234', 0.8], amb: 0.22, exp: 1.2},
 	dark: {sky: null, skyI: 0, bg: '#060a1c', fog: '#070c20', fogN: 18, fogF: 110, sun: MOON, sunC: '#98acf0', sunI: 0.7, hemi: ['#3e4e90', '#0e1020', 0.32], amb: 0.07, exp: 1.0},
 };
 export const isNight = (t: Tod) => t === 'night' || t === 'dark' || t === 'dusk';
@@ -684,7 +684,7 @@ const clothTex = (kind: Cloth) =>
 		}
 		const t = new THREE.CanvasTexture(c);
 		t.colorSpace = THREE.SRGBColorSpace;
-		return new THREE.MeshStandardMaterial({map: t, transparent: true, alphaTest: 0.4, side: THREE.DoubleSide, roughness: 0.95});
+		return new THREE.MeshStandardMaterial({map: t, transparent: true, alphaTest: 0.4, side: THREE.FrontSide, roughness: 0.95});
 	});
 export interface LineItem {
 	kind: Cloth;
@@ -718,7 +718,7 @@ export const Washing: React.FC<{t: number; items: LineItem[]; wind?: number; fli
 					const flap = Math.sin(t * (2.5 + wind * 6) + i * 1.7) * (0.12 + wind * 0.9) + wind * 0.4;
 					const twist = Math.sin(t * 1.7 + i) * (0.05 + wind * 0.25);
 					return (
-						<group key={i} position={[x, L.h + 0.05 - sag, L.z]} rotation={[flap, twist, 0]}>
+						<group key={i} position={[x, L.h + 0.05 - sag, L.z]} rotation={[flap, twist + (it.kind === 'ronaldo' ? PI : 0), 0]}>
 							<ClothSheet kind={it.kind} s={s} />
 							{[-0.3, 0.3].map((px) => (
 								<Box key={px} p={[px * s, 0, 0]} s={[0.025, 0.07, 0.02]} m={col('#c9a678', 0.8)} shadow={false} />
@@ -735,8 +735,30 @@ export const ClothSheet: React.FC<{kind: Cloth; s?: number}> = ({kind, s = SIZE[
 	kind === 'ronaldo' || kind === 'messi' || kind === 'shirt' ? (
 		<RealShirt kind={kind} s={s} />
 	) : (
-		<mesh position={[0, -s / 2, 0]} material={clothTex(kind)} geometry={wavyPlane(s)} castShadow />
+		<group position={[0, -s / 2, 0]}>
+			{/* two one-sided sheets back to back: the print reads the right way round from both sides */}
+			<mesh material={clothTex(kind)} geometry={wavyPlane(s)} castShadow />
+			<mesh material={clothBack(kind)} geometry={wavyPlane(s)} />
+		</group>
 	);
+/** the back face of a cloth sheet: the same picture mirrored, so text reads right from behind too */
+const BACKS = new Map<Cloth, THREE.Material>();
+const clothBack = (kind: Cloth) => {
+	let m = BACKS.get(kind);
+	if (!m) {
+		const f = clothTex(kind) as THREE.MeshStandardMaterial;
+		const t = f.map!.clone();
+		t.wrapS = THREE.RepeatWrapping;
+		t.repeat.x = -1;
+		t.offset.x = 1;
+		t.needsUpdate = true;
+		m = f.clone();
+		(m as THREE.MeshStandardMaterial).map = t;
+		m.side = THREE.BackSide;
+		BACKS.set(kind, m);
+	}
+	return m;
+};
 /** a cloth sheet that is not perfectly flat: soft folds */
 const WAVY = new Map<number, THREE.BufferGeometry>();
 const wavyPlane = (s: number) => {

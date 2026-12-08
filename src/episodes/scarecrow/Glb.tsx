@@ -297,13 +297,45 @@ const _q = new THREE.Quaternion();
 const _e = new THREE.Euler();
 const _v = new THREE.Vector3();
 const _s = new THREE.Vector3();
-/** a cheap far-away corn plant: a tapered 5-sided stalk clump (green to straw) */
+const _c = new THREE.Color();
+/** a cheap far-away corn plant: a thin stalk, five leaf blades arching out (dark at the base, light at the tips) and a straw
+ * tassel on top, with vertex colours, so a field seen from far away or from above still reads as rows of real plants */
 const FAR_GEO = (() => {
-	const g = new THREE.CylinderGeometry(0.12, 0.36, 2.3, 5, 1, true);
-	g.translate(0, 1.15, 0);
+	const pos: number[] = [];
+	const col: number[] = [];
+	const C = (h: string) => new THREE.Color(h);
+	const tri = (a: number[], b: number[], c: number[], ca: THREE.Color, cb: THREE.Color, cc: THREE.Color) => {
+		pos.push(...a, ...b, ...c);
+		col.push(ca.r, ca.g, ca.b, cb.r, cb.g, cb.b, cc.r, cc.g, cc.b);
+	};
+	const base = C('#34521d'), mid = C('#4f7428'), tip = C('#86a242'), straw = C('#c9b46c');
+	// stalk: 3-sided prism
+	for (let i = 0; i < 3; i++) {
+		const a0 = (i / 3) * PI * 2, a1 = ((i + 1) / 3) * PI * 2, r = 0.035;
+		const p0 = [Math.cos(a0) * r, 0, Math.sin(a0) * r], p1 = [Math.cos(a1) * r, 0, Math.sin(a1) * r];
+		const q0 = [p0[0] * 0.5, 2.2, p0[2] * 0.5], q1 = [p1[0] * 0.5, 2.2, p1[2] * 0.5];
+		tri(p0, p1, q1, base, base, mid);
+		tri(p0, q1, q0, base, mid, mid);
+	}
+	// leaf blades: from the stalk up and out, drooping at the tip (two quads each)
+	for (let i = 0; i < 5; i++) {
+		const a = i * 2.4 + 0.3, y = 0.45 + i * 0.32, L = 0.95 - i * 0.08, w = 0.09;
+		const dx = Math.cos(a), dz = Math.sin(a), px = -dz * w, pz = dx * w;
+		const r0 = [0, y, 0], r1 = [dx * L * 0.55, y + 0.38, dz * L * 0.55], r2 = [dx * L, y + 0.12, dz * L];
+		tri([r0[0] + px, r0[1], r0[2] + pz], [r0[0] - px, r0[1], r0[2] - pz], [r1[0] - px, r1[1], r1[2] - pz], mid, mid, tip);
+		tri([r0[0] + px, r0[1], r0[2] + pz], [r1[0] - px, r1[1], r1[2] - pz], [r1[0] + px, r1[1], r1[2] + pz], mid, tip, tip);
+		tri([r1[0] + px, r1[1], r1[2] + pz], [r1[0] - px, r1[1], r1[2] - pz], r2, tip, tip, tip);
+	}
+	// tassel
+	tri([-0.12, 2.15, 0], [0.12, 2.15, 0], [0, 2.55, 0.02], straw, straw, straw);
+	tri([0, 2.15, -0.12], [0, 2.15, 0.12], [0.02, 2.55, 0], straw, straw, straw);
+	const g = new THREE.BufferGeometry();
+	g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+	g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+	g.computeVertexNormals();
 	return g;
 })();
-const FAR_MAT = new THREE.MeshStandardMaterial({color: '#7f8f3a', roughness: 0.95, side: THREE.DoubleSide});
+const FAR_MAT = new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.9, side: THREE.DoubleSide});
 const NEAR_R = 16;
 const MID_R = 42;
 /**
@@ -358,6 +390,9 @@ export const Corn: React.FC<{plants: Plant[]; t: number; sway?: number; rustle?:
 			_s.setScalar(pl.s);
 			_m.compose(_v, _q, _s);
 			meshes.far[0].setMatrixAt(nF, _m);
+			const k = 0.78 + hash(pl.x * 13.1 + pl.z * 7.7) * 0.4;
+			_c.setRGB(k, k * (0.96 + hash(pl.z * 3.3) * 0.08), k * 0.9);
+			meshes.far[0].setColorAt(nF, _c);
 			nF++;
 		}
 	}
@@ -371,6 +406,7 @@ export const Corn: React.FC<{plants: Plant[]; t: number; sway?: number; rustle?:
 	}
 	meshes.far[0].count = nF;
 	meshes.far[0].instanceMatrix.needsUpdate = true;
+	if (meshes.far[0].instanceColor) meshes.far[0].instanceColor.needsUpdate = true;
 	return (
 		<>
 			{[...meshes.near, ...meshes.mid, ...meshes.far].map((m, i) => (

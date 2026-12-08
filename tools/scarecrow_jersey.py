@@ -130,8 +130,8 @@ def front(d):
     d.text((256, 300), '7', fill=NAVY + (255,), font=ImageFont.truetype(FONT, 90), anchor='mm')
 
 
-img = print_on(-1, back)
-img = print_on(1, front)
+img = print_on(1, back)
+img = print_on(-1, front)
 img.save(f'{A}/{dst}/body.png')
 j['accessories'] = [a for a in j.get('accessories', []) if 'hood' not in a.get('name', '').lower()]
 json.dump(j, open(f'{A}/{dst}/avatar.json', 'w'))
