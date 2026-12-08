@@ -1,7 +1,7 @@
 /**
  * "IShowSpeed Lives in Grandad's Corn" (Dec 2026) - long-form 16:9, 1280x720, 60 fps, ~15:30.
  * One continuous story (no day cards). Each part of the story is its own file and registers its actors + shots into core.
- * Captions: Bloxtown playbook style (one word, cream-yellow, three quarters down).
+ * No captions in the picture (user, Dec 8): subtitles are added on YouTube from the SUBTITLES.txt file.
  */
 import React from "react";
 import {
@@ -29,7 +29,7 @@ SHOTS.sort((a, b) => (a.at as number) - (b.at as number));
 
 const WORDS = TT.lines.flatMap((l) => l.words.map((w) => ({ ...w })));
 const clean = (s: string) => s.replace(/[",;:.!?]+$/g, "").replace(/^["]+/, "");
-const Caption: React.FC = () => {
+export const Caption: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   const w = WORDS.find((x) => t >= x.start - 0.02 && t < x.end);
   if (!w) return null;
@@ -137,7 +137,7 @@ export const Scarecrow: React.FC = () => (
             >
               <AbsoluteFill style={{ backgroundColor: "#0b1230" }}>
                 <ShotStack shots={SHOTS} tl={tl} real />
-                <Caption />
+                {/* no burned-in captions: the user adds subtitles on YouTube (Dec 8) */}
                 <Fade />
                 <Ready />
               </AbsoluteFill>
