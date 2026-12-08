@@ -146,10 +146,10 @@ const LEO_SHOP: V3 = [1.3, SHOP_FLOOR, COUNTER_Z + 1.15];
 const G_SHOP: V3 = [-3.0, SHOP_FLOOR, -7.9];
 const W_SHOP: [number, number] = [N075 - 0.15, N076 - 0.1];
 reg('town', 'lady', {
-	avatar: 'rosa', fs: 'mom', start: LADY, yaw0: 0, ground: false, vis: [W_SHOP],
+	avatar: 'rosa', fs: 'lady', start: LADY, yaw0: 0, ground: false, vis: [W_SHOP],
 	keys: [k(0, {la: [d(40), 0, d(-10)], le: [d(60), 0, 0], ra: [d(40), 0, d(10)], re: [d(60), 0, 0], head: [d(-6), 0, 0]}), k(T_LOOKED, {la: [d(40), 0, d(-10)], le: [d(60), 0, 0], ra: [d(40), 0, d(10)], re: [d(60), 0, 0], head: [d(-10), d(6), d(8)]}),
 		k(W001, LEAN), k(W002, LEAN_TALK, 'pop'), k(T_MY, {...LEAN, head: [d(-14), d(20), 0]}), k(W003, LEAN), k(T_HES, {...LEAN_TALK, head: [d(4), 0, d(-8)]})],
-	faces: [f(0, 'neutral'), f(T_LOOKED, 'sus'), f(W001, 'sus'), f(W002, 'worried'), f(T_MY, 'sus'), f(W003, 'neutral'), f(T_HES, 'smile')],
+	faces: [f(0, 'neutral'), f(T_LOOKED, 'sus'), f(W001, 'neutral'), f(W002, 'worried'), f(T_MY, 'worried'), f(W003, 'worried'), f(T_HES, 'smile')],
 	talk: ['w001', 'w002', 'w003'],
 });
 reg('town', 'leoShop', {

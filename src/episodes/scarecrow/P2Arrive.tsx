@@ -338,7 +338,7 @@ const PLANE_SC = (t: number) =>
 				<>
 					<Tractor dv={TRF} t={tt} />
 					<group position={planeAt(tt)} rotation={[w, 0, 0]}>
-						<Plane p={[0, 0, 0]} />
+						<Plane p={[0, 0, 0]} yaw={-PI / 2} />
 					</group>
 				</>
 			);

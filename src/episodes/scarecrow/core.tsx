@@ -18,6 +18,7 @@ import {B, std} from '../town1/Sets';
 import TJ from '../../../public/scarecrow/timings.json';
 import MOUTH from '../../../public/scarecrow/mouth.json';
 import SETS from './faces.json';
+import FACEFILES from './facefiles.json';
 import {CAM, G} from './Glb';
 
 export const FPS = 60;
@@ -191,7 +192,11 @@ export const faceFor = (a: Act, face: string, t: number) => {
 		const m = mouthAt(t);
 		const step = Math.floor(t / 0.1) % 2;
 		const kk = m > 0.5 ? (step ? 2 : 1) : m > 0.18 ? 1 + step : m > 0.07 ? 3 : 0;
-		return kk === 0 ? set.talk ?? set.neutral : `tse_neutral_talk${kk}`;
+		// talk with the character's OWN face (its eyes stay, only the mouth moves); never swap to another face style
+		const FF = FACEFILES as Record<string, string>;
+		const base = [set[face], set.talk, set.neutral].find((b) => b && FF[`${b} talk1`]);
+		if (kk === 0) return base ?? set.talk ?? set.neutral;
+		return base ? FF[`${base} talk${kk}`] : `tse_neutral_talk${kk}`;
 	}
 	const blink = (t + ((a.start[0] * 3.7 + a.start[2]) % 3)) % 3.4 < 0.1 && (face === 'neutral' || face === 'smile' || face === 'happy') && a.fs !== 'speed';
 	if (blink && set.sleep) return set.sleep;

@@ -32,32 +32,34 @@
   "sleep": "tse_sleep"
  },
  "mom": {
-  "neutral": "rosey_smile",
-  "smile": "rosey_smile",
-  "happy": "joyful_smile",
-  "laugh": "laughing_fun",
-  "sus": "tse_sus",
-  "joy": "tse_joy",
-  "shock": "tse_shock",
-  "worried": "tse_worried",
+  "neutral": "smiling_girl",
+  "smile": "smiling_girl",
+  "happy": "smiling_girl",
+  "laugh": "smiling_girl",
+  "joy": "smiling_girl",
+  "sus": "check_it",
+  "shock": "anime_surprise",
+  "worried": "concerned",
+  "terror": "anime_surprise",
+  "sleep": "winning_smile",
   "bark": "bark_open",
   "barkS": "bark_shut",
-  "terror": "tse_terror",
-  "sleep": "tse_sleep"
+  "talk": "smiling_girl"
  },
  "girl": {
   "neutral": "smiling_girl",
   "smile": "smiling_girl",
-  "happy": "happy_girl_face",
+  "happy": "smiling_girl",
   "laugh": "laughing_fun",
-  "sus": "tse_sus",
-  "sleep": "tse_sleep",
-  "terror": "tse_terror",
-  "shock": "tse_shock",
-  "joy": "tse_joy",
+  "sus": "check_it",
+  "sleep": "winning_smile",
+  "terror": "anime_surprise",
+  "shock": "anime_surprise",
+  "joy": "smiling_girl",
   "bark": "bark_open",
   "barkS": "bark_shut",
-  "worried": "tse_worried"
+  "worried": "concerned",
+  "talk": "smiling_girl"
  },
  "grandad": {
   "neutral": "tse_neutral",
@@ -126,5 +128,13 @@
   "blink": "sack_blink",
   "fear": "sack_fear",
   "happy": "sack_happy"
+ },
+ "lady": {
+  "neutral": "concerned",
+  "sus": "concerned",
+  "worried": "big_sad_eyes",
+  "smile": "smilev2",
+  "sad": "big_sad_eyes",
+  "talk": "concerned"
  }
 }
