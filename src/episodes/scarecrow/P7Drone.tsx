@@ -419,7 +419,8 @@ S(N099 - 0.05, fixed([-14, 4.5, -15], [-100, 6, -110], 40, [0, 0.05, 0], N099), 
 S(T_FIVE - 0.05, onA('farm', 'leoRun', T_FIVE, {dist: 2.6, off: 0.3, pitch: 2, fov: 40}), 'farm', SKY7('pink', [-8, 0, -8]));
 // n100: so I ran; the shirt off the line over my head; it was getting cold; into the maze
 S(N100 - 0.05, (t) => { const h = headOf(ALL.farm.leoRun, t, -0.3); return lookFrom(h, PI - 0.9, 8, 4.5, 46); }, 'farm', SKY7('pink', [-9, 0, -8]));
-S(T_GRAB - 0.05, onA('farm', 'leoShirt', T_GRAB + 0.45, {dist: 3.0, yaw: PI + 0.6, pitch: 8, fov: 44}), 'farm', SKY7('pink', [-9, 0, -8]));
+S(T_GRAB - 0.05, ((c) => (t: number) => ({...c(t), near: 1.7}))(onA('farm', 'leoShirt', T_GRAB + 0.45, {dist: 3.0, yaw: PI + 0.6, pitch: 8, fov: 44})), // near clip: a scarecrow passes the lens (v2 watch)
+  'farm', SKY7('pink', [-9, 0, -8]));
 S(T_COLD - 0.05, (t) => { const h = headOf(ALL.farm.leoShirt, t, -0.3); return lookFrom(h, PI + 0.4, 8, 5.0, 46); }, 'farm', SKY7('pink', [-1, 0, -18]));
 S(T_INTO - 0.05, onP([0, 1.4, -34.5], PI + 0.05, 8, 8.5, T_INTO, {fov: 48, push: -0.3}), 'farm', SKY7('pink', [0, 0, -30]));
 // g018: Leo! Leo, come back! (Grandad at the gate)
