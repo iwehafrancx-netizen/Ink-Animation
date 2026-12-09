@@ -242,7 +242,7 @@ const facing = (p: V3) => yawTo(p, MRS);
 const mrsAt = (who: string): V3 => {
 	const p = KIDS[who].p;
 	const y = yawTo(p, MRS);
-	return [p[0] + Math.sin(y) * 0.95, 0, p[2] + Math.cos(y) * 0.95];
+	return [p[0] + Math.sin(y) * 0.9 + Math.cos(y) * 0.6, 0, p[2] + Math.cos(y) * 0.9 - Math.sin(y) * 0.6];
 };
 reg('class', 'mrs', {
 	avatar: 'rosa', fs: 'crowd', start: MRS, yaw0: 0, vis: CL_VIS, talk: ['t01'], headProp: () => <SantaHat s={0.95} />,
@@ -552,7 +552,7 @@ const hd = (pl: keyof typeof ALL, id: string, t: number, up = 0) => headOf(ALL[p
 // n01: snowy street, kids walking to school; then the class party and the hat
 const pickCam = (who: string, t0: number) => {
 	const p = KIDS[who].p;
-	return drone([st(t0, [p[0], 1.3, p[2]], yawTo(p, MRS) - 0.65, 32, 3.6, {fov: 50, drift: -4})]);
+	return drone([st(t0, [p[0], 1.3, p[2]], yawTo(p, MRS) - 0.15, 34, 3.9, {fov: 50, drift: -4})]);
 };
 S(0, drone([st(0, [4.2, 1.2, 3.0], -0.55, 22, 9.5, {fov: 52, drift: 3})]), 'street', SD([4, 1, 2]));
 S(1.85, run('street', 'leoW', {yaw: PI + 0.5, dist: 4.4, pitch: 10, fov: 48, up: -0.5}), 'street', SD([4, 1, -2]));
@@ -650,6 +650,7 @@ S(98.3, drone([st(98.3, [0, 1.3, -3.3], 0.2, 4, 4.4, {fov: 50, creep: 0.4})]), '
 S(T_GONE - 0.05, drone([st(T_GONE - 0.05, [0, 0.9, -3.4], 0.05, 6, 3.4, {fov: 46, creep: 0.4})]), 'living', SL);
 // n23: morning; one more present; the shirt
 S(N23 - 0.05, run('living', 'leoMorn', {yaw: -2.3, dist: 4.2, pitch: 10, fov: 52, up: -0.5}), 'living', SL);
+S(101.45, onA('living', 'leoMorn', T_TREE3, {yaw: 0.1, dist: 3.3, pitch: 6, up: -0.4, fov: 46, at: T_TREE3}), 'living', SL);
 S(T_TREE3 - 0.05, onA('living', 'leoMorn', T_TREE3, {yaw: 0.1, dist: 3.3, pitch: 14, up: -0.6, fov: 46}), 'living', SL);
 S(T_SHIRT - 0.45, onA('living', 'leoMorn', T_SHIRT, {yaw: 0.15, dist: 3.5, pitch: 6, up: -0.4, fov: 46, push: -0.15, at: T_SHIRT}), 'living', SL);
 // n24: New Year Secret Santa
