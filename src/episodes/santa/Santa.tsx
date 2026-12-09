@@ -183,7 +183,7 @@ const ROOF_LAND: V3 = [14.0, RIDGE_Y, -2.6];
 const ROOF_CHIM: V3 = [14.0, RIDGE_Y, 2.7];
 const CHIMNEY: V3 = [15.0, 8.6, 3.8];
 const TEASE1: [number, number] = [T_ISP - 0.05, T_GIVE - 0.05];
-const TEASE2: [number, number] = [T_TAKES - 0.3, N03 - 0.05];
+const TEASE2: [number, number] = [T_IF - 0.05, N03 - 0.05];
 // teaser: far down the street under a lamp
 const LAMP_SPOT: V3 = [4.7, 0, -9.4];
 reg('roof', 'spdLamp', {avatar: 'speed_mon', fs: 'speed', start: LAMP_SPOT, yaw0: 0.1, slim: 0.52, vis: [TEASE1], keys: [k(0, STAND_TALL), k(T_ISP + 0.5, {...STAND_TALL, head: [d(10), 0, d(22)]})], faces: [f(0, 'glow')], eyes: true, headProp: () => <SantaHat />});
@@ -226,7 +226,6 @@ ROOM_BOX.class = [[-6.75, 0.35, -5.75], [6.75, 3.55, 5.75]];
 const MRS: V3 = [-4.6, 0, -0.6];
 const GRP: V3 = [-3.3, 1.15, -0.6];
 const MRS_ASIDE: V3 = [-4.9, 0, -2.3];
-const LEO_FRONT_YAW = -PI / 2 + 0.85;
 const OLI_DESK: V3 = [1.4, 0.8, 1.8];
 const KIDS: Record<string, {p: V3; av: string; fs: string}> = {
 	mia: {p: [-3.37, 0, -2.18], av: 'mia', fs: 'girl'},
@@ -326,9 +325,9 @@ const LEO_MIR: V3 = [-3.45, 0, -1.3];
 const GIFT_KNEEL: V3 = [GIFT[0] - 0.75, 0, GIFT[2] + 0.55];
 // Christmas Eve: worried by the window, walks past the mirror, idea, wraps it, puts it under the tree, goes to bed
 reg('living', 'leoEve', {
-	avatar: 'kai', fs: 'leo', start: [-1.6, 0, -2.6], yaw0: PI - 0.5, vis: [EVE],
+	avatar: 'kai', fs: 'leo', start: [-1.6, 0, -2.6], yaw0: 0.3, vis: [EVE],
 	moves: [mv(T_WALKED - 0.2, T_MIRROR - 0.1, LEO_MIR), mv(N14 - 0.6, N14 + 0.2, GIFT_KNEEL), mv(T_BED - 0.1, T_BED + 0.6, [STEP(0)[0] - 0.1, 0, 3.4]), mv(T_BED + 0.6, N15 + 0.2, STEP(7))],
-	turns: [tn(T_STILL, PI - 0.2), tn(T_WALKED - 0.25, -PI / 2 + 0.3), tn(T_MIRROR, -PI / 2), tn(T_IDEA, 0.2), tn(N14 + 0.25, yawTo(GIFT_KNEEL, GIFT))],
+	turns: [tn(T_STILL, 0.2), tn(T_WALKED - 0.25, -PI / 2 + 0.3), tn(T_MIRROR, -PI / 2), tn(T_IDEA, 0.2), tn(N14 + 0.25, yawTo(GIFT_KNEEL, GIFT))],
 	keys: [k(0, P({head: [d(-14), 0, 0], la: [d(10), 0, d(-4)], ra: [d(10), 0, d(4)]})), k(T_STILL, THINK, 'pop'), k(T_WALKED - 0.2, 'idle'), k(T_MIRROR, {head: [d(4), 0, 0]}), k(T_IDEA - 0.1, IDEA_UP, 'pop'), k(N14 - 0.6, 'idle'), k(N14 + 0.25, KNEEL_GIFT, 'pop'), k(T_TREE + 0.5, {...KNEEL_GIFT, head: [d(6), 0, 0]}), k(T_BED - 0.15, 'idle')],
 	faces: [f(0, 'worried'), f(T_STILL, 'teary'), f(T_WALKED, 'worried'), f(T_MIRROR + 0.4, 'think'), f(T_IDEA - 0.05, 'idea'), f(N14, 'happy'), f(T_BED, 'smile')],
 	rHand: (t) => (t >= N14 - 0.6 && t < T_TREE ? <HeldPresent /> : null),
@@ -551,6 +550,10 @@ const hd = (pl: keyof typeof ALL, id: string, t: number, up = 0) => headOf(ALL[p
 
 // ---------------------------------------------------------------- shots
 // n01: snowy street, kids walking to school; then the class party and the hat
+const pickCam = (who: string, t0: number) => {
+	const p = KIDS[who].p;
+	return drone([st(t0, [p[0], 1.3, p[2]], yawTo(p, MRS) - 0.65, 32, 3.6, {fov: 50, drift: -4})]);
+};
 S(0, drone([st(0, [4.2, 1.2, 3.0], -0.55, 22, 9.5, {fov: 52, drift: 3})]), 'street', SD([4, 1, 2]));
 S(1.85, run('street', 'leoW', {yaw: PI + 0.5, dist: 4.4, pitch: 10, fov: 48, up: -0.5}), 'street', SD([4, 1, -2]));
 S(T_HAT - 0.05, drone([st(T_HAT - 0.05, GRP, -0.75, 14, 5.4, {fov: 54, drift: 5})]), 'class', SC);
@@ -558,7 +561,7 @@ S(4.75, onA('class', 'mrs', 4.8, {dist: 3.3, off: 0.4, pitch: 18, up: -0.55, fov
 // n02: whoever pulls that name ... IShowSpeed under the lamp ... the present ... he takes you
 S(N02 - 0.05, drone([st(N02 - 0.05, [-3.6, 1.2, -0.6], -0.45, 12, 5.0, {fov: 52, drift: -5})]), 'class', SC);
 S(T_ISP - 0.05, SH(drone([st(T_ISP - 0.05, [LAMP_SPOT[0], 2.2, LAMP_SPOT[2]], 0.05, 4, 7.5, {fov: 44, creep: 0.9})]), 0.012, T_ISP, T_ISP + 0.5), 'roof', SN(LAMP_SPOT));
-S(T_GIVE - 0.05, drone([st(T_GIVE - 0.05, [GIFT[0] - 0.3, 0.6, GIFT[2]], 0.5, 18, 3.2, {fov: 48, creep: 0.4, drift: -4})]), 'living', SL);
+S(T_GIVE - 0.05, drone([st(T_GIVE - 0.05, [GIFT[0] - 0.3, 0.6, GIFT[2]], -0.3, 18, 3.2, {fov: 48, creep: 0.4, drift: -4})]), 'living', SL);
 S(T_IF - 0.05, drone([st(T_IF - 0.05, [12.5, 7.6, 0.5], -PI / 2 - 0.35, -12, 8.5, {fov: 50, creep: 0.6})]), 'roof', SN([14, 7, 0]));
 S(T_TAKES - 0.05, SH(onA('roof', 'spdTake', T_TAKES, {dist: 3.9, off: 0.15, pitch: -6, up: -0.4, fov: 46, push: -0.5}), 0.02, T_TAKES, T_TAKES + 0.4), 'roof', SN([14, 7, 0]));
 // n03: Leo laughs it off with his friends
@@ -571,12 +574,12 @@ S(16.0, run('street', 'leo2', {yaw: PI + 0.45, dist: 4.6, pitch: 8, fov: 48, up:
 S(T01 - 0.05, onA('class', 'mrs', T01, {dist: 4.2, off: 0.2, pitch: 6, fov: 46, up: -0.4}), 'class', SC);
 S(18.35, drone([st(18.35, GRP, -0.5, 14, 5.8, {fov: 52, drift: -6})]), 'class', SC);
 // n05: Mia, Theo, then Leo's turn
-S(N05 - 0.05, onTwo('class', 'mrs', 'mia', N05 + 0.6, {dist: 3.8, pitch: 8, fov: 46, side: 1}), 'class', SC);
-S(T_THEO - 0.05, onTwo('class', 'mrs', 'theo', T_THEO + 0.4, {dist: 3.8, pitch: 8, fov: 46, side: 1}), 'class', SC);
-S(T_LEOS - 0.05, drone([st(T_LEOS - 0.05, [-3.1, 1.2, -0.6], 0.15, 14, 4.2, {fov: 50, drift: -5})]), 'class', SC);
+S(N05 - 0.05, pickCam('mia', N05 - 0.05), 'class', SC);
+S(T_THEO - 0.05, pickCam('theo', T_THEO - 0.05), 'class', SC);
+S(T_LEOS - 0.05, pickCam('leo', T_LEOS - 0.05), 'class', SC);
 // n06: the paper; written in red; IShowSpeed (one key close-up of the paper + his face)
-S(N06 - 0.05, onA('class', 'leo', N06, {dist: 3.2, yaw: LEO_FRONT_YAW, pitch: 12, up: -0.35, fov: 42, push: -0.15}), 'class', SC);
-S(T_RED - 0.05, onA('class', 'leo', T_RED, {dist: 2.3, yaw: -PI / 2 + 0.2, pitch: 22, up: -0.55, fov: 38, push: -0.12}), 'class', SC);
+S(N06 - 0.05, onA('class', 'leo', N06, {dist: 3.2, yaw: -PI / 2 - 0.35, pitch: 12, up: -0.35, fov: 42, push: -0.15}), 'class', SC);
+S(T_RED - 0.05, onA('class', 'leo', T_RED, {dist: 2.6, yaw: -PI / 2 - 0.35, pitch: 16, up: -0.5, fov: 40, push: -0.12}), 'class', SC);
 S(T_ISP2 - 0.05, SH(onA('class', 'leo', T_ISP2, {dist: 2.6, yaw: -PI / 2 + 0.3, pitch: 4, up: -0.1, fov: 38, push: -0.25}), 0.012, T_ISP2, T_ISP2 + 0.4), 'class', SC);
 // n07: the class goes quiet; Mrs Holly stops smiling
 S(N07 - 0.05, drone([st(N07 - 0.05, GRP, -PI / 2 + 0.55, 18, 4.6, {fov: 56, creep: 0.4, drift: 4})]), 'class', SC);
@@ -586,7 +589,7 @@ S(K01 - 0.05, onTwo('class', 'mia', 'leo', K01, {dist: 3.4, pitch: 8, fov: 44, s
 // n08: nobody knew; flashback: Oliver, the poster, signed by Messi
 S(N08 - 0.05, drone([st(N08 - 0.05, GRP, PI / 2 - 0.5, 12, 6.0, {fov: 52, drift: 6})]), 'class', SC);
 S(T_OLIVER - 0.05, drone([st(T_OLIVER - 0.05, [-7.2, 1.5, 0.2], 0.45, 10, 7.0, {fov: 50, creep: 0.8, drift: -3})]), 'roof', SN([-9, 1, 0]));
-S(T_RONALDO - 0.05, onTwo('roof', 'oliver', 'spdOli', T_RONALDO, {dist: 5.2, pitch: 6, fov: 48, side: -1}), 'roof', SN([-7, 1, 0]));
+S(T_RONALDO - 0.05, drone([st(T_RONALDO - 0.05, [-7.6, 1.3, 0.2], PI / 2 + 0.45, 8, 5.0, {fov: 52, drift: 3})]), 'roof', SN([-7, 1, 0]));
 S(T_MESSI - 0.05, SH(onA('roof', 'spdOli', T_MESSI, {dist: 3.6, off: 0.3, pitch: -4, up: -0.3, fov: 46, push: -0.3, at: T_MESSI + 0.1}), 0.02, T_MESSI + 0.1, T_MESSI + 0.6), 'roof', SN([-9, 1, 0]));
 // n09: Oliver's desk, empty ever since
 S(N09 - 0.05, drone([st(N09 - 0.05, OLI_DESK, -PI / 2 + 0.6, 22, 3.6, {fov: 46, creep: 0.7})]), 'class', SC);
@@ -599,8 +602,8 @@ S(T_ROBOT - 0.1, drone([st(T_ROBOT - 0.1, [1.6, 1.2, -2.5], 0.3, 10, 3.6, {fov: 
 S(T_NONE - 0.05, onA('shop', 'leo', T_NONE, {yaw: 0.2, dist: 3.6, pitch: 6, up: -0.4, fov: 44, push: -0.2}), 'shop', SS);
 // n12 + m01: Mum
 S(N12 - 0.05, drone([st(N12 - 0.05, [0.2, 1.2, 0], 0.35, 14, 5.4, {fov: 52, drift: -4})]), 'kitchen', SK);
-S(M01 - 0.05, onA('kitchen', 'mum', M01, {dist: 3.4, off: 0.15, pitch: 6, up: -0.4, fov: 44, push: -0.12}), 'kitchen', SK);
-S(51.85, onTwo('kitchen', 'mum', 'leo', 51.9, {dist: 4.2, pitch: 8, fov: 48, side: 1}), 'kitchen', SK);
+S(M01 - 0.05, onA('kitchen', 'mum', M01, {dist: 3.4, yaw: -0.35, pitch: 6, up: -0.4, fov: 44, push: -0.12}), 'kitchen', SK);
+S(51.85, drone([st(51.85, [0.25, 1.2, -0.05], 0.2, 10, 4.6, {fov: 50, drift: -4})]), 'kitchen', SK);
 // n13: Christmas Eve, still nothing; past the mirror; the idea
 S(N13 - 0.05, drone([st(N13 - 0.05, [-1.4, 1.3, -2.4], 0.4, 10, 5.2, {fov: 52, drift: -4})]), 'living', SL);
 S(T_STILL - 0.05, onA('living', 'leoEve', T_STILL, {yaw: 0.15, dist: 3.6, pitch: 6, up: -0.4, fov: 44, push: -0.15}), 'living', SL);
@@ -612,7 +615,6 @@ S(T_BED - 0.05, run('living', 'leoEve', {yaw: -0.9, dist: 4.4, pitch: 6, fov: 52
 // n15: midnight: the house; he lands on the roof; heavy; one foot, another
 S(N15 - 0.05, drone([st(N15 - 0.05, [12.5, 5.2, 0], -PI / 2 - 0.25, 6, 15, {fov: 50, creep: 1.0})]), 'roof', SN([14, 6, 0]));
 S(T_LANDED - 0.12, SH(drone([st(T_LANDED - 0.12, [14.0, 8.8, -2.6], -PI / 2 - 0.5, -6, 6.5, {fov: 52, drift: 3})]), 0.05, T_LANDED, T_LANDED + 0.6), 'roof', SN([14, 7, -2]));
-S(T_HEAVY - 0.05, SH(drone([st(T_HEAVY - 0.05, [0, 2.6, -1.0], 0.2, -26, 3.4, {fov: 54, drift: 3})]), 0.02, T_FOOT, T_FOOT + 0.3), 'living', SL);
 S(T_FOOT - 0.3, run('roof', 'spdRoof', {yaw: -PI / 2 + 0.5, dist: 5.0, pitch: -4, fov: 50, up: -1.6}), 'roof', SN([14, 7, 0]));
 // n16: Leo creeps to the top of the stairs
 S(N16 - 0.05, run('living', 'leoNight', {yaw: -0.8, dist: 3.8, pitch: 4, fov: 48, up: -0.4}), 'living', SL);
@@ -621,21 +623,21 @@ S(N17 - 0.05, drone([st(N17 - 0.05, [0, 1.1, -3.4], 0.1, 6, 4.4, {fov: 50, creep
 S(T_LEGS - 0.05, drone([st(T_LEGS - 0.05, [0, 0.9, -3.5], -0.25, 2, 3.6, {fov: 48, creep: 0.35, drift: 3})]), 'living', SL);
 S(T_UNFOLD - 0.05, drone([st(T_UNFOLD - 0.05, [0.1, 1.6, -2.6], 0.3, -8, 5.0, {fov: 54, drift: -3})]), 'living', SL);
 // n18: the description: tall (low wide), thin, arms, the hat, the grin, the teeth, the eyes
-S(N18 - 0.05, onTwo('living', 'leoNight', 'spd', N18, {dist: 5.6, pitch: 10, fov: 54, side: 1}), 'living', SL);
+S(N18 - 0.05, drone([st(N18 - 0.05, [1.5, 1.4, -1.0], 0.15, 8, 5.2, {fov: 54, drift: 3})]), 'living', SL);
 S(T_TALL - 0.05, drone([st(T_TALL - 0.05, [0.1, 1.8, -2.35], 0.25, -18, 4.6, {fov: 56, drift: 4})]), 'living', SL);
 S(T_THIN - 0.05, drone([st(T_THIN - 0.05, [0.1, 1.5, -2.35], -PI / 2 - 0.15, 0, 5.0, {fov: 54, drift: -3})]), 'living', SL);
-S(T_HAT2 - 0.05, onA('living', 'spd', T_HAT2, {yaw: 0.35, dist: 3.0, pitch: 0, up: 0.1, fov: 42, push: -0.15}), 'living', SL);
+S(T_HAT2 - 0.05, onA('living', 'spd', T_HAT2, {yaw: 0.35, dist: 3.8, pitch: 0, up: 0.2, fov: 42, push: -0.15}), 'living', SL);
 S(T_GRIN - 0.05, onA('living', 'spd', T_GRIN, {yaw: 0.1, dist: 2.4, pitch: -2, up: -0.05, fov: 38, push: -0.12}), 'living', SL);
 S(T_TEETH + 0.3, onA('living', 'leoNight', T_TEETH + 0.3, {dist: 2.9, off: 0.2, pitch: 6, up: -0.15, fov: 40, push: -0.1}), 'living', SL);
 S(T_EYES - 0.05, SH(onA('living', 'spd', T_EYES, {yaw: -0.05, dist: 2.1, pitch: -2, up: 0.02, fov: 34, push: -0.1}), 0.01, T_EYES, T_EYES + 0.5), 'living', SL);
 // n19: straight to the tree; sniffs; shakes
-S(N19 - 0.05, run('living', 'spd', {yaw: 0.9, dist: 5.2, pitch: 8, fov: 52, up: -0.9}), 'living', SL);
+S(N19 - 0.05, run('living', 'spd', {yaw: -0.4, dist: 5.2, pitch: 8, fov: 52, up: -0.9}), 'living', SL);
 S(T_SNIFF - 0.15, onA('living', 'spd', T_SNIFF + 0.2, {yaw: yGift + PI / 2, dist: 2.6, pitch: 2, up: -0.5, fov: 58, at: T_SNIFF + 0.2}), 'living', SL);
 S(T_SHOOK - 0.05, onA('living', 'spd', T_SHOOK, {yaw: yGift + 0.9, dist: 3.6, pitch: 2, up: -0.4, fov: 46}), 'living', SL);
 // s01: "Is this for me?" (to Leo)
 S(S01 - 0.05, onA('living', 'spd', S01, {yaw: yLeo - 0.25, dist: 3.0, pitch: -4, up: -0.2, fov: 42, push: -0.15, at: S01}), 'living', SL);
 // n20: rips the paper; a mirror; he sees ...
-S(N20 - 0.05, onTwo('living', 'leoNight', 'spd', N20, {dist: 5.4, pitch: 10, fov: 54, side: 1}), 'living', SL);
+S(N20 - 0.05, drone([st(N20 - 0.05, [2.5, 1.4, -0.1], -0.5, 8, 4.8, {fov: 56, drift: 3})]), 'living', SL);
 S(T_INSIDE - 0.05, onA('living', 'spd', T_INSIDE, {yaw: yLeo - 1.2, dist: 3.3, pitch: 2, up: -0.3, fov: 44, push: -0.1}), 'living', SL);
 S(T_SAW - 0.05, circle('living', 'spd', T_SAW, N21 - T_SAW, {yaw0: yLeo - 1.0, turns: 0.12, pitch: 2, dist: 3.0, fov: 44, up: -0.2}), 'living', SL);
 // n21: Himself (close: mirror + face)
@@ -643,19 +645,19 @@ S(N21 - 0.05, onA('living', 'spd', N21, {yaw: yLeo - 0.6, dist: 2.3, pitch: 0, u
 // s02: SIUUU (low wide, shake)
 S(S02 - 0.05, SH(drone([st(S02 - 0.05, [1.4, 1.6, -1.0], -0.5, -10, 4.6, {fov: 58, drift: 6})]), 0.05, S02, S02 + 1.1), 'living', SL);
 // n22: he liked it; back up the chimney; gone
-S(N22 - 0.05, onTwo('living', 'leoNight', 'spd', N22, {dist: 5.2, pitch: 8, fov: 52, side: 1}), 'living', SL);
+S(N22 - 0.05, drone([st(N22 - 0.05, [2.5, 1.4, -0.1], -0.5, 8, 4.8, {fov: 56, drift: -3})]), 'living', SL);
 S(98.3, drone([st(98.3, [0, 1.3, -3.3], 0.2, 4, 4.4, {fov: 50, creep: 0.4})]), 'living', SL);
 S(T_GONE - 0.05, drone([st(T_GONE - 0.05, [0, 0.9, -3.4], 0.05, 6, 3.4, {fov: 46, creep: 0.4})]), 'living', SL);
 // n23: morning; one more present; the shirt
-S(N23 - 0.05, drone([st(N23 - 0.05, [1.4, 1.2, -1.2], 0.45, 12, 5.4, {fov: 54, drift: -4})]), 'living', SL);
-S(T_TREE3 - 0.05, onA('living', 'leoMorn', T_TREE3, {yaw: 0.4, dist: 3.6, pitch: 14, up: -0.6, fov: 46}), 'living', SL);
+S(N23 - 0.05, run('living', 'leoMorn', {yaw: -2.3, dist: 4.2, pitch: 10, fov: 52, up: -0.5}), 'living', SL);
+S(T_TREE3 - 0.05, onA('living', 'leoMorn', T_TREE3, {yaw: 0.1, dist: 3.3, pitch: 14, up: -0.6, fov: 46}), 'living', SL);
 S(T_SHIRT - 0.45, onA('living', 'leoMorn', T_SHIRT, {yaw: 0.15, dist: 3.5, pitch: 6, up: -0.4, fov: 46, push: -0.15, at: T_SHIRT}), 'living', SL);
 // n24: New Year Secret Santa
 S(N24 - 0.05, drone([st(N24 - 0.05, [-5.2, 1.8, -0.8], PI / 2 + 0.3, 6, 6.5, {fov: 54, drift: -4})]), 'class', SC);
-S(107.0, drone([st(107.0, GRP, -0.6, 12, 5.4, {fov: 52, drift: 5})]), 'class', SC);
+S(107.0, drone([st(107.0, [-2.9, 1.0, -0.6], -PI / 2 + 0.7, 30, 2.9, {fov: 60, drift: 5})]), 'class', SC);
 // n25: Leo pulls a name ... red again
-S(N25 - 0.05, drone([st(N25 - 0.05, [-3.1, 1.2, -0.6], 0.15, 14, 4.2, {fov: 50, drift: -5})]), 'class', SC);
-S(T_RED2 - 0.05, onA('class', 'leo', T_RED2, {dist: 2.3, yaw: -PI / 2 + 0.2, pitch: 22, up: -0.55, fov: 38, push: -0.12}), 'class', SC);
+S(N25 - 0.05, pickCam('leo', N25 - 0.05), 'class', SC);
+S(T_RED2 - 0.05, onA('class', 'leo', T_RED2, {dist: 2.6, yaw: -PI / 2 - 0.35, pitch: 16, up: -0.5, fov: 40, push: -0.12}), 'class', SC);
 // n26: Leo's face; IShowSpeed on the roof waving
 S(N26 - 0.05, SH(onA('class', 'leo', N26, {dist: 2.8, yaw: -PI / 2 + 0.3, pitch: 4, up: -0.1, fov: 40, push: -0.2}), 0.01, N26, N26 + 0.3), 'class', SC);
 S(T_ISP3 - 0.05, drone([st(T_ISP3 - 0.05, [14.0, 8.6, 2.4], -PI / 2 + 0.15, -4, 6.0, {fov: 48, creep: 1.1})]), 'roof', SN([14, 7, 2]));

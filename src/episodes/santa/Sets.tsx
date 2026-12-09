@@ -91,7 +91,7 @@ const posterTex = (sig: string) =>
 	});
 /** the Ronaldo poster (signed by Messi) held up in both hands */
 export const Poster: React.FC = () => (
-	<group position={[1.0, -0.2, -1.3]} rotation={[0, PI, 0]}>
+	<group position={[1.0, -0.2, -1.3]} rotation={[0, 0, 0]}>
 		<mesh material={mat('postm', () => new THREE.MeshStandardMaterial({map: posterTex('Messi'), side: THREE.DoubleSide, roughness: 0.7}))}>
 			<planeGeometry args={[2.4, 3.4]} />
 		</mesh>
@@ -153,6 +153,12 @@ export const HeldMirror: React.FC<{k?: number}> = ({k = 1}) => (
 			<planeGeometry args={[0.46, 0.66]} />
 		</mesh>
 		<mesh position={[0.1, 0.12, 0.032]} rotation={[0, 0, 0.6]} material={glow([1.6, 1.7, 1.8])}>
+			<planeGeometry args={[0.05, 0.4]} />
+		</mesh>
+		<mesh position={[0, 0, -0.03]} rotation={[0, PI, 0]} material={std('#dfe9f2', 0.05, 0.9)}>
+			<planeGeometry args={[0.46, 0.66]} />
+		</mesh>
+		<mesh position={[-0.1, 0.12, -0.032]} rotation={[0, PI, -0.6]} material={glow([1.6, 1.7, 1.8])}>
 			<planeGeometry args={[0.05, 0.4]} />
 		</mesh>
 	</group>
