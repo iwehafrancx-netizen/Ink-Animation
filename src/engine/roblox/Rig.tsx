@@ -331,13 +331,15 @@ export const RigAvatar: React.FC<{
 	lHand?: React.ReactNode;
 	/** things worn on the head (head-local studs, head centre at origin, face towards -z): headphones, glasses */
 	headProp?: React.ReactNode;
+	/** prop in upper-torso space (studs; chest front = -z): a medal round the neck */
+	torsoProp?: React.ReactNode;
 	/** things worn on the feet (foot-local studs, sole near y = -0.5 from the held point, toes towards -z): shoes */
 	lFoot?: React.ReactNode;
 	rFoot?: React.ReactNode;
 	/** keep feet on the ground (default: when standing) */
 	ground?: boolean;
 	children?: React.ReactNode;
-}> = ({name, pos, yaw, pose: P, anim: A, face, size = 1, tilt, label, rHand, lHand, headProp, lFoot, rFoot, ground, children}) => {
+}> = ({name, pos, yaw, pose: P, anim: A, face, size = 1, tilt, label, rHand, lHand, headProp, torsoProp, lFoot, rFoot, ground, children}) => {
 	const B = AVATARS.get(name);
 	if (!B) return null;
 	const D = B.data.parts;
@@ -417,6 +419,7 @@ export const RigAvatar: React.FC<{
 								<group position={[0, -waistY, 0]}>
 									{m(T.upper, 'ut')}
 									{acc('Torso')}
+									{torsoProp}
 									{head && (
 										<group position={head.pivot as V3} quaternion={comb(P.head, q.neck)}>
 											<group position={[head.center[0] - head.pivot[0], head.center[1] - head.pivot[1], head.center[2] - head.pivot[2]]}>

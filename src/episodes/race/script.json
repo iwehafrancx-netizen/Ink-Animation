@@ -1,0 +1,263 @@
+{
+ "title": "IShowSpeed Takes The Fastest Kid",
+ "voice": "am_adam+am_puck",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, every Christmas, there's a race on the last day of school. And every year, the kid who wins it goes missing on Christmas Eve.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n02",
+   "text": "You see, nobody knows where they go. In the morning, the window is open, the bed is empty, and on the pillow there's a Santa hat. Still warm.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n03",
+   "text": "Seven winners. Seven Christmases. Seven posters on the school wall.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n04",
+   "text": "Leo never worried about it. Leo came last in everything.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n05",
+   "text": "Until this year's race.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "c01",
+   "text": "Ready... Go!",
+   "voice": "am_michael",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "C"
+  },
+  {
+   "id": "n06",
+   "text": "Leo was last, like always. Then he hit the ice by the finish line, slid on his back, and went over the line first.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n07",
+   "text": "Nobody cheered. Coach Dan put the gold medal on him very slowly.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n08",
+   "text": "That night, there was a card on Leo's pillow. Red writing. See you on Christmas Eve. IShowSpeed.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n09",
+   "text": "Leo had four days. Nobody in town would talk about it. So he went looking himself.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n10",
+   "text": "First he went to Jake's house. Jake won the race seven years ago. His little sister still keeps his room the same.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "k01",
+   "text": "He was the fastest kid in town. He said it every single day.",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "K"
+  },
+  {
+   "id": "n11",
+   "text": "On Jake's window, Leo found long scratch marks, like fingers. Way too long for a person.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n12",
+   "text": "Then he went to the trophy cabinet at school. There's a board in there. Fastest in Town. Every winner's name gets painted on top.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n13",
+   "text": "But every name was scratched out. And under the scratches, in old gold letters, one name kept coming back. IShowSpeed.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n14",
+   "text": "Leo got it. A long time ago, IShowSpeed was the fastest kid in town. And he can't stand anyone being faster than him.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n15",
+   "text": "Outside the school, there were fresh footprints in the snow. Long and thin. Leo followed them out of town, through the woods, to the old ice rink nobody uses anymore.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n16",
+   "text": "The lights were on. Inside, seven kids were skating laps. Round and round. Jake was one of them.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n17",
+   "text": "And in the middle stood IShowSpeed. Twice as tall as a grown-up, thin as a lamppost, a Santa hat on his head, a grin torn up to his ears, and red glowing eyes. He was holding a stopwatch.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s01",
+   "text": "Again!",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "S"
+  },
+  {
+   "id": "n18",
+   "text": "Every time a kid got close to his time, he made them start over. They'd been racing him for years.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n19",
+   "text": "Leo ran home. He didn't sleep. He had a plan.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n20",
+   "text": "On Christmas Eve, at midnight, Leo's window opened by itself. Two long legs stepped in. IShowSpeed bent under the ceiling and looked at the medal.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s02",
+   "text": "Race me.",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "S"
+  },
+  {
+   "id": "l01",
+   "text": "No. You win.",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "n21",
+   "text": "Leo put the gold medal round IShowSpeed's neck. Then he turned the board from school around. He'd painted one name on it, big and gold. IShowSpeed. Fastest in Town. Forever.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n22",
+   "text": "IShowSpeed looked at it for a long time. His eyes went from red to white.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s03",
+   "text": "Siuuu!",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "S"
+  },
+  {
+   "id": "n23",
+   "text": "He jumped out the window and ran off over the roofs, so fast the snow blew off every house.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n24",
+   "text": "In the morning, seven kids walked out of the woods, back home, just in time for Christmas.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n25",
+   "text": "The race still happens every year. But now nobody tries to win.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n26",
+   "text": "They all just let the tall one in the Santa hat finish first.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  }
+ ]
+}

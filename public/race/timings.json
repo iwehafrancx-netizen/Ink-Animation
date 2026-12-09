@@ -1,0 +1,2871 @@
+{
+ "duration": 142.396,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, every Christmas, there's a race on the last day of school. And every year, the kid who wins it goes missing on Christmas Eve.",
+   "start": 0.192,
+   "end": 6.364,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.192,
+     "end": 0.29
+    },
+    {
+     "text": "this",
+     "start": 0.297,
+     "end": 0.448
+    },
+    {
+     "text": "town,",
+     "start": 0.456,
+     "end": 0.796
+    },
+    {
+     "text": "every",
+     "start": 0.804,
+     "end": 1.054
+    },
+    {
+     "text": "Christmas,",
+     "start": 1.062,
+     "end": 1.515
+    },
+    {
+     "text": "there's",
+     "start": 1.522,
+     "end": 1.696
+    },
+    {
+     "text": "a",
+     "start": 1.704,
+     "end": 1.741
+    },
+    {
+     "text": "race",
+     "start": 1.735,
+     "end": 2.075
+    },
+    {
+     "text": "on",
+     "start": 2.082,
+     "end": 2.158
+    },
+    {
+     "text": "the",
+     "start": 2.165,
+     "end": 2.204
+    },
+    {
+     "text": "last",
+     "start": 2.21,
+     "end": 2.536
+    },
+    {
+     "text": "day",
+     "start": 2.543,
+     "end": 2.68
+    },
+    {
+     "text": "of",
+     "start": 2.687,
+     "end": 2.74
+    },
+    {
+     "text": "school.",
+     "start": 2.748,
+     "end": 3.126
+    },
+    {
+     "text": "And",
+     "start": 3.412,
+     "end": 3.511
+    },
+    {
+     "text": "every",
+     "start": 3.52,
+     "end": 3.714
+    },
+    {
+     "text": "year,",
+     "start": 3.723,
+     "end": 3.988
+    },
+    {
+     "text": "the",
+     "start": 3.995,
+     "end": 4.086
+    },
+    {
+     "text": "kid",
+     "start": 4.093,
+     "end": 4.312
+    },
+    {
+     "text": "who",
+     "start": 4.321,
+     "end": 4.411
+    },
+    {
+     "text": "wins",
+     "start": 4.419,
+     "end": 4.668
+    },
+    {
+     "text": "it",
+     "start": 4.676,
+     "end": 4.767
+    },
+    {
+     "text": "goes",
+     "start": 4.775,
+     "end": 4.995
+    },
+    {
+     "text": "missing",
+     "start": 5.001,
+     "end": 5.342
+    },
+    {
+     "text": "on",
+     "start": 5.349,
+     "end": 5.486
+    },
+    {
+     "text": "Christmas",
+     "start": 5.493,
+     "end": 5.871
+    },
+    {
+     "text": "Eve.",
+     "start": 5.878,
+     "end": 6.234
+    }
+   ]
+  },
+  {
+   "id": "n02",
+   "text": "You see, nobody knows where they go. In the morning, the window is open, the bed is empty, and on the pillow there's a Santa hat. Still warm.",
+   "start": 6.531,
+   "end": 12.725,
+   "words": [
+    {
+     "text": "You",
+     "start": 6.549,
+     "end": 6.626
+    },
+    {
+     "text": "see,",
+     "start": 6.633,
+     "end": 6.848
+    },
+    {
+     "text": "nobody",
+     "start": 6.855,
+     "end": 7.182
+    },
+    {
+     "text": "knows",
+     "start": 7.19,
+     "end": 7.443
+    },
+    {
+     "text": "where",
+     "start": 7.45,
+     "end": 7.595
+    },
+    {
+     "text": "they",
+     "start": 7.602,
+     "end": 7.747
+    },
+    {
+     "text": "go.",
+     "start": 7.755,
+     "end": 8.145
+    },
+    {
+     "text": "In",
+     "start": 8.388,
+     "end": 8.464
+    },
+    {
+     "text": "the",
+     "start": 8.473,
+     "end": 8.517
+    },
+    {
+     "text": "morning,",
+     "start": 8.526,
+     "end": 8.808
+    },
+    {
+     "text": "the",
+     "start": 8.816,
+     "end": 8.862
+    },
+    {
+     "text": "window",
+     "start": 8.87,
+     "end": 9.153
+    },
+    {
+     "text": "is",
+     "start": 9.159,
+     "end": 9.266
+    },
+    {
+     "text": "open,",
+     "start": 9.274,
+     "end": 9.602
+    },
+    {
+     "text": "the",
+     "start": 9.609,
+     "end": 9.671
+    },
+    {
+     "text": "bed",
+     "start": 9.678,
+     "end": 9.861
+    },
+    {
+     "text": "is",
+     "start": 9.87,
+     "end": 9.984
+    },
+    {
+     "text": "empty,",
+     "start": 9.992,
+     "end": 10.396
+    },
+    {
+     "text": "and",
+     "start": 10.403,
+     "end": 10.518
+    },
+    {
+     "text": "on",
+     "start": 10.525,
+     "end": 10.625
+    },
+    {
+     "text": "the",
+     "start": 10.632,
+     "end": 10.678
+    },
+    {
+     "text": "pillow",
+     "start": 10.687,
+     "end": 11.006
+    },
+    {
+     "text": "there's",
+     "start": 11.014,
+     "end": 11.213
+    },
+    {
+     "text": "a",
+     "start": 11.22,
+     "end": 11.259
+    },
+    {
+     "text": "Santa",
+     "start": 11.252,
+     "end": 11.556
+    },
+    {
+     "text": "hat.",
+     "start": 11.564,
+     "end": 11.892
+    },
+    {
+     "text": "Still",
+     "start": 12.044,
+     "end": 12.319
+    },
+    {
+     "text": "warm.",
+     "start": 12.326,
+     "end": 12.678
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "text": "Seven winners. Seven Christmases. Seven posters on the school wall.",
+   "start": 12.893,
+   "end": 16.06,
+   "words": [
+    {
+     "text": "Seven",
+     "start": 12.913,
+     "end": 13.147
+    },
+    {
+     "text": "winners.",
+     "start": 13.155,
+     "end": 13.453
+    },
+    {
+     "text": "Seven",
+     "start": 13.46,
+     "end": 13.76
+    },
+    {
+     "text": "Christmases.",
+     "start": 13.76,
+     "end": 14.469
+    },
+    {
+     "text": "Seven",
+     "start": 14.469,
+     "end": 14.731
+    },
+    {
+     "text": "posters",
+     "start": 14.738,
+     "end": 15.158
+    },
+    {
+     "text": "on",
+     "start": 15.165,
+     "end": 15.243
+    },
+    {
+     "text": "the",
+     "start": 15.25,
+     "end": 15.293
+    },
+    {
+     "text": "school",
+     "start": 15.3,
+     "end": 15.535
+    },
+    {
+     "text": "wall.",
+     "start": 15.535,
+     "end": 16.011
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "text": "Leo never worried about it. Leo came last in everything.",
+   "start": 16.228,
+   "end": 18.841,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 16.245,
+     "end": 16.48
+    },
+    {
+     "text": "never",
+     "start": 16.487,
+     "end": 16.715
+    },
+    {
+     "text": "worried",
+     "start": 16.723,
+     "end": 16.987
+    },
+    {
+     "text": "about",
+     "start": 16.994,
+     "end": 17.222
+    },
+    {
+     "text": "it.",
+     "start": 17.229,
+     "end": 17.389
+    },
+    {
+     "text": "Leo",
+     "start": 17.525,
+     "end": 17.738
+    },
+    {
+     "text": "came",
+     "start": 17.745,
+     "end": 17.965
+    },
+    {
+     "text": "last",
+     "start": 17.973,
+     "end": 18.283
+    },
+    {
+     "text": "in",
+     "start": 18.283,
+     "end": 18.359
+    },
+    {
+     "text": "everything.",
+     "start": 18.359,
+     "end": 18.791
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "text": "Until this year's race.",
+   "start": 19.309,
+   "end": 20.313,
+   "words": [
+    {
+     "text": "Until",
+     "start": 19.324,
+     "end": 19.577
+    },
+    {
+     "text": "this",
+     "start": 19.585,
+     "end": 19.72
+    },
+    {
+     "text": "year's",
+     "start": 19.727,
+     "end": 19.928
+    },
+    {
+     "text": "race.",
+     "start": 19.936,
+     "end": 20.263
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "text": "Ready... Go!",
+   "start": 20.629,
+   "end": 21.569,
+   "words": [
+    {
+     "text": "Ready...",
+     "start": 20.648,
+     "end": 21.028
+    },
+    {
+     "text": "Go!",
+     "start": 21.094,
+     "end": 21.494
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "text": "Leo was last, like always. Then he hit the ice by the finish line, slid on his back, and went over the line first.",
+   "start": 21.774,
+   "end": 26.866,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 21.792,
+     "end": 22.035
+    },
+    {
+     "text": "was",
+     "start": 22.043,
+     "end": 22.172
+    },
+    {
+     "text": "last,",
+     "start": 22.18,
+     "end": 22.575
+    },
+    {
+     "text": "like",
+     "start": 22.583,
+     "end": 22.727
+    },
+    {
+     "text": "always.",
+     "start": 22.735,
+     "end": 23.207
+    },
+    {
+     "text": "Then",
+     "start": 23.207,
+     "end": 23.461
+    },
+    {
+     "text": "he",
+     "start": 23.461,
+     "end": 23.715
+    },
+    {
+     "text": "hit",
+     "start": 23.715,
+     "end": 23.861
+    },
+    {
+     "text": "the",
+     "start": 23.869,
+     "end": 23.967
+    },
+    {
+     "text": "ice",
+     "start": 23.974,
+     "end": 24.181
+    },
+    {
+     "text": "by",
+     "start": 24.188,
+     "end": 24.302
+    },
+    {
+     "text": "the",
+     "start": 24.31,
+     "end": 24.362
+    },
+    {
+     "text": "finish",
+     "start": 24.369,
+     "end": 24.621
+    },
+    {
+     "text": "line,",
+     "start": 24.629,
+     "end": 24.94
+    },
+    {
+     "text": "slid",
+     "start": 24.948,
+     "end": 25.244
+    },
+    {
+     "text": "on",
+     "start": 25.253,
+     "end": 25.321
+    },
+    {
+     "text": "his",
+     "start": 25.328,
+     "end": 25.427
+    },
+    {
+     "text": "back,",
+     "start": 25.434,
+     "end": 25.724
+    },
+    {
+     "text": "and",
+     "start": 25.731,
+     "end": 25.846
+    },
+    {
+     "text": "went",
+     "start": 25.846,
+     "end": 25.967
+    },
+    {
+     "text": "over",
+     "start": 25.967,
+     "end": 26.073
+    },
+    {
+     "text": "the",
+     "start": 26.081,
+     "end": 26.134
+    },
+    {
+     "text": "line",
+     "start": 26.141,
+     "end": 26.393
+    },
+    {
+     "text": "first.",
+     "start": 26.401,
+     "end": 26.811
+    }
+   ]
+  },
+  {
+   "id": "n07",
+   "text": "Nobody cheered. Coach Dan put the gold medal on him very slowly.",
+   "start": 27.035,
+   "end": 29.986,
+   "words": [
+    {
+     "text": "Nobody",
+     "start": 27.05,
+     "end": 27.407
+    },
+    {
+     "text": "cheered.",
+     "start": 27.415,
+     "end": 27.794
+    },
+    {
+     "text": "Coach",
+     "start": 27.953,
+     "end": 28.166
+    },
+    {
+     "text": "Dan",
+     "start": 28.166,
+     "end": 28.345
+    },
+    {
+     "text": "put",
+     "start": 28.345,
+     "end": 28.524
+    },
+    {
+     "text": "the",
+     "start": 28.524,
+     "end": 28.561
+    },
+    {
+     "text": "gold",
+     "start": 28.568,
+     "end": 28.782
+    },
+    {
+     "text": "medal",
+     "start": 28.789,
+     "end": 29.024
+    },
+    {
+     "text": "on",
+     "start": 29.031,
+     "end": 29.121
+    },
+    {
+     "text": "him",
+     "start": 29.13,
+     "end": 29.273
+    },
+    {
+     "text": "very",
+     "start": 29.281,
+     "end": 29.464
+    },
+    {
+     "text": "slowly.",
+     "start": 29.471,
+     "end": 29.934
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "text": "That night, there was a card on Leo's pillow. Red writing. See you on Christmas Eve. IShowSpeed.",
+   "start": 30.154,
+   "end": 34.503,
+   "words": [
+    {
+     "text": "That",
+     "start": 30.178,
+     "end": 30.307
+    },
+    {
+     "text": "night,",
+     "start": 30.315,
+     "end": 30.495
+    },
+    {
+     "text": "there",
+     "start": 30.503,
+     "end": 30.568
+    },
+    {
+     "text": "was",
+     "start": 30.575,
+     "end": 30.661
+    },
+    {
+     "text": "a",
+     "start": 30.669,
+     "end": 30.707
+    },
+    {
+     "text": "card",
+     "start": 30.69,
+     "end": 30.903
+    },
+    {
+     "text": "on",
+     "start": 30.903,
+     "end": 31.116
+    },
+    {
+     "text": "Leo's",
+     "start": 31.116,
+     "end": 31.353
+    },
+    {
+     "text": "pillow.",
+     "start": 31.36,
+     "end": 31.728
+    },
+    {
+     "text": "Red",
+     "start": 31.966,
+     "end": 32.125
+    },
+    {
+     "text": "writing.",
+     "start": 32.125,
+     "end": 32.479
+    },
+    {
+     "text": "See",
+     "start": 32.479,
+     "end": 32.666
+    },
+    {
+     "text": "you",
+     "start": 32.673,
+     "end": 32.767
+    },
+    {
+     "text": "on",
+     "start": 32.773,
+     "end": 32.875
+    },
+    {
+     "text": "Christmas",
+     "start": 32.882,
+     "end": 33.228
+    },
+    {
+     "text": "Eve.",
+     "start": 33.235,
+     "end": 33.495
+    },
+    {
+     "text": "IShowSpeed.",
+     "start": 33.495,
+     "end": 34.439
+    }
+   ]
+  },
+  {
+   "id": "n09",
+   "text": "Leo had four days. Nobody in town would talk about it. So he went looking himself.",
+   "start": 34.673,
+   "end": 38.444,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 34.688,
+     "end": 34.931
+    },
+    {
+     "text": "had",
+     "start": 34.939,
+     "end": 35.075
+    },
+    {
+     "text": "four",
+     "start": 35.082,
+     "end": 35.272
+    },
+    {
+     "text": "days.",
+     "start": 35.279,
+     "end": 35.704
+    },
+    {
+     "text": "Nobody",
+     "start": 35.84,
+     "end": 36.196
+    },
+    {
+     "text": "in",
+     "start": 36.203,
+     "end": 36.303
+    },
+    {
+     "text": "town",
+     "start": 36.309,
+     "end": 36.621
+    },
+    {
+     "text": "would",
+     "start": 36.627,
+     "end": 36.735
+    },
+    {
+     "text": "talk",
+     "start": 36.742,
+     "end": 36.954
+    },
+    {
+     "text": "about",
+     "start": 36.962,
+     "end": 37.203
+    },
+    {
+     "text": "it.",
+     "start": 37.212,
+     "end": 37.311
+    },
+    {
+     "text": "So",
+     "start": 37.355,
+     "end": 37.47
+    },
+    {
+     "text": "he",
+     "start": 37.47,
+     "end": 37.559
+    },
+    {
+     "text": "went",
+     "start": 37.559,
+     "end": 37.712
+    },
+    {
+     "text": "looking",
+     "start": 37.719,
+     "end": 37.916
+    },
+    {
+     "text": "himself.",
+     "start": 37.923,
+     "end": 38.386
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "text": "First he went to Jake's house. Jake won the race seven years ago. His little sister still keeps his room the same.",
+   "start": 38.613,
+   "end": 43.728,
+   "words": [
+    {
+     "text": "First",
+     "start": 38.644,
+     "end": 38.91
+    },
+    {
+     "text": "he",
+     "start": 38.917,
+     "end": 38.971
+    },
+    {
+     "text": "went",
+     "start": 38.979,
+     "end": 39.139
+    },
+    {
+     "text": "to",
+     "start": 39.146,
+     "end": 39.207
+    },
+    {
+     "text": "Jake's",
+     "start": 39.215,
+     "end": 39.481
+    },
+    {
+     "text": "house.",
+     "start": 39.489,
+     "end": 39.892
+    },
+    {
+     "text": "Jake",
+     "start": 40.196,
+     "end": 40.423
+    },
+    {
+     "text": "won",
+     "start": 40.43,
+     "end": 40.576
+    },
+    {
+     "text": "the",
+     "start": 40.584,
+     "end": 40.628
+    },
+    {
+     "text": "race",
+     "start": 40.637,
+     "end": 40.864
+    },
+    {
+     "text": "seven",
+     "start": 40.873,
+     "end": 41.155
+    },
+    {
+     "text": "years",
+     "start": 41.161,
+     "end": 41.374
+    },
+    {
+     "text": "ago.",
+     "start": 41.381,
+     "end": 41.678
+    },
+    {
+     "text": "His",
+     "start": 41.838,
+     "end": 41.943
+    },
+    {
+     "text": "little",
+     "start": 41.952,
+     "end": 42.088
+    },
+    {
+     "text": "sister",
+     "start": 42.096,
+     "end": 42.43
+    },
+    {
+     "text": "still",
+     "start": 42.439,
+     "end": 42.643
+    },
+    {
+     "text": "keeps",
+     "start": 42.65,
+     "end": 42.879
+    },
+    {
+     "text": "his",
+     "start": 42.887,
+     "end": 42.978
+    },
+    {
+     "text": "room",
+     "start": 42.985,
+     "end": 43.204
+    },
+    {
+     "text": "the",
+     "start": 43.213,
+     "end": 43.259
+    },
+    {
+     "text": "same.",
+     "start": 43.266,
+     "end": 43.67
+    }
+   ]
+  },
+  {
+   "id": "k01",
+   "text": "He was the fastest kid in town. He said it every single day.",
+   "start": 43.897,
+   "end": 47.089,
+   "words": [
+    {
+     "text": "He",
+     "start": 43.916,
+     "end": 43.97
+    },
+    {
+     "text": "was",
+     "start": 43.978,
+     "end": 44.084
+    },
+    {
+     "text": "the",
+     "start": 44.093,
+     "end": 44.163
+    },
+    {
+     "text": "fastest",
+     "start": 44.173,
+     "end": 44.708
+    },
+    {
+     "text": "kid",
+     "start": 44.716,
+     "end": 44.921
+    },
+    {
+     "text": "in",
+     "start": 44.931,
+     "end": 45.045
+    },
+    {
+     "text": "town.",
+     "start": 45.054,
+     "end": 45.481
+    },
+    {
+     "text": "He",
+     "start": 45.685,
+     "end": 45.783
+    },
+    {
+     "text": "said",
+     "start": 45.792,
+     "end": 45.97
+    },
+    {
+     "text": "it",
+     "start": 45.97,
+     "end": 46.015
+    },
+    {
+     "text": "every",
+     "start": 45.989,
+     "end": 46.343
+    },
+    {
+     "text": "single",
+     "start": 46.353,
+     "end": 46.708
+    },
+    {
+     "text": "day.",
+     "start": 46.716,
+     "end": 47.028
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "text": "On Jake's window, Leo found long scratch marks, like fingers. Way too long for a person.",
+   "start": 47.288,
+   "end": 51.553,
+   "words": [
+    {
+     "text": "On",
+     "start": 47.303,
+     "end": 47.409
+    },
+    {
+     "text": "Jake's",
+     "start": 47.416,
+     "end": 47.675
+    },
+    {
+     "text": "window,",
+     "start": 47.683,
+     "end": 48.01
+    },
+    {
+     "text": "Leo",
+     "start": 48.018,
+     "end": 48.299
+    },
+    {
+     "text": "found",
+     "start": 48.306,
+     "end": 48.565
+    },
+    {
+     "text": "long",
+     "start": 48.572,
+     "end": 48.83
+    },
+    {
+     "text": "scratch",
+     "start": 48.838,
+     "end": 49.166
+    },
+    {
+     "text": "marks,",
+     "start": 49.174,
+     "end": 49.485
+    },
+    {
+     "text": "like",
+     "start": 49.493,
+     "end": 49.622
+    },
+    {
+     "text": "fingers.",
+     "start": 49.629,
+     "end": 50.086
+    },
+    {
+     "text": "Way",
+     "start": 50.366,
+     "end": 50.519
+    },
+    {
+     "text": "too",
+     "start": 50.527,
+     "end": 50.701
+    },
+    {
+     "text": "long",
+     "start": 50.709,
+     "end": 50.945
+    },
+    {
+     "text": "for",
+     "start": 50.952,
+     "end": 51.066
+    },
+    {
+     "text": "a",
+     "start": 51.066,
+     "end": 51.105
+    },
+    {
+     "text": "person.",
+     "start": 51.081,
+     "end": 51.499
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "text": "Then he went to the trophy cabinet at school. There's a board in there. Fastest in Town. Every winner's name gets painted on top.",
+   "start": 51.72,
+   "end": 57.615,
+   "words": [
+    {
+     "text": "Then",
+     "start": 51.737,
+     "end": 51.851
+    },
+    {
+     "text": "he",
+     "start": 51.859,
+     "end": 51.921
+    },
+    {
+     "text": "went",
+     "start": 51.928,
+     "end": 52.081
+    },
+    {
+     "text": "to",
+     "start": 52.088,
+     "end": 52.15
+    },
+    {
+     "text": "the",
+     "start": 52.157,
+     "end": 52.211
+    },
+    {
+     "text": "trophy",
+     "start": 52.219,
+     "end": 52.516
+    },
+    {
+     "text": "cabinet",
+     "start": 52.523,
+     "end": 52.859
+    },
+    {
+     "text": "at",
+     "start": 52.868,
+     "end": 52.959
+    },
+    {
+     "text": "school.",
+     "start": 52.967,
+     "end": 53.386
+    },
+    {
+     "text": "There's",
+     "start": 53.638,
+     "end": 53.777
+    },
+    {
+     "text": "a",
+     "start": 53.784,
+     "end": 53.822
+    },
+    {
+     "text": "board",
+     "start": 53.815,
+     "end": 54.136
+    },
+    {
+     "text": "in",
+     "start": 54.143,
+     "end": 54.25
+    },
+    {
+     "text": "there.",
+     "start": 54.25,
+     "end": 54.578
+    },
+    {
+     "text": "Fastest",
+     "start": 54.578,
+     "end": 55.09
+    },
+    {
+     "text": "in",
+     "start": 55.097,
+     "end": 55.197
+    },
+    {
+     "text": "Town.",
+     "start": 55.204,
+     "end": 55.617
+    },
+    {
+     "text": "Every",
+     "start": 55.846,
+     "end": 56.03
+    },
+    {
+     "text": "winner's",
+     "start": 56.03,
+     "end": 56.327
+    },
+    {
+     "text": "name",
+     "start": 56.327,
+     "end": 56.587
+    },
+    {
+     "text": "gets",
+     "start": 56.595,
+     "end": 56.785
+    },
+    {
+     "text": "painted",
+     "start": 56.793,
+     "end": 57.099
+    },
+    {
+     "text": "on",
+     "start": 57.107,
+     "end": 57.236
+    },
+    {
+     "text": "top.",
+     "start": 57.244,
+     "end": 57.565
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "text": "But every name was scratched out. And under the scratches, in old gold letters, one name kept coming back. IShowSpeed.",
+   "start": 57.783,
+   "end": 63.157,
+   "words": [
+    {
+     "text": "But",
+     "start": 57.799,
+     "end": 57.872
+    },
+    {
+     "text": "every",
+     "start": 57.879,
+     "end": 58.076
+    },
+    {
+     "text": "name",
+     "start": 58.083,
+     "end": 58.331
+    },
+    {
+     "text": "was",
+     "start": 58.338,
+     "end": 58.419
+    },
+    {
+     "text": "scratched",
+     "start": 58.426,
+     "end": 58.767
+    },
+    {
+     "text": "out.",
+     "start": 58.775,
+     "end": 59.03
+    },
+    {
+     "text": "And",
+     "start": 59.168,
+     "end": 59.263
+    },
+    {
+     "text": "under",
+     "start": 59.263,
+     "end": 59.372
+    },
+    {
+     "text": "the",
+     "start": 59.372,
+     "end": 59.431
+    },
+    {
+     "text": "scratches,",
+     "start": 59.437,
+     "end": 59.896
+    },
+    {
+     "text": "in",
+     "start": 59.904,
+     "end": 60.007
+    },
+    {
+     "text": "old",
+     "start": 60.013,
+     "end": 60.232
+    },
+    {
+     "text": "gold",
+     "start": 60.239,
+     "end": 60.465
+    },
+    {
+     "text": "letters,",
+     "start": 60.472,
+     "end": 60.785
+    },
+    {
+     "text": "one",
+     "start": 60.793,
+     "end": 60.968
+    },
+    {
+     "text": "name",
+     "start": 60.975,
+     "end": 61.201
+    },
+    {
+     "text": "kept",
+     "start": 61.208,
+     "end": 61.413
+    },
+    {
+     "text": "coming",
+     "start": 61.42,
+     "end": 61.623
+    },
+    {
+     "text": "back.",
+     "start": 61.632,
+     "end": 61.936
+    },
+    {
+     "text": "IShowSpeed.",
+     "start": 61.936,
+     "end": 63.088
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "text": "Leo got it. A long time ago, IShowSpeed was the fastest kid in town. And he can't stand anyone being faster than him.",
+   "start": 63.325,
+   "end": 69.225,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 63.342,
+     "end": 63.571
+    },
+    {
+     "text": "got",
+     "start": 63.579,
+     "end": 63.793
+    },
+    {
+     "text": "it.",
+     "start": 63.801,
+     "end": 63.937
+    },
+    {
+     "text": "A",
+     "start": 63.937,
+     "end": 64.183
+    },
+    {
+     "text": "long",
+     "start": 64.183,
+     "end": 64.419
+    },
+    {
+     "text": "time",
+     "start": 64.425,
+     "end": 64.648
+    },
+    {
+     "text": "ago,",
+     "start": 64.655,
+     "end": 64.93
+    },
+    {
+     "text": "IShowSpeed",
+     "start": 64.93,
+     "end": 65.579
+    },
+    {
+     "text": "was",
+     "start": 65.579,
+     "end": 65.709
+    },
+    {
+     "text": "the",
+     "start": 65.717,
+     "end": 65.77
+    },
+    {
+     "text": "fastest",
+     "start": 65.777,
+     "end": 66.274
+    },
+    {
+     "text": "kid",
+     "start": 66.283,
+     "end": 66.496
+    },
+    {
+     "text": "in",
+     "start": 66.503,
+     "end": 66.603
+    },
+    {
+     "text": "town.",
+     "start": 66.612,
+     "end": 66.977
+    },
+    {
+     "text": "And",
+     "start": 67.236,
+     "end": 67.32
+    },
+    {
+     "text": "he",
+     "start": 67.329,
+     "end": 67.382
+    },
+    {
+     "text": "can't",
+     "start": 67.389,
+     "end": 67.595
+    },
+    {
+     "text": "stand",
+     "start": 67.603,
+     "end": 67.877
+    },
+    {
+     "text": "anyone",
+     "start": 67.885,
+     "end": 68.198
+    },
+    {
+     "text": "being",
+     "start": 68.206,
+     "end": 68.389
+    },
+    {
+     "text": "faster",
+     "start": 68.398,
+     "end": 68.778
+    },
+    {
+     "text": "than",
+     "start": 68.787,
+     "end": 68.9
+    },
+    {
+     "text": "him.",
+     "start": 68.908,
+     "end": 69.176
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "text": "Outside the school, there were fresh footprints in the snow. Long and thin. Leo followed them out of town, through the woods, to the old ice rink nobody uses anymore.",
+   "start": 69.744,
+   "end": 77.526,
+   "words": [
+    {
+     "text": "Outside",
+     "start": 69.759,
+     "end": 70.127
+    },
+    {
+     "text": "the",
+     "start": 70.135,
+     "end": 70.173
+    },
+    {
+     "text": "school,",
+     "start": 70.181,
+     "end": 70.502
+    },
+    {
+     "text": "there",
+     "start": 70.51,
+     "end": 70.602
+    },
+    {
+     "text": "were",
+     "start": 70.61,
+     "end": 70.679
+    },
+    {
+     "text": "fresh",
+     "start": 70.688,
+     "end": 70.948
+    },
+    {
+     "text": "footprints",
+     "start": 70.955,
+     "end": 71.391
+    },
+    {
+     "text": "in",
+     "start": 71.4,
+     "end": 71.491
+    },
+    {
+     "text": "the",
+     "start": 71.499,
+     "end": 71.538
+    },
+    {
+     "text": "snow.",
+     "start": 71.545,
+     "end": 72.005
+    },
+    {
+     "text": "Long",
+     "start": 72.288,
+     "end": 72.612
+    },
+    {
+     "text": "and",
+     "start": 72.619,
+     "end": 72.703
+    },
+    {
+     "text": "thin.",
+     "start": 72.712,
+     "end": 73.056
+    },
+    {
+     "text": "Leo",
+     "start": 73.469,
+     "end": 73.707
+    },
+    {
+     "text": "followed",
+     "start": 73.714,
+     "end": 74.06
+    },
+    {
+     "text": "them",
+     "start": 74.068,
+     "end": 74.167
+    },
+    {
+     "text": "out",
+     "start": 74.174,
+     "end": 74.305
+    },
+    {
+     "text": "of",
+     "start": 74.312,
+     "end": 74.39
+    },
+    {
+     "text": "town,",
+     "start": 74.397,
+     "end": 74.819
+    },
+    {
+     "text": "through",
+     "start": 74.827,
+     "end": 75.058
+    },
+    {
+     "text": "the",
+     "start": 75.065,
+     "end": 75.125
+    },
+    {
+     "text": "woods,",
+     "start": 75.133,
+     "end": 75.524
+    },
+    {
+     "text": "to",
+     "start": 75.532,
+     "end": 75.608
+    },
+    {
+     "text": "the",
+     "start": 75.616,
+     "end": 75.715
+    },
+    {
+     "text": "old",
+     "start": 75.723,
+     "end": 75.946
+    },
+    {
+     "text": "ice",
+     "start": 75.953,
+     "end": 76.144
+    },
+    {
+     "text": "rink",
+     "start": 76.152,
+     "end": 76.368
+    },
+    {
+     "text": "nobody",
+     "start": 76.375,
+     "end": 76.759
+    },
+    {
+     "text": "uses",
+     "start": 76.766,
+     "end": 77.08
+    },
+    {
+     "text": "anymore.",
+     "start": 77.088,
+     "end": 77.479
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "text": "The lights were on. Inside, seven kids were skating laps. Round and round. Jake was one of them.",
+   "start": 77.694,
+   "end": 82.238,
+   "words": [
+    {
+     "text": "The",
+     "start": 77.71,
+     "end": 77.763
+    },
+    {
+     "text": "lights",
+     "start": 77.771,
+     "end": 78.03
+    },
+    {
+     "text": "were",
+     "start": 78.037,
+     "end": 78.167
+    },
+    {
+     "text": "on.",
+     "start": 78.174,
+     "end": 78.441
+    },
+    {
+     "text": "Inside,",
+     "start": 78.571,
+     "end": 79.004
+    },
+    {
+     "text": "seven",
+     "start": 79.011,
+     "end": 79.315
+    },
+    {
+     "text": "kids",
+     "start": 79.323,
+     "end": 79.521
+    },
+    {
+     "text": "were",
+     "start": 79.529,
+     "end": 79.59
+    },
+    {
+     "text": "skating",
+     "start": 79.597,
+     "end": 79.925
+    },
+    {
+     "text": "laps.",
+     "start": 79.933,
+     "end": 80.328
+    },
+    {
+     "text": "Round",
+     "start": 80.381,
+     "end": 80.678
+    },
+    {
+     "text": "and",
+     "start": 80.686,
+     "end": 80.769
+    },
+    {
+     "text": "round.",
+     "start": 80.776,
+     "end": 81.134
+    },
+    {
+     "text": "Jake",
+     "start": 81.423,
+     "end": 81.699
+    },
+    {
+     "text": "was",
+     "start": 81.706,
+     "end": 81.82
+    },
+    {
+     "text": "one",
+     "start": 81.827,
+     "end": 81.94
+    },
+    {
+     "text": "of",
+     "start": 81.948,
+     "end": 82.002
+    },
+    {
+     "text": "them.",
+     "start": 82.01,
+     "end": 82.193
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "text": "And in the middle stood IShowSpeed. Twice as tall as a grown-up, thin as a lamppost, a Santa hat on his head, a grin torn up to his ears, and red glowing eyes. He was holding a stopwatch.",
+   "start": 82.808,
+   "end": 91.874,
+   "words": [
+    {
+     "text": "And",
+     "start": 82.824,
+     "end": 82.907
+    },
+    {
+     "text": "in",
+     "start": 82.916,
+     "end": 82.962
+    },
+    {
+     "text": "the",
+     "start": 82.969,
+     "end": 83.015
+    },
+    {
+     "text": "middle",
+     "start": 83.022,
+     "end": 83.229
+    },
+    {
+     "text": "stood",
+     "start": 83.236,
+     "end": 83.512
+    },
+    {
+     "text": "IShowSpeed.",
+     "start": 83.512,
+     "end": 84.538
+    },
+    {
+     "text": "Twice",
+     "start": 84.538,
+     "end": 84.811
+    },
+    {
+     "text": "as",
+     "start": 84.82,
+     "end": 84.92
+    },
+    {
+     "text": "tall",
+     "start": 84.927,
+     "end": 85.194
+    },
+    {
+     "text": "as",
+     "start": 85.201,
+     "end": 85.286
+    },
+    {
+     "text": "a",
+     "start": 85.293,
+     "end": 85.331
+    },
+    {
+     "text": "grown-up,",
+     "start": 85.309,
+     "end": 85.668
+    },
+    {
+     "text": "thin",
+     "start": 85.668,
+     "end": 86.027
+    },
+    {
+     "text": "as",
+     "start": 86.027,
+     "end": 86.127
+    },
+    {
+     "text": "a",
+     "start": 86.135,
+     "end": 86.173
+    },
+    {
+     "text": "lamppost,",
+     "start": 86.166,
+     "end": 86.777
+    },
+    {
+     "text": "a",
+     "start": 86.777,
+     "end": 86.915
+    },
+    {
+     "text": "Santa",
+     "start": 86.915,
+     "end": 87.183
+    },
+    {
+     "text": "hat",
+     "start": 87.191,
+     "end": 87.381
+    },
+    {
+     "text": "on",
+     "start": 87.388,
+     "end": 87.473
+    },
+    {
+     "text": "his",
+     "start": 87.481,
+     "end": 87.588
+    },
+    {
+     "text": "head,",
+     "start": 87.595,
+     "end": 87.894
+    },
+    {
+     "text": "a",
+     "start": 87.894,
+     "end": 88.111
+    },
+    {
+     "text": "grin",
+     "start": 88.111,
+     "end": 88.331
+    },
+    {
+     "text": "torn",
+     "start": 88.331,
+     "end": 88.552
+    },
+    {
+     "text": "up",
+     "start": 88.56,
+     "end": 88.651
+    },
+    {
+     "text": "to",
+     "start": 88.66,
+     "end": 88.758
+    },
+    {
+     "text": "his",
+     "start": 88.765,
+     "end": 88.857
+    },
+    {
+     "text": "ears,",
+     "start": 88.865,
+     "end": 89.255
+    },
+    {
+     "text": "and",
+     "start": 89.263,
+     "end": 89.355
+    },
+    {
+     "text": "red",
+     "start": 89.362,
+     "end": 89.591
+    },
+    {
+     "text": "glowing",
+     "start": 89.599,
+     "end": 89.905
+    },
+    {
+     "text": "eyes.",
+     "start": 89.913,
+     "end": 90.333
+    },
+    {
+     "text": "He",
+     "start": 90.654,
+     "end": 90.716
+    },
+    {
+     "text": "was",
+     "start": 90.724,
+     "end": 90.815
+    },
+    {
+     "text": "holding",
+     "start": 90.822,
+     "end": 91.106
+    },
+    {
+     "text": "a",
+     "start": 91.112,
+     "end": 91.152
+    },
+    {
+     "text": "stopwatch.",
+     "start": 91.144,
+     "end": 91.824
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "text": "Again!",
+   "start": 92.042,
+   "end": 92.592,
+   "words": [
+    {
+     "text": "Again!",
+     "start": 92.065,
+     "end": 92.51
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "text": "Every time a kid got close to his time, he made them start over. They'd been racing him for years.",
+   "start": 93.157,
+   "end": 97.43,
+   "words": [
+    {
+     "text": "Every",
+     "start": 93.173,
+     "end": 93.372
+    },
+    {
+     "text": "time",
+     "start": 93.379,
+     "end": 93.613
+    },
+    {
+     "text": "a",
+     "start": 93.622,
+     "end": 93.66
+    },
+    {
+     "text": "kid",
+     "start": 93.645,
+     "end": 93.867
+    },
+    {
+     "text": "got",
+     "start": 93.874,
+     "end": 94.049
+    },
+    {
+     "text": "close",
+     "start": 94.056,
+     "end": 94.268
+    },
+    {
+     "text": "to",
+     "start": 94.276,
+     "end": 94.368
+    },
+    {
+     "text": "his",
+     "start": 94.368,
+     "end": 94.467
+    },
+    {
+     "text": "time,",
+     "start": 94.467,
+     "end": 94.786
+    },
+    {
+     "text": "he",
+     "start": 94.793,
+     "end": 94.893
+    },
+    {
+     "text": "made",
+     "start": 94.901,
+     "end": 95.06
+    },
+    {
+     "text": "them",
+     "start": 95.068,
+     "end": 95.152
+    },
+    {
+     "text": "start",
+     "start": 95.16,
+     "end": 95.433
+    },
+    {
+     "text": "over.",
+     "start": 95.441,
+     "end": 95.745
+    },
+    {
+     "text": "They'd",
+     "start": 96.019,
+     "end": 96.14
+    },
+    {
+     "text": "been",
+     "start": 96.147,
+     "end": 96.247
+    },
+    {
+     "text": "racing",
+     "start": 96.255,
+     "end": 96.605
+    },
+    {
+     "text": "him",
+     "start": 96.612,
+     "end": 96.765
+    },
+    {
+     "text": "for",
+     "start": 96.772,
+     "end": 96.871
+    },
+    {
+     "text": "years.",
+     "start": 96.879,
+     "end": 97.381
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "text": "Leo ran home. He didn't sleep. He had a plan.",
+   "start": 97.599,
+   "end": 99.579,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 97.617,
+     "end": 97.803
+    },
+    {
+     "text": "ran",
+     "start": 97.81,
+     "end": 98.006
+    },
+    {
+     "text": "home.",
+     "start": 98.013,
+     "end": 98.297
+    },
+    {
+     "text": "He",
+     "start": 98.305,
+     "end": 98.387
+    },
+    {
+     "text": "didn't",
+     "start": 98.394,
+     "end": 98.545
+    },
+    {
+     "text": "sleep.",
+     "start": 98.552,
+     "end": 98.896
+    },
+    {
+     "text": "He",
+     "start": 98.904,
+     "end": 99.024
+    },
+    {
+     "text": "had",
+     "start": 99.031,
+     "end": 99.106
+    },
+    {
+     "text": "a",
+     "start": 99.113,
+     "end": 99.151
+    },
+    {
+     "text": "plan.",
+     "start": 99.144,
+     "end": 99.519
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "text": "On Christmas Eve, at midnight, Leo's window opened by itself. Two long legs stepped in. IShowSpeed bent under the ceiling and looked at the medal.",
+   "start": 100.246,
+   "end": 107.282,
+   "words": [
+    {
+     "text": "On",
+     "start": 100.263,
+     "end": 100.37
+    },
+    {
+     "text": "Christmas",
+     "start": 100.378,
+     "end": 100.729
+    },
+    {
+     "text": "Eve,",
+     "start": 100.737,
+     "end": 101.02
+    },
+    {
+     "text": "at",
+     "start": 101.028,
+     "end": 101.135
+    },
+    {
+     "text": "midnight,",
+     "start": 101.143,
+     "end": 101.601
+    },
+    {
+     "text": "Leo's",
+     "start": 101.609,
+     "end": 101.977
+    },
+    {
+     "text": "window",
+     "start": 101.984,
+     "end": 102.336
+    },
+    {
+     "text": "opened",
+     "start": 102.336,
+     "end": 102.673
+    },
+    {
+     "text": "by",
+     "start": 102.673,
+     "end": 102.864
+    },
+    {
+     "text": "itself.",
+     "start": 102.871,
+     "end": 103.323
+    },
+    {
+     "text": "Two",
+     "start": 103.323,
+     "end": 103.667
+    },
+    {
+     "text": "long",
+     "start": 103.667,
+     "end": 103.951
+    },
+    {
+     "text": "legs",
+     "start": 103.951,
+     "end": 104.21
+    },
+    {
+     "text": "stepped",
+     "start": 104.21,
+     "end": 104.493
+    },
+    {
+     "text": "in.",
+     "start": 104.5,
+     "end": 104.723
+    },
+    {
+     "text": "IShowSpeed",
+     "start": 104.723,
+     "end": 105.191
+    },
+    {
+     "text": "bent",
+     "start": 105.191,
+     "end": 105.66
+    },
+    {
+     "text": "under",
+     "start": 105.66,
+     "end": 106.129
+    },
+    {
+     "text": "the",
+     "start": 106.129,
+     "end": 106.168
+    },
+    {
+     "text": "ceiling",
+     "start": 106.176,
+     "end": 106.582
+    },
+    {
+     "text": "and",
+     "start": 106.589,
+     "end": 106.682
+    },
+    {
+     "text": "looked",
+     "start": 106.682,
+     "end": 106.781
+    },
+    {
+     "text": "at",
+     "start": 106.781,
+     "end": 106.879
+    },
+    {
+     "text": "the",
+     "start": 106.879,
+     "end": 106.948
+    },
+    {
+     "text": "medal.",
+     "start": 106.956,
+     "end": 107.231
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "text": "Race me.",
+   "start": 107.451,
+   "end": 108.136,
+   "words": [
+    {
+     "text": "Race",
+     "start": 107.474,
+     "end": 107.718
+    },
+    {
+     "text": "me.",
+     "start": 107.729,
+     "end": 108.05
+    }
+   ]
+  },
+  {
+   "id": "l01",
+   "text": "No. You win.",
+   "start": 108.702,
+   "end": 109.68,
+   "words": [
+    {
+     "text": "No.",
+     "start": 108.724,
+     "end": 109.019
+    },
+    {
+     "text": "You",
+     "start": 109.019,
+     "end": 109.314
+    },
+    {
+     "text": "win.",
+     "start": 109.314,
+     "end": 109.609
+    }
+   ]
+  },
+  {
+   "id": "n21",
+   "text": "Leo put the gold medal round IShowSpeed's neck. Then he turned the board from school around. He'd painted one name on it, big and gold. IShowSpeed. Fastest in Town. Forever.",
+   "start": 109.895,
+   "end": 118.596,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 109.909,
+     "end": 110.252
+    },
+    {
+     "text": "put",
+     "start": 110.252,
+     "end": 110.381
+    },
+    {
+     "text": "the",
+     "start": 110.388,
+     "end": 110.44
+    },
+    {
+     "text": "gold",
+     "start": 110.448,
+     "end": 110.653
+    },
+    {
+     "text": "medal",
+     "start": 110.66,
+     "end": 110.901
+    },
+    {
+     "text": "round",
+     "start": 110.908,
+     "end": 111.096
+    },
+    {
+     "text": "IShowSpeed's",
+     "start": 111.096,
+     "end": 111.422
+    },
+    {
+     "text": "neck.",
+     "start": 111.422,
+     "end": 111.748
+    },
+    {
+     "text": "Then",
+     "start": 111.748,
+     "end": 112.073
+    },
+    {
+     "text": "he",
+     "start": 112.073,
+     "end": 112.398
+    },
+    {
+     "text": "turned",
+     "start": 112.398,
+     "end": 112.725
+    },
+    {
+     "text": "the",
+     "start": 112.725,
+     "end": 112.77
+    },
+    {
+     "text": "board",
+     "start": 112.777,
+     "end": 113.003
+    },
+    {
+     "text": "from",
+     "start": 113.011,
+     "end": 113.139
+    },
+    {
+     "text": "school",
+     "start": 113.146,
+     "end": 113.433
+    },
+    {
+     "text": "around.",
+     "start": 113.44,
+     "end": 113.81
+    },
+    {
+     "text": "He'd",
+     "start": 113.81,
+     "end": 114.133
+    },
+    {
+     "text": "painted",
+     "start": 114.133,
+     "end": 114.397
+    },
+    {
+     "text": "one",
+     "start": 114.406,
+     "end": 114.594
+    },
+    {
+     "text": "name",
+     "start": 114.602,
+     "end": 114.819
+    },
+    {
+     "text": "on",
+     "start": 114.827,
+     "end": 114.948
+    },
+    {
+     "text": "it,",
+     "start": 114.956,
+     "end": 115.046
+    },
+    {
+     "text": "big",
+     "start": 115.054,
+     "end": 115.333
+    },
+    {
+     "text": "and",
+     "start": 115.333,
+     "end": 115.445
+    },
+    {
+     "text": "gold.",
+     "start": 115.445,
+     "end": 115.822
+    },
+    {
+     "text": "IShowSpeed.",
+     "start": 115.822,
+     "end": 116.847
+    },
+    {
+     "text": "Fastest",
+     "start": 116.847,
+     "end": 117.307
+    },
+    {
+     "text": "in",
+     "start": 117.315,
+     "end": 117.404
+    },
+    {
+     "text": "Town.",
+     "start": 117.412,
+     "end": 117.842
+    },
+    {
+     "text": "Forever.",
+     "start": 118.135,
+     "end": 118.535
+    }
+   ]
+  },
+  {
+   "id": "n22",
+   "text": "IShowSpeed looked at it for a long time. His eyes went from red to white.",
+   "start": 119.065,
+   "end": 122.598,
+   "words": [
+    {
+     "text": "IShowSpeed",
+     "start": 119.081,
+     "end": 119.871
+    },
+    {
+     "text": "looked",
+     "start": 119.871,
+     "end": 120.041
+    },
+    {
+     "text": "at",
+     "start": 120.049,
+     "end": 120.169
+    },
+    {
+     "text": "it",
+     "start": 120.177,
+     "end": 120.255
+    },
+    {
+     "text": "for",
+     "start": 120.263,
+     "end": 120.383
+    },
+    {
+     "text": "a",
+     "start": 120.39,
+     "end": 120.427
+    },
+    {
+     "text": "long",
+     "start": 120.412,
+     "end": 120.654
+    },
+    {
+     "text": "time.",
+     "start": 120.66,
+     "end": 120.981
+    },
+    {
+     "text": "His",
+     "start": 121.202,
+     "end": 121.351
+    },
+    {
+     "text": "eyes",
+     "start": 121.359,
+     "end": 121.636
+    },
+    {
+     "text": "went",
+     "start": 121.644,
+     "end": 121.779
+    },
+    {
+     "text": "from",
+     "start": 121.786,
+     "end": 121.928
+    },
+    {
+     "text": "red",
+     "start": 121.935,
+     "end": 122.099
+    },
+    {
+     "text": "to",
+     "start": 122.106,
+     "end": 122.164
+    },
+    {
+     "text": "white.",
+     "start": 122.171,
+     "end": 122.533
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "text": "Siuuu!",
+   "start": 122.765,
+   "end": 124.27,
+   "words": [
+    {
+     "text": "Siuuu!",
+     "start": 122.791,
+     "end": 124.27
+    }
+   ]
+  },
+  {
+   "id": "n23",
+   "text": "He jumped out the window and ran off over the roofs, so fast the snow blew off every house.",
+   "start": 125.639,
+   "end": 129.648,
+   "words": [
+    {
+     "text": "He",
+     "start": 125.662,
+     "end": 125.73
+    },
+    {
+     "text": "jumped",
+     "start": 125.739,
+     "end": 125.982
+    },
+    {
+     "text": "out",
+     "start": 125.989,
+     "end": 126.089
+    },
+    {
+     "text": "the",
+     "start": 126.096,
+     "end": 126.134
+    },
+    {
+     "text": "window",
+     "start": 126.141,
+     "end": 126.477
+    },
+    {
+     "text": "and",
+     "start": 126.484,
+     "end": 126.576
+    },
+    {
+     "text": "ran",
+     "start": 126.583,
+     "end": 126.782
+    },
+    {
+     "text": "off",
+     "start": 126.789,
+     "end": 126.963
+    },
+    {
+     "text": "over",
+     "start": 126.972,
+     "end": 127.086
+    },
+    {
+     "text": "the",
+     "start": 127.093,
+     "end": 127.161
+    },
+    {
+     "text": "roofs,",
+     "start": 127.17,
+     "end": 127.534
+    },
+    {
+     "text": "so",
+     "start": 127.702,
+     "end": 127.869
+    },
+    {
+     "text": "fast",
+     "start": 127.877,
+     "end": 128.212
+    },
+    {
+     "text": "the",
+     "start": 128.219,
+     "end": 128.273
+    },
+    {
+     "text": "snow",
+     "start": 128.28,
+     "end": 128.6
+    },
+    {
+     "text": "blew",
+     "start": 128.607,
+     "end": 128.844
+    },
+    {
+     "text": "off",
+     "start": 128.851,
+     "end": 128.996
+    },
+    {
+     "text": "every",
+     "start": 129.004,
+     "end": 129.216
+    },
+    {
+     "text": "house.",
+     "start": 129.223,
+     "end": 129.597
+    }
+   ]
+  },
+  {
+   "id": "n24",
+   "text": "In the morning, seven kids walked out of the woods, back home, just in time for Christmas.",
+   "start": 130.267,
+   "end": 134.034,
+   "words": [
+    {
+     "text": "In",
+     "start": 130.284,
+     "end": 130.352
+    },
+    {
+     "text": "the",
+     "start": 130.359,
+     "end": 130.405
+    },
+    {
+     "text": "morning,",
+     "start": 130.413,
+     "end": 130.747
+    },
+    {
+     "text": "seven",
+     "start": 130.755,
+     "end": 131.082
+    },
+    {
+     "text": "kids",
+     "start": 131.089,
+     "end": 131.355
+    },
+    {
+     "text": "walked",
+     "start": 131.363,
+     "end": 131.576
+    },
+    {
+     "text": "out",
+     "start": 131.583,
+     "end": 131.713
+    },
+    {
+     "text": "of",
+     "start": 131.713,
+     "end": 131.751
+    },
+    {
+     "text": "the",
+     "start": 131.728,
+     "end": 131.767
+    },
+    {
+     "text": "woods,",
+     "start": 131.766,
+     "end": 132.131
+    },
+    {
+     "text": "back",
+     "start": 132.138,
+     "end": 132.359
+    },
+    {
+     "text": "home,",
+     "start": 132.366,
+     "end": 132.68
+    },
+    {
+     "text": "just",
+     "start": 132.845,
+     "end": 133.067
+    },
+    {
+     "text": "in",
+     "start": 133.074,
+     "end": 133.142
+    },
+    {
+     "text": "time",
+     "start": 133.149,
+     "end": 133.393
+    },
+    {
+     "text": "for",
+     "start": 133.401,
+     "end": 133.507
+    },
+    {
+     "text": "Christmas.",
+     "start": 133.515,
+     "end": 133.986
+    }
+   ]
+  },
+  {
+   "id": "n25",
+   "text": "The race still happens every year. But now nobody tries to win.",
+   "start": 134.203,
+   "end": 137.063,
+   "words": [
+    {
+     "text": "The",
+     "start": 134.22,
+     "end": 134.263
+    },
+    {
+     "text": "race",
+     "start": 134.27,
+     "end": 134.488
+    },
+    {
+     "text": "still",
+     "start": 134.493,
+     "end": 134.657
+    },
+    {
+     "text": "happens",
+     "start": 134.662,
+     "end": 134.944
+    },
+    {
+     "text": "every",
+     "start": 134.951,
+     "end": 135.156
+    },
+    {
+     "text": "year.",
+     "start": 135.163,
+     "end": 135.43
+    },
+    {
+     "text": "But",
+     "start": 135.599,
+     "end": 135.683
+    },
+    {
+     "text": "now",
+     "start": 135.689,
+     "end": 135.9
+    },
+    {
+     "text": "nobody",
+     "start": 135.907,
+     "end": 136.203
+    },
+    {
+     "text": "tries",
+     "start": 136.21,
+     "end": 136.435
+    },
+    {
+     "text": "to",
+     "start": 136.442,
+     "end": 136.506
+    },
+    {
+     "text": "win.",
+     "start": 136.506,
+     "end": 137.005
+    }
+   ]
+  },
+  {
+   "id": "n26",
+   "text": "They all just let the tall one in the Santa hat finish first.",
+   "start": 137.231,
+   "end": 139.73,
+   "words": [
+    {
+     "text": "They",
+     "start": 137.247,
+     "end": 137.369
+    },
+    {
+     "text": "all",
+     "start": 137.376,
+     "end": 137.543
+    },
+    {
+     "text": "just",
+     "start": 137.55,
+     "end": 137.731
+    },
+    {
+     "text": "let",
+     "start": 137.739,
+     "end": 137.845
+    },
+    {
+     "text": "the",
+     "start": 137.853,
+     "end": 137.905
+    },
+    {
+     "text": "tall",
+     "start": 137.913,
+     "end": 138.17
+    },
+    {
+     "text": "one",
+     "start": 138.178,
+     "end": 138.397
+    },
+    {
+     "text": "in",
+     "start": 138.405,
+     "end": 138.487
+    },
+    {
+     "text": "the",
+     "start": 138.495,
+     "end": 138.541
+    },
+    {
+     "text": "Santa",
+     "start": 138.548,
+     "end": 138.821
+    },
+    {
+     "text": "hat",
+     "start": 138.828,
+     "end": 139.048
+    },
+    {
+     "text": "finish",
+     "start": 139.055,
+     "end": 139.274
+    },
+    {
+     "text": "first.",
+     "start": 139.282,
+     "end": 139.698
+    }
+   ]
+  }
+ ]
+}
