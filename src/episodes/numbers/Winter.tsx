@@ -120,7 +120,7 @@ export const Smoke: React.FC<{p: V3; t: number}> = ({p, t}) => (
 	</group>
 );
 const BULBS = ['#ff4a4a', '#ffd23f', '#3fd26b', '#3f8cff', '#ff7af0'];
-const Lights: React.FC<{from: V3; to: V3; n: number; t: number}> = ({from, to, n, t}) => (
+export const Lights: React.FC<{from: V3; to: V3; n: number; t: number}> = ({from, to, n, t}) => (
 	<>
 		{Array.from({length: n}, (_, i) => {
 			const k = i / (n - 1);
@@ -395,7 +395,7 @@ export const Room: React.FC<{w: number; d: number; h: number; wall: THREE.Materi
 		{children}
 	</group>
 );
-const NightWindow: React.FC<{p: V3; night: number; w?: number; h?: number}> = ({p, night, w = 1.5, h = 1.6}) => (
+export const NightWindow: React.FC<{p: V3; night: number; w?: number; h?: number}> = ({p, night, w = 1.5, h = 1.6}) => (
 	<group position={p}>
 		<B p={[0, 0, 0]} s={[w + 0.24, h + 0.24, 0.12]} m={std('#f4f1ea', 0.6)} />
 		<mesh position={[0, 0, 0.07]} material={glow(night > 0.5 ? [0.05, 0.09, 0.22] : [0.75, 0.85, 1.0])}>

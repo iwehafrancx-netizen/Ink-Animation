@@ -1,0 +1,255 @@
+{
+ "title": "IShowSpeed Is Your Secret Santa",
+ "voice": "am_adam+am_puck",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, every class does Secret Santa before Christmas. And every year, there's one extra name in the hat.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n02",
+   "text": "You see, whoever pulls out that name gets IShowSpeed. You have to give him a present he likes by Christmas Eve. If he doesn't like it, he takes you instead.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n03",
+   "text": "Leo always thought it was just a story the big kids made up.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n04",
+   "text": "Until the last day of school before Christmas.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "t01",
+   "text": "Okay, class! One name each, and no swapping!",
+   "voice": "af_nova",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "T"
+  },
+  {
+   "id": "n05",
+   "text": "Mia got Theo. Theo got Mia. Then it was Leo's turn.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n06",
+   "text": "He unfolded the paper. It wasn't written in pencil like the others. It was written in red. And it said IShowSpeed.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n07",
+   "text": "The whole class went quiet. Even Mrs Holly stopped smiling.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "k01",
+   "text": "Leo, what does he even like?",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "K"
+  },
+  {
+   "id": "n08",
+   "text": "Nobody knew. Last year, Oliver got his name. He gave IShowSpeed a Ronaldo poster. It sounded perfect. But it was signed by Messi.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n09",
+   "text": "Oliver's desk has been empty ever since.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n10",
+   "text": "So Leo had three days to find the perfect present.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n11",
+   "text": "On day one, he tried the toy shop. Footballs, gold chains, a robot that shouts Siuuu. None of it felt right.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n12",
+   "text": "On day two, he asked his mum.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "m01",
+   "text": "Just give him something that makes him happy, sweetheart.",
+   "voice": "af_nova",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "M"
+  },
+  {
+   "id": "n13",
+   "text": "On day three, it was Christmas Eve, and Leo still had nothing. Then he walked past the mirror in the hall, and he had an idea.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n14",
+   "text": "He wrapped it up, put it under the tree, and went to bed.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n15",
+   "text": "At midnight, something landed on the roof. Not soft, like reindeer. Heavy. Like one big foot. Then another.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n16",
+   "text": "Leo crept to the top of the stairs.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n17",
+   "text": "Two long, thin legs came down the chimney. Then a body, unfolding like a ladder.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n18",
+   "text": "IShowSpeed. So tall he had to bend under the ceiling. Thin as a broom, with arms that hung down to his knees. A Santa hat on his head, a grin torn all the way to his ears, full of sharp teeth, and red glowing eyes.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n19",
+   "text": "He went straight to the tree and found Leo's present. He sniffed it. He shook it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s01",
+   "text": "Is this for me?",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "S"
+  },
+  {
+   "id": "n20",
+   "text": "He ripped the paper off. Inside was a mirror. And IShowSpeed saw the one thing he loves even more than Ronaldo.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n21",
+   "text": "Himself.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s02",
+   "text": "Siuuu!",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "S"
+  },
+  {
+   "id": "n22",
+   "text": "He liked it. He really, really liked it. He climbed back up the chimney, and he was gone.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n23",
+   "text": "In the morning, there was one more present under the tree. A Ronaldo shirt, signed by IShowSpeed.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n24",
+   "text": "After Christmas, Mrs Holly said the class would do Secret Santa again for New Year.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n25",
+   "text": "Leo put his hand in the hat and pulled out a name. It was written in red again.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n26",
+   "text": "Because now, IShowSpeed only wants presents from Leo.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  }
+ ]
+}

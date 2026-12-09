@@ -1,0 +1,2493 @@
+{
+ "duration": 143.016,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, every class does Secret Santa before Christmas. And every year, there's one extra name in the hat.",
+   "start": 0.25,
+   "end": 6.905,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.25,
+     "end": 0.472
+    },
+    {
+     "text": "this",
+     "start": 0.472,
+     "end": 0.694
+    },
+    {
+     "text": "town,",
+     "start": 0.694,
+     "end": 0.915
+    },
+    {
+     "text": "every",
+     "start": 0.915,
+     "end": 1.534
+    },
+    {
+     "text": "class",
+     "start": 1.534,
+     "end": 1.809
+    },
+    {
+     "text": "does",
+     "start": 1.809,
+     "end": 2.084
+    },
+    {
+     "text": "Secret",
+     "start": 2.084,
+     "end": 2.53
+    },
+    {
+     "text": "Santa",
+     "start": 2.53,
+     "end": 2.977
+    },
+    {
+     "text": "before",
+     "start": 2.977,
+     "end": 3.423
+    },
+    {
+     "text": "Christmas.",
+     "start": 3.423,
+     "end": 3.87
+    },
+    {
+     "text": "And",
+     "start": 4.31,
+     "end": 4.451
+    },
+    {
+     "text": "every",
+     "start": 4.451,
+     "end": 4.768
+    },
+    {
+     "text": "year,",
+     "start": 4.768,
+     "end": 4.908
+    },
+    {
+     "text": "there's",
+     "start": 4.908,
+     "end": 5.302
+    },
+    {
+     "text": "one",
+     "start": 5.302,
+     "end": 5.544
+    },
+    {
+     "text": "extra",
+     "start": 5.544,
+     "end": 5.937
+    },
+    {
+     "text": "name",
+     "start": 5.937,
+     "end": 6.179
+    },
+    {
+     "text": "in",
+     "start": 6.179,
+     "end": 6.421
+    },
+    {
+     "text": "the",
+     "start": 6.421,
+     "end": 6.663
+    },
+    {
+     "text": "hat.",
+     "start": 6.663,
+     "end": 6.905
+    }
+   ]
+  },
+  {
+   "id": "n02",
+   "text": "You see, whoever pulls out that name gets IShowSpeed. You have to give him a present he likes by Christmas Eve. If he doesn't like it, he takes you instead.",
+   "start": 7.125,
+   "end": 15.802,
+   "words": [
+    {
+     "text": "You",
+     "start": 7.125,
+     "end": 7.815
+    },
+    {
+     "text": "see,",
+     "start": 7.815,
+     "end": 8.505
+    },
+    {
+     "text": "whoever",
+     "start": 8.585,
+     "end": 8.819
+    },
+    {
+     "text": "pulls",
+     "start": 8.819,
+     "end": 8.963
+    },
+    {
+     "text": "out",
+     "start": 8.963,
+     "end": 9.108
+    },
+    {
+     "text": "that",
+     "start": 9.108,
+     "end": 9.252
+    },
+    {
+     "text": "name",
+     "start": 9.252,
+     "end": 9.396
+    },
+    {
+     "text": "gets",
+     "start": 9.396,
+     "end": 9.54
+    },
+    {
+     "text": "IShowSpeed.",
+     "start": 9.54,
+     "end": 9.865
+    },
+    {
+     "text": "You",
+     "start": 9.945,
+     "end": 10.178
+    },
+    {
+     "text": "have",
+     "start": 10.178,
+     "end": 10.412
+    },
+    {
+     "text": "to",
+     "start": 10.412,
+     "end": 10.645
+    },
+    {
+     "text": "give",
+     "start": 10.645,
+     "end": 10.879
+    },
+    {
+     "text": "him",
+     "start": 10.879,
+     "end": 11.112
+    },
+    {
+     "text": "a",
+     "start": 11.112,
+     "end": 11.346
+    },
+    {
+     "text": "present",
+     "start": 11.346,
+     "end": 11.725
+    },
+    {
+     "text": "he",
+     "start": 11.725,
+     "end": 11.959
+    },
+    {
+     "text": "likes",
+     "start": 11.959,
+     "end": 12.338
+    },
+    {
+     "text": "by",
+     "start": 12.338,
+     "end": 12.572
+    },
+    {
+     "text": "Christmas",
+     "start": 12.572,
+     "end": 12.951
+    },
+    {
+     "text": "Eve.",
+     "start": 12.951,
+     "end": 13.185
+    },
+    {
+     "text": "If",
+     "start": 13.655,
+     "end": 13.81
+    },
+    {
+     "text": "he",
+     "start": 13.81,
+     "end": 13.965
+    },
+    {
+     "text": "doesn't",
+     "start": 13.965,
+     "end": 14.121
+    },
+    {
+     "text": "like",
+     "start": 14.121,
+     "end": 14.276
+    },
+    {
+     "text": "it,",
+     "start": 14.276,
+     "end": 14.431
+    },
+    {
+     "text": "he",
+     "start": 14.431,
+     "end": 14.692
+    },
+    {
+     "text": "takes",
+     "start": 14.692,
+     "end": 15.116
+    },
+    {
+     "text": "you",
+     "start": 15.116,
+     "end": 15.377
+    },
+    {
+     "text": "instead.",
+     "start": 15.377,
+     "end": 15.801
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "text": "Leo always thought it was just a story the big kids made up.",
+   "start": 16.021,
+   "end": 19.424,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 16.021,
+     "end": 16.26
+    },
+    {
+     "text": "always",
+     "start": 16.26,
+     "end": 16.648
+    },
+    {
+     "text": "thought",
+     "start": 16.648,
+     "end": 16.887
+    },
+    {
+     "text": "it",
+     "start": 16.887,
+     "end": 17.126
+    },
+    {
+     "text": "was",
+     "start": 17.126,
+     "end": 17.364
+    },
+    {
+     "text": "just",
+     "start": 17.364,
+     "end": 17.603
+    },
+    {
+     "text": "a",
+     "start": 17.603,
+     "end": 17.842
+    },
+    {
+     "text": "story",
+     "start": 17.842,
+     "end": 18.23
+    },
+    {
+     "text": "the",
+     "start": 18.23,
+     "end": 18.469
+    },
+    {
+     "text": "big",
+     "start": 18.469,
+     "end": 18.707
+    },
+    {
+     "text": "kids",
+     "start": 18.707,
+     "end": 18.946
+    },
+    {
+     "text": "made",
+     "start": 18.946,
+     "end": 19.185
+    },
+    {
+     "text": "up.",
+     "start": 19.185,
+     "end": 19.424
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "text": "Until the last day of school before Christmas.",
+   "start": 19.644,
+   "end": 21.868,
+   "words": [
+    {
+     "text": "Until",
+     "start": 19.644,
+     "end": 20.01
+    },
+    {
+     "text": "the",
+     "start": 20.01,
+     "end": 20.235
+    },
+    {
+     "text": "last",
+     "start": 20.235,
+     "end": 20.46
+    },
+    {
+     "text": "day",
+     "start": 20.46,
+     "end": 20.685
+    },
+    {
+     "text": "of",
+     "start": 20.685,
+     "end": 20.911
+    },
+    {
+     "text": "school",
+     "start": 20.911,
+     "end": 21.136
+    },
+    {
+     "text": "before",
+     "start": 21.136,
+     "end": 21.502
+    },
+    {
+     "text": "Christmas.",
+     "start": 21.502,
+     "end": 21.868
+    }
+   ]
+  },
+  {
+   "id": "t01",
+   "text": "Okay, class! One name each, and no swapping!",
+   "start": 22.088,
+   "end": 24.699,
+   "words": [
+    {
+     "text": "Okay,",
+     "start": 22.088,
+     "end": 22.61
+    },
+    {
+     "text": "class!",
+     "start": 22.61,
+     "end": 22.871
+    },
+    {
+     "text": "One",
+     "start": 22.871,
+     "end": 23.38
+    },
+    {
+     "text": "name",
+     "start": 23.38,
+     "end": 23.889
+    },
+    {
+     "text": "each,",
+     "start": 23.889,
+     "end": 24.398
+    },
+    {
+     "text": "and",
+     "start": 24.468,
+     "end": 24.531
+    },
+    {
+     "text": "no",
+     "start": 24.531,
+     "end": 24.595
+    },
+    {
+     "text": "swapping!",
+     "start": 24.595,
+     "end": 24.699
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "text": "Mia got Theo. Theo got Mia. Then it was Leo's turn.",
+   "start": 24.919,
+   "end": 28.373,
+   "words": [
+    {
+     "text": "Mia",
+     "start": 24.919,
+     "end": 25.069
+    },
+    {
+     "text": "got",
+     "start": 25.069,
+     "end": 25.219
+    },
+    {
+     "text": "Theo.",
+     "start": 25.219,
+     "end": 25.369
+    },
+    {
+     "text": "Theo",
+     "start": 25.519,
+     "end": 25.942
+    },
+    {
+     "text": "got",
+     "start": 25.942,
+     "end": 26.365
+    },
+    {
+     "text": "Mia.",
+     "start": 26.365,
+     "end": 26.789
+    },
+    {
+     "text": "Then",
+     "start": 27.109,
+     "end": 27.362
+    },
+    {
+     "text": "it",
+     "start": 27.362,
+     "end": 27.614
+    },
+    {
+     "text": "was",
+     "start": 27.614,
+     "end": 27.867
+    },
+    {
+     "text": "Leo's",
+     "start": 27.867,
+     "end": 28.12
+    },
+    {
+     "text": "turn.",
+     "start": 28.12,
+     "end": 28.373
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "text": "He unfolded the paper. It wasn't written in pencil like the others. It was written in red. And it said IShowSpeed.",
+   "start": 28.593,
+   "end": 35.423,
+   "words": [
+    {
+     "text": "He",
+     "start": 28.593,
+     "end": 28.826
+    },
+    {
+     "text": "unfolded",
+     "start": 28.826,
+     "end": 29.351
+    },
+    {
+     "text": "the",
+     "start": 29.351,
+     "end": 29.584
+    },
+    {
+     "text": "paper.",
+     "start": 29.584,
+     "end": 29.963
+    },
+    {
+     "text": "It",
+     "start": 30.213,
+     "end": 30.483
+    },
+    {
+     "text": "wasn't",
+     "start": 30.483,
+     "end": 30.754
+    },
+    {
+     "text": "written",
+     "start": 30.754,
+     "end": 31.193
+    },
+    {
+     "text": "in",
+     "start": 31.193,
+     "end": 31.463
+    },
+    {
+     "text": "pencil",
+     "start": 31.463,
+     "end": 31.903
+    },
+    {
+     "text": "like",
+     "start": 31.903,
+     "end": 32.173
+    },
+    {
+     "text": "the",
+     "start": 32.173,
+     "end": 32.443
+    },
+    {
+     "text": "others.",
+     "start": 32.443,
+     "end": 32.883
+    },
+    {
+     "text": "It",
+     "start": 32.973,
+     "end": 33.092
+    },
+    {
+     "text": "was",
+     "start": 33.092,
+     "end": 33.211
+    },
+    {
+     "text": "written",
+     "start": 33.211,
+     "end": 33.405
+    },
+    {
+     "text": "in",
+     "start": 33.405,
+     "end": 33.524
+    },
+    {
+     "text": "red.",
+     "start": 33.524,
+     "end": 33.643
+    },
+    {
+     "text": "And",
+     "start": 33.923,
+     "end": 34.209
+    },
+    {
+     "text": "it",
+     "start": 34.209,
+     "end": 34.494
+    },
+    {
+     "text": "said",
+     "start": 34.494,
+     "end": 34.78
+    },
+    {
+     "text": "IShowSpeed.",
+     "start": 34.78,
+     "end": 35.423
+    }
+   ]
+  },
+  {
+   "id": "n07",
+   "text": "The whole class went quiet. Even Mrs Holly stopped smiling.",
+   "start": 35.643,
+   "end": 39.191,
+   "words": [
+    {
+     "text": "The",
+     "start": 35.643,
+     "end": 35.867
+    },
+    {
+     "text": "whole",
+     "start": 35.867,
+     "end": 36.231
+    },
+    {
+     "text": "class",
+     "start": 36.231,
+     "end": 36.455
+    },
+    {
+     "text": "went",
+     "start": 36.455,
+     "end": 36.679
+    },
+    {
+     "text": "quiet.",
+     "start": 36.679,
+     "end": 36.903
+    },
+    {
+     "text": "Even",
+     "start": 37.223,
+     "end": 37.65
+    },
+    {
+     "text": "Mrs",
+     "start": 37.65,
+     "end": 37.912
+    },
+    {
+     "text": "Holly",
+     "start": 37.912,
+     "end": 38.338
+    },
+    {
+     "text": "stopped",
+     "start": 38.338,
+     "end": 38.765
+    },
+    {
+     "text": "smiling.",
+     "start": 38.765,
+     "end": 39.191
+    }
+   ]
+  },
+  {
+   "id": "k01",
+   "text": "Leo, what does he even like?",
+   "start": 39.411,
+   "end": 41.103,
+   "words": [
+    {
+     "text": "Leo,",
+     "start": 39.411,
+     "end": 39.653
+    },
+    {
+     "text": "what",
+     "start": 39.653,
+     "end": 39.911
+    },
+    {
+     "text": "does",
+     "start": 39.911,
+     "end": 40.169
+    },
+    {
+     "text": "he",
+     "start": 40.169,
+     "end": 40.427
+    },
+    {
+     "text": "even",
+     "start": 40.427,
+     "end": 40.846
+    },
+    {
+     "text": "like?",
+     "start": 40.846,
+     "end": 41.103
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "text": "Nobody knew. Last year, Oliver got his name. He gave IShowSpeed a Ronaldo poster. It sounded perfect. But it was signed by Messi.",
+   "start": 41.323,
+   "end": 49.82,
+   "words": [
+    {
+     "text": "Nobody",
+     "start": 41.323,
+     "end": 41.974
+    },
+    {
+     "text": "knew.",
+     "start": 41.974,
+     "end": 42.263
+    },
+    {
+     "text": "Last",
+     "start": 42.463,
+     "end": 43.758
+    },
+    {
+     "text": "year,",
+     "start": 43.758,
+     "end": 45.053
+    },
+    {
+     "text": "Oliver",
+     "start": 45.123,
+     "end": 45.758
+    },
+    {
+     "text": "got",
+     "start": 45.758,
+     "end": 46.04
+    },
+    {
+     "text": "his",
+     "start": 46.04,
+     "end": 46.322
+    },
+    {
+     "text": "name.",
+     "start": 46.322,
+     "end": 46.603
+    },
+    {
+     "text": "He",
+     "start": 46.933,
+     "end": 46.982
+    },
+    {
+     "text": "gave",
+     "start": 46.982,
+     "end": 47.03
+    },
+    {
+     "text": "IShowSpeed",
+     "start": 47.03,
+     "end": 47.138
+    },
+    {
+     "text": "a",
+     "start": 47.138,
+     "end": 47.187
+    },
+    {
+     "text": "Ronaldo",
+     "start": 47.187,
+     "end": 47.295
+    },
+    {
+     "text": "poster.",
+     "start": 47.295,
+     "end": 47.373
+    },
+    {
+     "text": "It",
+     "start": 47.453,
+     "end": 47.548
+    },
+    {
+     "text": "sounded",
+     "start": 47.548,
+     "end": 47.701
+    },
+    {
+     "text": "perfect.",
+     "start": 47.701,
+     "end": 47.853
+    },
+    {
+     "text": "But",
+     "start": 47.983,
+     "end": 48.237
+    },
+    {
+     "text": "it",
+     "start": 48.237,
+     "end": 48.49
+    },
+    {
+     "text": "was",
+     "start": 48.49,
+     "end": 48.743
+    },
+    {
+     "text": "signed",
+     "start": 48.743,
+     "end": 49.155
+    },
+    {
+     "text": "by",
+     "start": 49.155,
+     "end": 49.408
+    },
+    {
+     "text": "Messi.",
+     "start": 49.408,
+     "end": 49.82
+    }
+   ]
+  },
+  {
+   "id": "n09",
+   "text": "Oliver's desk has been empty ever since.",
+   "start": 50.04,
+   "end": 52.271,
+   "words": [
+    {
+     "text": "Oliver's",
+     "start": 50.04,
+     "end": 50.568
+    },
+    {
+     "text": "desk",
+     "start": 50.568,
+     "end": 50.803
+    },
+    {
+     "text": "has",
+     "start": 50.803,
+     "end": 51.038
+    },
+    {
+     "text": "been",
+     "start": 51.038,
+     "end": 51.273
+    },
+    {
+     "text": "empty",
+     "start": 51.273,
+     "end": 51.654
+    },
+    {
+     "text": "ever",
+     "start": 51.654,
+     "end": 52.036
+    },
+    {
+     "text": "since.",
+     "start": 52.036,
+     "end": 52.271
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "text": "So Leo had three days to find the perfect present.",
+   "start": 52.491,
+   "end": 55.263,
+   "words": [
+    {
+     "text": "So",
+     "start": 52.491,
+     "end": 52.737
+    },
+    {
+     "text": "Leo",
+     "start": 52.737,
+     "end": 52.984
+    },
+    {
+     "text": "had",
+     "start": 52.984,
+     "end": 53.23
+    },
+    {
+     "text": "three",
+     "start": 53.23,
+     "end": 53.477
+    },
+    {
+     "text": "days",
+     "start": 53.477,
+     "end": 53.723
+    },
+    {
+     "text": "to",
+     "start": 53.723,
+     "end": 53.969
+    },
+    {
+     "text": "find",
+     "start": 53.969,
+     "end": 54.216
+    },
+    {
+     "text": "the",
+     "start": 54.216,
+     "end": 54.462
+    },
+    {
+     "text": "perfect",
+     "start": 54.462,
+     "end": 54.863
+    },
+    {
+     "text": "present.",
+     "start": 54.863,
+     "end": 55.263
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "text": "On day one, he tried the toy shop. Footballs, gold chains, a robot that shouts Siuuu. None of it felt right.",
+   "start": 55.483,
+   "end": 62.317,
+   "words": [
+    {
+     "text": "On",
+     "start": 55.483,
+     "end": 56.083
+    },
+    {
+     "text": "day",
+     "start": 56.083,
+     "end": 56.683
+    },
+    {
+     "text": "one,",
+     "start": 56.683,
+     "end": 57.283
+    },
+    {
+     "text": "he",
+     "start": 57.703,
+     "end": 57.729
+    },
+    {
+     "text": "tried",
+     "start": 57.729,
+     "end": 57.755
+    },
+    {
+     "text": "the",
+     "start": 57.755,
+     "end": 57.781
+    },
+    {
+     "text": "toy",
+     "start": 57.781,
+     "end": 57.807
+    },
+    {
+     "text": "shop.",
+     "start": 57.807,
+     "end": 57.833
+    },
+    {
+     "text": "Footballs,",
+     "start": 57.913,
+     "end": 59.803
+    },
+    {
+     "text": "gold",
+     "start": 59.883,
+     "end": 60.388
+    },
+    {
+     "text": "chains,",
+     "start": 60.388,
+     "end": 60.893
+    },
+    {
+     "text": "a",
+     "start": 61.253,
+     "end": 61.262
+    },
+    {
+     "text": "robot",
+     "start": 61.262,
+     "end": 61.277
+    },
+    {
+     "text": "that",
+     "start": 61.277,
+     "end": 61.286
+    },
+    {
+     "text": "shouts",
+     "start": 61.286,
+     "end": 61.294
+    },
+    {
+     "text": "Siuuu.",
+     "start": 61.294,
+     "end": 61.303
+    },
+    {
+     "text": "None",
+     "start": 61.303,
+     "end": 61.506
+    },
+    {
+     "text": "of",
+     "start": 61.506,
+     "end": 61.709
+    },
+    {
+     "text": "it",
+     "start": 61.709,
+     "end": 61.911
+    },
+    {
+     "text": "felt",
+     "start": 61.911,
+     "end": 62.114
+    },
+    {
+     "text": "right.",
+     "start": 62.114,
+     "end": 62.317
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "text": "On day two, he asked his mum.",
+   "start": 62.537,
+   "end": 64.15,
+   "words": [
+    {
+     "text": "On",
+     "start": 62.537,
+     "end": 62.738
+    },
+    {
+     "text": "day",
+     "start": 62.738,
+     "end": 62.94
+    },
+    {
+     "text": "two,",
+     "start": 62.94,
+     "end": 63.141
+    },
+    {
+     "text": "he",
+     "start": 63.141,
+     "end": 63.359
+    },
+    {
+     "text": "asked",
+     "start": 63.359,
+     "end": 63.714
+    },
+    {
+     "text": "his",
+     "start": 63.714,
+     "end": 63.932
+    },
+    {
+     "text": "mum.",
+     "start": 63.932,
+     "end": 64.15
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "text": "Just give him something that makes him happy, sweetheart.",
+   "start": 64.37,
+   "end": 67.381,
+   "words": [
+    {
+     "text": "Just",
+     "start": 64.37,
+     "end": 64.554
+    },
+    {
+     "text": "give",
+     "start": 64.554,
+     "end": 64.737
+    },
+    {
+     "text": "him",
+     "start": 64.737,
+     "end": 64.921
+    },
+    {
+     "text": "something",
+     "start": 64.921,
+     "end": 65.335
+    },
+    {
+     "text": "that",
+     "start": 65.335,
+     "end": 65.519
+    },
+    {
+     "text": "makes",
+     "start": 65.519,
+     "end": 65.817
+    },
+    {
+     "text": "him",
+     "start": 65.817,
+     "end": 66.001
+    },
+    {
+     "text": "happy,",
+     "start": 66.001,
+     "end": 66.3
+    },
+    {
+     "text": "sweetheart.",
+     "start": 66.38,
+     "end": 67.381
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "text": "On day three, it was Christmas Eve, and Leo still had nothing. Then he walked past the mirror in the hall, and he had an idea.",
+   "start": 67.601,
+   "end": 74.517,
+   "words": [
+    {
+     "text": "On",
+     "start": 67.601,
+     "end": 67.824
+    },
+    {
+     "text": "day",
+     "start": 67.824,
+     "end": 68.047
+    },
+    {
+     "text": "three,",
+     "start": 68.047,
+     "end": 68.27
+    },
+    {
+     "text": "it",
+     "start": 68.27,
+     "end": 68.789
+    },
+    {
+     "text": "was",
+     "start": 68.789,
+     "end": 69.308
+    },
+    {
+     "text": "Christmas",
+     "start": 69.308,
+     "end": 70.151
+    },
+    {
+     "text": "Eve,",
+     "start": 70.151,
+     "end": 70.671
+    },
+    {
+     "text": "and",
+     "start": 70.761,
+     "end": 70.793
+    },
+    {
+     "text": "Leo",
+     "start": 70.793,
+     "end": 70.825
+    },
+    {
+     "text": "still",
+     "start": 70.825,
+     "end": 70.857
+    },
+    {
+     "text": "had",
+     "start": 70.857,
+     "end": 70.889
+    },
+    {
+     "text": "nothing.",
+     "start": 70.889,
+     "end": 70.941
+    },
+    {
+     "text": "Then",
+     "start": 71.441,
+     "end": 71.529
+    },
+    {
+     "text": "he",
+     "start": 71.529,
+     "end": 71.618
+    },
+    {
+     "text": "walked",
+     "start": 71.618,
+     "end": 71.762
+    },
+    {
+     "text": "past",
+     "start": 71.762,
+     "end": 71.851
+    },
+    {
+     "text": "the",
+     "start": 71.851,
+     "end": 71.94
+    },
+    {
+     "text": "mirror",
+     "start": 71.94,
+     "end": 72.084
+    },
+    {
+     "text": "in",
+     "start": 72.084,
+     "end": 72.173
+    },
+    {
+     "text": "the",
+     "start": 72.173,
+     "end": 72.262
+    },
+    {
+     "text": "hall,",
+     "start": 72.262,
+     "end": 72.351
+    },
+    {
+     "text": "and",
+     "start": 72.421,
+     "end": 72.793
+    },
+    {
+     "text": "he",
+     "start": 72.793,
+     "end": 73.166
+    },
+    {
+     "text": "had",
+     "start": 73.166,
+     "end": 73.539
+    },
+    {
+     "text": "an",
+     "start": 73.539,
+     "end": 73.912
+    },
+    {
+     "text": "idea.",
+     "start": 73.912,
+     "end": 74.517
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "text": "He wrapped it up, put it under the tree, and went to bed.",
+   "start": 74.737,
+   "end": 77.342,
+   "words": [
+    {
+     "text": "He",
+     "start": 74.737,
+     "end": 74.876
+    },
+    {
+     "text": "wrapped",
+     "start": 74.876,
+     "end": 75.101
+    },
+    {
+     "text": "it",
+     "start": 75.101,
+     "end": 75.239
+    },
+    {
+     "text": "up,",
+     "start": 75.239,
+     "end": 75.377
+    },
+    {
+     "text": "put",
+     "start": 75.507,
+     "end": 75.666
+    },
+    {
+     "text": "it",
+     "start": 75.666,
+     "end": 75.824
+    },
+    {
+     "text": "under",
+     "start": 75.824,
+     "end": 76.081
+    },
+    {
+     "text": "the",
+     "start": 76.081,
+     "end": 76.239
+    },
+    {
+     "text": "tree,",
+     "start": 76.239,
+     "end": 76.397
+    },
+    {
+     "text": "and",
+     "start": 76.467,
+     "end": 76.686
+    },
+    {
+     "text": "went",
+     "start": 76.686,
+     "end": 76.905
+    },
+    {
+     "text": "to",
+     "start": 76.905,
+     "end": 77.124
+    },
+    {
+     "text": "bed.",
+     "start": 77.124,
+     "end": 77.342
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "text": "At midnight, something landed on the roof. Not soft, like reindeer. Heavy. Like one big foot. Then another.",
+   "start": 77.562,
+   "end": 83.779,
+   "words": [
+    {
+     "text": "At",
+     "start": 77.562,
+     "end": 78.328
+    },
+    {
+     "text": "midnight,",
+     "start": 78.328,
+     "end": 79.572
+    },
+    {
+     "text": "something",
+     "start": 79.892,
+     "end": 79.991
+    },
+    {
+     "text": "landed",
+     "start": 79.991,
+     "end": 80.062
+    },
+    {
+     "text": "on",
+     "start": 80.062,
+     "end": 80.105
+    },
+    {
+     "text": "the",
+     "start": 80.105,
+     "end": 80.149
+    },
+    {
+     "text": "roof.",
+     "start": 80.149,
+     "end": 80.193
+    },
+    {
+     "text": "Not",
+     "start": 80.193,
+     "end": 80.432
+    },
+    {
+     "text": "soft,",
+     "start": 80.432,
+     "end": 80.671
+    },
+    {
+     "text": "like",
+     "start": 80.671,
+     "end": 81.471
+    },
+    {
+     "text": "reindeer.",
+     "start": 81.471,
+     "end": 82.772
+    },
+    {
+     "text": "Heavy.",
+     "start": 83.102,
+     "end": 83.152
+    },
+    {
+     "text": "Like",
+     "start": 83.152,
+     "end": 83.165
+    },
+    {
+     "text": "one",
+     "start": 83.165,
+     "end": 83.177
+    },
+    {
+     "text": "big",
+     "start": 83.177,
+     "end": 83.19
+    },
+    {
+     "text": "foot.",
+     "start": 83.19,
+     "end": 83.202
+    },
+    {
+     "text": "Then",
+     "start": 83.202,
+     "end": 83.38
+    },
+    {
+     "text": "another.",
+     "start": 83.38,
+     "end": 83.779
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "text": "Leo crept to the top of the stairs.",
+   "start": 83.999,
+   "end": 85.883,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 83.999,
+     "end": 84.235
+    },
+    {
+     "text": "crept",
+     "start": 84.235,
+     "end": 84.47
+    },
+    {
+     "text": "to",
+     "start": 84.47,
+     "end": 84.706
+    },
+    {
+     "text": "the",
+     "start": 84.706,
+     "end": 84.941
+    },
+    {
+     "text": "top",
+     "start": 84.941,
+     "end": 85.177
+    },
+    {
+     "text": "of",
+     "start": 85.177,
+     "end": 85.412
+    },
+    {
+     "text": "the",
+     "start": 85.412,
+     "end": 85.647
+    },
+    {
+     "text": "stairs.",
+     "start": 85.647,
+     "end": 85.883
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "text": "Two long, thin legs came down the chimney. Then a body, unfolding like a ladder.",
+   "start": 86.103,
+   "end": 90.992,
+   "words": [
+    {
+     "text": "Two",
+     "start": 86.103,
+     "end": 86.347
+    },
+    {
+     "text": "long,",
+     "start": 86.347,
+     "end": 86.592
+    },
+    {
+     "text": "thin",
+     "start": 86.592,
+     "end": 86.859
+    },
+    {
+     "text": "legs",
+     "start": 86.859,
+     "end": 87.126
+    },
+    {
+     "text": "came",
+     "start": 87.126,
+     "end": 87.394
+    },
+    {
+     "text": "down",
+     "start": 87.394,
+     "end": 87.661
+    },
+    {
+     "text": "the",
+     "start": 87.661,
+     "end": 87.928
+    },
+    {
+     "text": "chimney.",
+     "start": 87.928,
+     "end": 88.363
+    },
+    {
+     "text": "Then",
+     "start": 88.793,
+     "end": 88.967
+    },
+    {
+     "text": "a",
+     "start": 88.967,
+     "end": 89.14
+    },
+    {
+     "text": "body,",
+     "start": 89.14,
+     "end": 89.423
+    },
+    {
+     "text": "unfolding",
+     "start": 89.543,
+     "end": 90.098
+    },
+    {
+     "text": "like",
+     "start": 90.098,
+     "end": 90.345
+    },
+    {
+     "text": "a",
+     "start": 90.345,
+     "end": 90.591
+    },
+    {
+     "text": "ladder.",
+     "start": 90.591,
+     "end": 90.992
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "text": "IShowSpeed. So tall he had to bend under the ceiling. Thin as a broom, with arms that hung down to his knees. A Santa hat on his head, a grin torn all the way to his ears, full of sharp teeth, and red glowing eyes.",
+   "start": 91.212,
+   "end": 104.698,
+   "words": [
+    {
+     "text": "IShowSpeed.",
+     "start": 91.212,
+     "end": 91.732
+    },
+    {
+     "text": "So",
+     "start": 91.812,
+     "end": 92.068
+    },
+    {
+     "text": "tall",
+     "start": 92.068,
+     "end": 92.324
+    },
+    {
+     "text": "he",
+     "start": 92.324,
+     "end": 92.579
+    },
+    {
+     "text": "had",
+     "start": 92.579,
+     "end": 92.835
+    },
+    {
+     "text": "to",
+     "start": 92.835,
+     "end": 93.091
+    },
+    {
+     "text": "bend",
+     "start": 93.091,
+     "end": 93.346
+    },
+    {
+     "text": "under",
+     "start": 93.346,
+     "end": 93.761
+    },
+    {
+     "text": "the",
+     "start": 93.761,
+     "end": 94.017
+    },
+    {
+     "text": "ceiling.",
+     "start": 94.017,
+     "end": 94.432
+    },
+    {
+     "text": "Thin",
+     "start": 94.922,
+     "end": 95.685
+    },
+    {
+     "text": "as",
+     "start": 95.685,
+     "end": 96.447
+    },
+    {
+     "text": "a",
+     "start": 96.447,
+     "end": 97.21
+    },
+    {
+     "text": "broom,",
+     "start": 97.21,
+     "end": 97.972
+    },
+    {
+     "text": "with",
+     "start": 98.582,
+     "end": 98.749
+    },
+    {
+     "text": "arms",
+     "start": 98.749,
+     "end": 98.915
+    },
+    {
+     "text": "that",
+     "start": 98.915,
+     "end": 99.081
+    },
+    {
+     "text": "hung",
+     "start": 99.081,
+     "end": 99.247
+    },
+    {
+     "text": "down",
+     "start": 99.247,
+     "end": 99.414
+    },
+    {
+     "text": "to",
+     "start": 99.414,
+     "end": 99.58
+    },
+    {
+     "text": "his",
+     "start": 99.58,
+     "end": 99.746
+    },
+    {
+     "text": "knees.",
+     "start": 99.746,
+     "end": 99.912
+    },
+    {
+     "text": "A",
+     "start": 100.002,
+     "end": 100.324
+    },
+    {
+     "text": "Santa",
+     "start": 100.324,
+     "end": 100.846
+    },
+    {
+     "text": "hat",
+     "start": 100.846,
+     "end": 101.168
+    },
+    {
+     "text": "on",
+     "start": 101.168,
+     "end": 101.489
+    },
+    {
+     "text": "his",
+     "start": 101.489,
+     "end": 101.811
+    },
+    {
+     "text": "head,",
+     "start": 101.811,
+     "end": 102.132
+    },
+    {
+     "text": "a",
+     "start": 102.252,
+     "end": 102.316
+    },
+    {
+     "text": "grin",
+     "start": 102.316,
+     "end": 102.379
+    },
+    {
+     "text": "torn",
+     "start": 102.379,
+     "end": 102.442
+    },
+    {
+     "text": "all",
+     "start": 102.442,
+     "end": 102.506
+    },
+    {
+     "text": "the",
+     "start": 102.506,
+     "end": 102.569
+    },
+    {
+     "text": "way",
+     "start": 102.569,
+     "end": 102.632
+    },
+    {
+     "text": "to",
+     "start": 102.632,
+     "end": 102.696
+    },
+    {
+     "text": "his",
+     "start": 102.696,
+     "end": 102.759
+    },
+    {
+     "text": "ears,",
+     "start": 102.759,
+     "end": 102.822
+    },
+    {
+     "text": "full",
+     "start": 102.952,
+     "end": 103.012
+    },
+    {
+     "text": "of",
+     "start": 103.012,
+     "end": 103.072
+    },
+    {
+     "text": "sharp",
+     "start": 103.072,
+     "end": 103.132
+    },
+    {
+     "text": "teeth,",
+     "start": 103.132,
+     "end": 103.192
+    },
+    {
+     "text": "and",
+     "start": 103.292,
+     "end": 103.596
+    },
+    {
+     "text": "red",
+     "start": 103.596,
+     "end": 103.9
+    },
+    {
+     "text": "glowing",
+     "start": 103.9,
+     "end": 104.394
+    },
+    {
+     "text": "eyes.",
+     "start": 104.394,
+     "end": 104.698
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "text": "He went straight to the tree and found Leo's present. He sniffed it. He shook it.",
+   "start": 104.918,
+   "end": 109.009,
+   "words": [
+    {
+     "text": "He",
+     "start": 104.918,
+     "end": 105.13
+    },
+    {
+     "text": "went",
+     "start": 105.13,
+     "end": 105.343
+    },
+    {
+     "text": "straight",
+     "start": 105.343,
+     "end": 105.556
+    },
+    {
+     "text": "to",
+     "start": 105.556,
+     "end": 105.769
+    },
+    {
+     "text": "the",
+     "start": 105.769,
+     "end": 105.981
+    },
+    {
+     "text": "tree",
+     "start": 105.981,
+     "end": 106.194
+    },
+    {
+     "text": "and",
+     "start": 106.194,
+     "end": 106.407
+    },
+    {
+     "text": "found",
+     "start": 106.407,
+     "end": 106.619
+    },
+    {
+     "text": "Leo's",
+     "start": 106.619,
+     "end": 106.832
+    },
+    {
+     "text": "present.",
+     "start": 106.832,
+     "end": 107.178
+    },
+    {
+     "text": "He",
+     "start": 107.378,
+     "end": 107.554
+    },
+    {
+     "text": "sniffed",
+     "start": 107.554,
+     "end": 107.841
+    },
+    {
+     "text": "it.",
+     "start": 107.841,
+     "end": 108.018
+    },
+    {
+     "text": "He",
+     "start": 108.358,
+     "end": 108.575
+    },
+    {
+     "text": "shook",
+     "start": 108.575,
+     "end": 108.792
+    },
+    {
+     "text": "it.",
+     "start": 108.792,
+     "end": 109.009
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "text": "Is this for me?",
+   "start": 109.229,
+   "end": 110.089,
+   "words": [
+    {
+     "text": "Is",
+     "start": 109.229,
+     "end": 109.444
+    },
+    {
+     "text": "this",
+     "start": 109.444,
+     "end": 109.659
+    },
+    {
+     "text": "for",
+     "start": 109.659,
+     "end": 109.874
+    },
+    {
+     "text": "me?",
+     "start": 109.874,
+     "end": 110.089
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "text": "He ripped the paper off. Inside was a mirror. And IShowSpeed saw the one thing he loves even more than Ronaldo.",
+   "start": 110.309,
+   "end": 117.356,
+   "words": [
+    {
+     "text": "He",
+     "start": 110.309,
+     "end": 110.49
+    },
+    {
+     "text": "ripped",
+     "start": 110.49,
+     "end": 110.784
+    },
+    {
+     "text": "the",
+     "start": 110.784,
+     "end": 110.964
+    },
+    {
+     "text": "paper",
+     "start": 110.964,
+     "end": 111.258
+    },
+    {
+     "text": "off.",
+     "start": 111.258,
+     "end": 111.439
+    },
+    {
+     "text": "Inside",
+     "start": 111.889,
+     "end": 112.295
+    },
+    {
+     "text": "was",
+     "start": 112.295,
+     "end": 112.544
+    },
+    {
+     "text": "a",
+     "start": 112.544,
+     "end": 112.794
+    },
+    {
+     "text": "mirror.",
+     "start": 112.794,
+     "end": 113.199
+    },
+    {
+     "text": "And",
+     "start": 113.609,
+     "end": 113.847
+    },
+    {
+     "text": "IShowSpeed",
+     "start": 113.847,
+     "end": 114.382
+    },
+    {
+     "text": "saw",
+     "start": 114.382,
+     "end": 114.62
+    },
+    {
+     "text": "the",
+     "start": 114.62,
+     "end": 114.858
+    },
+    {
+     "text": "one",
+     "start": 114.858,
+     "end": 115.096
+    },
+    {
+     "text": "thing",
+     "start": 115.096,
+     "end": 115.334
+    },
+    {
+     "text": "he",
+     "start": 115.334,
+     "end": 115.572
+    },
+    {
+     "text": "loves",
+     "start": 115.572,
+     "end": 115.959
+    },
+    {
+     "text": "even",
+     "start": 115.959,
+     "end": 116.345
+    },
+    {
+     "text": "more",
+     "start": 116.345,
+     "end": 116.583
+    },
+    {
+     "text": "than",
+     "start": 116.583,
+     "end": 116.821
+    },
+    {
+     "text": "Ronaldo.",
+     "start": 116.821,
+     "end": 117.356
+    }
+   ]
+  },
+  {
+   "id": "n21",
+   "text": "Himself.",
+   "start": 117.576,
+   "end": 118.345,
+   "words": [
+    {
+     "text": "Himself.",
+     "start": 117.576,
+     "end": 118.345
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "text": "Siuuu!",
+   "start": 118.565,
+   "end": 119.114,
+   "words": [
+    {
+     "text": "Siuuu!",
+     "start": 118.565,
+     "end": 119.114
+    }
+   ]
+  },
+  {
+   "id": "n22",
+   "text": "He liked it. He really, really liked it. He climbed back up the chimney, and he was gone.",
+   "start": 119.334,
+   "end": 124.086,
+   "words": [
+    {
+     "text": "He",
+     "start": 119.334,
+     "end": 119.439
+    },
+    {
+     "text": "liked",
+     "start": 119.439,
+     "end": 119.609
+    },
+    {
+     "text": "it.",
+     "start": 119.609,
+     "end": 119.714
+    },
+    {
+     "text": "He",
+     "start": 119.804,
+     "end": 120.318
+    },
+    {
+     "text": "really,",
+     "start": 120.318,
+     "end": 121.154
+    },
+    {
+     "text": "really",
+     "start": 121.254,
+     "end": 121.338
+    },
+    {
+     "text": "liked",
+     "start": 121.338,
+     "end": 121.422
+    },
+    {
+     "text": "it.",
+     "start": 121.422,
+     "end": 121.474
+    },
+    {
+     "text": "He",
+     "start": 121.794,
+     "end": 121.899
+    },
+    {
+     "text": "climbed",
+     "start": 121.899,
+     "end": 122.069
+    },
+    {
+     "text": "back",
+     "start": 122.069,
+     "end": 122.174
+    },
+    {
+     "text": "up",
+     "start": 122.174,
+     "end": 122.279
+    },
+    {
+     "text": "the",
+     "start": 122.279,
+     "end": 122.384
+    },
+    {
+     "text": "chimney,",
+     "start": 122.384,
+     "end": 122.554
+    },
+    {
+     "text": "and",
+     "start": 122.634,
+     "end": 122.997
+    },
+    {
+     "text": "he",
+     "start": 122.997,
+     "end": 123.36
+    },
+    {
+     "text": "was",
+     "start": 123.36,
+     "end": 123.723
+    },
+    {
+     "text": "gone.",
+     "start": 123.723,
+     "end": 124.086
+    }
+   ]
+  },
+  {
+   "id": "n23",
+   "text": "In the morning, there was one more present under the tree. A Ronaldo shirt, signed by IShowSpeed.",
+   "start": 124.306,
+   "end": 129.942,
+   "words": [
+    {
+     "text": "In",
+     "start": 124.306,
+     "end": 124.673
+    },
+    {
+     "text": "the",
+     "start": 124.673,
+     "end": 125.04
+    },
+    {
+     "text": "morning,",
+     "start": 125.04,
+     "end": 125.636
+    },
+    {
+     "text": "there",
+     "start": 125.726,
+     "end": 125.846
+    },
+    {
+     "text": "was",
+     "start": 125.846,
+     "end": 125.966
+    },
+    {
+     "text": "one",
+     "start": 125.966,
+     "end": 126.086
+    },
+    {
+     "text": "more",
+     "start": 126.086,
+     "end": 126.206
+    },
+    {
+     "text": "present",
+     "start": 126.206,
+     "end": 126.401
+    },
+    {
+     "text": "under",
+     "start": 126.401,
+     "end": 126.596
+    },
+    {
+     "text": "the",
+     "start": 126.596,
+     "end": 126.716
+    },
+    {
+     "text": "tree.",
+     "start": 126.716,
+     "end": 126.836
+    },
+    {
+     "text": "A",
+     "start": 127.266,
+     "end": 127.497
+    },
+    {
+     "text": "Ronaldo",
+     "start": 127.497,
+     "end": 128.015
+    },
+    {
+     "text": "shirt,",
+     "start": 128.015,
+     "end": 128.246
+    },
+    {
+     "text": "signed",
+     "start": 128.386,
+     "end": 128.905
+    },
+    {
+     "text": "by",
+     "start": 128.905,
+     "end": 129.224
+    },
+    {
+     "text": "IShowSpeed.",
+     "start": 129.224,
+     "end": 129.942
+    }
+   ]
+  },
+  {
+   "id": "n24",
+   "text": "After Christmas, Mrs Holly said the class would do Secret Santa again for New Year.",
+   "start": 130.162,
+   "end": 134.863,
+   "words": [
+    {
+     "text": "After",
+     "start": 130.162,
+     "end": 130.597
+    },
+    {
+     "text": "Christmas,",
+     "start": 130.597,
+     "end": 131.032
+    },
+    {
+     "text": "Mrs",
+     "start": 131.183,
+     "end": 131.42
+    },
+    {
+     "text": "Holly",
+     "start": 131.42,
+     "end": 131.806
+    },
+    {
+     "text": "said",
+     "start": 131.806,
+     "end": 132.043
+    },
+    {
+     "text": "the",
+     "start": 132.043,
+     "end": 132.281
+    },
+    {
+     "text": "class",
+     "start": 132.281,
+     "end": 132.518
+    },
+    {
+     "text": "would",
+     "start": 132.518,
+     "end": 132.755
+    },
+    {
+     "text": "do",
+     "start": 132.755,
+     "end": 132.993
+    },
+    {
+     "text": "Secret",
+     "start": 132.993,
+     "end": 133.379
+    },
+    {
+     "text": "Santa",
+     "start": 133.379,
+     "end": 133.765
+    },
+    {
+     "text": "again",
+     "start": 133.765,
+     "end": 134.15
+    },
+    {
+     "text": "for",
+     "start": 134.15,
+     "end": 134.388
+    },
+    {
+     "text": "New",
+     "start": 134.388,
+     "end": 134.625
+    },
+    {
+     "text": "Year.",
+     "start": 134.625,
+     "end": 134.863
+    }
+   ]
+  },
+  {
+   "id": "n25",
+   "text": "Leo put his hand in the hat and pulled out a name. It was written in red again.",
+   "start": 135.083,
+   "end": 139.439,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 135.083,
+     "end": 135.281
+    },
+    {
+     "text": "put",
+     "start": 135.281,
+     "end": 135.479
+    },
+    {
+     "text": "his",
+     "start": 135.479,
+     "end": 135.677
+    },
+    {
+     "text": "hand",
+     "start": 135.677,
+     "end": 135.875
+    },
+    {
+     "text": "in",
+     "start": 135.875,
+     "end": 136.073
+    },
+    {
+     "text": "the",
+     "start": 136.073,
+     "end": 136.271
+    },
+    {
+     "text": "hat",
+     "start": 136.271,
+     "end": 136.469
+    },
+    {
+     "text": "and",
+     "start": 136.469,
+     "end": 136.667
+    },
+    {
+     "text": "pulled",
+     "start": 136.667,
+     "end": 136.989
+    },
+    {
+     "text": "out",
+     "start": 136.989,
+     "end": 137.187
+    },
+    {
+     "text": "a",
+     "start": 137.187,
+     "end": 137.385
+    },
+    {
+     "text": "name.",
+     "start": 137.385,
+     "end": 137.583
+    },
+    {
+     "text": "It",
+     "start": 137.973,
+     "end": 138.175
+    },
+    {
+     "text": "was",
+     "start": 138.175,
+     "end": 138.377
+    },
+    {
+     "text": "written",
+     "start": 138.377,
+     "end": 138.706
+    },
+    {
+     "text": "in",
+     "start": 138.706,
+     "end": 138.908
+    },
+    {
+     "text": "red",
+     "start": 138.908,
+     "end": 139.11
+    },
+    {
+     "text": "again.",
+     "start": 139.11,
+     "end": 139.439
+    }
+   ]
+  },
+  {
+   "id": "n26",
+   "text": "Because now, IShowSpeed only wants presents from Leo.",
+   "start": 139.659,
+   "end": 142.796,
+   "words": [
+    {
+     "text": "Because",
+     "start": 139.659,
+     "end": 140.408
+    },
+    {
+     "text": "now,",
+     "start": 140.408,
+     "end": 140.869
+    },
+    {
+     "text": "IShowSpeed",
+     "start": 140.949,
+     "end": 141.438
+    },
+    {
+     "text": "only",
+     "start": 141.438,
+     "end": 141.791
+    },
+    {
+     "text": "wants",
+     "start": 141.791,
+     "end": 142.008
+    },
+    {
+     "text": "presents",
+     "start": 142.008,
+     "end": 142.362
+    },
+    {
+     "text": "from",
+     "start": 142.362,
+     "end": 142.579
+    },
+    {
+     "text": "Leo.",
+     "start": 142.579,
+     "end": 142.796
+    }
+   ]
+  }
+ ]
+}
