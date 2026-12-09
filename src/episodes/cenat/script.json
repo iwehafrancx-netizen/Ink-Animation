@@ -1,0 +1,231 @@
+{
+ "title": "Kai Cenat Is In Your Christmas Present",
+ "voice": "am_adam+am_puck",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, every Christmas Eve, one kid finds a present under the tree with no name on it. And by the morning, that kid is gone.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n02",
+   "text": "You see, nobody ever sees who brings it. Purple paper, a purple bow, and a little card that says, open me alone.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n03",
+   "text": "Six presents. Six Christmases. Six kids who never came back.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n04",
+   "text": "Leo didn't believe any of it. His mum works nights, so Christmas at his house was just him and the TV.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n05",
+   "text": "Until this year.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n06",
+   "text": "Three days before Christmas, Leo came home from school, and under his tree there was a present. Purple paper. Purple bow.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l01",
+   "text": "Mum? Did you get me something?",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "m01",
+   "text": "Get you what, baby? I'm at work.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "pause": 0.22,
+   "speaker": "M"
+  },
+  {
+   "id": "n07",
+   "text": "The card said, open me alone. Christmas Eve. Midnight.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n08",
+   "text": "Leo didn't open it. He went looking for answers instead.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n09",
+   "text": "First he went to Maya's house. Maya got the purple present last year. Her mum still keeps her room the same.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "m02",
+   "text": "I only went downstairs for one minute. When I came back, she was gone.",
+   "voice": "af_bella",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "W"
+  },
+  {
+   "id": "n10",
+   "text": "On Maya's desk, Leo found her gaming headset with the wire cut clean. And up in the corner, a tiny purple light was still on. Like a camera.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n11",
+   "text": "Then he went to the library. In the old newspapers, he found a boy with big headphones, twenty years ago. Kai Cenat.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n12",
+   "text": "Back then, Kai streamed every single night, and nobody ever watched. On Christmas Eve he said, if nobody watches me, I'll go get my own viewers. The next morning, he was gone.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n13",
+   "text": "Leo got it. Kai Cenat doesn't take kids to hurt them. He takes them to watch him. Forever. And he only comes when you're alone.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n14",
+   "text": "So Leo went to see the mayor. Every Christmas Eve, the whole town counts down to midnight in the square, in front of the big screen. Leo asked for one thing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l02",
+   "text": "Can I have the big screen at midnight?",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "n15",
+   "text": "On Christmas Eve, Leo's room went purple. The present opened by itself, and out of the box climbed Kai Cenat.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n16",
+   "text": "He was twice as tall as a grown-up, thin as a broom, with headphones round his neck, a grin full of teeth, and purple glowing eyes. Behind him, inside the box, six kids sat on beanbags, staring at a screen.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "k01",
+   "text": "You're alone. Now you watch me.",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "K"
+  },
+  {
+   "id": "n17",
+   "text": "But Leo wasn't alone. He turned his laptop round. He was live, on the big screen in the square, and the whole town was watching.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l03",
+   "text": "You wanted viewers? You've got them.",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "n18",
+   "text": "Kai Cenat stared at the screen. The chat was going crazy. Hearts everywhere. For the first time in twenty years, people were watching him.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "k02",
+   "text": "W chat.",
+   "voice": "am_puck",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "K"
+  },
+  {
+   "id": "n19",
+   "text": "His eyes went from purple to white. He pulled the six kids out of the box, one by one, and they ran home through the snow in their socks.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n20",
+   "text": "Now every Christmas Eve, at midnight, the whole town watches Kai Cenat's stream. Nobody misses it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n21",
+   "text": "But this year, Leo's mum forgot to tune in. And this morning, on her pillow, there was a present. Purple paper. Purple bow.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  }
+ ]
+}

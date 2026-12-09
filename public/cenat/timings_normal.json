@@ -1,0 +1,2769 @@
+{
+ "duration": 165.93,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, every Christmas Eve, one kid finds a present under the tree with no name on it. And by the morning, that kid is gone.",
+   "start": 0.25,
+   "end": 8.171,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.25,
+     "end": 0.937
+    },
+    {
+     "text": "this",
+     "start": 0.937,
+     "end": 1.623
+    },
+    {
+     "text": "town,",
+     "start": 1.623,
+     "end": 2.31
+    },
+    {
+     "text": "every",
+     "start": 2.39,
+     "end": 3.415
+    },
+    {
+     "text": "Christmas",
+     "start": 3.415,
+     "end": 4.155
+    },
+    {
+     "text": "Eve,",
+     "start": 4.155,
+     "end": 4.61
+    },
+    {
+     "text": "one",
+     "start": 4.68,
+     "end": 4.745
+    },
+    {
+     "text": "kid",
+     "start": 4.745,
+     "end": 4.811
+    },
+    {
+     "text": "finds",
+     "start": 4.811,
+     "end": 4.876
+    },
+    {
+     "text": "a",
+     "start": 4.876,
+     "end": 4.941
+    },
+    {
+     "text": "present",
+     "start": 4.941,
+     "end": 5.047
+    },
+    {
+     "text": "under",
+     "start": 5.047,
+     "end": 5.153
+    },
+    {
+     "text": "the",
+     "start": 5.153,
+     "end": 5.218
+    },
+    {
+     "text": "tree",
+     "start": 5.218,
+     "end": 5.284
+    },
+    {
+     "text": "with",
+     "start": 5.284,
+     "end": 5.349
+    },
+    {
+     "text": "no",
+     "start": 5.349,
+     "end": 5.414
+    },
+    {
+     "text": "name",
+     "start": 5.414,
+     "end": 5.479
+    },
+    {
+     "text": "on",
+     "start": 5.479,
+     "end": 5.545
+    },
+    {
+     "text": "it.",
+     "start": 5.545,
+     "end": 5.61
+    },
+    {
+     "text": "And",
+     "start": 6.08,
+     "end": 6.314
+    },
+    {
+     "text": "by",
+     "start": 6.314,
+     "end": 6.547
+    },
+    {
+     "text": "the",
+     "start": 6.547,
+     "end": 6.781
+    },
+    {
+     "text": "morning,",
+     "start": 6.781,
+     "end": 7.16
+    },
+    {
+     "text": "that",
+     "start": 7.26,
+     "end": 7.488
+    },
+    {
+     "text": "kid",
+     "start": 7.488,
+     "end": 7.716
+    },
+    {
+     "text": "is",
+     "start": 7.716,
+     "end": 7.944
+    },
+    {
+     "text": "gone.",
+     "start": 7.944,
+     "end": 8.171
+    }
+   ]
+  },
+  {
+   "id": "n02",
+   "text": "You see, nobody ever sees who brings it. Purple paper, a purple bow, and a little card that says, open me alone.",
+   "start": 8.391,
+   "end": 15.168,
+   "words": [
+    {
+     "text": "You",
+     "start": 8.391,
+     "end": 9.411
+    },
+    {
+     "text": "see,",
+     "start": 9.411,
+     "end": 10.431
+    },
+    {
+     "text": "nobody",
+     "start": 10.921,
+     "end": 11.164
+    },
+    {
+     "text": "ever",
+     "start": 11.164,
+     "end": 11.34
+    },
+    {
+     "text": "sees",
+     "start": 11.34,
+     "end": 11.448
+    },
+    {
+     "text": "who",
+     "start": 11.448,
+     "end": 11.556
+    },
+    {
+     "text": "brings",
+     "start": 11.556,
+     "end": 11.663
+    },
+    {
+     "text": "it.",
+     "start": 11.663,
+     "end": 11.771
+    },
+    {
+     "text": "Purple",
+     "start": 11.881,
+     "end": 11.911
+    },
+    {
+     "text": "paper,",
+     "start": 11.911,
+     "end": 11.941
+    },
+    {
+     "text": "a",
+     "start": 12.021,
+     "end": 12.606
+    },
+    {
+     "text": "purple",
+     "start": 12.606,
+     "end": 13.557
+    },
+    {
+     "text": "bow,",
+     "start": 13.557,
+     "end": 14.141
+    },
+    {
+     "text": "and",
+     "start": 14.211,
+     "end": 14.219
+    },
+    {
+     "text": "a",
+     "start": 14.219,
+     "end": 14.226
+    },
+    {
+     "text": "little",
+     "start": 14.226,
+     "end": 14.239
+    },
+    {
+     "text": "card",
+     "start": 14.239,
+     "end": 14.246
+    },
+    {
+     "text": "that",
+     "start": 14.246,
+     "end": 14.254
+    },
+    {
+     "text": "says,",
+     "start": 14.254,
+     "end": 14.261
+    },
+    {
+     "text": "open",
+     "start": 14.261,
+     "end": 14.608
+    },
+    {
+     "text": "me",
+     "start": 14.608,
+     "end": 14.822
+    },
+    {
+     "text": "alone.",
+     "start": 14.822,
+     "end": 15.168
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "text": "Six presents. Six Christmases. Six kids who never came back.",
+   "start": 15.388,
+   "end": 19.244,
+   "words": [
+    {
+     "text": "Six",
+     "start": 15.388,
+     "end": 16.082
+    },
+    {
+     "text": "presents.",
+     "start": 16.082,
+     "end": 17.208
+    },
+    {
+     "text": "Six",
+     "start": 17.508,
+     "end": 17.524
+    },
+    {
+     "text": "Christmases.",
+     "start": 17.524,
+     "end": 17.558
+    },
+    {
+     "text": "Six",
+     "start": 17.558,
+     "end": 17.813
+    },
+    {
+     "text": "kids",
+     "start": 17.813,
+     "end": 18.067
+    },
+    {
+     "text": "who",
+     "start": 18.067,
+     "end": 18.322
+    },
+    {
+     "text": "never",
+     "start": 18.322,
+     "end": 18.735
+    },
+    {
+     "text": "came",
+     "start": 18.735,
+     "end": 18.99
+    },
+    {
+     "text": "back.",
+     "start": 18.99,
+     "end": 19.244
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "text": "Leo didn't believe any of it. His mum works nights, so Christmas at his house was just him and the TV.",
+   "start": 19.464,
+   "end": 25.598,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 19.464,
+     "end": 19.658
+    },
+    {
+     "text": "didn't",
+     "start": 19.658,
+     "end": 19.853
+    },
+    {
+     "text": "believe",
+     "start": 19.853,
+     "end": 20.169
+    },
+    {
+     "text": "any",
+     "start": 20.169,
+     "end": 20.485
+    },
+    {
+     "text": "of",
+     "start": 20.485,
+     "end": 20.679
+    },
+    {
+     "text": "it.",
+     "start": 20.679,
+     "end": 20.874
+    },
+    {
+     "text": "His",
+     "start": 21.274,
+     "end": 21.581
+    },
+    {
+     "text": "mum",
+     "start": 21.581,
+     "end": 21.889
+    },
+    {
+     "text": "works",
+     "start": 21.889,
+     "end": 22.196
+    },
+    {
+     "text": "nights,",
+     "start": 22.196,
+     "end": 22.504
+    },
+    {
+     "text": "so",
+     "start": 22.574,
+     "end": 22.834
+    },
+    {
+     "text": "Christmas",
+     "start": 22.834,
+     "end": 23.257
+    },
+    {
+     "text": "at",
+     "start": 23.257,
+     "end": 23.517
+    },
+    {
+     "text": "his",
+     "start": 23.517,
+     "end": 23.777
+    },
+    {
+     "text": "house",
+     "start": 23.777,
+     "end": 24.037
+    },
+    {
+     "text": "was",
+     "start": 24.037,
+     "end": 24.297
+    },
+    {
+     "text": "just",
+     "start": 24.297,
+     "end": 24.557
+    },
+    {
+     "text": "him",
+     "start": 24.557,
+     "end": 24.817
+    },
+    {
+     "text": "and",
+     "start": 24.817,
+     "end": 25.077
+    },
+    {
+     "text": "the",
+     "start": 25.077,
+     "end": 25.338
+    },
+    {
+     "text": "TV.",
+     "start": 25.338,
+     "end": 25.598
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "text": "Until this year.",
+   "start": 25.818,
+   "end": 26.835,
+   "words": [
+    {
+     "text": "Until",
+     "start": 25.818,
+     "end": 26.274
+    },
+    {
+     "text": "this",
+     "start": 26.274,
+     "end": 26.555
+    },
+    {
+     "text": "year.",
+     "start": 26.555,
+     "end": 26.835
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "text": "Three days before Christmas, Leo came home from school, and under his tree there was a present. Purple paper. Purple bow.",
+   "start": 27.055,
+   "end": 34.356,
+   "words": [
+    {
+     "text": "Three",
+     "start": 27.055,
+     "end": 27.353
+    },
+    {
+     "text": "days",
+     "start": 27.353,
+     "end": 27.651
+    },
+    {
+     "text": "before",
+     "start": 27.651,
+     "end": 28.136
+    },
+    {
+     "text": "Christmas,",
+     "start": 28.136,
+     "end": 28.62
+    },
+    {
+     "text": "Leo",
+     "start": 28.62,
+     "end": 28.881
+    },
+    {
+     "text": "came",
+     "start": 28.881,
+     "end": 29.141
+    },
+    {
+     "text": "home",
+     "start": 29.141,
+     "end": 29.402
+    },
+    {
+     "text": "from",
+     "start": 29.402,
+     "end": 29.663
+    },
+    {
+     "text": "school,",
+     "start": 29.663,
+     "end": 29.924
+    },
+    {
+     "text": "and",
+     "start": 29.924,
+     "end": 30.137
+    },
+    {
+     "text": "under",
+     "start": 30.137,
+     "end": 30.483
+    },
+    {
+     "text": "his",
+     "start": 30.483,
+     "end": 30.696
+    },
+    {
+     "text": "tree",
+     "start": 30.696,
+     "end": 30.909
+    },
+    {
+     "text": "there",
+     "start": 30.909,
+     "end": 31.123
+    },
+    {
+     "text": "was",
+     "start": 31.123,
+     "end": 31.336
+    },
+    {
+     "text": "a",
+     "start": 31.336,
+     "end": 31.549
+    },
+    {
+     "text": "present.",
+     "start": 31.549,
+     "end": 31.895
+    },
+    {
+     "text": "Purple",
+     "start": 32.425,
+     "end": 32.85
+    },
+    {
+     "text": "paper.",
+     "start": 32.85,
+     "end": 33.275
+    },
+    {
+     "text": "Purple",
+     "start": 33.495,
+     "end": 34.028
+    },
+    {
+     "text": "bow.",
+     "start": 34.028,
+     "end": 34.356
+    }
+   ]
+  },
+  {
+   "id": "l01",
+   "text": "Mum? Did you get me something?",
+   "start": 34.576,
+   "end": 36.286,
+   "words": [
+    {
+     "text": "Mum?",
+     "start": 34.576,
+     "end": 35.056
+    },
+    {
+     "text": "Did",
+     "start": 35.176,
+     "end": 35.354
+    },
+    {
+     "text": "you",
+     "start": 35.354,
+     "end": 35.532
+    },
+    {
+     "text": "get",
+     "start": 35.532,
+     "end": 35.709
+    },
+    {
+     "text": "me",
+     "start": 35.709,
+     "end": 35.887
+    },
+    {
+     "text": "something?",
+     "start": 35.887,
+     "end": 36.286
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "text": "Get you what, baby? I'm at work.",
+   "start": 36.506,
+   "end": 38.417,
+   "words": [
+    {
+     "text": "Get",
+     "start": 36.506,
+     "end": 36.656
+    },
+    {
+     "text": "you",
+     "start": 36.656,
+     "end": 36.806
+    },
+    {
+     "text": "what,",
+     "start": 36.806,
+     "end": 36.956
+    },
+    {
+     "text": "baby?",
+     "start": 37.056,
+     "end": 37.446
+    },
+    {
+     "text": "I'm",
+     "start": 37.696,
+     "end": 37.936
+    },
+    {
+     "text": "at",
+     "start": 37.936,
+     "end": 38.177
+    },
+    {
+     "text": "work.",
+     "start": 38.177,
+     "end": 38.417
+    }
+   ]
+  },
+  {
+   "id": "n07",
+   "text": "The card said, open me alone. Christmas Eve. Midnight.",
+   "start": 38.637,
+   "end": 41.936,
+   "words": [
+    {
+     "text": "The",
+     "start": 38.637,
+     "end": 39.154
+    },
+    {
+     "text": "card",
+     "start": 39.154,
+     "end": 39.67
+    },
+    {
+     "text": "said,",
+     "start": 39.67,
+     "end": 40.187
+    },
+    {
+     "text": "open",
+     "start": 40.457,
+     "end": 40.537
+    },
+    {
+     "text": "me",
+     "start": 40.537,
+     "end": 40.587
+    },
+    {
+     "text": "alone.",
+     "start": 40.587,
+     "end": 40.667
+    },
+    {
+     "text": "Christmas",
+     "start": 40.667,
+     "end": 41.138
+    },
+    {
+     "text": "Eve.",
+     "start": 41.138,
+     "end": 41.428
+    },
+    {
+     "text": "Midnight.",
+     "start": 41.428,
+     "end": 41.936
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "text": "Leo didn't open it. He went looking for answers instead.",
+   "start": 42.156,
+   "end": 45.47,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 42.156,
+     "end": 42.407
+    },
+    {
+     "text": "didn't",
+     "start": 42.407,
+     "end": 42.658
+    },
+    {
+     "text": "open",
+     "start": 42.658,
+     "end": 43.065
+    },
+    {
+     "text": "it.",
+     "start": 43.065,
+     "end": 43.316
+    },
+    {
+     "text": "He",
+     "start": 43.586,
+     "end": 43.825
+    },
+    {
+     "text": "went",
+     "start": 43.825,
+     "end": 44.064
+    },
+    {
+     "text": "looking",
+     "start": 44.064,
+     "end": 44.453
+    },
+    {
+     "text": "for",
+     "start": 44.453,
+     "end": 44.692
+    },
+    {
+     "text": "answers",
+     "start": 44.692,
+     "end": 45.081
+    },
+    {
+     "text": "instead.",
+     "start": 45.081,
+     "end": 45.47
+    }
+   ]
+  },
+  {
+   "id": "n09",
+   "text": "First he went to Maya's house. Maya got the purple present last year. Her mum still keeps her room the same.",
+   "start": 45.69,
+   "end": 51.998,
+   "words": [
+    {
+     "text": "First",
+     "start": 45.69,
+     "end": 45.965
+    },
+    {
+     "text": "he",
+     "start": 45.965,
+     "end": 46.24
+    },
+    {
+     "text": "went",
+     "start": 46.24,
+     "end": 46.515
+    },
+    {
+     "text": "to",
+     "start": 46.515,
+     "end": 46.79
+    },
+    {
+     "text": "Maya's",
+     "start": 46.79,
+     "end": 47.065
+    },
+    {
+     "text": "house.",
+     "start": 47.065,
+     "end": 47.34
+    },
+    {
+     "text": "Maya",
+     "start": 47.75,
+     "end": 47.986
+    },
+    {
+     "text": "got",
+     "start": 47.986,
+     "end": 48.222
+    },
+    {
+     "text": "the",
+     "start": 48.222,
+     "end": 48.459
+    },
+    {
+     "text": "purple",
+     "start": 48.459,
+     "end": 48.843
+    },
+    {
+     "text": "present",
+     "start": 48.843,
+     "end": 49.227
+    },
+    {
+     "text": "last",
+     "start": 49.227,
+     "end": 49.463
+    },
+    {
+     "text": "year.",
+     "start": 49.463,
+     "end": 49.7
+    },
+    {
+     "text": "Her",
+     "start": 49.95,
+     "end": 50.206
+    },
+    {
+     "text": "mum",
+     "start": 50.206,
+     "end": 50.462
+    },
+    {
+     "text": "still",
+     "start": 50.462,
+     "end": 50.718
+    },
+    {
+     "text": "keeps",
+     "start": 50.718,
+     "end": 50.974
+    },
+    {
+     "text": "her",
+     "start": 50.974,
+     "end": 51.23
+    },
+    {
+     "text": "room",
+     "start": 51.23,
+     "end": 51.486
+    },
+    {
+     "text": "the",
+     "start": 51.486,
+     "end": 51.742
+    },
+    {
+     "text": "same.",
+     "start": 51.742,
+     "end": 51.998
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "text": "I only went downstairs for one minute. When I came back, she was gone.",
+   "start": 52.218,
+   "end": 56.6,
+   "words": [
+    {
+     "text": "I",
+     "start": 52.218,
+     "end": 52.44
+    },
+    {
+     "text": "only",
+     "start": 52.44,
+     "end": 52.801
+    },
+    {
+     "text": "went",
+     "start": 52.801,
+     "end": 53.023
+    },
+    {
+     "text": "downstairs",
+     "start": 53.023,
+     "end": 53.383
+    },
+    {
+     "text": "for",
+     "start": 53.383,
+     "end": 53.605
+    },
+    {
+     "text": "one",
+     "start": 53.605,
+     "end": 53.827
+    },
+    {
+     "text": "minute.",
+     "start": 53.827,
+     "end": 54.188
+    },
+    {
+     "text": "When",
+     "start": 54.688,
+     "end": 54.913
+    },
+    {
+     "text": "I",
+     "start": 54.913,
+     "end": 55.138
+    },
+    {
+     "text": "came",
+     "start": 55.138,
+     "end": 55.363
+    },
+    {
+     "text": "back,",
+     "start": 55.363,
+     "end": 55.588
+    },
+    {
+     "text": "she",
+     "start": 55.768,
+     "end": 56.045
+    },
+    {
+     "text": "was",
+     "start": 56.045,
+     "end": 56.323
+    },
+    {
+     "text": "gone.",
+     "start": 56.323,
+     "end": 56.6
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "text": "On Maya's desk, Leo found her gaming headset with the wire cut clean. And up in the corner, a tiny purple light was still on. Like a camera.",
+   "start": 56.82,
+   "end": 65.495,
+   "words": [
+    {
+     "text": "On",
+     "start": 56.82,
+     "end": 57.12
+    },
+    {
+     "text": "Maya's",
+     "start": 57.12,
+     "end": 57.42
+    },
+    {
+     "text": "desk,",
+     "start": 57.42,
+     "end": 57.72
+    },
+    {
+     "text": "Leo",
+     "start": 57.8,
+     "end": 58.026
+    },
+    {
+     "text": "found",
+     "start": 58.026,
+     "end": 58.251
+    },
+    {
+     "text": "her",
+     "start": 58.251,
+     "end": 58.477
+    },
+    {
+     "text": "gaming",
+     "start": 58.477,
+     "end": 58.844
+    },
+    {
+     "text": "headset",
+     "start": 58.844,
+     "end": 59.211
+    },
+    {
+     "text": "with",
+     "start": 59.211,
+     "end": 59.437
+    },
+    {
+     "text": "the",
+     "start": 59.437,
+     "end": 59.662
+    },
+    {
+     "text": "wire",
+     "start": 59.662,
+     "end": 59.888
+    },
+    {
+     "text": "cut",
+     "start": 59.888,
+     "end": 60.114
+    },
+    {
+     "text": "clean.",
+     "start": 60.114,
+     "end": 60.34
+    },
+    {
+     "text": "And",
+     "start": 60.45,
+     "end": 60.789
+    },
+    {
+     "text": "up",
+     "start": 60.789,
+     "end": 61.129
+    },
+    {
+     "text": "in",
+     "start": 61.129,
+     "end": 61.468
+    },
+    {
+     "text": "the",
+     "start": 61.468,
+     "end": 61.808
+    },
+    {
+     "text": "corner,",
+     "start": 61.808,
+     "end": 62.36
+    },
+    {
+     "text": "a",
+     "start": 62.43,
+     "end": 62.66
+    },
+    {
+     "text": "tiny",
+     "start": 62.66,
+     "end": 63.034
+    },
+    {
+     "text": "purple",
+     "start": 63.034,
+     "end": 63.409
+    },
+    {
+     "text": "light",
+     "start": 63.409,
+     "end": 63.639
+    },
+    {
+     "text": "was",
+     "start": 63.639,
+     "end": 63.869
+    },
+    {
+     "text": "still",
+     "start": 63.869,
+     "end": 64.099
+    },
+    {
+     "text": "on.",
+     "start": 64.099,
+     "end": 64.33
+    },
+    {
+     "text": "Like",
+     "start": 64.66,
+     "end": 64.856
+    },
+    {
+     "text": "a",
+     "start": 64.856,
+     "end": 65.053
+    },
+    {
+     "text": "camera.",
+     "start": 65.053,
+     "end": 65.495
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "text": "Then he went to the library. In the old newspapers, he found a boy with big headphones, twenty years ago. Kai Cenat.",
+   "start": 65.715,
+   "end": 72.701,
+   "words": [
+    {
+     "text": "Then",
+     "start": 65.715,
+     "end": 65.9
+    },
+    {
+     "text": "he",
+     "start": 65.9,
+     "end": 66.085
+    },
+    {
+     "text": "went",
+     "start": 66.085,
+     "end": 66.27
+    },
+    {
+     "text": "to",
+     "start": 66.27,
+     "end": 66.454
+    },
+    {
+     "text": "the",
+     "start": 66.454,
+     "end": 66.639
+    },
+    {
+     "text": "library.",
+     "start": 66.639,
+     "end": 67.055
+    },
+    {
+     "text": "In",
+     "start": 67.415,
+     "end": 67.825
+    },
+    {
+     "text": "the",
+     "start": 67.825,
+     "end": 68.234
+    },
+    {
+     "text": "old",
+     "start": 68.234,
+     "end": 68.644
+    },
+    {
+     "text": "newspapers,",
+     "start": 68.644,
+     "end": 69.565
+    },
+    {
+     "text": "he",
+     "start": 69.685,
+     "end": 69.908
+    },
+    {
+     "text": "found",
+     "start": 69.908,
+     "end": 70.131
+    },
+    {
+     "text": "a",
+     "start": 70.131,
+     "end": 70.354
+    },
+    {
+     "text": "boy",
+     "start": 70.354,
+     "end": 70.577
+    },
+    {
+     "text": "with",
+     "start": 70.577,
+     "end": 70.8
+    },
+    {
+     "text": "big",
+     "start": 70.8,
+     "end": 71.023
+    },
+    {
+     "text": "headphones,",
+     "start": 71.023,
+     "end": 71.525
+    },
+    {
+     "text": "twenty",
+     "start": 71.865,
+     "end": 71.926
+    },
+    {
+     "text": "years",
+     "start": 71.926,
+     "end": 71.964
+    },
+    {
+     "text": "ago.",
+     "start": 71.964,
+     "end": 72.025
+    },
+    {
+     "text": "Kai",
+     "start": 72.025,
+     "end": 72.283
+    },
+    {
+     "text": "Cenat.",
+     "start": 72.283,
+     "end": 72.701
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "text": "Back then, Kai streamed every single night, and nobody ever watched. On Christmas Eve he said, if nobody watches me, I'll go get my own viewers. The next morning, he was gone.",
+   "start": 72.921,
+   "end": 83.784,
+   "words": [
+    {
+     "text": "Back",
+     "start": 72.921,
+     "end": 73.031
+    },
+    {
+     "text": "then,",
+     "start": 73.031,
+     "end": 73.141
+    },
+    {
+     "text": "Kai",
+     "start": 73.261,
+     "end": 73.56
+    },
+    {
+     "text": "streamed",
+     "start": 73.56,
+     "end": 74.045
+    },
+    {
+     "text": "every",
+     "start": 74.045,
+     "end": 74.717
+    },
+    {
+     "text": "single",
+     "start": 74.717,
+     "end": 75.203
+    },
+    {
+     "text": "night,",
+     "start": 75.203,
+     "end": 75.501
+    },
+    {
+     "text": "and",
+     "start": 75.601,
+     "end": 75.814
+    },
+    {
+     "text": "nobody",
+     "start": 75.814,
+     "end": 76.291
+    },
+    {
+     "text": "ever",
+     "start": 76.291,
+     "end": 76.636
+    },
+    {
+     "text": "watched.",
+     "start": 76.636,
+     "end": 76.981
+    },
+    {
+     "text": "On",
+     "start": 77.421,
+     "end": 77.901
+    },
+    {
+     "text": "Christmas",
+     "start": 77.901,
+     "end": 78.681
+    },
+    {
+     "text": "Eve",
+     "start": 78.681,
+     "end": 79.161
+    },
+    {
+     "text": "he",
+     "start": 79.161,
+     "end": 79.641
+    },
+    {
+     "text": "said,",
+     "start": 79.641,
+     "end": 80.121
+    },
+    {
+     "text": "if",
+     "start": 80.221,
+     "end": 80.487
+    },
+    {
+     "text": "nobody",
+     "start": 80.487,
+     "end": 81.084
+    },
+    {
+     "text": "watches",
+     "start": 81.084,
+     "end": 81.516
+    },
+    {
+     "text": "me,",
+     "start": 81.516,
+     "end": 81.781
+    },
+    {
+     "text": "I'll",
+     "start": 82.221,
+     "end": 82.229
+    },
+    {
+     "text": "go",
+     "start": 82.229,
+     "end": 82.236
+    },
+    {
+     "text": "get",
+     "start": 82.236,
+     "end": 82.244
+    },
+    {
+     "text": "my",
+     "start": 82.244,
+     "end": 82.251
+    },
+    {
+     "text": "own",
+     "start": 82.251,
+     "end": 82.259
+    },
+    {
+     "text": "viewers.",
+     "start": 82.259,
+     "end": 82.271
+    },
+    {
+     "text": "The",
+     "start": 82.271,
+     "end": 82.493
+    },
+    {
+     "text": "next",
+     "start": 82.493,
+     "end": 82.715
+    },
+    {
+     "text": "morning,",
+     "start": 82.715,
+     "end": 83.076
+    },
+    {
+     "text": "he",
+     "start": 83.076,
+     "end": 83.312
+    },
+    {
+     "text": "was",
+     "start": 83.312,
+     "end": 83.548
+    },
+    {
+     "text": "gone.",
+     "start": 83.548,
+     "end": 83.784
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "text": "Leo got it. Kai Cenat doesn't take kids to hurt them. He takes them to watch him. Forever. And he only comes when you're alone.",
+   "start": 84.004,
+   "end": 91.427,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 84.004,
+     "end": 84.244
+    },
+    {
+     "text": "got",
+     "start": 84.244,
+     "end": 84.484
+    },
+    {
+     "text": "it.",
+     "start": 84.484,
+     "end": 84.724
+    },
+    {
+     "text": "Kai",
+     "start": 84.874,
+     "end": 85.099
+    },
+    {
+     "text": "Cenat",
+     "start": 85.099,
+     "end": 85.465
+    },
+    {
+     "text": "doesn't",
+     "start": 85.465,
+     "end": 85.689
+    },
+    {
+     "text": "take",
+     "start": 85.689,
+     "end": 85.914
+    },
+    {
+     "text": "kids",
+     "start": 85.914,
+     "end": 86.139
+    },
+    {
+     "text": "to",
+     "start": 86.139,
+     "end": 86.364
+    },
+    {
+     "text": "hurt",
+     "start": 86.364,
+     "end": 86.589
+    },
+    {
+     "text": "them.",
+     "start": 86.589,
+     "end": 86.814
+    },
+    {
+     "text": "He",
+     "start": 86.934,
+     "end": 87.194
+    },
+    {
+     "text": "takes",
+     "start": 87.194,
+     "end": 87.616
+    },
+    {
+     "text": "them",
+     "start": 87.616,
+     "end": 87.875
+    },
+    {
+     "text": "to",
+     "start": 87.875,
+     "end": 88.135
+    },
+    {
+     "text": "watch",
+     "start": 88.135,
+     "end": 88.395
+    },
+    {
+     "text": "him.",
+     "start": 88.395,
+     "end": 88.654
+    },
+    {
+     "text": "Forever.",
+     "start": 89.034,
+     "end": 89.474
+    },
+    {
+     "text": "And",
+     "start": 89.724,
+     "end": 89.916
+    },
+    {
+     "text": "he",
+     "start": 89.916,
+     "end": 90.108
+    },
+    {
+     "text": "only",
+     "start": 90.108,
+     "end": 90.42
+    },
+    {
+     "text": "comes",
+     "start": 90.42,
+     "end": 90.732
+    },
+    {
+     "text": "when",
+     "start": 90.732,
+     "end": 90.924
+    },
+    {
+     "text": "you're",
+     "start": 90.924,
+     "end": 91.115
+    },
+    {
+     "text": "alone.",
+     "start": 91.115,
+     "end": 91.427
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "text": "So Leo went to see the mayor. Every Christmas Eve, the whole town counts down to midnight in the square, in front of the big screen. Leo asked for one thing.",
+   "start": 91.647,
+   "end": 100.895,
+   "words": [
+    {
+     "text": "So",
+     "start": 91.647,
+     "end": 91.864
+    },
+    {
+     "text": "Leo",
+     "start": 91.864,
+     "end": 92.082
+    },
+    {
+     "text": "went",
+     "start": 92.082,
+     "end": 92.299
+    },
+    {
+     "text": "to",
+     "start": 92.299,
+     "end": 92.516
+    },
+    {
+     "text": "see",
+     "start": 92.516,
+     "end": 92.733
+    },
+    {
+     "text": "the",
+     "start": 92.733,
+     "end": 92.95
+    },
+    {
+     "text": "mayor.",
+     "start": 92.95,
+     "end": 93.167
+    },
+    {
+     "text": "Every",
+     "start": 93.647,
+     "end": 94.224
+    },
+    {
+     "text": "Christmas",
+     "start": 94.224,
+     "end": 94.64
+    },
+    {
+     "text": "Eve,",
+     "start": 94.64,
+     "end": 94.896
+    },
+    {
+     "text": "the",
+     "start": 94.896,
+     "end": 95.257
+    },
+    {
+     "text": "whole",
+     "start": 95.257,
+     "end": 95.844
+    },
+    {
+     "text": "town",
+     "start": 95.844,
+     "end": 96.205
+    },
+    {
+     "text": "counts",
+     "start": 96.205,
+     "end": 96.566
+    },
+    {
+     "text": "down",
+     "start": 96.566,
+     "end": 96.927
+    },
+    {
+     "text": "to",
+     "start": 96.927,
+     "end": 97.288
+    },
+    {
+     "text": "midnight",
+     "start": 97.288,
+     "end": 97.874
+    },
+    {
+     "text": "in",
+     "start": 97.874,
+     "end": 98.235
+    },
+    {
+     "text": "the",
+     "start": 98.235,
+     "end": 98.596
+    },
+    {
+     "text": "square,",
+     "start": 98.596,
+     "end": 98.957
+    },
+    {
+     "text": "in",
+     "start": 99.397,
+     "end": 99.579
+    },
+    {
+     "text": "front",
+     "start": 99.579,
+     "end": 99.761
+    },
+    {
+     "text": "of",
+     "start": 99.761,
+     "end": 99.942
+    },
+    {
+     "text": "the",
+     "start": 99.942,
+     "end": 100.124
+    },
+    {
+     "text": "big",
+     "start": 100.124,
+     "end": 100.306
+    },
+    {
+     "text": "screen.",
+     "start": 100.306,
+     "end": 100.487
+    },
+    {
+     "text": "Leo",
+     "start": 100.577,
+     "end": 100.634
+    },
+    {
+     "text": "asked",
+     "start": 100.634,
+     "end": 100.725
+    },
+    {
+     "text": "for",
+     "start": 100.725,
+     "end": 100.782
+    },
+    {
+     "text": "one",
+     "start": 100.782,
+     "end": 100.838
+    },
+    {
+     "text": "thing.",
+     "start": 100.838,
+     "end": 100.895
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "text": "Can I have the big screen at midnight?",
+   "start": 101.115,
+   "end": 103.243,
+   "words": [
+    {
+     "text": "Can",
+     "start": 101.115,
+     "end": 101.361
+    },
+    {
+     "text": "I",
+     "start": 101.361,
+     "end": 101.608
+    },
+    {
+     "text": "have",
+     "start": 101.608,
+     "end": 101.855
+    },
+    {
+     "text": "the",
+     "start": 101.855,
+     "end": 102.102
+    },
+    {
+     "text": "big",
+     "start": 102.102,
+     "end": 102.349
+    },
+    {
+     "text": "screen",
+     "start": 102.349,
+     "end": 102.595
+    },
+    {
+     "text": "at",
+     "start": 102.595,
+     "end": 102.842
+    },
+    {
+     "text": "midnight?",
+     "start": 102.842,
+     "end": 103.243
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "text": "On Christmas Eve, Leo's room went purple. The present opened by itself, and out of the box climbed Kai Cenat.",
+   "start": 103.463,
+   "end": 110.112,
+   "words": [
+    {
+     "text": "On",
+     "start": 103.463,
+     "end": 104.004
+    },
+    {
+     "text": "Christmas",
+     "start": 104.004,
+     "end": 104.882
+    },
+    {
+     "text": "Eve,",
+     "start": 104.882,
+     "end": 105.423
+    },
+    {
+     "text": "Leo's",
+     "start": 105.503,
+     "end": 105.592
+    },
+    {
+     "text": "room",
+     "start": 105.592,
+     "end": 105.68
+    },
+    {
+     "text": "went",
+     "start": 105.68,
+     "end": 105.769
+    },
+    {
+     "text": "purple.",
+     "start": 105.769,
+     "end": 105.913
+    },
+    {
+     "text": "The",
+     "start": 106.353,
+     "end": 106.556
+    },
+    {
+     "text": "present",
+     "start": 106.556,
+     "end": 106.885
+    },
+    {
+     "text": "opened",
+     "start": 106.885,
+     "end": 107.341
+    },
+    {
+     "text": "by",
+     "start": 107.341,
+     "end": 107.544
+    },
+    {
+     "text": "itself,",
+     "start": 107.544,
+     "end": 107.873
+    },
+    {
+     "text": "and",
+     "start": 108.013,
+     "end": 108.24
+    },
+    {
+     "text": "out",
+     "start": 108.24,
+     "end": 108.467
+    },
+    {
+     "text": "of",
+     "start": 108.467,
+     "end": 108.694
+    },
+    {
+     "text": "the",
+     "start": 108.694,
+     "end": 108.921
+    },
+    {
+     "text": "box",
+     "start": 108.921,
+     "end": 109.148
+    },
+    {
+     "text": "climbed",
+     "start": 109.148,
+     "end": 109.517
+    },
+    {
+     "text": "Kai",
+     "start": 109.517,
+     "end": 109.743
+    },
+    {
+     "text": "Cenat.",
+     "start": 109.743,
+     "end": 110.112
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "text": "He was twice as tall as a grown-up, thin as a broom, with headphones round his neck, a grin full of teeth, and purple glowing eyes. Behind him, inside the box, six kids sat on beanbags, staring at a screen.",
+   "start": 110.332,
+   "end": 122.855,
+   "words": [
+    {
+     "text": "He",
+     "start": 110.332,
+     "end": 110.524
+    },
+    {
+     "text": "was",
+     "start": 110.524,
+     "end": 110.715
+    },
+    {
+     "text": "twice",
+     "start": 110.715,
+     "end": 110.906
+    },
+    {
+     "text": "as",
+     "start": 110.906,
+     "end": 111.097
+    },
+    {
+     "text": "tall",
+     "start": 111.097,
+     "end": 111.289
+    },
+    {
+     "text": "as",
+     "start": 111.289,
+     "end": 111.48
+    },
+    {
+     "text": "a",
+     "start": 111.48,
+     "end": 111.671
+    },
+    {
+     "text": "grown-up,",
+     "start": 111.671,
+     "end": 111.982
+    },
+    {
+     "text": "thin",
+     "start": 112.322,
+     "end": 112.63
+    },
+    {
+     "text": "as",
+     "start": 112.63,
+     "end": 112.937
+    },
+    {
+     "text": "a",
+     "start": 112.937,
+     "end": 113.245
+    },
+    {
+     "text": "broom,",
+     "start": 113.245,
+     "end": 113.552
+    },
+    {
+     "text": "with",
+     "start": 113.642,
+     "end": 113.905
+    },
+    {
+     "text": "headphones",
+     "start": 113.905,
+     "end": 114.495
+    },
+    {
+     "text": "round",
+     "start": 114.495,
+     "end": 114.757
+    },
+    {
+     "text": "his",
+     "start": 114.757,
+     "end": 115.02
+    },
+    {
+     "text": "neck,",
+     "start": 115.02,
+     "end": 115.282
+    },
+    {
+     "text": "a",
+     "start": 115.362,
+     "end": 115.474
+    },
+    {
+     "text": "grin",
+     "start": 115.474,
+     "end": 115.586
+    },
+    {
+     "text": "full",
+     "start": 115.586,
+     "end": 115.698
+    },
+    {
+     "text": "of",
+     "start": 115.698,
+     "end": 115.81
+    },
+    {
+     "text": "teeth,",
+     "start": 115.81,
+     "end": 115.922
+    },
+    {
+     "text": "and",
+     "start": 116.022,
+     "end": 116.3
+    },
+    {
+     "text": "purple",
+     "start": 116.3,
+     "end": 116.752
+    },
+    {
+     "text": "glowing",
+     "start": 116.752,
+     "end": 117.204
+    },
+    {
+     "text": "eyes.",
+     "start": 117.204,
+     "end": 117.482
+    },
+    {
+     "text": "Behind",
+     "start": 118.102,
+     "end": 118.994
+    },
+    {
+     "text": "him,",
+     "start": 118.994,
+     "end": 119.542
+    },
+    {
+     "text": "inside",
+     "start": 119.612,
+     "end": 120.464
+    },
+    {
+     "text": "the",
+     "start": 120.464,
+     "end": 120.988
+    },
+    {
+     "text": "box,",
+     "start": 120.988,
+     "end": 121.512
+    },
+    {
+     "text": "six",
+     "start": 121.582,
+     "end": 121.591
+    },
+    {
+     "text": "kids",
+     "start": 121.591,
+     "end": 121.6
+    },
+    {
+     "text": "sat",
+     "start": 121.6,
+     "end": 121.609
+    },
+    {
+     "text": "on",
+     "start": 121.609,
+     "end": 121.618
+    },
+    {
+     "text": "beanbags,",
+     "start": 121.618,
+     "end": 121.632
+    },
+    {
+     "text": "staring",
+     "start": 121.632,
+     "end": 122.062
+    },
+    {
+     "text": "at",
+     "start": 122.062,
+     "end": 122.326
+    },
+    {
+     "text": "a",
+     "start": 122.326,
+     "end": 122.591
+    },
+    {
+     "text": "screen.",
+     "start": 122.591,
+     "end": 122.855
+    }
+   ]
+  },
+  {
+   "id": "k01",
+   "text": "You're alone. Now you watch me.",
+   "start": 123.075,
+   "end": 124.443,
+   "words": [
+    {
+     "text": "You're",
+     "start": 123.075,
+     "end": 123.298
+    },
+    {
+     "text": "alone.",
+     "start": 123.298,
+     "end": 123.661
+    },
+    {
+     "text": "Now",
+     "start": 123.661,
+     "end": 123.857
+    },
+    {
+     "text": "you",
+     "start": 123.857,
+     "end": 124.052
+    },
+    {
+     "text": "watch",
+     "start": 124.052,
+     "end": 124.248
+    },
+    {
+     "text": "me.",
+     "start": 124.248,
+     "end": 124.443
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "text": "But Leo wasn't alone. He turned his laptop round. He was live, on the big screen in the square, and the whole town was watching.",
+   "start": 124.663,
+   "end": 132.017,
+   "words": [
+    {
+     "text": "But",
+     "start": 124.663,
+     "end": 124.972
+    },
+    {
+     "text": "Leo",
+     "start": 124.972,
+     "end": 125.282
+    },
+    {
+     "text": "wasn't",
+     "start": 125.282,
+     "end": 125.591
+    },
+    {
+     "text": "alone.",
+     "start": 125.591,
+     "end": 126.093
+    },
+    {
+     "text": "He",
+     "start": 126.383,
+     "end": 126.54
+    },
+    {
+     "text": "turned",
+     "start": 126.54,
+     "end": 126.795
+    },
+    {
+     "text": "his",
+     "start": 126.795,
+     "end": 126.952
+    },
+    {
+     "text": "laptop",
+     "start": 126.952,
+     "end": 127.206
+    },
+    {
+     "text": "round.",
+     "start": 127.206,
+     "end": 127.363
+    },
+    {
+     "text": "He",
+     "start": 127.453,
+     "end": 127.57
+    },
+    {
+     "text": "was",
+     "start": 127.57,
+     "end": 127.687
+    },
+    {
+     "text": "live,",
+     "start": 127.687,
+     "end": 127.803
+    },
+    {
+     "text": "on",
+     "start": 128.213,
+     "end": 128.476
+    },
+    {
+     "text": "the",
+     "start": 128.476,
+     "end": 128.739
+    },
+    {
+     "text": "big",
+     "start": 128.739,
+     "end": 129.002
+    },
+    {
+     "text": "screen",
+     "start": 129.002,
+     "end": 129.265
+    },
+    {
+     "text": "in",
+     "start": 129.265,
+     "end": 129.527
+    },
+    {
+     "text": "the",
+     "start": 129.527,
+     "end": 129.79
+    },
+    {
+     "text": "square,",
+     "start": 129.79,
+     "end": 130.053
+    },
+    {
+     "text": "and",
+     "start": 130.123,
+     "end": 130.384
+    },
+    {
+     "text": "the",
+     "start": 130.384,
+     "end": 130.646
+    },
+    {
+     "text": "whole",
+     "start": 130.646,
+     "end": 131.07
+    },
+    {
+     "text": "town",
+     "start": 131.07,
+     "end": 131.331
+    },
+    {
+     "text": "was",
+     "start": 131.331,
+     "end": 131.592
+    },
+    {
+     "text": "watching.",
+     "start": 131.592,
+     "end": 132.017
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "text": "You wanted viewers? You've got them.",
+   "start": 132.237,
+   "end": 134.21,
+   "words": [
+    {
+     "text": "You",
+     "start": 132.237,
+     "end": 132.482
+    },
+    {
+     "text": "wanted",
+     "start": 132.482,
+     "end": 132.879
+    },
+    {
+     "text": "viewers?",
+     "start": 132.879,
+     "end": 133.277
+    },
+    {
+     "text": "You've",
+     "start": 133.347,
+     "end": 133.635
+    },
+    {
+     "text": "got",
+     "start": 133.635,
+     "end": 133.922
+    },
+    {
+     "text": "them.",
+     "start": 133.922,
+     "end": 134.21
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "text": "Kai Cenat stared at the screen. The chat was going crazy. Hearts everywhere. For the first time in twenty years, people were watching him.",
+   "start": 134.43,
+   "end": 142.531,
+   "words": [
+    {
+     "text": "Kai",
+     "start": 134.43,
+     "end": 134.691
+    },
+    {
+     "text": "Cenat",
+     "start": 134.691,
+     "end": 135.114
+    },
+    {
+     "text": "stared",
+     "start": 135.114,
+     "end": 135.538
+    },
+    {
+     "text": "at",
+     "start": 135.538,
+     "end": 135.799
+    },
+    {
+     "text": "the",
+     "start": 135.799,
+     "end": 136.059
+    },
+    {
+     "text": "screen.",
+     "start": 136.059,
+     "end": 136.32
+    },
+    {
+     "text": "The",
+     "start": 136.61,
+     "end": 136.887
+    },
+    {
+     "text": "chat",
+     "start": 136.887,
+     "end": 137.165
+    },
+    {
+     "text": "was",
+     "start": 137.165,
+     "end": 137.442
+    },
+    {
+     "text": "going",
+     "start": 137.442,
+     "end": 137.719
+    },
+    {
+     "text": "crazy.",
+     "start": 137.719,
+     "end": 138.17
+    },
+    {
+     "text": "Hearts",
+     "start": 138.39,
+     "end": 138.625
+    },
+    {
+     "text": "everywhere.",
+     "start": 138.625,
+     "end": 139.3
+    },
+    {
+     "text": "For",
+     "start": 139.75,
+     "end": 139.945
+    },
+    {
+     "text": "the",
+     "start": 139.945,
+     "end": 140.141
+    },
+    {
+     "text": "first",
+     "start": 140.141,
+     "end": 140.336
+    },
+    {
+     "text": "time",
+     "start": 140.336,
+     "end": 140.532
+    },
+    {
+     "text": "in",
+     "start": 140.532,
+     "end": 140.727
+    },
+    {
+     "text": "twenty",
+     "start": 140.727,
+     "end": 141.045
+    },
+    {
+     "text": "years,",
+     "start": 141.045,
+     "end": 141.24
+    },
+    {
+     "text": "people",
+     "start": 141.33,
+     "end": 141.702
+    },
+    {
+     "text": "were",
+     "start": 141.702,
+     "end": 141.93
+    },
+    {
+     "text": "watching",
+     "start": 141.93,
+     "end": 142.302
+    },
+    {
+     "text": "him.",
+     "start": 142.302,
+     "end": 142.531
+    }
+   ]
+  },
+  {
+   "id": "k02",
+   "text": "W chat.",
+   "start": 142.751,
+   "end": 143.617,
+   "words": [
+    {
+     "text": "W",
+     "start": 142.751,
+     "end": 143.184
+    },
+    {
+     "text": "chat.",
+     "start": 143.184,
+     "end": 143.617
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "text": "His eyes went from purple to white. He pulled the six kids out of the box, one by one, and they ran home through the snow in their socks.",
+   "start": 143.837,
+   "end": 151.762,
+   "words": [
+    {
+     "text": "His",
+     "start": 143.837,
+     "end": 144.087
+    },
+    {
+     "text": "eyes",
+     "start": 144.087,
+     "end": 144.338
+    },
+    {
+     "text": "went",
+     "start": 144.338,
+     "end": 144.588
+    },
+    {
+     "text": "from",
+     "start": 144.588,
+     "end": 144.839
+    },
+    {
+     "text": "purple",
+     "start": 144.839,
+     "end": 145.246
+    },
+    {
+     "text": "to",
+     "start": 145.246,
+     "end": 145.496
+    },
+    {
+     "text": "white.",
+     "start": 145.496,
+     "end": 145.747
+    },
+    {
+     "text": "He",
+     "start": 146.327,
+     "end": 146.608
+    },
+    {
+     "text": "pulled",
+     "start": 146.608,
+     "end": 147.066
+    },
+    {
+     "text": "the",
+     "start": 147.066,
+     "end": 147.347
+    },
+    {
+     "text": "six",
+     "start": 147.347,
+     "end": 147.629
+    },
+    {
+     "text": "kids",
+     "start": 147.629,
+     "end": 147.91
+    },
+    {
+     "text": "out",
+     "start": 147.91,
+     "end": 148.192
+    },
+    {
+     "text": "of",
+     "start": 148.192,
+     "end": 148.473
+    },
+    {
+     "text": "the",
+     "start": 148.473,
+     "end": 148.755
+    },
+    {
+     "text": "box,",
+     "start": 148.755,
+     "end": 149.037
+    },
+    {
+     "text": "one",
+     "start": 149.127,
+     "end": 149.89
+    },
+    {
+     "text": "by",
+     "start": 149.89,
+     "end": 150.653
+    },
+    {
+     "text": "one,",
+     "start": 150.653,
+     "end": 151.417
+    },
+    {
+     "text": "and",
+     "start": 151.557,
+     "end": 151.577
+    },
+    {
+     "text": "they",
+     "start": 151.577,
+     "end": 151.598
+    },
+    {
+     "text": "ran",
+     "start": 151.598,
+     "end": 151.618
+    },
+    {
+     "text": "home",
+     "start": 151.618,
+     "end": 151.639
+    },
+    {
+     "text": "through",
+     "start": 151.639,
+     "end": 151.659
+    },
+    {
+     "text": "the",
+     "start": 151.659,
+     "end": 151.68
+    },
+    {
+     "text": "snow",
+     "start": 151.68,
+     "end": 151.7
+    },
+    {
+     "text": "in",
+     "start": 151.7,
+     "end": 151.721
+    },
+    {
+     "text": "their",
+     "start": 151.721,
+     "end": 151.742
+    },
+    {
+     "text": "socks.",
+     "start": 151.742,
+     "end": 151.762
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "text": "Now every Christmas Eve, at midnight, the whole town watches Kai Cenat's stream. Nobody misses it.",
+   "start": 151.982,
+   "end": 158.195,
+   "words": [
+    {
+     "text": "Now",
+     "start": 151.982,
+     "end": 152.346
+    },
+    {
+     "text": "every",
+     "start": 152.346,
+     "end": 153.166
+    },
+    {
+     "text": "Christmas",
+     "start": 153.166,
+     "end": 153.758
+    },
+    {
+     "text": "Eve,",
+     "start": 153.758,
+     "end": 154.122
+    },
+    {
+     "text": "at",
+     "start": 154.262,
+     "end": 154.304
+    },
+    {
+     "text": "midnight,",
+     "start": 154.304,
+     "end": 154.372
+    },
+    {
+     "text": "the",
+     "start": 154.372,
+     "end": 154.639
+    },
+    {
+     "text": "whole",
+     "start": 154.639,
+     "end": 155.073
+    },
+    {
+     "text": "town",
+     "start": 155.073,
+     "end": 155.34
+    },
+    {
+     "text": "watches",
+     "start": 155.34,
+     "end": 155.774
+    },
+    {
+     "text": "Kai",
+     "start": 155.774,
+     "end": 156.041
+    },
+    {
+     "text": "Cenat's",
+     "start": 156.041,
+     "end": 156.475
+    },
+    {
+     "text": "stream.",
+     "start": 156.475,
+     "end": 156.742
+    },
+    {
+     "text": "Nobody",
+     "start": 157.172,
+     "end": 157.644
+    },
+    {
+     "text": "misses",
+     "start": 157.644,
+     "end": 157.985
+    },
+    {
+     "text": "it.",
+     "start": 157.985,
+     "end": 158.195
+    }
+   ]
+  },
+  {
+   "id": "n21",
+   "text": "But this year, Leo's mum forgot to tune in. And this morning, on her pillow, there was a present. Purple paper. Purple bow.",
+   "start": 158.415,
+   "end": 165.71,
+   "words": [
+    {
+     "text": "But",
+     "start": 158.415,
+     "end": 159.268
+    },
+    {
+     "text": "this",
+     "start": 159.268,
+     "end": 160.122
+    },
+    {
+     "text": "year,",
+     "start": 160.122,
+     "end": 160.975
+    },
+    {
+     "text": "Leo's",
+     "start": 161.375,
+     "end": 161.382
+    },
+    {
+     "text": "mum",
+     "start": 161.382,
+     "end": 161.39
+    },
+    {
+     "text": "forgot",
+     "start": 161.39,
+     "end": 161.402
+    },
+    {
+     "text": "to",
+     "start": 161.402,
+     "end": 161.41
+    },
+    {
+     "text": "tune",
+     "start": 161.41,
+     "end": 161.417
+    },
+    {
+     "text": "in.",
+     "start": 161.417,
+     "end": 161.425
+    },
+    {
+     "text": "And",
+     "start": 161.425,
+     "end": 162.012
+    },
+    {
+     "text": "this",
+     "start": 162.012,
+     "end": 162.6
+    },
+    {
+     "text": "morning,",
+     "start": 162.6,
+     "end": 163.555
+    },
+    {
+     "text": "on",
+     "start": 163.825,
+     "end": 163.977
+    },
+    {
+     "text": "her",
+     "start": 163.977,
+     "end": 164.128
+    },
+    {
+     "text": "pillow,",
+     "start": 164.128,
+     "end": 164.375
+    },
+    {
+     "text": "there",
+     "start": 164.445,
+     "end": 164.49
+    },
+    {
+     "text": "was",
+     "start": 164.49,
+     "end": 164.536
+    },
+    {
+     "text": "a",
+     "start": 164.536,
+     "end": 164.581
+    },
+    {
+     "text": "present.",
+     "start": 164.581,
+     "end": 164.655
+    },
+    {
+     "text": "Purple",
+     "start": 164.855,
+     "end": 164.918
+    },
+    {
+     "text": "paper.",
+     "start": 164.918,
+     "end": 164.98
+    },
+    {
+     "text": "Purple",
+     "start": 164.98,
+     "end": 165.432
+    },
+    {
+     "text": "bow.",
+     "start": 165.432,
+     "end": 165.71
+    }
+   ]
+  }
+ ]
+}
