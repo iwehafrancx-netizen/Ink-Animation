@@ -271,7 +271,7 @@ export const OpenWindow: React.FC<{p: V3; yaw?: number; w?: number; h?: number; 
 			<group key={sd} position={[(sd * w) / 2, 0, 0.02]} rotation={[0, -sd * open * 1.6, 0]}>
 				<group position={[(-sd * w) / 4, 0, 0]}>
 					<B p={[0, 0, 0]} s={[w / 2, h, 0.04]} m={std('#f4f1ea', 0.6)} />
-					<mesh position={[0, 0, 0.025]} material={mat('pane', () => new THREE.MeshStandardMaterial({color: '#cfe4ff', transparent: true, opacity: 0.25, roughness: 0.05}))}>
+					<mesh position={[0, 0, 0.025]} material={mat('pane', () => new THREE.MeshStandardMaterial({color: '#cfe4ff', transparent: true, opacity: 0.25, roughness: 0.5}))}>
 						<planeGeometry args={[w / 2 - 0.1, h - 0.1]} />
 					</mesh>
 				</group>
@@ -331,8 +331,8 @@ const SchoolBuilding: React.FC<{night: number}> = ({night}) => {
 			)}
 			{/* entrance */}
 			<B p={[0, 1.6, 6.05]} s={[4.4, 3.2, 0.2]} m={std('#2a5a9a', 0.5)} />
-			<B p={[-1.05, 1.4, 6.2]} s={[2.0, 2.8, 0.06]} m={std('#cfe4ff', 0.1)} />
-			<B p={[1.05, 1.4, 6.2]} s={[2.0, 2.8, 0.06]} m={std('#cfe4ff', 0.1)} />
+			<B p={[-1.05, 1.4, 6.2]} s={[2.0, 2.8, 0.06]} m={std('#cfe4ff', 0.5)} />
+			<B p={[1.05, 1.4, 6.2]} s={[2.0, 2.8, 0.06]} m={std('#cfe4ff', 0.5)} />
 			<B p={[0, 3.6, 7.2]} s={[6, 0.25, 2.6]} m={std('#e8ecf2', 0.8)} />
 			<Sign p={[0, 4.25, 6.1]} w={9} h={1.1} txt="SNOWBROOK SCHOOL" bg="#1e3a7a" font={60} />
 			<Lights from={[-22, 9.0, 6.2]} to={[22, 9.0, 6.2]} n={46} t={0} />
@@ -360,14 +360,14 @@ const Track: React.FC = () => {
 				</group>
 			))}
 			{/* green infield */}
-			<B p={[0, -0.005, 0]} s={[half * 2, 0.02, (r - wid / 2) * 2]} m={std('#f2f6fb', 0.95)} round={0.004} />
+			<B p={[0, -0.005, 0]} s={[half * 2, 0.02, (r - wid / 2) * 2]} m={std('#6f9a5a', 0.95)} round={0.004} />
 			{/* finish line (chequered) + start line */}
 			{Array.from({length: 10}, (_, i) => (
 				<B key={i} p={[FINISH_X - c[0] + (i % 2) * 0.3 - 0.15, 0.035, r - wid / 2 + 0.2 + i * 0.4]} s={[0.3, 0.01, 0.4]} m={std(i % 2 ? '#111' : '#fff', 0.8)} round={0.002} />
 			))}
 			<B p={[START_X, 0.035, r]} s={[0.14, 0.01, wid]} m={line} round={0.002} />
 			{/* the ice patch before the finish (shiny) */}
-			<mesh position={[(ICE_X[0] + ICE_X[1]) / 2, 0.045, r + 0.3]} rotation={[-PI / 2, 0, 0]} material={mat('ice', () => new THREE.MeshStandardMaterial({color: '#dcefff', roughness: 0.05, metalness: 0.2, transparent: true, opacity: 0.85}))}>
+			<mesh position={[(ICE_X[0] + ICE_X[1]) / 2, 0.045, r + 0.3]} rotation={[-PI / 2, 0, 0]} material={mat('ice', () => new THREE.MeshStandardMaterial({color: '#dcefff', roughness: 0.45, metalness: 0, transparent: true, opacity: 0.85}))}>
 				<circleGeometry args={[2.1, 24]} />
 			</mesh>
 		</group>
@@ -595,14 +595,14 @@ export const Corridor: React.FC<{t: number; night?: boolean}> = ({t, night}) => 
 				<B p={[0, 0.45, 0]} s={[3.6, 0.9, 0.7]} m={std('#6a4a2a', 0.6)} />
 				<B p={[0, 2.95, 0]} s={[3.6, 0.12, 0.7]} m={std('#6a4a2a', 0.6)} />
 				{[-1.75, 1.75].map((x) => <B key={x} p={[x, 1.9, 0]} s={[0.1, 2.1, 0.7]} m={std('#6a4a2a', 0.6)} />)}
-				<B p={[0, 1.6, 0]} s={[3.4, 0.05, 0.6]} m={std('#cfe4ff', 0.05)} />
-				<B p={[0, 2.3, 0]} s={[3.4, 0.05, 0.6]} m={std('#cfe4ff', 0.05)} />
+				<B p={[0, 1.6, 0]} s={[3.4, 0.05, 0.6]} m={std('#cfe4ff', 0.5)} />
+				<B p={[0, 2.3, 0]} s={[3.4, 0.05, 0.6]} m={std('#cfe4ff', 0.5)} />
 				{[-1.3, -0.7, 0.8, 1.35].map((x, i) => (
 					<RbModel key={x} id={MODEL.trophy} pos={[x, i % 2 ? 1.625 : 0.9, 0.05]} scale={0.15} />
 				))}
 				<OldPhoto p={[-1.0, 2.55, 0.05]} />
 				<FastBoard p={[0.25, 1.95, -0.05]} mode="school" s={0.85} />
-				<mesh position={[0, 1.9, 0.36]} material={mat('glass', () => new THREE.MeshStandardMaterial({color: '#dfefff', transparent: true, opacity: 0.12, roughness: 0.02, metalness: 0.1}))}>
+				<mesh position={[0, 1.9, 0.36]} material={mat('glass', () => new THREE.MeshStandardMaterial({color: '#dfefff', transparent: true, opacity: 0.12, roughness: 0.5, metalness: 0}))}>
 					<planeGeometry args={[3.4, 2.0]} />
 				</mesh>
 				<pointLight position={[0, 2.8, 0.6]} color="#fff0d0" intensity={night ? 0.6 : 1.6} distance={3} />
@@ -787,7 +787,7 @@ export const RINK = {c: [0, 0, 0] as V3, a: 11, b: 6.5};
 export const rinkLap = (u: number, k = 0.78): V3 => [RINK.c[0] + Math.sin(u * PI * 2) * RINK.a * k, 0.08, RINK.c[2] + Math.cos(u * PI * 2) * RINK.b * k];
 export const Rink: React.FC<{t: number; lights: number}> = ({t, lights}) => {
 	const {a, b} = RINK;
-	const ice = mat('rinkice', () => new THREE.MeshStandardMaterial({color: '#d6ecff', roughness: 0.08, metalness: 0.15}));
+	const ice = mat('rinkice', () => new THREE.MeshStandardMaterial({color: '#d6ecff', roughness: 0.4, metalness: 0}));
 	return (
 		<group>
 			<mesh rotation={[-PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow material={snowMat()}>
@@ -814,7 +814,7 @@ export const Rink: React.FC<{t: number; lights: number}> = ({t, lights}) => {
 					{lights > 0 && (
 						<>
 							<mesh position={[0, 7.1, 0]} material={glow([2.2, 2.1, 1.8])}><sphereGeometry args={[0.32, 10, 8]} /></mesh>
-							<spotLight position={[0, 7.0, 0]} target-position={[0, 0, 0]} angle={0.7} penumbra={0.6} intensity={lights * 60} distance={30} decay={1.3} color="#fff4dc" />
+							<spotLight position={[0, 7.0, 0]} target-position={[0, 0, 0]} angle={0.7} penumbra={0.6} intensity={lights * 22} distance={30} decay={1.3} color="#fff4dc" />
 						</>
 					)}
 				</group>

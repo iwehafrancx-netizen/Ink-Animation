@@ -842,7 +842,7 @@ S(T_SISTER - 0.05, onTwo('jakeroom', 'sis', 'leoJ', T_SISTER, {dist: 4.0, pitch:
 S(K01 - 0.05, ring(mid('jakeroom', 'sis', 'leoJ'), K01 - 0.05, N11 - K01, {yaw0: yawTo(SIS, LEO_JR) - PI / 2, dist: 2.9, pitch: 10, fov: 52}), 'jakeroom', SJR);
 // n11: the window; the scratch marks; too long for a person
 S(N11 - 0.05, run('jakeroom', 'leoJ', {yaw: -0.4, dist: 3.8, pitch: 8, fov: 52, up: -0.4}), 'jakeroom', SJR);
-S(T_SCRATCH - 0.05, drone([st(T_SCRATCH - 0.05, [WIN_P[0] - 0.1, 1.35, WIN_P[2] - 0.2], -PI / 2 + 0.6, 4, 3.0, {fov: 46, creep: 0.3})]), 'jakeroom', SJR);
+S(T_SCRATCH - 0.05, drone([st(T_SCRATCH - 0.05, [WIN_P[0] - 0.1, 1.35, WIN_P[2] - 0.2], -PI / 2 + 1.0, 26, 2.3, {fov: 46, creep: 0.3})]), 'jakeroom', SJR);
 S(T_WAY - 0.05, onTwo('jakeroom', 'leoJ', 'sis', T_WAY, {dist: 4.2, pitch: 8, fov: 50, side: 1}), 'jakeroom', SJR);
 // n12: the trophy cabinet; the board; fastest in town; every winner's name
 S(N12 - 0.05, run('hall', 'leo', {yaw: 0.45, dist: 5.0, pitch: 10, fov: 52, up: -0.4}), 'hall', SHL);
@@ -903,12 +903,12 @@ S(T_FOREVER - 0.05, onA('leoroom', 'spdRoom', T_FOREVER, {dist: 3.0, off: 0.2, p
 S(N22 - 0.05, ring(mid('leoroom', 'spdRoom', 'leoMid', -0.6), N22 - 0.05, T_EYES2 - N22 + 0.1, {yaw0: -PI / 2, dist: 2.7, pitch: 4, fov: 56}), 'leoroom', SLR);
 S(T_EYES2 + 0.05, onA('leoroom', 'spdRoom', T_EYES2 + 0.1, {dist: 2.3, off: 0.0, pitch: -2, up: 0.02, fov: 38, push: -0.06}), 'leoroom', SLR);
 // s03: SIUUU (shake)
-S(S03 - 0.05, SH(drone([st(S03 - 0.05, [SPD_SEE[0], 1.7, SPD_SEE[2]], -0.4, -6, 3.6, {fov: 58, drift: 6})]), 0.05, S03, S03 + 1.1), 'leoroom', SLR);
+S(S03 - 0.05, SH(drone([st(S03 - 0.05, [SPD_SEE[0], 1.4, SPD_SEE[2]], -0.9, 14, 4.4, {fov: 62, drift: 6})]), 0.05, S03, S03 + 1.1), 'leoroom', SLR);
 // n23: out of the window and over the roofs, the snow blows off every house
 S(N23 - 0.05, run('town', 'spdRoof', {yaw: -PI / 2 - 0.55, dist: 13, pitch: 4, fov: 52, up: -1.4}), 'town', ST);
 S(T_SNOW - 0.05, drone([st(T_SNOW - 0.05, [LEO_HOUSE_X - 2, 5, -20], -PI / 2 - 0.2, 16, 26, {fov: 52, drift: -3})]), 'town', ST);
 // n24: morning: seven kids walk out of the woods; back home: ORBIT 360 round Jake and his mum
-S(N24 - 0.05, drone([st(N24 - 0.05, [0.4, 1.2, RINK.b + 6], 0.0, 8, 8.0, {fov: 54, creep: -0.8})]), 'rink', SR);
+S(N24 - 0.05, drone([st(N24 - 0.05, [0.4, 1.2, RINK.b + 4], 0.0, 10, 5.0, {fov: 54, creep: -0.8})]), 'rink', SR);
 S(T_HOME - 0.05, ring(mid('town', 'jakeHome', 'mumHome', -0.5), T_HOME - 0.05, N25 - T_HOME, {yaw0: 0.3, dist: 4.2, pitch: 12, fov: 54}), 'town', ST);
 // n25: the race still happens; nobody tries to win
 S(N25 - 0.05, drone([st(N25 - 0.05, [START_X + 1, 1.0, FRONT_Z], -PI / 2 - 0.7, 12, 8.0, {fov: 54, drift: 5})]), 'school', SS);
