@@ -193,3 +193,53 @@ What the preview frames show (3 per video, 30 pictures):
 The user (on the phone) screen-records their Shorts and sends the recordings in the chat, like they sent the scarecrow clips.
 Then: extract every frame at 40 fps, measure cuts and shot lengths, camera distance per shot, how the monster moves and how
 often places change, listen to the voice, music and sounds, and write the results into this book (section 12).
+
+---
+
+## 12. Dec 9 2026 (evening): the user's verdict on the Secret Santa Short, and the rules that come from it (READ EVERY TIME)
+
+The user said the story was "too straightforward", the visuals cut bodies off, the house was too small, there were too few people,
+the Santa hat was not on IShowSpeed's head, and NO shot turned 360 even though they asked for it many times. Their rules:
+
+### 12a. Story = a MYSTERY THRILLER, not a straight line
+The reference channel's stories (and the scarecrow reference in `out/ref/transcript.txt`) go like this, and ours must too:
+1. **A mystery first.** "In this town, every Christmas ..., kids have been disappearing / taken by IShowSpeed (or Kai Cenat)."
+   Show the proof: missing posters, empty beds, a list of names and years, a clue left behind. Nobody knows why or how.
+2. **Many kids were already taken.** Say it and show it (posters on a wall, a count: "seven kids in seven years").
+3. **Then something happens that makes it the hero's turn** (Leo gets the sign, the card, wins the thing, pulls the name).
+4. **Leo investigates.** He visits places and finds clues one by one (each clue in its own place). Each clue is set up early and
+   pays off later. The viewer solves it WITH him.
+5. **The reveal**: Leo finds out WHY the monster takes kids (the hidden rule), and sees the monster's lair / the taken kids.
+6. **Only Leo finds the clever way out**, by using the rule itself (the "good part" nobody else saw). Not luck, not running away.
+7. **Payoff + sting**: the taken kids come back / the town changes, then one last creepy or funny twist.
+Length: about 2:00-2:40. Every line moves the mystery forward.
+
+### 12b. Opening shot = from the SKY
+Start high above the town (snowy roofs, many houses, streets, cars, people), fly down and IN THROUGH A WINDOW into the place where
+the story starts (a classroom, a bedroom, a school hall), while line 1 says "In this town, every Christmas, ...". The first
+place must grab attention (a class full of kids, a bedroom at night).
+
+### 12c. Big, full, detailed places (tiny details make it make sense)
+- **Many houses**, not one: streets of houses with lights, cars, lamp posts, fences, snowmen, people walking.
+- **Rooms big enough** that everyone fits with space around them, and the camera fits inside without cutting anyone.
+- **Every room has everything a real one has.** Living room (parlour): sofas, armchair, coffee table, TV on a TV stand, rug,
+  lamps, shelves with books, pictures on the walls, curtains, Christmas tree, fireplace, cushions, plants. Bedroom: bed with
+  pillow and blanket, wardrobe, desk + chair, lamp, posters, toys, rug, window with curtains. Classroom: 20+ desks and chairs, board,
+  teacher's desk, shelves, posters, coat hooks with coats and bags. Kitchen: counters, fridge, cooker, sink, table + chairs.
+- **Many people**: a class has 20+ kids, a school race has 25+ kids plus a crowd of parents, a street has walkers and neighbours.
+
+### 12d. Nothing cut off, nothing invisible
+- Whole bodies in frame (head to feet, or head to knees). No shot where a body is cut by the frame edge or hidden by a wall,
+  a stair, a person or furniture. No part of a character invisible (check hats, hands, props, feet).
+- Hats/props sit ON the character: **IShowSpeed's Santa hat sits on his head**, over his hair, seen clearly in every shot.
+
+### 12e. 360 camera (asked for again and again)
+- Whenever two or more people are close together (a talk, a reveal, a group, the monster facing Leo), the camera turns a FULL 360
+  round them (`orbit({turns: 1})`). Several per video (4+), plus partial swings elsewhere. Check each orbit against walls.
+
+### 12f. Checklist additions
+- [ ] Mystery structure 12a (mystery -> many taken -> Leo's turn -> clues -> reveal -> clever solution with the rule -> sting)
+- [ ] Opening flies from the sky in through a window
+- [ ] 6-9 big detailed places, many houses, rooms fully furnished, 20+ kids where kids gather
+- [ ] Whole bodies in every shot; nothing cut or hidden; monster's hat on his head
+- [ ] 4+ full 360 orbits round people who are close together
