@@ -361,7 +361,7 @@ const LEO_CAB: V3 = [CABINET_X - 0.2, 0, -HALL.d / 2 + 2.0];
 reg('hall', 'leo', {
 	avatar: 'kai', fs: 'leo', start: [0.5, 0, 0.6], yaw0: PI / 2, vis: HALL_VIS,
 	moves: [mv(N12, T_BOARD - 0.2, LEO_CAB)],
-	turns: [tn(T_BOARD - 0.15, PI), tn(T_CANT, PI + 0.5)],
+	turns: [tn(T_BOARD - 0.15, PI), tn(T_CANT - 0.1, 0.4)],
 	keys: [k(0, 'idle'), k(T_BOARD, {head: [d(6), 0, 0]}), k(T_EVERY, THINK, 'pop'), k(N13, {head: [d(6), 0, 0], torso: [d(-6), 0, 0]}), k(T_ISP2, SCARED, 'pop'), k(N14, THINK, 'pop'), k(N14 + 0.45, IDEA_UP, 'pop'), k(T_CANT, {...SCARED, head: [d(-6), 0, 0]})],
 	faces: [f(0, 'sus'), f(T_BOARD, 'think'), f(N13, 'sus'), f(T_ISP2, 'shock'), f(N14, 'think'), f(N14 + 0.4, 'idea'), f(T_CANT, 'worried')],
 	torsoProp: leoMedal,
@@ -796,7 +796,7 @@ S(0, drone([
 	st(0.95, [-4, 4, -6], 0.15, 34, 30, {fov: 50}),
 	st(1.68, WIN_OUT, 0.02, 4, 1.6, {fov: 52}),
 ]), 'school', SS);
-S(1.68, drone([st(1.68, [1.5, 1.3, 0.5], -PI / 2, 18, 9.0, {fov: 56}), st(T_SCHOOL + 0.6, [1.5, 1.3, 0.5], -PI / 2 + 0.45, 22, 6.4, {fov: 56})]), 'class', SC);
+S(1.68, drone([st(1.68, [1.5, 1.3, 0.5], -PI / 2, 18, 7.0, {fov: 56}), st(T_SCHOOL + 0.6, [1.5, 1.3, 0.5], -PI / 2 + 0.45, 22, 6.4, {fov: 56})]), 'class', SC);
 // "the kid who wins it": the finish line, years ago
 S(T_WINS - 0.05, drone([st(T_WINS - 0.05, [FINISH_X, 1.3, FRONT_Z], PI - 0.6, 8, 7.0, {fov: 52, drift: 6})]), 'school', SS);
 // "goes missing on Christmas Eve": Jake's room that night: window open, curtains blowing, the bed empty
@@ -827,7 +827,7 @@ S(T_FIRST - 0.2, drone([st(T_FIRST - 0.2, [FINISH_X, 1.0, FRONT_Z], -PI / 2 - 0.
 S(N07 - 0.05, drone([st(N07 - 0.05, [-3, 1.4, 27.2], PI + 0.2, 6, 8.5, {fov: 52, creep: 0.6})]), 'school', SS);
 S(T_COACH - 0.05, ring(mid('school', 'coach', 'leoRace'), T_COACH - 0.05, N08 - T_COACH, {yaw0: PI - 0.9, dist: 3.8, pitch: 12, fov: 50}), 'school', SS);
 // n08: that night: the card on the pillow; red writing; IShowSpeed (on a roof outside)
-S(N08 - 0.05, drone([st(N08 - 0.05, [-0.4, 1.1, -1.0], -0.2, 10, 4.2, {fov: 56, drift: -4})]), 'leoroom', SLR);
+S(N08 - 0.05, drone([st(N08 - 0.05, [-0.4, 1.1, -1.0], 2.4, 10, 4.2, {fov: 56, drift: -4})]), 'leoroom', SLR);
 S(T_RED - 0.4, onA('leoroom', 'leoCard', T_RED, {dist: 2.6, off: 0.35, pitch: 18, up: -0.5, fov: 44, push: -0.12}), 'leoroom', SLR);
 S(T_ISP1 - 0.05, drone([st(T_ISP1 - 0.05, [LEO_HOUSE_X, RIDGE_Y + 1.4, 3.2], -PI / 2 + 0.25, -14, 11, {fov: 46, creep: 1.2})]), 'town', ST);
 // n09: four days; nobody would talk; so he went looking himself
@@ -842,7 +842,7 @@ S(T_SISTER - 0.05, onTwo('jakeroom', 'sis', 'leoJ', T_SISTER, {dist: 4.0, pitch:
 S(K01 - 0.05, ring(mid('jakeroom', 'sis', 'leoJ'), K01 - 0.05, N11 - K01, {yaw0: yawTo(SIS, LEO_JR) - PI / 2, dist: 2.9, pitch: 10, fov: 52}), 'jakeroom', SJR);
 // n11: the window; the scratch marks; too long for a person
 S(N11 - 0.05, run('jakeroom', 'leoJ', {yaw: -0.4, dist: 3.8, pitch: 8, fov: 52, up: -0.4}), 'jakeroom', SJR);
-S(T_SCRATCH - 0.05, drone([st(T_SCRATCH - 0.05, [WIN_P[0] - 0.1, 1.35, WIN_P[2] - 0.2], -PI / 2 + 0.35, 4, 2.4, {fov: 46, creep: 0.3})]), 'jakeroom', SJR);
+S(T_SCRATCH - 0.05, drone([st(T_SCRATCH - 0.05, [WIN_P[0] - 0.1, 1.35, WIN_P[2] - 0.2], -PI / 2 + 0.6, 4, 3.0, {fov: 46, creep: 0.3})]), 'jakeroom', SJR);
 S(T_WAY - 0.05, onTwo('jakeroom', 'leoJ', 'sis', T_WAY, {dist: 4.2, pitch: 8, fov: 50, side: 1}), 'jakeroom', SJR);
 // n12: the trophy cabinet; the board; fastest in town; every winner's name
 S(N12 - 0.05, run('hall', 'leo', {yaw: 0.45, dist: 5.0, pitch: 10, fov: 52, up: -0.4}), 'hall', SHL);

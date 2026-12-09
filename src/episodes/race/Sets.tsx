@@ -250,7 +250,7 @@ export const Sign: React.FC<{p: V3; yaw?: number; w: number; h: number; txt: str
 export const OpenWindow: React.FC<{p: V3; yaw?: number; w?: number; h?: number; night: number; open?: number; scratches?: boolean}> = ({p, yaw = 0, w = 1.5, h = 1.6, night, open = 0, scratches}) => (
 	<group position={p} rotation={[0, yaw, 0]}>
 		{/* the view: sky + snowy roofs */}
-		<mesh position={[0, 0, 0.0]} material={glow(night > 0.5 ? [0.04, 0.07, 0.2] : [0.7, 0.82, 1.0])}>
+		<mesh position={[0, 0, 0.0]} material={glow(night > 0.5 ? [0.04, 0.07, 0.2] : [0.5, 0.64, 0.85])}>
 			<planeGeometry args={[w, h]} />
 		</mesh>
 		<mesh position={[0, -h / 2 + 0.25, 0.008]} material={glow(night > 0.5 ? [0.3, 0.36, 0.55] : [1, 1, 1])}>
@@ -355,17 +355,17 @@ const Track: React.FC = () => {
 						<ringGeometry args={[r - wid / 2, r + wid / 2, 48, 1, 0, PI]} />
 					</mesh>
 					{[0, 1, 2, 3, 4, 5].map((k) => (
-						<B key={k} p={[0, 0.03, s * (r - wid / 2 + k * 0.8)]} s={[half * 2, 0.01, 0.05]} m={line} />
+						<B key={k} p={[0, 0.03, s * (r - wid / 2 + k * 0.8)]} s={[half * 2, 0.01, 0.05]} m={line} round={0.002} />
 					))}
 				</group>
 			))}
 			{/* green infield */}
-			<B p={[0, -0.005, 0]} s={[half * 2, 0.02, (r - wid / 2) * 2]} m={std('#f2f6fb', 0.95)} />
+			<B p={[0, -0.005, 0]} s={[half * 2, 0.02, (r - wid / 2) * 2]} m={std('#f2f6fb', 0.95)} round={0.004} />
 			{/* finish line (chequered) + start line */}
 			{Array.from({length: 10}, (_, i) => (
-				<B key={i} p={[FINISH_X - c[0] + (i % 2) * 0.3 - 0.15, 0.035, r - wid / 2 + 0.2 + i * 0.4]} s={[0.3, 0.01, 0.4]} m={std(i % 2 ? '#111' : '#fff', 0.8)} />
+				<B key={i} p={[FINISH_X - c[0] + (i % 2) * 0.3 - 0.15, 0.035, r - wid / 2 + 0.2 + i * 0.4]} s={[0.3, 0.01, 0.4]} m={std(i % 2 ? '#111' : '#fff', 0.8)} round={0.002} />
 			))}
-			<B p={[START_X, 0.035, r]} s={[0.14, 0.01, wid]} m={line} />
+			<B p={[START_X, 0.035, r]} s={[0.14, 0.01, wid]} m={line} round={0.002} />
 			{/* the ice patch before the finish (shiny) */}
 			<mesh position={[(ICE_X[0] + ICE_X[1]) / 2, 0.045, r + 0.3]} rotation={[-PI / 2, 0, 0]} material={mat('ice', () => new THREE.MeshStandardMaterial({color: '#dcefff', roughness: 0.05, metalness: 0.2, transparent: true, opacity: 0.85}))}>
 				<circleGeometry args={[2.1, 24]} />
@@ -557,7 +557,7 @@ const Lockers: React.FC<{x0: number; n: number; z: number; yaw: number}> = ({x0,
 			return (
 				<group key={i} position={[x0 + i * 0.62, 0, 0]}>
 					<B p={[0, 0.95, 0]} s={[0.6, 1.9, 0.5]} m={std(c, 0.45, 0.3)} round={0.02} />
-					{[1.5, 1.6, 1.7].map((y) => <B key={y} p={[0, y, 0.26]} s={[0.4, 0.025, 0.01]} m={std('#1a1c22', 0.6)} />)}
+					{[1.5, 1.6, 1.7].map((y) => <B key={y} p={[0, y, 0.26]} s={[0.4, 0.025, 0.01]} m={std('#1a1c22', 0.6)} round={0.003} />)}
 					<B p={[0.2, 1.0, 0.27]} s={[0.04, 0.16, 0.03]} m={std('#c8ccd2', 0.3, 0.8)} />
 				</group>
 			);
