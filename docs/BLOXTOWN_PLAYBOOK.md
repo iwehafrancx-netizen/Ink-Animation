@@ -138,3 +138,58 @@ Never claim it's real, never mock their family, race or anything private.
   Short). We use our own music box until then, and only free or our own music.
 - **Length** of their videos (shown when you open a Short).
 - **How often they post** (how many days between videos).
+
+---
+
+## 11. Dec 9 2026 update: the channel now, and what the user said is wrong with OUR videos
+
+### 11a. The channel now (51 Shorts, up from 41)
+Checked Dec 9 2026: the list, titles, view counts and YouTube's 3 preview frames of the 10 new videos (sheet: made in the session
+scratchpad). YouTube still refuses to play or download the videos on this cloud computer ("sign in to confirm you're not a bot").
+I do not get around that block. **A frame-by-frame (40 fps) study needs the user to send screen recordings** (see 11d).
+
+New videos since Dec 5 (newest first), views:
+- IShowSpeed Is The School Dentist (new), Kai Cenat Judges Your Snowman 38k, IShowSpeed Checks Your Christmas Lights 39k,
+  **IShowSpeed Does Secret Santa 2.6M**, Kai Cenat Is The Elf On The Shelf 239k, **IShowSpeed Drowns You 1.6M** (swimming lesson),
+  IShowSpeed Serves School Dinners 176k, IShowSpeed Lives In Lost Property 80k, **IShowSpeed Is In Your Advent Calendar 1.1M**,
+  Kai Cenat Turns You Into A Snowman 41k.
+- **December = Christmas.** 7 of the 10 new videos are Christmas/winter (Secret Santa, advent calendar, elf on the shelf, snowmen,
+  Christmas lights). The Christmas IShowSpeed ones are the hits. Ride the season like they ride GTA 6.
+- Top 5 of all time now: Races You To Your Death 3.8M, Waits For You 2.9M, **Does Secret Santa 2.6M**, Kai Cenat Pulls You Under
+  The Trampoline 2.3M, Drowns You 1.6M.
+- School-life places keep coming: dentist at school, school dinners, lost property, swimming lessons, class Christmas party.
+
+What the preview frames show (3 per video, 30 pictures):
+- **Each video moves through MANY places**: the street outside, the front door, the classroom, the hall, the pool, the dentist chair,
+  the snowy yard, a bedroom wall with the advent calendar. Never one room for the whole video.
+- **Wide and medium shots most of the time**: whole bodies, the room around them, several people in one frame. Close-ups are kept
+  for the monster's face and one or two reaction faces.
+- **The monster is TALL and SLIM**, not wide: a thin black figure as tall as a doorway, long thin arms and legs, small head with a
+  huge grin and glowing eyes. Next to the kids he is a tower. He wears his costume (CR7 shirt, a Christmas CR7 jumper, Santa hat).
+- Daylight school/house scenes are bright and clean; scary moments switch to dark with coloured light (purple, red).
+- Props with words: "SANTA!" sign, CLASS 3B banner, the advent calendar with IShowSpeed's face behind a door, the name "TIMMY"
+  written big on a box, swimming-pool flags.
+- Caption: still one small word, cream-yellow, three quarters down.
+
+### 11b. The user's verdict on our Party Short (Dec 9 2026), in plain words
+1. **"One scene for the whole video" is boring.** The whole Short stayed in one room. Their videos jump between several places
+   (outside the house, the door, the room, the street, a flashback, the next morning). -> Plan 4-7 different places/sets per Short.
+2. **The camera is too close to the people.** It "doesn't give the vibe." -> Default to WIDE and MEDIUM shots: whole body plus the
+   room, 3.5-6 m from people, several people in the frame. Close-ups only for the monster's face and 1-2 key reactions.
+3. **IShowSpeed is not scary enough, and must not be fat.** -> Make him **tall and slim** (thin long limbs, narrow body, about twice
+   a grown man's height), and scary by how he moves and where he appears: standing still in a dark doorway, slowly stepping out,
+   peeking round corners, crawling on the ceiling, appearing behind someone who doesn't see him. Build the fear with sound and
+   waiting before we see him clearly.
+4. **Study their videos frame by frame (40 fps) before making the next one**, and keep this book up to date. READ THIS BOOK BEFORE
+   EVERY VIDEO.
+
+### 11c. Checklist additions (use with section 9)
+- [ ] 4-7 different places in one Short (plan them in the script, one per story beat)
+- [ ] Most shots wide/medium with whole bodies and the place around them; close-ups only for the monster and key faces
+- [ ] IShowSpeed tall and slim, never wide; scary entrance built slowly (sound, shadow, doorway, then the reveal)
+- [ ] In December: a Christmas idea (Secret Santa, advent calendar, Christmas party, presents, snowman, lights)
+
+### 11d. How to finish the 40 fps study
+The user (on the phone) screen-records their Shorts and sends the recordings in the chat, like they sent the scarecrow clips.
+Then: extract every frame at 40 fps, measure cuts and shot lengths, camera distance per shot, how the monster moves and how
+often places change, listen to the voice, music and sounds, and write the results into this book (section 12).
