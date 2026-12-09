@@ -225,7 +225,7 @@ reg('roof', 'spdEnd', {
 ROOM_BOX.class = [[-6.75, 0.35, -5.75], [6.75, 3.55, 5.75]];
 const MRS: V3 = [-4.6, 0, -0.6];
 const GRP: V3 = [-3.3, 1.15, -0.6];
-const MRS_ASIDE: V3 = [-4.9, 0, -2.3];
+const MRS_ASIDE: V3 = [-5.0, 0, 1.6];
 const OLI_DESK: V3 = [1.4, 0.8, 1.8];
 const KIDS: Record<string, {p: V3; av: string; fs: string}> = {
 	mia: {p: [-3.37, 0, -2.18], av: 'mia', fs: 'girl'},
@@ -278,7 +278,7 @@ reg('class', 'leo', {
 		k(T_LEOS + 0.2, REACH, 'pop'), k(T_LEOS + 0.7, HOLD_UP, 'pop'), k(T_RED, {...HOLD_UP, head: [d(-18), 0, 0]}), k(T_ISP2, {...HOLD_UP, torso: [d(-8), 0, 0], head: [d(-20), 0, 0]}, 'pop'),
 		k(N07, {...HOLD_UP, head: [d(2), d(-30), 0]}), k(N07 + 1.0, {...HOLD_UP, head: [d(2), d(30), 0]}), k(N08 + 1.3, 'idle'),
 		k(N09 + 0.3, {head: [d(-6), 0, 0]}), k(N10, THINK, 'pop'),
-		k(N24, 'idle'), k(N25 + 0.4, REACH, 'pop'), k(T_PULLED, HOLD_UP, 'pop'), k(T_RED2, {...HOLD_UP, torso: [d(-10), 0, 0], head: [d(-22), 0, 0]}, 'pop'), ...shakes(N26, T_ISP3, P({...HOLD_UP, lk: [d(-10), 0, 0]}), P({...HOLD_UP, rk: [d(-10), 0, 0]}), 0.12),
+		k(N24, 'idle'), k(N25 + 0.4, REACH, 'pop'), k(T_PULLED, HOLD_UP, 'pop'), k(T_RED2, {...HOLD_UP, head: [d(-18), 0, 0]}, 'pop'), ...shakes(N26, T_ISP3, P({...HOLD_UP, lk: [d(-10), 0, 0]}), P({...HOLD_UP, rk: [d(-10), 0, 0]}), 0.12),
 	],
 	faces: [f(0, 'happy'), f(N03, 'laugh'), f(N04, 'happy'), f(T_LEOS, 'smile'), f(T_WRITTEN, 'sus'), f(T_RED, 'worried'), f(T_ISP2, 'terror'), f(N08 + 1.3, 'worried'), f(N09, 'worried'), f(N10, 'think'), f(N24, 'happy'), f(N25 + 0.5, 'worried'), f(T_RED2, 'terror')],
 }, 'stand');
