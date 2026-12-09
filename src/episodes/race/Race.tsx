@@ -847,8 +847,8 @@ S(T_WAY - 0.05, onTwo('jakeroom', 'leoJ', 'sis', T_WAY, {dist: 4.2, pitch: 8, fo
 // n12: the trophy cabinet; the board; fastest in town; every winner's name
 S(N12 - 0.05, run('hall', 'leo', {yaw: 0.45, dist: 5.0, pitch: 10, fov: 52, up: -0.4}), 'hall', SHL);
 S(T_BOARD - 0.1, drone([st(T_BOARD - 0.1, [CABINET_X, 1.7, -HALL.d / 2 + 0.6], 0.25, 4, 5.5, {fov: 52, creep: 1.0})]), 'hall', SHL);
-S(T_FASTEST - 0.05, drone([st(T_FASTEST - 0.05, [CABINET_X + 0.25, 2.3, -HALL.d / 2 + 0.45], -0.15, 6, 2.5, {fov: 44, creep: 0.2, drift: 3})]), 'hall', SHL);
-S(T_EVERY - 0.05, onA('hall', 'leo', T_EVERY, {yaw: PI - 0.9, dist: 3.2, pitch: 4, up: -0.3, fov: 46}), 'hall', SHL);
+S(T_FASTEST - 0.05, drone([st(T_FASTEST - 0.05, [CABINET_X + 0.25, 2.3, -HALL.d / 2 + 0.45], 0.45, 6, 2.6, {fov: 44, creep: 0.2, drift: 3})]), 'hall', SHL);
+S(T_EVERY - 0.05, onA('hall', 'leo', T_EVERY, {yaw: 0.9, dist: 3.2, pitch: 4, up: -0.3, fov: 46}), 'hall', SHL);
 // n13: scratched out; under the scratches; old gold; IShowSpeed
 S(N13 - 0.05, drone([st(N13 - 0.05, [CABINET_X + 0.25, 2.0, -HALL.d / 2 + 0.45], 0.2, 2, 2.2, {fov: 42, creep: 0.3})]), 'hall', SHL);
 S(T_UNDER - 0.05, drone([st(T_UNDER - 0.05, [CABINET_X + 0.25, 1.75, -HALL.d / 2 + 0.45], -0.25, 0, 2.0, {fov: 40, creep: 0.35, drift: 3})]), 'hall', SHL);
