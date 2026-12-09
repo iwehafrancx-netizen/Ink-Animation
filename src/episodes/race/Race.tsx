@@ -152,7 +152,7 @@ const CROUCH = P({waist: [d(-25), 0, 0], ll: [d(75), 0, d(-8)], rl: [d(75), 0, d
 const PEEK = P({...CROUCH, head: [d(4), 0, 0], la: [d(80), 0, d(10)], le: [d(50), 0, 0], ra: [d(80), 0, d(-10)], re: [d(50), 0, 0]});
 const PAINT_A = P({...CROUCH, waist: [d(-10), 0, 0], ra: [d(110), 0, d(-6)], re: [d(20), 0, 0], head: [d(6), 0, 0]});
 const PAINT_B = P({...PAINT_A, ra: [d(80), 0, d(-12)], re: [d(30), 0, 0]});
-const HOLD_CARD = P({rh: [0.3, 0.55, -1.35], lh: [-0.3, 0.55, -1.35], hw: [1, 1, 0], head: [d(-16), 0, 0]});
+const HOLD_CARD = P({rh: [0.3, 0.05, -1.35], lh: [-0.3, 0.05, -1.35], hw: [1, 1, 0], head: [d(-16), 0, 0]});
 const REACH_UP = P({rh: [0.35, 2.1, -0.9], lh: [-0.35, 2.1, -0.9], hw: [1, 1, 0], head: [d(30), 0, 0], torso: [d(4), 0, 0]});
 const TURN_BOARD = P({rh: [0.5, 0.6, -1.2], lh: [-0.5, 0.6, -1.2], hw: [1, 1, 0], head: [d(-4), 0, 0]});
 const SKATE_A = P({waist: [d(-24), 0, 0], ll: [d(10), 0, d(-26)], lk: [d(-20), 0, 0], rl: [d(-14), 0, d(4)], rk: [d(-14), 0, 0], la: [d(40), 0, d(-14)], ra: [d(-30), 0, d(10)], head: [d(18), 0, 0]});
@@ -201,7 +201,7 @@ for (let r = 0; r < 3; r++)
 	}
 for (let i = 0; i < 8; i++) {
 	const av = ADULTS[(i * 3 + 1) % ADULTS.length];
-	const p: V3 = [7.6 + (i % 4) * 1.1, 0, 24.3 + Math.floor(i / 4) * 0.9];
+	const p: V3 = [12.8 + (i % 4) * 1.1, 0, 24.3 + Math.floor(i / 4) * 0.9];
 	reg('school', `par${i}`, {
 		avatar: av, fs: FS_OF(av), start: p, yaw0: PI - 0.3 + hash(i + 9) * 0.3, vis: CROWD_VIS,
 		keys: [k(0, 'idle'), k(T_WINS + 0.2, CHEER, 'pop'), k(T_WINS + 1.2, 'idle'), k(T_GO + 0.1, i % 2 ? PHONE : CHEER, 'pop'), k(N07, 'idle'), k(T_COACH, i % 2 ? SCARED : 'idle'), k(T_FINISH + 0.4, CHEER, 'pop')],
@@ -622,6 +622,7 @@ const School: React.FC<{t: number}> = ({t}) => {
 		<>
 			<TodLights tod={night ? 2 : 0} focus={night ? [2, 1, -6] : [0, 1, 20]} area={night ? 14 : 22} />
 			{night && <pointLight position={[1, 4, -6]} intensity={3} color="#a8b8ff" distance={16} />}
+			<fog attach="fog" args={[night ? '#1a2548' : '#d9e8f2', 110, 460]} />
 			<SchoolGrounds t={t} night={night ? 1 : 0} />
 			{night && <Prints n={40} />}
 			<Cast pl="school" t={t} night={night} />
@@ -670,9 +671,9 @@ const WorldCard: React.FC<{t: number}> = ({t}) => {
 	const h = headOf(a, t, 0);
 	const y = stateOf(a, t).yaw;
 	return (
-		<group position={[h[0] + Math.sin(y) * 0.42, h[1] - 0.52, h[2] + Math.cos(y) * 0.42]} rotation={[0, y, 0]}>
+		<group position={[h[0] + Math.sin(y) * 0.45, h[1] - 0.78, h[2] + Math.cos(y) * 0.45]} rotation={[0, y, 0]}>
 			<group rotation={[PI / 2 - 0.25, 0, 0]}>
-				<Card p={[0, 0, 0]} />
+				<Card p={[0, 0, 0]} s={0.6} />
 			</group>
 		</group>
 	);
@@ -759,6 +760,7 @@ const Town: React.FC<{t: number}> = ({t}) => {
 		<>
 			<TodLights tod={night ? 2 : 0} focus={[0, 1, 0]} area={18} />
 			{night && <pointLight position={[2, 6, 2]} intensity={3} color="#a8b8ff" distance={24} />}
+			<fog attach="fog" args={[night ? '#1a2548' : '#d9e8f2', 90, 400]} />
 			<WinterStreet t={t} night={night ? 1 : 0} haleDoor={t >= N02 && t < T_MORNING ? 1 : 0} />
 			<HouseRows t={t} night={night ? 1 : 0} z0={-48} z1={48} x={[-36, 36]} />
 			<HouseRows t={t} night={night ? 1 : 0} z0={-40} z1={40} x={[-56, 56]} />
@@ -794,11 +796,11 @@ S(0, drone([
 	st(0.95, [-4, 4, -6], 0.15, 34, 30, {fov: 50}),
 	st(1.68, WIN_OUT, 0.02, 4, 1.6, {fov: 52}),
 ]), 'school', SS);
-S(1.68, drone([st(1.68, [1.5, 1.3, 0.5], -PI / 2, 8, 9.0, {fov: 56}), st(T_SCHOOL + 0.6, [1.5, 1.3, 0.5], -PI / 2 + 0.45, 14, 6.4, {fov: 56})]), 'class', SC);
+S(1.68, drone([st(1.68, [1.5, 1.3, 0.5], -PI / 2, 18, 9.0, {fov: 56}), st(T_SCHOOL + 0.6, [1.5, 1.3, 0.5], -PI / 2 + 0.45, 22, 6.4, {fov: 56})]), 'class', SC);
 // "the kid who wins it": the finish line, years ago
-S(T_WINS - 0.05, drone([st(T_WINS - 0.05, [FINISH_X, 1.3, FRONT_Z], -0.6, 8, 7.0, {fov: 52, drift: 6})]), 'school', SS);
+S(T_WINS - 0.05, drone([st(T_WINS - 0.05, [FINISH_X, 1.3, FRONT_Z], PI - 0.6, 8, 7.0, {fov: 52, drift: 6})]), 'school', SS);
 // "goes missing on Christmas Eve": Jake's room that night: window open, curtains blowing, the bed empty
-S(T_MISSING - 0.05, drone([st(T_MISSING - 0.05, [0.8, 1.2, -1.0], 0.75, 10, 4.6, {fov: 56, creep: 0.5, drift: 4})]), 'jakeroom', SJR);
+S(T_MISSING - 0.05, drone([st(T_MISSING - 0.05, [0.8, 1.2, -1.0], -0.75, 10, 4.6, {fov: 56, creep: 0.5, drift: 4})]), 'jakeroom', SJR);
 // n02: nobody knows where they go: the search on the street at night
 S(N02 - 0.05, drone([st(N02 - 0.05, [-2, 1.5, 0], PI / 2 - 0.5, 14, 12, {fov: 50, creep: 1.0, drift: -3})]), 'town', ST);
 // the morning: the window, the bed, the hat, still warm
@@ -809,23 +811,23 @@ S(T_PILLOW - 0.05, drone([st(T_PILLOW - 0.05, [PILLOW[0], PILLOW[1] + 0.1, PILLO
 S(N03 - 0.05, drone([st(N03 - 0.05, [POSTERS_X - 1.5, 1.7, -HALL.d / 2 + 0.2], 0.35, 6, 3.6, {fov: 50}), st(T_POSTERS, [POSTERS_X + 1.2, 1.7, -HALL.d / 2 + 0.2], -0.3, 6, 3.6, {fov: 50})]), 'hall', SHL);
 S(T_POSTERS - 0.05, drone([st(T_POSTERS - 0.05, [POSTERS_X, 1.6, -HALL.d / 2 + 0.2], 0.05, 4, 6.0, {fov: 52, creep: 0.6})]), 'hall', SHL);
 // n04: Leo never worried (laughing at his desk) ... last in everything (PE)
-S(N04 - 0.05, onA('class', 'leo', N04 + 0.1, {dist: 4.2, off: 0.5, pitch: 14, up: -0.4, fov: 50, drift: 0.08}), 'class', SC);
-S(T_LAST - 0.05, run('school', 'leoPE', {yaw: -0.6, dist: 6.5, pitch: 8, fov: 52, up: -0.4}), 'school', SS);
+S(N04 - 0.05, drone([st(N04 - 0.05, [-1.1, 1.1, 2.4], PI + 0.35, 32, 4.6, {fov: 54, drift: 4})]), 'class', SC);
+S(T_LAST - 0.05, run('school', 'leoPE', {yaw: PI + 0.6, dist: 6.5, pitch: 8, fov: 52, up: -0.4}), 'school', SS);
 // n05: until this year's race: the start line, all of them
 S(N05 - 0.05, drone([st(N05 - 0.05, [START_X - 2.5, 1.1, FRONT_Z], PI / 2 + 0.7, 12, 8.5, {fov: 54, drift: -6})]), 'school', SS);
 // c01: Ready... Go!
 S(C01 - 0.05, onA('school', 'coach', C01, {dist: 3.8, off: 0.2, pitch: 6, up: -0.4, fov: 46, push: -0.2}), 'school', SS);
-S(T_GO - 0.05, drone([st(T_GO - 0.05, [START_X - 1.5, 1.0, FRONT_Z], -PI / 2 + 0.6, 10, 7.5, {fov: 56, drift: 8})]), 'school', SS);
+S(T_GO - 0.05, drone([st(T_GO - 0.05, [START_X - 1.5, 1.0, FRONT_Z], -PI / 2 - 0.6, 10, 7.5, {fov: 56, drift: 8})]), 'school', SS);
 // n06: Leo last; the ice; the slide; over the line first
-S(N06 - 0.05, run('school', 'leoRace', {yaw: -0.55, dist: 6.0, pitch: 10, fov: 54, up: -0.3}), 'school', SS);
-S(T_ICE - 0.1, drone([st(T_ICE - 0.1, [ICE_X[0] + 1.5, 0.6, FRONT_Z], -0.35, 18, 6.0, {fov: 54, drift: 5})]), 'school', SS);
-S(T_SLID - 0.05, run('school', 'leoRace', {yaw: -0.9, dist: 4.4, pitch: 12, fov: 50, up: -0.8}), 'school', SS);
+S(N06 - 0.05, run('school', 'leoRace', {yaw: PI + 0.55, dist: 6.0, pitch: 10, fov: 54, up: -0.3}), 'school', SS);
+S(T_ICE - 0.1, drone([st(T_ICE - 0.1, [ICE_X[0] + 1.5, 0.6, FRONT_Z], PI + 0.35, 18, 6.0, {fov: 54, drift: 5})]), 'school', SS);
+S(T_SLID - 0.05, run('school', 'leoRace', {yaw: PI + 0.9, dist: 4.4, pitch: 12, fov: 50, up: -0.8}), 'school', SS);
 S(T_FIRST - 0.2, drone([st(T_FIRST - 0.2, [FINISH_X, 1.0, FRONT_Z], -PI / 2 - 0.9, 8, 6.0, {fov: 54, creep: 0.4})]), 'school', SS);
 // n07: nobody cheered (the silent crowd); Coach Dan, the medal: ORBIT 360
 S(N07 - 0.05, drone([st(N07 - 0.05, [-3, 1.4, 27.2], PI + 0.2, 6, 8.5, {fov: 52, creep: 0.6})]), 'school', SS);
-S(T_COACH - 0.05, ring(mid('school', 'coach', 'leoRace'), T_COACH - 0.05, N08 - T_COACH, {yaw0: -0.9, dist: 4.2, pitch: 10, fov: 50}), 'school', SS);
+S(T_COACH - 0.05, ring(mid('school', 'coach', 'leoRace'), T_COACH - 0.05, N08 - T_COACH, {yaw0: PI - 0.9, dist: 3.8, pitch: 12, fov: 50}), 'school', SS);
 // n08: that night: the card on the pillow; red writing; IShowSpeed (on a roof outside)
-S(N08 - 0.05, drone([st(N08 - 0.05, [-0.4, 1.1, -1.0], 0.55, 10, 4.8, {fov: 56, drift: -4})]), 'leoroom', SLR);
+S(N08 - 0.05, drone([st(N08 - 0.05, [-0.4, 1.1, -1.0], -0.2, 10, 4.2, {fov: 56, drift: -4})]), 'leoroom', SLR);
 S(T_RED - 0.4, onA('leoroom', 'leoCard', T_RED, {dist: 2.6, off: 0.35, pitch: 18, up: -0.5, fov: 44, push: -0.12}), 'leoroom', SLR);
 S(T_ISP1 - 0.05, drone([st(T_ISP1 - 0.05, [LEO_HOUSE_X, RIDGE_Y + 1.4, 3.2], -PI / 2 + 0.25, -14, 11, {fov: 46, creep: 1.2})]), 'town', ST);
 // n09: four days; nobody would talk; so he went looking himself
@@ -853,7 +855,7 @@ S(T_UNDER - 0.05, drone([st(T_UNDER - 0.05, [CABINET_X + 0.25, 1.75, -HALL.d / 2
 S(T_ISP2 - 0.05, SH(drone([st(T_ISP2 - 0.05, [CABINET_X + 0.25, 1.95, -HALL.d / 2 + 0.45], 0.0, 0, 2.3, {fov: 40, creep: 0.4})]), 0.01, T_ISP2, T_ISP2 + 0.4), 'hall', SHL);
 // n14: Leo got it; long ago (flashback: little IShowSpeed wins); he can't stand anyone faster
 S(N14 - 0.05, onA('hall', 'leo', N14, {yaw: PI - 0.75, dist: 3.0, pitch: 4, up: -0.25, fov: 44, push: -0.15}), 'hall', SHL);
-S(T_LONG - 0.05, drone([st(T_LONG - 0.05, [FINISH_X - 1, 1.0, FRONT_Z], -0.55, 8, 6.5, {fov: 52, drift: 6})]), 'school', SS);
+S(T_LONG - 0.05, drone([st(T_LONG - 0.05, [FINISH_X - 1, 1.0, FRONT_Z], PI - 0.55, 8, 6.5, {fov: 52, drift: 6})]), 'school', SS);
 S(T_CANT - 0.05, onA('hall', 'leo', T_CANT + 0.3, {dist: 3.4, off: 0.2, pitch: 6, up: -0.3, fov: 46, push: -0.15}), 'hall', SHL);
 // n15: footprints outside the school (night); long and thin; he follows them out of town, the woods, the old rink
 S(N15 - 0.05, drone([st(N15 - 0.05, [1.5, 1.0, -6.5], 0.3, 18, 8.0, {fov: 54, drift: 4})]), 'school', SS);
@@ -909,11 +911,11 @@ S(T_SNOW - 0.05, drone([st(T_SNOW - 0.05, [LEO_HOUSE_X - 2, 5, -20], -PI / 2 - 0
 S(N24 - 0.05, drone([st(N24 - 0.05, [0.4, 1.2, RINK.b + 6], 0.0, 8, 8.0, {fov: 54, creep: -0.8})]), 'rink', SR);
 S(T_HOME - 0.05, ring(mid('town', 'jakeHome', 'mumHome', -0.5), T_HOME - 0.05, N25 - T_HOME, {yaw0: 0.3, dist: 4.2, pitch: 12, fov: 54}), 'town', ST);
 // n25: the race still happens; nobody tries to win
-S(N25 - 0.05, drone([st(N25 - 0.05, [START_X + 1, 1.0, FRONT_Z], -PI / 2 + 0.7, 12, 8.0, {fov: 54, drift: 5})]), 'school', SS);
-S(T_NOW - 0.05, run('school', 'fr0', {yaw: -0.6, dist: 4.6, pitch: 8, fov: 50, up: -0.4}), 'school', SS);
+S(N25 - 0.05, drone([st(N25 - 0.05, [START_X + 1, 1.0, FRONT_Z], -PI / 2 - 0.7, 12, 8.0, {fov: 54, drift: 5})]), 'school', SS);
+S(T_NOW - 0.05, run('school', 'fr0', {yaw: PI + 0.6, dist: 4.6, pitch: 8, fov: 50, up: -0.4}), 'school', SS);
 // n26: they let the tall one in the Santa hat finish first
-S(N26 - 0.05, run('school', 'spdFin', {yaw: -0.5, dist: 9, pitch: 6, fov: 54, up: -1.2}), 'school', SS);
-S(T_FINISH + 0.6, drone([st(T_FINISH + 0.6, [FINISH_X + 4, 2.2, LANE(2)], -0.25, 4, 8.5, {fov: 54, drift: 4})]), 'school', SS);
+S(N26 - 0.05, run('school', 'spdFin', {yaw: PI + 0.5, dist: 9, pitch: 6, fov: 54, up: -1.2}), 'school', SS);
+S(T_FINISH + 0.6, drone([st(T_FINISH + 0.6, [FINISH_X + 4, 2.2, LANE(2)], PI - 0.25, 4, 8.5, {fov: 54, drift: 4})]), 'school', SS);
 
 SHOTS.sort((a, b) => (a.at as number) - (b.at as number));
 void [CROUCH, hd, MODEL, TV_P, DESK_POS];
