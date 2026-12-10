@@ -235,7 +235,10 @@ export const TowerOutside: React.FC<{hours: number; swing: number; night: number
 			<B p={[0, BELFRY_Y + 21.5, 0]} s={[0.8, 0.1, 0.1]} m={std('#c8a040', 0.4, 0.8)} />
 			{/* the bell inside the belfry */}
 			<Bell p={[0, BELFRY_Y + 3.3, 0]} swing={swing} scale={1.4} post={3.0 / 1.4} />
-			{night > 0.5 && <pointLight position={[0, BELFRY_Y + 3, 0]} color="#ffb070" intensity={2} distance={9} />}
+			{night > 0.5 && <pointLight position={[0, BELFRY_Y + 3, 0]} color="#ffb070" intensity={6} distance={16} />}
+			{night > 0.5 && <pointLight position={[6, BELFRY_Y + 6, 8]} color="#a8bcff" intensity={8} distance={30} decay={1.2} />}
+			{night > 0.5 && <pointLight position={[0, 4.2, TW / 2 + 1.6]} color="#ffc080" intensity={6} distance={12} decay={1.3} />}
+			<mesh position={[0, 4.2, TW / 2 + 0.25]}><sphereGeometry args={[0.16, 12, 8]} /><meshBasicMaterial color="#ffd9a0" /></mesh>
 			{/* the tower door */}
 			<G id="large_castle_door" p={[0, 0, TW / 2 + 0.02]} yaw={0} />
 			<B p={[0, 4.2, TW / 2 + 0.15]} s={[3.6, 0.4, 0.4]} m={stoneS} />
@@ -1026,6 +1029,8 @@ export const TowerInside: React.FC<{t: number; swing: number; clap: number; clap
 			<pointLight position={[0, roof - 1.6, 0]} color="#ffb870" intensity={2.2} distance={14} decay={1.4} />
 			<pointLight position={[0, 3.2, 0]} color="#9aa8e0" intensity={5} distance={12} decay={1.3} />
 			<pointLight position={[2.5, TI.top + 3.5, 2.5]} color="#9ab4ff" intensity={6} distance={10} decay={1.3} />
+			<pointLight position={[-3.3, 10.6, 3.3]} color="#ffc890" intensity={9} distance={7} decay={1.4} />
+			<pointLight position={[-2.6, TI.top + 2.4, 2.6]} color="#ffc890" intensity={3} distance={7} decay={1.4} />
 			<pointLight position={[-2.5, TI.top + 2.2, -2]} color="#ffc890" intensity={2.5} distance={8} decay={1.4} />
 			<pointLight position={[-2, 2.2, 3]} color="#ffcf9a" intensity={3} distance={9} decay={1.4} />
 			{/* cobwebs in corners */}

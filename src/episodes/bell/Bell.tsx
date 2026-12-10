@@ -785,7 +785,7 @@ const TOWER_TOP: V3 = [TOWER[0], 26, TOWER[2]];
 // ================================================================ SHOTS
 // ---- n01: the town at midnight: fly down from the sky past the tower; the bell rings; people freeze; something in the fog
 S(0, drone([st(0, [0, 18, -50], 0.15, 32, 70, {fov: 54}), st(T_BELL1 - 0.1, [0, BELFRY_TOP(), TOWER[2]], 0.35, 12, 22, {fov: 50})]), 'town', STW);
-S(T_BELL1 + 0.15, ring(() => [0, 29, TOWER[2]], T_BELL1 + 0.15, T_STAND - T_BELL1 + 0.3, {yaw0: 0.6, dist: 12, pitch: 8, fov: 52, turns: 0.35}), 'town', STW);
+S(T_BELL1 + 0.15, ring(() => [0, 23, TOWER[2]], T_BELL1 + 0.15, T_STAND - T_BELL1 + 0.3, {yaw0: 0.6, dist: 19, pitch: 3, fov: 54, turns: 0.35}), 'town', STW);
 S(T_STAND - 0.1, drone([st(T_STAND - 0.1, [5.0, 1.1, 0.8], -1.15, 6, 5.0, {fov: 54, creep: 0.6})]), 'town', STW);
 S(T_IFMOVE - 0.2, drone([st(T_IFMOVE - 0.2, [0.3, 2.4, -34], 0.05, 4, 14, {fov: 44, creep: 1.8})]), 'town', STW);
 // ---- n02: Sunday: the Mayor at the podium, the town listening
@@ -799,7 +799,7 @@ S(N03 - 0.05, (t) => {
 }, 'town', STW);
 S(T_THEN3 - 0.05, drone([st(T_THEN3 - 0.05, [0, BELFRY_TOP(), TOWER[2]], 0.0, -4, 40, {fov: 30, creep: 1.5})]), 'town', STW);
 // ---- n04: we froze. Tobi on one leg: 360 orbit round the two frozen kids
-S(N04 - 0.05, ring((t) => L3(hd('town', 'leo', t, -0.6), hd('town', 'tobi', t, -0.6), 0.5), N04 - 0.05, T_IDIDNT - N04 + 0.05, {yaw0: PI + 0.3, dist: 4.4, pitch: 10, fov: 50}), 'town', STW);
+S(N04 - 0.05, (t) => drone([st(N04 - 0.05, L3(hd('town', 'leo', t, -0.6), hd('town', 'tobi', t, -0.6), 0.5), PI / 2 + 1.5, 12, 4.4, {fov: 50, drift: 25})])(t), 'town', STW);
 S(T_IDIDNT, onA('town', 'tobi', T_IDIDNT, {yaw: PI - 0.4, dist: 3.4, pitch: 2, up: -0.5, fov: 48}), 'town', STW);
 // ---- n05: footsteps; something tall walking down the street; checking every person
 S(N05 - 0.05, drone([st(N05 - 0.05, [0.2, 0.3, -18], 0.25, 2, 6.5, {fov: 46, creep: 0.4})]), 'town', STW);
@@ -861,14 +861,14 @@ S(T02 - 0.05, onTwo('school', 'tobi', 'leo', T02, {dist: 3.4, pitch: 5, fov: 50}
 S(T02 + 1.25, drone([st(T02 + 1.25, [0.6, 1.2, -7.3], -PI / 2 - 0.3, 8, 4.6, {fov: 54, drift: -3})]), 'school', SSC);
 // ---- n12: 11:50, sneaking into the tower (clock, then the three at the door)
 S(N12 - 0.05, drone([st(N12 - 0.05, [0, 21, TOWER[2] + 5], 0.05, -4, 10, {fov: 46, creep: 0.4})]), 'town', STW);
-S(N12 + 0.9, (t) => drone([st(t, L3(hd('town', 'leoSn', t, -0.4), hd('town', 'zaraSn', t, -0.4), 0.5), PI - 0.6, 8, 4.4, {fov: 54})])(t), 'town', STW);
+S(N12 + 0.9, (t) => drone([st(t, L3(hd('town', 'leoSn', t, -0.4), hd('town', 'zaraSn', t, -0.4), 0.5), 0.5, 16, 5.0, {fov: 54})])(t), 'town', STW);
 // ---- n13: dozens of people frozen like statues: 360 orbit over the dusty crowd; Brick
 S(N13 - 0.05, drone([st(N13 - 0.05, [0.2, 1.4, 2.8], PI + 0.1, 6, 3.6, {fov: 54, creep: 0.4})]), 'tower', STO);
 S(T_DOZENS - 0.05, ring(() => [0, 1.1, -0.8], T_DOZENS - 0.05, T_THEREBRICK - T_DOZENS + 0.05, {yaw0: 0.2, dist: 3.4, pitch: 24, fov: 58}), 'tower', STO);
-S(T_THEREBRICK - 0.05, drone([st(T_THEREBRICK - 0.05, [BRICK_T[0], 1.35, BRICK_T[2]], PI + 0.3, 2, 2.3, {fov: 44, creep: 0.25})]), 'tower', STO);
+S(T_THEREBRICK - 0.05, drone([st(T_THEREBRICK - 0.05, [BRICK_T[0], 1.2, BRICK_T[2]], PI + 0.3, 48, 3.4, {fov: 48, creep: 0.25})]), 'tower', STO);
 // ---- t03 + z02
 S(T03 - 0.05, drone([st(T03 - 0.05, [BRICK_T[0], 1.2, BRICK_T[2]], PI + 0.3, 30, 3.8, {fov: 54, creep: 0.3})]), 'tower', STO);
-S(Z02 - 0.1, onA('tower', 'zara', Z02, {off: 0.2, dist: 2.4, pitch: 3, up: -0.3, fov: 46}), 'tower', STO);
+S(Z02 - 0.1, onA('tower', 'zara', Z02, {off: 0.2, dist: 2.8, pitch: 24, up: -0.3, fov: 48}), 'tower', STO);
 // ---- n14: climbing (chase up the first flight, cut to the top); the bell was huge; the clapper
 S(N14 - 0.05, (t) => drone([st(t, hd('tower', 'zara', t, -0.4), 2.5, 16, 4.0, {fov: 56})])(t), 'tower', STO);
 S(T_CUTUP, drone([st(T_CUTUP, [1.5, TOP + 1.2, 3.2], -0.5, 14, 4.6, {fov: 56, creep: 0.4})]), 'tower', STO);
@@ -888,7 +888,7 @@ S(T_COULDNT - 0.05, drone([st(T_COULDNT - 0.05, [0.2, TOP + 1.6, 2.6], PI * 0.75
 S(N17 - 0.05, onA('tower', 'tobi', N17, {off: 0.35, dist: 2.6, pitch: 4, up: -0.3, fov: 46, push: -0.1}), 'tower', STO);
 S(N17 + 1.3, onTwo('tower', 'tobi', 'leo', N17 + 1.3, {dist: 3.6, pitch: 8, fov: 52}), 'tower', STO);
 // ---- n18: he threw his phone down the stairs; it plays the loudest song
-S(N18 - 0.05, drone([st(N18 - 0.05, [-2.6, TOP + 1.0, 2.9], PI / 2 + 0.7, 6, 3.6, {fov: 52, creep: 0.3})]), 'tower', STO);
+S(N18 - 0.05, (t) => ({pos: [-0.4 + 0.05 * (t - N18), TOP + 2.3, 4.4], look: [-2.6, TOP + 1.0, 2.9], fov: 58}), 'tower', STO);
 S(T_THREW + 0.25, drone([st(T_THREW + 0.25, [-3.85, 9.1, 3.95], 0.6, 38, 3.0, {fov: 50, creep: 0.4})]), 'tower', STO);
 S(T04 - 0.05, onA('tower', 'tobi', T04, {off: -0.2, dist: 2.2, pitch: 2, up: -0.2, fov: 42}), 'tower', STO);
 // ---- n19: the Keeper went after the sound (rushing down); a few seconds
@@ -921,11 +921,11 @@ S(S01 - 0.1, onTwo('tower', 'samuel', 'leo', S01, {dist: 3.4, pitch: 6, fov: 50}
 // ---- n27: downstairs everyone wakes (dust falls away, stretching)
 S(N27 - 0.05, drone([st(N27 - 0.05, [0, 1.3, -0.6], PI + 0.25, 14, 5.6, {fov: 58, creep: 0.6})]), 'tower', STO);
 // ---- b01 + t05: Brick: whose terrible song is that? 360 orbit round Brick and the kids
-S(B01 - 0.05, ring(() => [BRICK_T[0] - 0.2, 1.2, BRICK_T[2] + 0.6], B01 - 0.05, T05 - B01 + 0.05, {yaw0: PI - 0.2, dist: 3.0, pitch: 12, fov: 54}), 'tower', STO);
+S(B01 - 0.05, ring(() => [BRICK_T[0] - 0.2, 1.2, BRICK_T[2] + 0.6], B01 - 0.05, T05 - B01 + 0.05, {yaw0: PI - 0.2, dist: 3.6, pitch: 32, fov: 54}), 'tower', STO);
 S(T05 - 0.05, onA('tower', 'tobiDn', T05, {off: 0.2, dist: 2.4, pitch: 3, up: -0.3, fov: 44}), 'tower', STO);
 // ---- n28: the Mayor came running; saw Samuel; knees; held him (orbit 360 round them); 30 years; hiding the truth
 S(N28 - 0.05, (t) => drone([st(t, hd('town', 'mayorRun', t, -0.4), PI - 0.5, 8, 5.4, {fov: 54})])(t), 'town', STW);
-S(T_SAW - 0.05, onA('town', 'samOut', T_SAW, {yaw: PI + 0.3, dist: 3.0, pitch: 4, up: -0.3, fov: 46}), 'town', STW);
+S(T_SAW - 0.05, onA('town', 'samOut', T_SAW, {yaw: 0.3, dist: 3.0, pitch: 4, up: -0.3, fov: 46}), 'town', STW);
 S(T_KNEES - 0.05, ring(() => [MAYOR_HUG[0], 1.0, (MAYOR_HUG[2] + SAM_OUT[2]) / 2], T_KNEES - 0.05, T_HIDING - T_KNEES + 0.05, {yaw0: PI / 2, dist: 4.2, pitch: 10, fov: 52}), 'town', STW);
 S(T_HIDING - 0.05, drone([st(T_HIDING - 0.05, [0.5, 1.4, TOWER_DOOR[2] + 3], 0.25, 10, 9.0, {fov: 54, creep: 0.8})]), 'town', STW);
 // ---- n29: Kai standing in the dark, smiling
