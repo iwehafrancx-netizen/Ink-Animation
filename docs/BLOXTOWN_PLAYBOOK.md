@@ -253,3 +253,8 @@ place must grab attention (a class full of kids, a bedroom at night).
 - Monsters/creatures look like REAL monsters (realistic, detailed, creature-film style, real size from the script),
   NOT Roblox blocks. Humans stay Roblox avatars.
 - When the user says "go": build everything straight through and send it. Ask NO more questions after "go".
+
+## 14. REALISTIC 3D MODELS ALWAYS (user order, Dec 10 2026)
+- From now on every object in every video is the correct realistic 3D model of that thing: a couch is a real couch
+  model, a bell is a real bell, a clock is a real clock (Poly Haven / Creator Store / real models), never a stand-in box.
+- People keep the Roblox touch (R6 avatars); everything else (sets, props, monsters) should feel realistic and original.
