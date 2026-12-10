@@ -1,0 +1,239 @@
+{
+ "title": "The Snowman Moves Closer To Your Door",
+ "voice": "am_adam+am_puck",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, every snowman you build moves one step closer to your door by morning.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n02",
+   "text": "You see, it only moves when nobody is looking. And when it reaches your door, it knocks. Three times.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n03",
+   "text": "And the kid who opens the door is never seen again.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n04",
+   "text": "That's why the park at the end of town is full of snowmen. Seven of them. One for every kid who opened the door.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n05",
+   "text": "So in this town, nobody builds snowmen. Not ever.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n06",
+   "text": "Leo never built one either. But on the first day of the holidays, he looked out of his bedroom window, and there was a snowman in his garden. Coal eyes. A long grin. And a red scarf.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l01",
+   "text": "Mum! Did you build a snowman?",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "m01",
+   "text": "A snowman? Leo, nobody in this town builds snowmen.",
+   "voice": "af_heart",
+   "speed": 0.95,
+   "pause": 0.22,
+   "speaker": "M"
+  },
+  {
+   "id": "n07",
+   "text": "The next morning, it was one step closer. The morning after that, two. Leo counted. Ten more steps, and it would be at his door.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n08",
+   "text": "So Leo went looking for answers. First, the park.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n09",
+   "text": "Every snowman there was wearing something. A bobble hat. A pair of glasses. A football scarf. Things that belonged to the missing kids.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n10",
+   "text": "And every one of them was facing the same way. Towards the bakery.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n11",
+   "text": "The baker, Mister Holt, had lived in this town longer than anyone.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "l02",
+   "text": "Why are the snowmen all looking at your shop?",
+   "voice": "af_sky",
+   "speed": 1.0,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "b01",
+   "text": "Because it's the one place they can't come in. It's too warm in here.",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pause": 0.22,
+   "speaker": "B"
+  },
+  {
+   "id": "n12",
+   "text": "Then Leo saw an old photo on the bakery wall. A boy in a red scarf, next to a snowman, forty years ago. Under it, it said, Tommy Holt.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "b02",
+   "text": "My little brother. He built the very first one.",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pause": 0.22,
+   "speaker": "B"
+  },
+  {
+   "id": "n13",
+   "text": "And Leo got it. The snowman wasn't coming for him. It was coming for the door. Any door that stood in front of it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n14",
+   "text": "Two nights later, the snowman was one step from Leo's house. So Leo and his mum took the front door off its hinges.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n15",
+   "text": "They carried it through the snow, all the way to the bakery, and stood it up inside, right next to the big ovens.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n16",
+   "text": "At midnight, the snowman came. Step. Step. Step. Down the street, past the park, and in through the bakery door.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n17",
+   "text": "It was taller than Mister Holt, thin as a lamp post, with a grin that went from ear to ear.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n18",
+   "text": "It raised its stick hand to knock. Once. Twice.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n19",
+   "text": "And then, it started to melt.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n20",
+   "text": "Its head slid off. Its arms dropped. And inside the snow, curled up and shivering, was a boy in a red scarf.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "b03",
+   "text": "Tommy?",
+   "voice": "bm_george",
+   "speed": 0.9,
+   "pause": 0.22,
+   "speaker": "B"
+  },
+  {
+   "id": "n21",
+   "text": "At that same moment, in the park, seven snowmen fell apart. Seven kids stood up in the snow, and ran home.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n22",
+   "text": "Now every winter, the whole town builds its snowmen right outside the bakery. They never get very far.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n23",
+   "text": "But this morning, Leo looked out of his window, and there was a new snowman in the garden. It was wearing his mum's hat.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  }
+ ]
+}

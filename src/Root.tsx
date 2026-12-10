@@ -37,6 +37,7 @@ import {PartyShort, PARTY_FPS, PARTY_FRAMES} from './episodes/party/Party';
 import {SantaShort, SANTA_FPS, SANTA_FRAMES} from './episodes/santa/Santa';
 import {RaceShort, RACE_FPS, RACE_FRAMES} from './episodes/race/Race';
 import {CenatShort, CENAT_FPS, CENAT_FRAMES} from './episodes/cenat/Cenat';
+import {SnowShort, SNOW_FPS, SNOW_FRAMES} from './episodes/snow/Snow';
 import {Days7, D7_FPS, D7_FRAMES} from './episodes/days7/Days7';
 import {ScModelTest, SC_TEST_FRAMES} from './episodes/scarecrow/ModelTest';
 import {Scarecrow, SC_FPS, SC_FRAMES} from './episodes/scarecrow/Scarecrow';
@@ -87,6 +88,7 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="SantaShort" component={SantaShort} durationInFrames={SANTA_FRAMES} fps={SANTA_FPS} width={1080} height={1920} />
 			<Composition id="Race" component={RaceShort} durationInFrames={RACE_FRAMES} fps={RACE_FPS} width={1080} height={1920} />
 			<Composition id="Cenat" component={CenatShort} durationInFrames={CENAT_FRAMES} fps={CENAT_FPS} width={1080} height={1920} />
+			<Composition id="Snow" component={SnowShort} durationInFrames={SNOW_FRAMES} fps={SNOW_FPS} width={1080} height={1920} />
 		<Composition id="RbTest" component={RbTest} durationInFrames={RBTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="RbTest2" component={RbTest2} durationInFrames={RBTEST2_FRAMES} fps={30} width={1080} height={1920} />
 	<Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1080} height={1920} />

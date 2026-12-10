@@ -310,7 +310,7 @@ const SnowMound: React.FC<{p: V3; s: V3}> = ({p, s}) => (
 );
 const ST = 0.3;
 /** the whole street */
-export const WinterStreet: React.FC<{t: number; night: number; leoDoor?: number; haleDoor?: number; noYardFence?: boolean; children?: React.ReactNode}> = ({t, night, leoDoor = 0, haleDoor = 0, noYardFence, children}) => (
+export const WinterStreet: React.FC<{t: number; night: number; leoDoor?: number; haleDoor?: number; noYardFence?: boolean; noSnowman?: boolean; children?: React.ReactNode}> = ({t, night, leoDoor = 0, haleDoor = 0, noYardFence, noSnowman, children}) => (
 	<group>
 		{/* snow ground, road, sidewalks */}
 		<mesh rotation={[-PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow material={tm('snowg', snowTex([24, 24]), 0.95)}>
@@ -355,7 +355,7 @@ export const WinterStreet: React.FC<{t: number; night: number; leoDoor?: number;
 		)}
 		<RbModel id={MODEL.mailbox} pos={[5.9, 0, -3.7]} yaw={-PI / 2} />
 		<RbModel id={MODEL.mailbox} pos={[-5.9, 0, -4.2]} yaw={PI / 2} />
-		<RbModel id={MODEL.snowman} pos={[7.8, 0, -4.2]} yaw={-PI / 2 - 0.5} scale={ST * 0.75} />
+		{!noSnowman && <RbModel id={MODEL.snowman} pos={[7.8, 0, -4.2]} yaw={-PI / 2 - 0.5} scale={ST * 0.75} />}
 		<RbModel id={MODEL.bench} pos={[-5.4, 0.12, 13]} yaw={PI / 2} />
 		<RbModel id={MODEL.trash} pos={[-5.3, 0.12, 16]} />
 		<RbModel id={MODEL.bush} pos={[8.2, 0, 4.0]} scale={ST * 0.6} />

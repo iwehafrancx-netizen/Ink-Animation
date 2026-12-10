@@ -1,0 +1,2662 @@
+{
+ "duration": 151.035,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, every snowman you build moves one step closer to your door by morning.",
+   "start": 0.25,
+   "end": 4.976,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.25,
+     "end": 0.389
+    },
+    {
+     "text": "this",
+     "start": 0.399,
+     "end": 0.577
+    },
+    {
+     "text": "town,",
+     "start": 0.588,
+     "end": 1.052
+    },
+    {
+     "text": "every",
+     "start": 1.191,
+     "end": 1.438
+    },
+    {
+     "text": "snowman",
+     "start": 1.448,
+     "end": 1.953
+    },
+    {
+     "text": "you",
+     "start": 1.963,
+     "end": 2.072
+    },
+    {
+     "text": "build",
+     "start": 2.083,
+     "end": 2.428
+    },
+    {
+     "text": "moves",
+     "start": 2.439,
+     "end": 2.785
+    },
+    {
+     "text": "one",
+     "start": 2.795,
+     "end": 3.052
+    },
+    {
+     "text": "step",
+     "start": 3.063,
+     "end": 3.35
+    },
+    {
+     "text": "closer",
+     "start": 3.361,
+     "end": 3.696
+    },
+    {
+     "text": "to",
+     "start": 3.706,
+     "end": 3.805
+    },
+    {
+     "text": "your",
+     "start": 3.816,
+     "end": 3.904
+    },
+    {
+     "text": "door",
+     "start": 3.914,
+     "end": 4.211
+    },
+    {
+     "text": "by",
+     "start": 4.221,
+     "end": 4.41
+    },
+    {
+     "text": "morning.",
+     "start": 4.419,
+     "end": 4.885
+    }
+   ]
+  },
+  {
+   "id": "n02",
+   "text": "You see, it only moves when nobody is looking. And when it reaches your door, it knocks. Three times.",
+   "start": 5.196,
+   "end": 11.116,
+   "words": [
+    {
+     "text": "You",
+     "start": 5.22,
+     "end": 5.339
+    },
+    {
+     "text": "see,",
+     "start": 5.35,
+     "end": 5.667
+    },
+    {
+     "text": "it",
+     "start": 5.677,
+     "end": 5.767
+    },
+    {
+     "text": "only",
+     "start": 5.777,
+     "end": 6.026
+    },
+    {
+     "text": "moves",
+     "start": 6.036,
+     "end": 6.523
+    },
+    {
+     "text": "when",
+     "start": 6.533,
+     "end": 6.692
+    },
+    {
+     "text": "nobody",
+     "start": 6.703,
+     "end": 7.16
+    },
+    {
+     "text": "is",
+     "start": 7.17,
+     "end": 7.31
+    },
+    {
+     "text": "looking.",
+     "start": 7.319,
+     "end": 7.727
+    },
+    {
+     "text": "And",
+     "start": 7.727,
+     "end": 8.135
+    },
+    {
+     "text": "when",
+     "start": 8.135,
+     "end": 8.236
+    },
+    {
+     "text": "it",
+     "start": 8.245,
+     "end": 8.304
+    },
+    {
+     "text": "reaches",
+     "start": 8.315,
+     "end": 8.704
+    },
+    {
+     "text": "your",
+     "start": 8.713,
+     "end": 8.811
+    },
+    {
+     "text": "door,",
+     "start": 8.822,
+     "end": 9.23
+    },
+    {
+     "text": "it",
+     "start": 9.24,
+     "end": 9.36
+    },
+    {
+     "text": "knocks.",
+     "start": 9.37,
+     "end": 9.957
+    },
+    {
+     "text": "Three",
+     "start": 10.066,
+     "end": 10.354
+    },
+    {
+     "text": "times.",
+     "start": 10.365,
+     "end": 11.053
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "text": "And the kid who opens the door is never seen again.",
+   "start": 11.336,
+   "end": 14.212,
+   "words": [
+    {
+     "text": "And",
+     "start": 11.359,
+     "end": 11.476
+    },
+    {
+     "text": "the",
+     "start": 11.487,
+     "end": 11.537
+    },
+    {
+     "text": "kid",
+     "start": 11.547,
+     "end": 11.803
+    },
+    {
+     "text": "who",
+     "start": 11.813,
+     "end": 11.961
+    },
+    {
+     "text": "opens",
+     "start": 11.97,
+     "end": 12.355
+    },
+    {
+     "text": "the",
+     "start": 12.366,
+     "end": 12.454
+    },
+    {
+     "text": "door",
+     "start": 12.463,
+     "end": 12.927
+    },
+    {
+     "text": "is",
+     "start": 12.986,
+     "end": 13.144
+    },
+    {
+     "text": "never",
+     "start": 13.153,
+     "end": 13.43
+    },
+    {
+     "text": "seen",
+     "start": 13.439,
+     "end": 13.716
+    },
+    {
+     "text": "again.",
+     "start": 13.725,
+     "end": 14.151
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "text": "That's why the park at the end of town is full of snowmen. Seven of them. One for every kid who opened the door.",
+   "start": 14.431,
+   "end": 20.961,
+   "words": [
+    {
+     "text": "That's",
+     "start": 14.453,
+     "end": 14.693
+    },
+    {
+     "text": "why",
+     "start": 14.702,
+     "end": 14.911
+    },
+    {
+     "text": "the",
+     "start": 14.921,
+     "end": 15.001
+    },
+    {
+     "text": "park",
+     "start": 15.011,
+     "end": 15.33
+    },
+    {
+     "text": "at",
+     "start": 15.34,
+     "end": 15.399
+    },
+    {
+     "text": "the",
+     "start": 15.409,
+     "end": 15.529
+    },
+    {
+     "text": "end",
+     "start": 15.539,
+     "end": 15.649
+    },
+    {
+     "text": "of",
+     "start": 15.659,
+     "end": 15.727
+    },
+    {
+     "text": "town",
+     "start": 15.738,
+     "end": 16.167
+    },
+    {
+     "text": "is",
+     "start": 16.177,
+     "end": 16.336
+    },
+    {
+     "text": "full",
+     "start": 16.346,
+     "end": 16.595
+    },
+    {
+     "text": "of",
+     "start": 16.605,
+     "end": 16.665
+    },
+    {
+     "text": "snowmen.",
+     "start": 16.665,
+     "end": 17.631
+    },
+    {
+     "text": "Seven",
+     "start": 17.631,
+     "end": 18.039
+    },
+    {
+     "text": "of",
+     "start": 18.049,
+     "end": 18.169
+    },
+    {
+     "text": "them.",
+     "start": 18.179,
+     "end": 18.457
+    },
+    {
+     "text": "One",
+     "start": 18.727,
+     "end": 19.006
+    },
+    {
+     "text": "for",
+     "start": 19.016,
+     "end": 19.205
+    },
+    {
+     "text": "every",
+     "start": 19.215,
+     "end": 19.504
+    },
+    {
+     "text": "kid",
+     "start": 19.514,
+     "end": 19.873
+    },
+    {
+     "text": "who",
+     "start": 19.884,
+     "end": 20.032
+    },
+    {
+     "text": "opened",
+     "start": 20.042,
+     "end": 20.411
+    },
+    {
+     "text": "the",
+     "start": 20.42,
+     "end": 20.471
+    },
+    {
+     "text": "door.",
+     "start": 20.48,
+     "end": 20.888
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "text": "So in this town, nobody builds snowmen. Not ever.",
+   "start": 21.181,
+   "end": 24.177,
+   "words": [
+    {
+     "text": "So",
+     "start": 21.202,
+     "end": 21.403
+    },
+    {
+     "text": "in",
+     "start": 21.414,
+     "end": 21.472
+    },
+    {
+     "text": "this",
+     "start": 21.482,
+     "end": 21.642
+    },
+    {
+     "text": "town,",
+     "start": 21.652,
+     "end": 22.012
+    },
+    {
+     "text": "nobody",
+     "start": 22.022,
+     "end": 22.431
+    },
+    {
+     "text": "builds",
+     "start": 22.442,
+     "end": 22.721
+    },
+    {
+     "text": "snowmen.",
+     "start": 22.721,
+     "end": 23.542
+    },
+    {
+     "text": "Not",
+     "start": 23.542,
+     "end": 23.772
+    },
+    {
+     "text": "ever.",
+     "start": 23.782,
+     "end": 24.112
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "text": "Leo never built one either. But on the first day of the holidays, he looked out of his bedroom window, and there was a snowman in his garden. Coal eyes. A long grin. And a red scarf.",
+   "start": 24.397,
+   "end": 35.317,
+   "words": [
+    {
+     "text": "Leo",
+     "start": 24.421,
+     "end": 24.74
+    },
+    {
+     "text": "never",
+     "start": 24.749,
+     "end": 25.068
+    },
+    {
+     "text": "built",
+     "start": 25.078,
+     "end": 25.346
+    },
+    {
+     "text": "one",
+     "start": 25.357,
+     "end": 25.564
+    },
+    {
+     "text": "either.",
+     "start": 25.575,
+     "end": 25.971
+    },
+    {
+     "text": "But",
+     "start": 26.35,
+     "end": 26.459
+    },
+    {
+     "text": "on",
+     "start": 26.469,
+     "end": 26.579
+    },
+    {
+     "text": "the",
+     "start": 26.589,
+     "end": 26.649
+    },
+    {
+     "text": "first",
+     "start": 26.659,
+     "end": 27.017
+    },
+    {
+     "text": "day",
+     "start": 27.026,
+     "end": 27.215
+    },
+    {
+     "text": "of",
+     "start": 27.226,
+     "end": 27.295
+    },
+    {
+     "text": "the",
+     "start": 27.305,
+     "end": 27.364
+    },
+    {
+     "text": "holidays,",
+     "start": 27.374,
+     "end": 28.001
+    },
+    {
+     "text": "he",
+     "start": 28.011,
+     "end": 28.129
+    },
+    {
+     "text": "looked",
+     "start": 28.14,
+     "end": 28.378
+    },
+    {
+     "text": "out",
+     "start": 28.388,
+     "end": 28.499
+    },
+    {
+     "text": "of",
+     "start": 28.508,
+     "end": 28.558
+    },
+    {
+     "text": "his",
+     "start": 28.568,
+     "end": 28.707
+    },
+    {
+     "text": "bedroom",
+     "start": 28.717,
+     "end": 29.224
+    },
+    {
+     "text": "window,",
+     "start": 29.234,
+     "end": 29.691
+    },
+    {
+     "text": "and",
+     "start": 29.701,
+     "end": 29.812
+    },
+    {
+     "text": "there",
+     "start": 29.821,
+     "end": 29.9
+    },
+    {
+     "text": "was",
+     "start": 29.909,
+     "end": 30.069
+    },
+    {
+     "text": "a",
+     "start": 30.079,
+     "end": 30.129
+    },
+    {
+     "text": "snowman",
+     "start": 30.118,
+     "end": 30.706
+    },
+    {
+     "text": "in",
+     "start": 30.715,
+     "end": 30.805
+    },
+    {
+     "text": "his",
+     "start": 30.815,
+     "end": 30.944
+    },
+    {
+     "text": "garden.",
+     "start": 30.954,
+     "end": 31.481
+    },
+    {
+     "text": "Coal",
+     "start": 31.481,
+     "end": 32.237
+    },
+    {
+     "text": "eyes.",
+     "start": 32.237,
+     "end": 32.834
+    },
+    {
+     "text": "A",
+     "start": 32.834,
+     "end": 33.091
+    },
+    {
+     "text": "long",
+     "start": 33.091,
+     "end": 33.569
+    },
+    {
+     "text": "grin.",
+     "start": 33.569,
+     "end": 34.116
+    },
+    {
+     "text": "And",
+     "start": 34.116,
+     "end": 34.236
+    },
+    {
+     "text": "a",
+     "start": 34.245,
+     "end": 34.295
+    },
+    {
+     "text": "red",
+     "start": 34.274,
+     "end": 34.593
+    },
+    {
+     "text": "scarf.",
+     "start": 34.603,
+     "end": 35.23
+    }
+   ]
+  },
+  {
+   "id": "l01",
+   "text": "Mum! Did you build a snowman?",
+   "start": 35.537,
+   "end": 37.278,
+   "words": [
+    {
+     "text": "Mum!",
+     "start": 35.563,
+     "end": 36.176
+    },
+    {
+     "text": "Did",
+     "start": 36.176,
+     "end": 36.348
+    },
+    {
+     "text": "you",
+     "start": 36.357,
+     "end": 36.442
+    },
+    {
+     "text": "build",
+     "start": 36.451,
+     "end": 36.647
+    },
+    {
+     "text": "a",
+     "start": 36.656,
+     "end": 36.706
+    },
+    {
+     "text": "snowman?",
+     "start": 36.689,
+     "end": 37.211
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "text": "A snowman? Leo, nobody in this town builds snowmen.",
+   "start": 37.498,
+   "end": 40.854,
+   "words": [
+    {
+     "text": "A",
+     "start": 37.518,
+     "end": 37.567
+    },
+    {
+     "text": "snowman?",
+     "start": 37.554,
+     "end": 38.112
+    },
+    {
+     "text": "Leo,",
+     "start": 38.112,
+     "end": 38.841
+    },
+    {
+     "text": "nobody",
+     "start": 38.841,
+     "end": 39.279
+    },
+    {
+     "text": "in",
+     "start": 39.289,
+     "end": 39.354
+    },
+    {
+     "text": "this",
+     "start": 39.361,
+     "end": 39.489
+    },
+    {
+     "text": "town",
+     "start": 39.498,
+     "end": 39.8
+    },
+    {
+     "text": "builds",
+     "start": 39.8,
+     "end": 40.283
+    },
+    {
+     "text": "snowmen.",
+     "start": 40.283,
+     "end": 40.765
+    }
+   ]
+  },
+  {
+   "id": "n07",
+   "text": "The next morning, it was one step closer. The morning after that, two. Leo counted. Ten more steps, and it would be at his door.",
+   "start": 41.074,
+   "end": 48.555,
+   "words": [
+    {
+     "text": "The",
+     "start": 41.098,
+     "end": 41.167
+    },
+    {
+     "text": "next",
+     "start": 41.178,
+     "end": 41.477
+    },
+    {
+     "text": "morning,",
+     "start": 41.486,
+     "end": 41.865
+    },
+    {
+     "text": "it",
+     "start": 41.876,
+     "end": 41.934
+    },
+    {
+     "text": "was",
+     "start": 41.945,
+     "end": 42.084
+    },
+    {
+     "text": "one",
+     "start": 42.094,
+     "end": 42.333
+    },
+    {
+     "text": "step",
+     "start": 42.344,
+     "end": 42.641
+    },
+    {
+     "text": "closer.",
+     "start": 42.65,
+     "end": 43.199
+    },
+    {
+     "text": "The",
+     "start": 43.597,
+     "end": 43.686
+    },
+    {
+     "text": "morning",
+     "start": 43.697,
+     "end": 44.075
+    },
+    {
+     "text": "after",
+     "start": 44.086,
+     "end": 44.344
+    },
+    {
+     "text": "that,",
+     "start": 44.353,
+     "end": 44.673
+    },
+    {
+     "text": "two.",
+     "start": 44.673,
+     "end": 45.341
+    },
+    {
+     "text": "Leo",
+     "start": 45.341,
+     "end": 45.639
+    },
+    {
+     "text": "counted.",
+     "start": 45.65,
+     "end": 46.167
+    },
+    {
+     "text": "Ten",
+     "start": 46.336,
+     "end": 46.575
+    },
+    {
+     "text": "more",
+     "start": 46.586,
+     "end": 46.804
+    },
+    {
+     "text": "steps,",
+     "start": 46.814,
+     "end": 47.302
+    },
+    {
+     "text": "and",
+     "start": 47.312,
+     "end": 47.421
+    },
+    {
+     "text": "it",
+     "start": 47.432,
+     "end": 47.483
+    },
+    {
+     "text": "would",
+     "start": 47.492,
+     "end": 47.611
+    },
+    {
+     "text": "be",
+     "start": 47.622,
+     "end": 47.801
+    },
+    {
+     "text": "at",
+     "start": 47.81,
+     "end": 47.87
+    },
+    {
+     "text": "his",
+     "start": 47.88,
+     "end": 48.03
+    },
+    {
+     "text": "door.",
+     "start": 48.04,
+     "end": 48.477
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "text": "So Leo went looking for answers. First, the park.",
+   "start": 48.775,
+   "end": 51.553,
+   "words": [
+    {
+     "text": "So",
+     "start": 48.795,
+     "end": 48.953
+    },
+    {
+     "text": "Leo",
+     "start": 48.963,
+     "end": 49.239
+    },
+    {
+     "text": "went",
+     "start": 49.239,
+     "end": 49.444
+    },
+    {
+     "text": "looking",
+     "start": 49.444,
+     "end": 49.72
+    },
+    {
+     "text": "for",
+     "start": 49.729,
+     "end": 49.906
+    },
+    {
+     "text": "answers.",
+     "start": 49.916,
+     "end": 50.465
+    },
+    {
+     "text": "First,",
+     "start": 50.554,
+     "end": 50.946
+    },
+    {
+     "text": "the",
+     "start": 50.956,
+     "end": 51.025
+    },
+    {
+     "text": "park.",
+     "start": 51.035,
+     "end": 51.467
+    }
+   ]
+  },
+  {
+   "id": "n09",
+   "text": "Every snowman there was wearing something. A bobble hat. A pair of glasses. A football scarf. Things that belonged to the missing kids.",
+   "start": 51.773,
+   "end": 59.632,
+   "words": [
+    {
+     "text": "Every",
+     "start": 51.795,
+     "end": 52.062
+    },
+    {
+     "text": "snowman",
+     "start": 52.073,
+     "end": 52.63
+    },
+    {
+     "text": "there",
+     "start": 52.641,
+     "end": 52.741
+    },
+    {
+     "text": "was",
+     "start": 52.751,
+     "end": 52.881
+    },
+    {
+     "text": "wearing",
+     "start": 52.891,
+     "end": 53.219
+    },
+    {
+     "text": "something.",
+     "start": 53.229,
+     "end": 53.788
+    },
+    {
+     "text": "A",
+     "start": 53.788,
+     "end": 54.077
+    },
+    {
+     "text": "bobble",
+     "start": 54.077,
+     "end": 54.486
+    },
+    {
+     "text": "hat.",
+     "start": 54.496,
+     "end": 54.934
+    },
+    {
+     "text": "A",
+     "start": 55.034,
+     "end": 55.114
+    },
+    {
+     "text": "pair",
+     "start": 55.124,
+     "end": 55.373
+    },
+    {
+     "text": "of",
+     "start": 55.383,
+     "end": 55.453
+    },
+    {
+     "text": "glasses.",
+     "start": 55.463,
+     "end": 56.202
+    },
+    {
+     "text": "A",
+     "start": 56.202,
+     "end": 56.361
+    },
+    {
+     "text": "football",
+     "start": 56.361,
+     "end": 56.809
+    },
+    {
+     "text": "scarf.",
+     "start": 56.819,
+     "end": 57.398
+    },
+    {
+     "text": "Things",
+     "start": 57.626,
+     "end": 57.886
+    },
+    {
+     "text": "that",
+     "start": 57.895,
+     "end": 58.066
+    },
+    {
+     "text": "belonged",
+     "start": 58.066,
+     "end": 58.493
+    },
+    {
+     "text": "to",
+     "start": 58.493,
+     "end": 58.584
+    },
+    {
+     "text": "the",
+     "start": 58.594,
+     "end": 58.664
+    },
+    {
+     "text": "missing",
+     "start": 58.674,
+     "end": 59.003
+    },
+    {
+     "text": "kids.",
+     "start": 59.014,
+     "end": 59.561
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "text": "And every one of them was facing the same way. Towards the bakery.",
+   "start": 59.852,
+   "end": 63.671,
+   "words": [
+    {
+     "text": "And",
+     "start": 59.872,
+     "end": 60.011
+    },
+    {
+     "text": "every",
+     "start": 60.011,
+     "end": 60.252
+    },
+    {
+     "text": "one",
+     "start": 60.252,
+     "end": 60.494
+    },
+    {
+     "text": "of",
+     "start": 60.494,
+     "end": 60.563
+    },
+    {
+     "text": "them",
+     "start": 60.574,
+     "end": 60.791
+    },
+    {
+     "text": "was",
+     "start": 60.8,
+     "end": 60.958
+    },
+    {
+     "text": "facing",
+     "start": 60.967,
+     "end": 61.422
+    },
+    {
+     "text": "the",
+     "start": 61.432,
+     "end": 61.482
+    },
+    {
+     "text": "same",
+     "start": 61.491,
+     "end": 61.857
+    },
+    {
+     "text": "way.",
+     "start": 61.866,
+     "end": 62.231
+    },
+    {
+     "text": "Towards",
+     "start": 62.459,
+     "end": 62.872
+    },
+    {
+     "text": "the",
+     "start": 62.882,
+     "end": 62.962
+    },
+    {
+     "text": "bakery.",
+     "start": 62.971,
+     "end": 63.602
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "text": "The baker, Mister Holt, had lived in this town longer than anyone.",
+   "start": 63.892,
+   "end": 67.415,
+   "words": [
+    {
+     "text": "The",
+     "start": 63.916,
+     "end": 63.994
+    },
+    {
+     "text": "baker,",
+     "start": 64.004,
+     "end": 64.436
+    },
+    {
+     "text": "Mister",
+     "start": 64.436,
+     "end": 64.75
+    },
+    {
+     "text": "Holt,",
+     "start": 64.75,
+     "end": 65.182
+    },
+    {
+     "text": "had",
+     "start": 65.261,
+     "end": 65.437
+    },
+    {
+     "text": "lived",
+     "start": 65.447,
+     "end": 65.702
+    },
+    {
+     "text": "in",
+     "start": 65.712,
+     "end": 65.781
+    },
+    {
+     "text": "this",
+     "start": 65.79,
+     "end": 65.949
+    },
+    {
+     "text": "town",
+     "start": 65.957,
+     "end": 66.282
+    },
+    {
+     "text": "longer",
+     "start": 66.292,
+     "end": 66.674
+    },
+    {
+     "text": "than",
+     "start": 66.684,
+     "end": 66.812
+    },
+    {
+     "text": "anyone.",
+     "start": 66.823,
+     "end": 67.332
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "text": "Why are the snowmen all looking at your shop?",
+   "start": 67.635,
+   "end": 70.017,
+   "words": [
+    {
+     "text": "Why",
+     "start": 67.657,
+     "end": 67.886
+    },
+    {
+     "text": "are",
+     "start": 67.886,
+     "end": 68.137
+    },
+    {
+     "text": "the",
+     "start": 68.137,
+     "end": 68.388
+    },
+    {
+     "text": "snowmen",
+     "start": 68.388,
+     "end": 68.639
+    },
+    {
+     "text": "all",
+     "start": 68.639,
+     "end": 68.835
+    },
+    {
+     "text": "looking",
+     "start": 68.843,
+     "end": 69.079
+    },
+    {
+     "text": "at",
+     "start": 69.089,
+     "end": 69.148
+    },
+    {
+     "text": "your",
+     "start": 69.156,
+     "end": 69.224
+    },
+    {
+     "text": "shop?",
+     "start": 69.224,
+     "end": 69.843
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "text": "Because it's the one place they can't come in. It's too warm in here.",
+   "start": 70.236,
+   "end": 74.471,
+   "words": [
+    {
+     "text": "Because",
+     "start": 70.26,
+     "end": 70.582
+    },
+    {
+     "text": "it's",
+     "start": 70.593,
+     "end": 70.782
+    },
+    {
+     "text": "the",
+     "start": 70.794,
+     "end": 70.873
+    },
+    {
+     "text": "one",
+     "start": 70.884,
+     "end": 71.217
+    },
+    {
+     "text": "place",
+     "start": 71.226,
+     "end": 71.549
+    },
+    {
+     "text": "they",
+     "start": 71.559,
+     "end": 71.709
+    },
+    {
+     "text": "can't",
+     "start": 71.718,
+     "end": 72.062
+    },
+    {
+     "text": "come",
+     "start": 72.072,
+     "end": 72.365
+    },
+    {
+     "text": "in.",
+     "start": 72.374,
+     "end": 72.745
+    },
+    {
+     "text": "It's",
+     "start": 73.057,
+     "end": 73.249
+    },
+    {
+     "text": "too",
+     "start": 73.259,
+     "end": 73.511
+    },
+    {
+     "text": "warm",
+     "start": 73.52,
+     "end": 73.913
+    },
+    {
+     "text": "in",
+     "start": 73.925,
+     "end": 74.084
+    },
+    {
+     "text": "here.",
+     "start": 74.094,
+     "end": 74.386
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "text": "Then Leo saw an old photo on the bakery wall. A boy in a red scarf, next to a snowman, forty years ago. Under it, it said, Tommy Holt.",
+   "start": 74.69,
+   "end": 83.437,
+   "words": [
+    {
+     "text": "Then",
+     "start": 74.714,
+     "end": 74.905
+    },
+    {
+     "text": "Leo",
+     "start": 74.915,
+     "end": 75.253
+    },
+    {
+     "text": "saw",
+     "start": 75.264,
+     "end": 75.494
+    },
+    {
+     "text": "an",
+     "start": 75.504,
+     "end": 75.581
+    },
+    {
+     "text": "old",
+     "start": 75.591,
+     "end": 75.803
+    },
+    {
+     "text": "photo",
+     "start": 75.812,
+     "end": 76.294
+    },
+    {
+     "text": "on",
+     "start": 76.303,
+     "end": 76.439
+    },
+    {
+     "text": "the",
+     "start": 76.448,
+     "end": 76.506
+    },
+    {
+     "text": "bakery",
+     "start": 76.515,
+     "end": 77.028
+    },
+    {
+     "text": "wall.",
+     "start": 77.037,
+     "end": 77.423
+    },
+    {
+     "text": "A",
+     "start": 77.423,
+     "end": 77.804
+    },
+    {
+     "text": "boy",
+     "start": 77.804,
+     "end": 78.185
+    },
+    {
+     "text": "in",
+     "start": 78.185,
+     "end": 78.272
+    },
+    {
+     "text": "a",
+     "start": 78.281,
+     "end": 78.332
+    },
+    {
+     "text": "red",
+     "start": 78.319,
+     "end": 78.608
+    },
+    {
+     "text": "scarf,",
+     "start": 78.619,
+     "end": 79.11
+    },
+    {
+     "text": "next",
+     "start": 79.121,
+     "end": 79.381
+    },
+    {
+     "text": "to",
+     "start": 79.39,
+     "end": 79.486
+    },
+    {
+     "text": "a",
+     "start": 79.486,
+     "end": 79.786
+    },
+    {
+     "text": "snowman,",
+     "start": 79.786,
+     "end": 80.084
+    },
+    {
+     "text": "forty",
+     "start": 80.084,
+     "end": 80.412
+    },
+    {
+     "text": "years",
+     "start": 80.422,
+     "end": 80.73
+    },
+    {
+     "text": "ago.",
+     "start": 80.74,
+     "end": 81.077
+    },
+    {
+     "text": "Under",
+     "start": 81.077,
+     "end": 81.477
+    },
+    {
+     "text": "it,",
+     "start": 81.477,
+     "end": 81.878
+    },
+    {
+     "text": "it",
+     "start": 81.878,
+     "end": 81.984
+    },
+    {
+     "text": "said,",
+     "start": 81.994,
+     "end": 82.341
+    },
+    {
+     "text": "Tommy",
+     "start": 82.351,
+     "end": 82.659
+    },
+    {
+     "text": "Holt.",
+     "start": 82.659,
+     "end": 83.373
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "text": "My little brother. He built the very first one.",
+   "start": 83.658,
+   "end": 86.817,
+   "words": [
+    {
+     "text": "My",
+     "start": 83.678,
+     "end": 83.868
+    },
+    {
+     "text": "little",
+     "start": 83.879,
+     "end": 84.139
+    },
+    {
+     "text": "brother.",
+     "start": 84.148,
+     "end": 84.686
+    },
+    {
+     "text": "He",
+     "start": 84.925,
+     "end": 85.036
+    },
+    {
+     "text": "built",
+     "start": 85.036,
+     "end": 85.414
+    },
+    {
+     "text": "the",
+     "start": 85.414,
+     "end": 85.504
+    },
+    {
+     "text": "very",
+     "start": 85.514,
+     "end": 85.883
+    },
+    {
+     "text": "first",
+     "start": 85.892,
+     "end": 86.371
+    },
+    {
+     "text": "one.",
+     "start": 86.381,
+     "end": 86.75
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "text": "And Leo got it. The snowman wasn't coming for him. It was coming for the door. Any door that stood in front of it.",
+   "start": 87.036,
+   "end": 93.04,
+   "words": [
+    {
+     "text": "And",
+     "start": 87.056,
+     "end": 87.175
+    },
+    {
+     "text": "Leo",
+     "start": 87.186,
+     "end": 87.484
+    },
+    {
+     "text": "got",
+     "start": 87.494,
+     "end": 87.792
+    },
+    {
+     "text": "it.",
+     "start": 87.802,
+     "end": 88.031
+    },
+    {
+     "text": "The",
+     "start": 88.111,
+     "end": 88.18
+    },
+    {
+     "text": "snowman",
+     "start": 88.189,
+     "end": 88.687
+    },
+    {
+     "text": "wasn't",
+     "start": 88.687,
+     "end": 89.025
+    },
+    {
+     "text": "coming",
+     "start": 89.025,
+     "end": 89.365
+    },
+    {
+     "text": "for",
+     "start": 89.372,
+     "end": 89.523
+    },
+    {
+     "text": "him.",
+     "start": 89.534,
+     "end": 89.801
+    },
+    {
+     "text": "It",
+     "start": 90.05,
+     "end": 90.139
+    },
+    {
+     "text": "was",
+     "start": 90.148,
+     "end": 90.269
+    },
+    {
+     "text": "coming",
+     "start": 90.278,
+     "end": 90.627
+    },
+    {
+     "text": "for",
+     "start": 90.637,
+     "end": 90.756
+    },
+    {
+     "text": "the",
+     "start": 90.766,
+     "end": 90.845
+    },
+    {
+     "text": "door.",
+     "start": 90.854,
+     "end": 91.303
+    },
+    {
+     "text": "Any",
+     "start": 91.313,
+     "end": 91.562
+    },
+    {
+     "text": "door",
+     "start": 91.571,
+     "end": 91.889
+    },
+    {
+     "text": "that",
+     "start": 91.9,
+     "end": 92.078
+    },
+    {
+     "text": "stood",
+     "start": 92.088,
+     "end": 92.347
+    },
+    {
+     "text": "in",
+     "start": 92.357,
+     "end": 92.456
+    },
+    {
+     "text": "front",
+     "start": 92.466,
+     "end": 92.706
+    },
+    {
+     "text": "of",
+     "start": 92.715,
+     "end": 92.775
+    },
+    {
+     "text": "it.",
+     "start": 92.785,
+     "end": 92.973
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "text": "Two nights later, the snowman was one step from Leo's house. So Leo and his mum took the front door off its hinges.",
+   "start": 93.259,
+   "end": 100.183,
+   "words": [
+    {
+     "text": "Two",
+     "start": 93.281,
+     "end": 93.41
+    },
+    {
+     "text": "nights",
+     "start": 93.421,
+     "end": 93.72
+    },
+    {
+     "text": "later,",
+     "start": 93.729,
+     "end": 94.067
+    },
+    {
+     "text": "the",
+     "start": 94.077,
+     "end": 94.177
+    },
+    {
+     "text": "snowman",
+     "start": 94.188,
+     "end": 94.705
+    },
+    {
+     "text": "was",
+     "start": 94.715,
+     "end": 94.855
+    },
+    {
+     "text": "one",
+     "start": 94.865,
+     "end": 95.143
+    },
+    {
+     "text": "step",
+     "start": 95.153,
+     "end": 95.492
+    },
+    {
+     "text": "from",
+     "start": 95.502,
+     "end": 95.69
+    },
+    {
+     "text": "Leo's",
+     "start": 95.701,
+     "end": 96.051
+    },
+    {
+     "text": "house.",
+     "start": 96.06,
+     "end": 96.568
+    },
+    {
+     "text": "So",
+     "start": 96.996,
+     "end": 97.166
+    },
+    {
+     "text": "Leo",
+     "start": 97.176,
+     "end": 97.663
+    },
+    {
+     "text": "and",
+     "start": 97.663,
+     "end": 97.753
+    },
+    {
+     "text": "his",
+     "start": 97.753,
+     "end": 97.903
+    },
+    {
+     "text": "mum",
+     "start": 97.903,
+     "end": 98.311
+    },
+    {
+     "text": "took",
+     "start": 98.311,
+     "end": 98.52
+    },
+    {
+     "text": "the",
+     "start": 98.53,
+     "end": 98.589
+    },
+    {
+     "text": "front",
+     "start": 98.6,
+     "end": 98.92
+    },
+    {
+     "text": "door",
+     "start": 98.929,
+     "end": 99.219
+    },
+    {
+     "text": "off",
+     "start": 99.228,
+     "end": 99.417
+    },
+    {
+     "text": "its",
+     "start": 99.417,
+     "end": 99.557
+    },
+    {
+     "text": "hinges.",
+     "start": 99.557,
+     "end": 100.114
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "text": "They carried it through the snow, all the way to the bakery, and stood it up inside, right next to the big ovens.",
+   "start": 100.403,
+   "end": 106.452,
+   "words": [
+    {
+     "text": "They",
+     "start": 100.43,
+     "end": 100.559
+    },
+    {
+     "text": "carried",
+     "start": 100.569,
+     "end": 100.926
+    },
+    {
+     "text": "it",
+     "start": 100.935,
+     "end": 101.056
+    },
+    {
+     "text": "through",
+     "start": 101.065,
+     "end": 101.341
+    },
+    {
+     "text": "the",
+     "start": 101.352,
+     "end": 101.442
+    },
+    {
+     "text": "snow,",
+     "start": 101.452,
+     "end": 102.027
+    },
+    {
+     "text": "all",
+     "start": 102.037,
+     "end": 102.314
+    },
+    {
+     "text": "the",
+     "start": 102.324,
+     "end": 102.384
+    },
+    {
+     "text": "way",
+     "start": 102.395,
+     "end": 102.622
+    },
+    {
+     "text": "to",
+     "start": 102.632,
+     "end": 102.731
+    },
+    {
+     "text": "the",
+     "start": 102.742,
+     "end": 102.801
+    },
+    {
+     "text": "bakery,",
+     "start": 102.81,
+     "end": 103.386
+    },
+    {
+     "text": "and",
+     "start": 103.487,
+     "end": 103.603
+    },
+    {
+     "text": "stood",
+     "start": 103.614,
+     "end": 103.931
+    },
+    {
+     "text": "it",
+     "start": 103.931,
+     "end": 103.981
+    },
+    {
+     "text": "up",
+     "start": 103.951,
+     "end": 104.12
+    },
+    {
+     "text": "inside,",
+     "start": 104.13,
+     "end": 104.826
+    },
+    {
+     "text": "right",
+     "start": 104.942,
+     "end": 105.182
+    },
+    {
+     "text": "next",
+     "start": 105.192,
+     "end": 105.44
+    },
+    {
+     "text": "to",
+     "start": 105.45,
+     "end": 105.529
+    },
+    {
+     "text": "the",
+     "start": 105.539,
+     "end": 105.608
+    },
+    {
+     "text": "big",
+     "start": 105.619,
+     "end": 105.837
+    },
+    {
+     "text": "ovens.",
+     "start": 105.847,
+     "end": 106.382
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "text": "At midnight, the snowman came. Step. Step. Step. Down the street, past the park, and in through the bakery door.",
+   "start": 106.672,
+   "end": 113.338,
+   "words": [
+    {
+     "text": "At",
+     "start": 106.692,
+     "end": 106.822
+    },
+    {
+     "text": "midnight,",
+     "start": 106.831,
+     "end": 107.309
+    },
+    {
+     "text": "the",
+     "start": 107.318,
+     "end": 107.388
+    },
+    {
+     "text": "snowman",
+     "start": 107.388,
+     "end": 107.923
+    },
+    {
+     "text": "came.",
+     "start": 107.923,
+     "end": 108.323
+    },
+    {
+     "text": "Step.",
+     "start": 108.631,
+     "end": 109.047
+    },
+    {
+     "text": "Step.",
+     "start": 109.087,
+     "end": 109.573
+    },
+    {
+     "text": "Step.",
+     "start": 109.643,
+     "end": 110.071
+    },
+    {
+     "text": "Down",
+     "start": 110.239,
+     "end": 110.438
+    },
+    {
+     "text": "the",
+     "start": 110.448,
+     "end": 110.507
+    },
+    {
+     "text": "street,",
+     "start": 110.517,
+     "end": 110.885
+    },
+    {
+     "text": "past",
+     "start": 110.885,
+     "end": 111.212
+    },
+    {
+     "text": "the",
+     "start": 111.212,
+     "end": 111.283
+    },
+    {
+     "text": "park,",
+     "start": 111.293,
+     "end": 111.7
+    },
+    {
+     "text": "and",
+     "start": 111.71,
+     "end": 111.829
+    },
+    {
+     "text": "in",
+     "start": 111.839,
+     "end": 112.038
+    },
+    {
+     "text": "through",
+     "start": 112.048,
+     "end": 112.236
+    },
+    {
+     "text": "the",
+     "start": 112.246,
+     "end": 112.327
+    },
+    {
+     "text": "bakery",
+     "start": 112.336,
+     "end": 112.822
+    },
+    {
+     "text": "door.",
+     "start": 112.832,
+     "end": 113.26
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "text": "It was taller than Mister Holt, thin as a lamp post, with a grin that went from ear to ear.",
+   "start": 113.558,
+   "end": 118.531,
+   "words": [
+    {
+     "text": "It",
+     "start": 113.578,
+     "end": 113.659
+    },
+    {
+     "text": "was",
+     "start": 113.669,
+     "end": 113.798
+    },
+    {
+     "text": "taller",
+     "start": 113.809,
+     "end": 114.176
+    },
+    {
+     "text": "than",
+     "start": 114.185,
+     "end": 114.316
+    },
+    {
+     "text": "Mister",
+     "start": 114.316,
+     "end": 114.604
+    },
+    {
+     "text": "Holt,",
+     "start": 114.604,
+     "end": 115.011
+    },
+    {
+     "text": "thin",
+     "start": 115.071,
+     "end": 115.409
+    },
+    {
+     "text": "as",
+     "start": 115.419,
+     "end": 115.538
+    },
+    {
+     "text": "a",
+     "start": 115.548,
+     "end": 115.599
+    },
+    {
+     "text": "lamp",
+     "start": 115.578,
+     "end": 116.03
+    },
+    {
+     "text": "post,",
+     "start": 116.03,
+     "end": 116.484
+    },
+    {
+     "text": "with",
+     "start": 116.484,
+     "end": 116.623
+    },
+    {
+     "text": "a",
+     "start": 116.633,
+     "end": 116.683
+    },
+    {
+     "text": "grin",
+     "start": 116.683,
+     "end": 117.12
+    },
+    {
+     "text": "that",
+     "start": 117.13,
+     "end": 117.26
+    },
+    {
+     "text": "went",
+     "start": 117.27,
+     "end": 117.448
+    },
+    {
+     "text": "from",
+     "start": 117.458,
+     "end": 117.627
+    },
+    {
+     "text": "ear",
+     "start": 117.637,
+     "end": 117.906
+    },
+    {
+     "text": "to",
+     "start": 117.916,
+     "end": 118.047
+    },
+    {
+     "text": "ear.",
+     "start": 118.056,
+     "end": 118.463
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "text": "It raised its stick hand to knock. Once. Twice.",
+   "start": 118.751,
+   "end": 121.532,
+   "words": [
+    {
+     "text": "It",
+     "start": 118.771,
+     "end": 118.86
+    },
+    {
+     "text": "raised",
+     "start": 118.869,
+     "end": 119.196
+    },
+    {
+     "text": "its",
+     "start": 119.206,
+     "end": 119.365
+    },
+    {
+     "text": "stick",
+     "start": 119.365,
+     "end": 119.594
+    },
+    {
+     "text": "hand",
+     "start": 119.594,
+     "end": 119.82
+    },
+    {
+     "text": "to",
+     "start": 119.82,
+     "end": 119.898
+    },
+    {
+     "text": "knock.",
+     "start": 119.908,
+     "end": 120.363
+    },
+    {
+     "text": "Once.",
+     "start": 120.513,
+     "end": 120.888
+    },
+    {
+     "text": "Twice.",
+     "start": 120.897,
+     "end": 121.462
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "text": "And then, it started to melt.",
+   "start": 121.752,
+   "end": 123.247,
+   "words": [
+    {
+     "text": "And",
+     "start": 121.774,
+     "end": 121.88
+    },
+    {
+     "text": "then,",
+     "start": 121.891,
+     "end": 122.153
+    },
+    {
+     "text": "it",
+     "start": 122.164,
+     "end": 122.252
+    },
+    {
+     "text": "started",
+     "start": 122.261,
+     "end": 122.612
+    },
+    {
+     "text": "to",
+     "start": 122.623,
+     "end": 122.691
+    },
+    {
+     "text": "melt.",
+     "start": 122.701,
+     "end": 123.179
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "text": "Its head slid off. Its arms dropped. And inside the snow, curled up and shivering, was a boy in a red scarf.",
+   "start": 123.468,
+   "end": 130.107,
+   "words": [
+    {
+     "text": "Its",
+     "start": 123.49,
+     "end": 123.796
+    },
+    {
+     "text": "head",
+     "start": 123.796,
+     "end": 124.106
+    },
+    {
+     "text": "slid",
+     "start": 124.106,
+     "end": 124.391
+    },
+    {
+     "text": "off.",
+     "start": 124.4,
+     "end": 124.722
+    },
+    {
+     "text": "Its",
+     "start": 124.732,
+     "end": 124.921
+    },
+    {
+     "text": "arms",
+     "start": 124.931,
+     "end": 125.329
+    },
+    {
+     "text": "dropped.",
+     "start": 125.34,
+     "end": 125.832
+    },
+    {
+     "text": "And",
+     "start": 125.832,
+     "end": 126.277
+    },
+    {
+     "text": "inside",
+     "start": 126.277,
+     "end": 126.675
+    },
+    {
+     "text": "the",
+     "start": 126.685,
+     "end": 126.734
+    },
+    {
+     "text": "snow,",
+     "start": 126.742,
+     "end": 127.215
+    },
+    {
+     "text": "curled",
+     "start": 127.254,
+     "end": 127.596
+    },
+    {
+     "text": "up",
+     "start": 127.605,
+     "end": 127.756
+    },
+    {
+     "text": "and",
+     "start": 127.756,
+     "end": 127.851
+    },
+    {
+     "text": "shivering,",
+     "start": 127.851,
+     "end": 128.383
+    },
+    {
+     "text": "was",
+     "start": 128.392,
+     "end": 128.506
+    },
+    {
+     "text": "a",
+     "start": 128.515,
+     "end": 128.566
+    },
+    {
+     "text": "boy",
+     "start": 128.553,
+     "end": 128.951
+    },
+    {
+     "text": "in",
+     "start": 128.961,
+     "end": 129.094
+    },
+    {
+     "text": "a",
+     "start": 129.104,
+     "end": 129.154
+    },
+    {
+     "text": "red",
+     "start": 129.132,
+     "end": 129.407
+    },
+    {
+     "text": "scarf.",
+     "start": 129.418,
+     "end": 129.995
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "text": "Tommy?",
+   "start": 130.326,
+   "end": 131.153,
+   "words": [
+    {
+     "text": "Tommy?",
+     "start": 130.352,
+     "end": 131.08
+    }
+   ]
+  },
+  {
+   "id": "n21",
+   "text": "At that same moment, in the park, seven snowmen fell apart. Seven kids stood up in the snow, and ran home.",
+   "start": 131.373,
+   "end": 137.937,
+   "words": [
+    {
+     "text": "At",
+     "start": 131.394,
+     "end": 131.522
+    },
+    {
+     "text": "that",
+     "start": 131.531,
+     "end": 131.721
+    },
+    {
+     "text": "same",
+     "start": 131.732,
+     "end": 132.068
+    },
+    {
+     "text": "moment,",
+     "start": 132.077,
+     "end": 132.434
+    },
+    {
+     "text": "in",
+     "start": 132.444,
+     "end": 132.544
+    },
+    {
+     "text": "the",
+     "start": 132.555,
+     "end": 132.614
+    },
+    {
+     "text": "park,",
+     "start": 132.623,
+     "end": 133.09
+    },
+    {
+     "text": "seven",
+     "start": 133.101,
+     "end": 133.457
+    },
+    {
+     "text": "snowmen",
+     "start": 133.457,
+     "end": 134.043
+    },
+    {
+     "text": "fell",
+     "start": 134.043,
+     "end": 134.3
+    },
+    {
+     "text": "apart.",
+     "start": 134.31,
+     "end": 134.806
+    },
+    {
+     "text": "Seven",
+     "start": 135.212,
+     "end": 135.58
+    },
+    {
+     "text": "kids",
+     "start": 135.59,
+     "end": 135.907
+    },
+    {
+     "text": "stood",
+     "start": 135.918,
+     "end": 136.175
+    },
+    {
+     "text": "up",
+     "start": 136.185,
+     "end": 136.334
+    },
+    {
+     "text": "in",
+     "start": 136.344,
+     "end": 136.423
+    },
+    {
+     "text": "the",
+     "start": 136.432,
+     "end": 136.494
+    },
+    {
+     "text": "snow,",
+     "start": 136.503,
+     "end": 136.978
+    },
+    {
+     "text": "and",
+     "start": 136.989,
+     "end": 137.098
+    },
+    {
+     "text": "ran",
+     "start": 137.108,
+     "end": 137.366
+    },
+    {
+     "text": "home.",
+     "start": 137.376,
+     "end": 137.852
+    }
+   ]
+  },
+  {
+   "id": "n22",
+   "text": "Now every winter, the whole town builds its snowmen right outside the bakery. They never get very far.",
+   "start": 138.157,
+   "end": 144.287,
+   "words": [
+    {
+     "text": "Now",
+     "start": 138.18,
+     "end": 138.449
+    },
+    {
+     "text": "every",
+     "start": 138.459,
+     "end": 138.716
+    },
+    {
+     "text": "winter,",
+     "start": 138.727,
+     "end": 139.185
+    },
+    {
+     "text": "the",
+     "start": 139.195,
+     "end": 139.304
+    },
+    {
+     "text": "whole",
+     "start": 139.315,
+     "end": 139.603
+    },
+    {
+     "text": "town",
+     "start": 139.613,
+     "end": 140.101
+    },
+    {
+     "text": "builds",
+     "start": 140.111,
+     "end": 140.39
+    },
+    {
+     "text": "its",
+     "start": 140.4,
+     "end": 140.678
+    },
+    {
+     "text": "snowmen",
+     "start": 140.678,
+     "end": 141.116
+    },
+    {
+     "text": "right",
+     "start": 141.116,
+     "end": 141.404
+    },
+    {
+     "text": "outside",
+     "start": 141.414,
+     "end": 141.863
+    },
+    {
+     "text": "the",
+     "start": 141.872,
+     "end": 141.922
+    },
+    {
+     "text": "bakery.",
+     "start": 141.931,
+     "end": 142.48
+    },
+    {
+     "text": "They",
+     "start": 142.838,
+     "end": 142.957
+    },
+    {
+     "text": "never",
+     "start": 142.968,
+     "end": 143.225
+    },
+    {
+     "text": "get",
+     "start": 143.235,
+     "end": 143.435
+    },
+    {
+     "text": "very",
+     "start": 143.445,
+     "end": 143.724
+    },
+    {
+     "text": "far.",
+     "start": 143.734,
+     "end": 144.212
+    }
+   ]
+  },
+  {
+   "id": "n23",
+   "text": "But this morning, Leo looked out of his window, and there was a new snowman in the garden. It was wearing his mum's hat.",
+   "start": 144.507,
+   "end": 150.816,
+   "words": [
+    {
+     "text": "But",
+     "start": 144.528,
+     "end": 144.646
+    },
+    {
+     "text": "this",
+     "start": 144.656,
+     "end": 144.846
+    },
+    {
+     "text": "morning,",
+     "start": 144.856,
+     "end": 145.284
+    },
+    {
+     "text": "Leo",
+     "start": 145.334,
+     "end": 145.642
+    },
+    {
+     "text": "looked",
+     "start": 145.652,
+     "end": 145.902
+    },
+    {
+     "text": "out",
+     "start": 145.911,
+     "end": 146.021
+    },
+    {
+     "text": "of",
+     "start": 146.032,
+     "end": 146.09
+    },
+    {
+     "text": "his",
+     "start": 146.101,
+     "end": 146.24
+    },
+    {
+     "text": "window,",
+     "start": 146.25,
+     "end": 146.738
+    },
+    {
+     "text": "and",
+     "start": 146.747,
+     "end": 146.838
+    },
+    {
+     "text": "there",
+     "start": 146.847,
+     "end": 146.936
+    },
+    {
+     "text": "was",
+     "start": 146.947,
+     "end": 147.105
+    },
+    {
+     "text": "a",
+     "start": 147.116,
+     "end": 147.167
+    },
+    {
+     "text": "new",
+     "start": 147.146,
+     "end": 147.404
+    },
+    {
+     "text": "snowman",
+     "start": 147.404,
+     "end": 147.992
+    },
+    {
+     "text": "in",
+     "start": 147.992,
+     "end": 148.092
+    },
+    {
+     "text": "the",
+     "start": 148.102,
+     "end": 148.171
+    },
+    {
+     "text": "garden.",
+     "start": 148.18,
+     "end": 148.719
+    },
+    {
+     "text": "It",
+     "start": 149.097,
+     "end": 149.187
+    },
+    {
+     "text": "was",
+     "start": 149.197,
+     "end": 149.347
+    },
+    {
+     "text": "wearing",
+     "start": 149.356,
+     "end": 149.685
+    },
+    {
+     "text": "his",
+     "start": 149.695,
+     "end": 149.894
+    },
+    {
+     "text": "mum's",
+     "start": 149.894,
+     "end": 150.352
+    },
+    {
+     "text": "hat.",
+     "start": 150.352,
+     "end": 150.781
+    }
+   ]
+  }
+ ]
+}
