@@ -490,11 +490,7 @@ S(T_TOWARDS - 0.05, drone([st(T_TOWARDS - 0.05, [0, 3.2, BAKERY_FRONT[2]], 0.05,
 // n11: the baker, Mr Holt (bakery by day, customers)
 S(N11 - 0.05, drone([st(N11 - 0.05, [1.2, 1.2, -0.8], 0.15, 16, 6.4, {fov: 56, creep: 1.0})]), 'bakery', SBK);
 // l02 / b01: ORBIT 360 round Leo and Mr Holt
-S(L02 - 0.05, ring((t) => {
-	const a = hd('bakery', 'leoBk', t, -0.4);
-	const b = hd('bakery', 'holt', t, -0.4);
-	return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2];
-}, L02 - 0.05, N12 - L02, {yaw0: PI / 2 + 0.3, dist: 4.8, pitch: 16, fov: 56}), 'bakery', SBK);
+S(L02 - 0.05, onTwo('bakery', 'leoBk', 'holt', L02, {dist: 4.6, pitch: 12, fov: 56}), 'bakery', SBK);
 // n12: the old photo on the bakery wall; a boy in a red scarf; next to a snowman; Tommy Holt
 S(N12 - 0.05, onA('bakery', 'leoBk', N12 + 0.6, {off: -0.8, dist: 4.0, pitch: 10, up: -0.4, fov: 54}), 'bakery', SBK);
 S(T_PHOTO - 0.05, drone([st(T_PHOTO - 0.05, [PHOTO_P[0], PHOTO_P[1], PHOTO_P[2]], -PI / 2, 2, 1.25, {fov: 44, creep: 0.25})]), 'bakery', SBK);
@@ -519,7 +515,7 @@ S(T_STEPS - 0.05, (t) => {
 S(T_PASTPARK - 0.05, drone([st(T_PASTPARK - 0.05, [0, 1.4, 1.0], 0.5, 12, 9, {fov: 54, drift: 4})]), 'park', SPK);
 S(T_IN - 0.05, drone([st(T_IN - 0.05, [SHOP_DOOR[0] - 0.6, 1.4, 2.0], PI - 0.5, 14, 6.0, {fov: 58, creep: 0.6})]), 'bakery', SBK);
 // n17: taller than Mr Holt, thin as a lamp post, a grin ear to ear: ORBIT 360 round the snowman and the three
-S(N17 - 0.05, ring(() => [(SNOW_IN[0] + HOLT_N[0]) / 2, 1.4, (SNOW_IN[2] + HOLT_N[2]) / 2], N17 - 0.05, T_EAR - N17, {yaw0: PI / 2 + 0.3, dist: 4.6, pitch: 8, fov: 58}), 'bakery', SBK);
+S(N17 - 0.05, drone([st(N17 - 0.05, [-1.6, 1.4, 1.6], PI / 2 - 0.15, 8, 3.8, {fov: 60, drift: 5})]), 'bakery', SBK);
 S(T_EAR - 0.05, drone([st(T_EAR - 0.05, [SNOW_IN[0], 2.3, SNOW_IN[2]], yawTo(SNOW_IN, DOOR_STAND) + 0.75, -2, 2.6, {fov: 42, creep: 0.2})]), 'bakery', SBK);
 // n18: raises its stick hand to knock; once; twice
 S(N18 - 0.05, drone([st(N18 - 0.05, [SNOW_IN[0] - 0.4, 1.7, SNOW_IN[2]], yawTo(SNOW_IN, DOOR_STAND) + 1.1, 4, 4.0, {fov: 52, creep: 0.4})]), 'bakery', SBK);
@@ -530,13 +526,10 @@ S(N19 - 0.05, drone([st(N19 - 0.05, [SNOW_IN[0], 1.3, SNOW_IN[2]], yawTo(SNOW_IN
 S(N20 - 0.05, drone([st(N20 - 0.05, [SNOW_IN[0], 1.2, SNOW_IN[2]], yawTo(SNOW_IN, LEO_N) - 0.9, 10, 3.8, {fov: 54, drift: 4})]), 'bakery', SBK);
 S(T_INSIDE - 0.05, drone([st(T_INSIDE - 0.05, [SNOW_IN[0], 0.5, SNOW_IN[2]], yawTo(SNOW_IN, HOLT_N) + 0.2, 14, 2.6, {fov: 46, creep: 0.3})]), 'bakery', SBK);
 // b03: "Tommy?": ORBIT 360 round Holt and Tommy
-S(B03 - 0.25, ring((t) => {
-	const a = hd('bakery', 'holtN', t, -0.6);
-	return [(a[0] + SNOW_IN[0]) / 2, 0.8, (a[2] + SNOW_IN[2]) / 2];
-}, B03 - 0.25, N21 - B03 + 0.25, {yaw0: yawTo(SNOW_IN, LEO_N), dist: 3.4, pitch: 16, fov: 54}), 'bakery', SBK);
+S(B03 - 0.25, drone([st(B03 - 0.25, [-1.6, 0.8, 0.9], 0.85, 16, 3.3, {fov: 56, creep: 0.4})]), 'bakery', SBK);
 // n21: in the park, the seven fall apart; seven kids stand up; run home (the street, parents)
 S(N21 - 0.05, drone([st(N21 - 0.05, [0.6, 1.0, 0.6], 0.15, 18, 9.5, {fov: 56, creep: 0.8})]), 'park', SPK);
-S(T_KIDS - 0.05, drone([st(T_KIDS - 0.05, [0.6, 1.0, 0.6], 0.5, 10, 8.0, {fov: 56, drift: -4})]), 'park', SPK);
+S(T_KIDS - 0.05, ring(() => [0.6, 1.0, 0.6], T_KIDS - 0.05, T_RAN - T_KIDS, {yaw0: 0.5, dist: 9.0, pitch: 14, fov: 56}), 'park', SPK);
 S(T_RAN - 0.05, drone([st(T_RAN - 0.05, [0, 1.2, -2], 0.15, 14, 11, {fov: 54, creep: 1.2})]), 'town', ST_);
 // n22: now every winter: snowmen built outside the bakery (day): ORBIT 360 over the families; they never get very far
 S(N22 - 0.05, ring(() => [0, 1.0, -6.8], N22 - 0.05, T_NEVERFAR - N22, {yaw0: 0.1, dist: 9.0, pitch: 18, fov: 56}), 'park', SPK);
