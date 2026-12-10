@@ -1,0 +1,3677 @@
+{
+ "duration": 210.711,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, when the midnight bell rings, you have to stand completely still until it stops. If you move, you get taken.",
+   "start": 0.25,
+   "end": 7.471,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.25,
+     "end": 0.38
+    },
+    {
+     "text": "this",
+     "start": 0.39,
+     "end": 0.569
+    },
+    {
+     "text": "town,",
+     "start": 0.579,
+     "end": 1.009
+    },
+    {
+     "text": "when",
+     "start": 1.019,
+     "end": 1.179
+    },
+    {
+     "text": "the",
+     "start": 1.19,
+     "end": 1.248
+    },
+    {
+     "text": "midnight",
+     "start": 1.258,
+     "end": 1.719
+    },
+    {
+     "text": "bell",
+     "start": 1.728,
+     "end": 2.018
+    },
+    {
+     "text": "rings,",
+     "start": 2.027,
+     "end": 2.536
+    },
+    {
+     "text": "you",
+     "start": 2.545,
+     "end": 2.656
+    },
+    {
+     "text": "have",
+     "start": 2.666,
+     "end": 2.856
+    },
+    {
+     "text": "to",
+     "start": 2.867,
+     "end": 2.956
+    },
+    {
+     "text": "stand",
+     "start": 2.967,
+     "end": 3.345
+    },
+    {
+     "text": "completely",
+     "start": 3.355,
+     "end": 3.934
+    },
+    {
+     "text": "still",
+     "start": 3.944,
+     "end": 4.384
+    },
+    {
+     "text": "until",
+     "start": 4.394,
+     "end": 4.703
+    },
+    {
+     "text": "it",
+     "start": 4.713,
+     "end": 4.783
+    },
+    {
+     "text": "stops.",
+     "start": 4.793,
+     "end": 5.412
+    },
+    {
+     "text": "If",
+     "start": 5.86,
+     "end": 5.981
+    },
+    {
+     "text": "you",
+     "start": 5.99,
+     "end": 6.101
+    },
+    {
+     "text": "move,",
+     "start": 6.111,
+     "end": 6.53
+    },
+    {
+     "text": "you",
+     "start": 6.57,
+     "end": 6.7
+    },
+    {
+     "text": "get",
+     "start": 6.711,
+     "end": 6.9
+    },
+    {
+     "text": "taken.",
+     "start": 6.91,
+     "end": 7.4
+    }
+   ]
+  },
+  {
+   "id": "n02",
+   "text": "The Mayor reminds us every Sunday. Nobody ever asks why.",
+   "start": 7.691,
+   "end": 11.285,
+   "words": [
+    {
+     "text": "The",
+     "start": 7.712,
+     "end": 7.781
+    },
+    {
+     "text": "Mayor",
+     "start": 7.79,
+     "end": 8.077
+    },
+    {
+     "text": "reminds",
+     "start": 8.086,
+     "end": 8.55
+    },
+    {
+     "text": "us",
+     "start": 8.561,
+     "end": 8.688
+    },
+    {
+     "text": "every",
+     "start": 8.698,
+     "end": 8.966
+    },
+    {
+     "text": "Sunday.",
+     "start": 8.977,
+     "end": 9.498
+    },
+    {
+     "text": "Nobody",
+     "start": 9.734,
+     "end": 10.189
+    },
+    {
+     "text": "ever",
+     "start": 10.198,
+     "end": 10.436
+    },
+    {
+     "text": "asks",
+     "start": 10.447,
+     "end": 10.743
+    },
+    {
+     "text": "why.",
+     "start": 10.754,
+     "end": 11.207
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "text": "Last night, me and Tobi were walking home late. Then the bell started.",
+   "start": 11.505,
+   "end": 15.469,
+   "words": [
+    {
+     "text": "Last",
+     "start": 11.526,
+     "end": 11.822
+    },
+    {
+     "text": "night,",
+     "start": 11.831,
+     "end": 12.048
+    },
+    {
+     "text": "me",
+     "start": 12.058,
+     "end": 12.284
+    },
+    {
+     "text": "and",
+     "start": 12.294,
+     "end": 12.383
+    },
+    {
+     "text": "Tobi",
+     "start": 12.383,
+     "end": 12.57
+    },
+    {
+     "text": "were",
+     "start": 12.57,
+     "end": 12.757
+    },
+    {
+     "text": "walking",
+     "start": 12.757,
+     "end": 13.239
+    },
+    {
+     "text": "home",
+     "start": 13.25,
+     "end": 13.525
+    },
+    {
+     "text": "late.",
+     "start": 13.534,
+     "end": 13.928
+    },
+    {
+     "text": "Then",
+     "start": 14.154,
+     "end": 14.43
+    },
+    {
+     "text": "the",
+     "start": 14.44,
+     "end": 14.499
+    },
+    {
+     "text": "bell",
+     "start": 14.499,
+     "end": 14.775
+    },
+    {
+     "text": "started.",
+     "start": 14.775,
+     "end": 15.386
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "text": "We froze. Tobi froze on one leg. I didn't even know he could do that.",
+   "start": 15.688,
+   "end": 19.718,
+   "words": [
+    {
+     "text": "We",
+     "start": 15.716,
+     "end": 15.835
+    },
+    {
+     "text": "froze.",
+     "start": 15.844,
+     "end": 16.387
+    },
+    {
+     "text": "Tobi",
+     "start": 16.387,
+     "end": 16.791
+    },
+    {
+     "text": "froze",
+     "start": 16.791,
+     "end": 17.185
+    },
+    {
+     "text": "on",
+     "start": 17.195,
+     "end": 17.363
+    },
+    {
+     "text": "one",
+     "start": 17.373,
+     "end": 17.57
+    },
+    {
+     "text": "leg.",
+     "start": 17.58,
+     "end": 17.935
+    },
+    {
+     "text": "I",
+     "start": 18.142,
+     "end": 18.231
+    },
+    {
+     "text": "didn't",
+     "start": 18.242,
+     "end": 18.408
+    },
+    {
+     "text": "even",
+     "start": 18.418,
+     "end": 18.596
+    },
+    {
+     "text": "know",
+     "start": 18.606,
+     "end": 18.793
+    },
+    {
+     "text": "he",
+     "start": 18.803,
+     "end": 18.922
+    },
+    {
+     "text": "could",
+     "start": 18.931,
+     "end": 19.079
+    },
+    {
+     "text": "do",
+     "start": 19.089,
+     "end": 19.237
+    },
+    {
+     "text": "that.",
+     "start": 19.247,
+     "end": 19.651
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "text": "Then I heard footsteps. Something tall was walking down the street, checking every person one by one.",
+   "start": 19.939,
+   "end": 25.726,
+   "words": [
+    {
+     "text": "Then",
+     "start": 19.959,
+     "end": 20.168
+    },
+    {
+     "text": "I",
+     "start": 20.179,
+     "end": 20.309
+    },
+    {
+     "text": "heard",
+     "start": 20.318,
+     "end": 20.566
+    },
+    {
+     "text": "footsteps.",
+     "start": 20.576,
+     "end": 21.373
+    },
+    {
+     "text": "Something",
+     "start": 21.681,
+     "end": 22.09
+    },
+    {
+     "text": "tall",
+     "start": 22.1,
+     "end": 22.459
+    },
+    {
+     "text": "was",
+     "start": 22.469,
+     "end": 22.617
+    },
+    {
+     "text": "walking",
+     "start": 22.628,
+     "end": 23.036
+    },
+    {
+     "text": "down",
+     "start": 23.046,
+     "end": 23.254
+    },
+    {
+     "text": "the",
+     "start": 23.265,
+     "end": 23.316
+    },
+    {
+     "text": "street,",
+     "start": 23.325,
+     "end": 23.683
+    },
+    {
+     "text": "checking",
+     "start": 23.754,
+     "end": 24.151
+    },
+    {
+     "text": "every",
+     "start": 24.161,
+     "end": 24.43
+    },
+    {
+     "text": "person",
+     "start": 24.44,
+     "end": 24.869
+    },
+    {
+     "text": "one",
+     "start": 24.879,
+     "end": 25.108
+    },
+    {
+     "text": "by",
+     "start": 25.119,
+     "end": 25.306
+    },
+    {
+     "text": "one.",
+     "start": 25.316,
+     "end": 25.665
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "text": "It stopped right in front of Tobi. I could hear him breathing.",
+   "start": 25.945,
+   "end": 29.259,
+   "words": [
+    {
+     "text": "It",
+     "start": 25.968,
+     "end": 26.085
+    },
+    {
+     "text": "stopped",
+     "start": 26.095,
+     "end": 26.499
+    },
+    {
+     "text": "right",
+     "start": 26.51,
+     "end": 26.803
+    },
+    {
+     "text": "in",
+     "start": 26.814,
+     "end": 26.904
+    },
+    {
+     "text": "front",
+     "start": 26.913,
+     "end": 27.112
+    },
+    {
+     "text": "of",
+     "start": 27.121,
+     "end": 27.179
+    },
+    {
+     "text": "Tobi.",
+     "start": 27.179,
+     "end": 28.037
+    },
+    {
+     "text": "I",
+     "start": 28.037,
+     "end": 28.145
+    },
+    {
+     "text": "could",
+     "start": 28.155,
+     "end": 28.295
+    },
+    {
+     "text": "hear",
+     "start": 28.304,
+     "end": 28.5
+    },
+    {
+     "text": "him",
+     "start": 28.51,
+     "end": 28.678
+    },
+    {
+     "text": "breathing.",
+     "start": 28.688,
+     "end": 29.171
+    }
+   ]
+  },
+  {
+   "id": "n07",
+   "text": "Then it turned and looked straight at me. I didn't move. But I looked back at it.",
+   "start": 29.479,
+   "end": 33.381,
+   "words": [
+    {
+     "text": "Then",
+     "start": 29.502,
+     "end": 29.63
+    },
+    {
+     "text": "it",
+     "start": 29.64,
+     "end": 29.73
+    },
+    {
+     "text": "turned",
+     "start": 29.74,
+     "end": 30.056
+    },
+    {
+     "text": "and",
+     "start": 30.056,
+     "end": 30.189
+    },
+    {
+     "text": "looked",
+     "start": 30.189,
+     "end": 30.323
+    },
+    {
+     "text": "straight",
+     "start": 30.323,
+     "end": 30.668
+    },
+    {
+     "text": "at",
+     "start": 30.677,
+     "end": 30.788
+    },
+    {
+     "text": "me.",
+     "start": 30.798,
+     "end": 31.074
+    },
+    {
+     "text": "I",
+     "start": 31.252,
+     "end": 31.34
+    },
+    {
+     "text": "didn't",
+     "start": 31.351,
+     "end": 31.519
+    },
+    {
+     "text": "move.",
+     "start": 31.529,
+     "end": 32.053
+    },
+    {
+     "text": "But",
+     "start": 32.093,
+     "end": 32.211
+    },
+    {
+     "text": "I",
+     "start": 32.221,
+     "end": 32.321
+    },
+    {
+     "text": "looked",
+     "start": 32.33,
+     "end": 32.598
+    },
+    {
+     "text": "back",
+     "start": 32.607,
+     "end": 32.854
+    },
+    {
+     "text": "at",
+     "start": 32.864,
+     "end": 33.051
+    },
+    {
+     "text": "it.",
+     "start": 33.062,
+     "end": 33.309
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "text": "That's when Brick's phone started ringing.",
+   "start": 33.601,
+   "end": 35.459,
+   "words": [
+    {
+     "text": "That's",
+     "start": 33.621,
+     "end": 33.861
+    },
+    {
+     "text": "when",
+     "start": 33.861,
+     "end": 34.081
+    },
+    {
+     "text": "Brick's",
+     "start": 34.081,
+     "end": 34.301
+    },
+    {
+     "text": "phone",
+     "start": 34.301,
+     "end": 34.58
+    },
+    {
+     "text": "started",
+     "start": 34.59,
+     "end": 34.949
+    },
+    {
+     "text": "ringing.",
+     "start": 34.96,
+     "end": 35.398
+    }
+   ]
+  },
+  {
+   "id": "n09",
+   "text": "The bell stopped. The thing was gone. So was Brick.",
+   "start": 35.678,
+   "end": 38.155,
+   "words": [
+    {
+     "text": "The",
+     "start": 35.701,
+     "end": 35.779
+    },
+    {
+     "text": "bell",
+     "start": 35.788,
+     "end": 35.963
+    },
+    {
+     "text": "stopped.",
+     "start": 35.972,
+     "end": 36.358
+    },
+    {
+     "text": "The",
+     "start": 36.367,
+     "end": 36.436
+    },
+    {
+     "text": "thing",
+     "start": 36.446,
+     "end": 36.621
+    },
+    {
+     "text": "was",
+     "start": 36.63,
+     "end": 36.745
+    },
+    {
+     "text": "gone.",
+     "start": 36.754,
+     "end": 37.138
+    },
+    {
+     "text": "So",
+     "start": 37.148,
+     "end": 37.297
+    },
+    {
+     "text": "was",
+     "start": 37.305,
+     "end": 37.419
+    },
+    {
+     "text": "Brick.",
+     "start": 37.419,
+     "end": 38.069
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "text": "The next morning, Kai pulled me into his shop.",
+   "start": 38.375,
+   "end": 40.806,
+   "words": [
+    {
+     "text": "The",
+     "start": 38.395,
+     "end": 38.454
+    },
+    {
+     "text": "next",
+     "start": 38.464,
+     "end": 38.7
+    },
+    {
+     "text": "morning,",
+     "start": 38.71,
+     "end": 39.163
+    },
+    {
+     "text": "Kai",
+     "start": 39.163,
+     "end": 39.517
+    },
+    {
+     "text": "pulled",
+     "start": 39.517,
+     "end": 39.811
+    },
+    {
+     "text": "me",
+     "start": 39.822,
+     "end": 39.939
+    },
+    {
+     "text": "into",
+     "start": 39.949,
+     "end": 40.156
+    },
+    {
+     "text": "his",
+     "start": 40.156,
+     "end": 40.206
+    },
+    {
+     "text": "shop.",
+     "start": 40.204,
+     "end": 40.726
+    }
+   ]
+  },
+  {
+   "id": "k01",
+   "text": "Leo, the bell rang thirteen times last night. It only ever rings twelve. That thirteenth ring was for you.",
+   "start": 41.025,
+   "end": 48.459,
+   "words": [
+    {
+     "text": "Leo,",
+     "start": 41.047,
+     "end": 41.756
+    },
+    {
+     "text": "the",
+     "start": 41.756,
+     "end": 41.824
+    },
+    {
+     "text": "bell",
+     "start": 41.833,
+     "end": 42.139
+    },
+    {
+     "text": "rang",
+     "start": 42.149,
+     "end": 42.416
+    },
+    {
+     "text": "thirteen",
+     "start": 42.427,
+     "end": 42.955
+    },
+    {
+     "text": "times",
+     "start": 42.964,
+     "end": 43.404
+    },
+    {
+     "text": "last",
+     "start": 43.414,
+     "end": 43.768
+    },
+    {
+     "text": "night.",
+     "start": 43.777,
+     "end": 44.036
+    },
+    {
+     "text": "It",
+     "start": 44.468,
+     "end": 44.564
+    },
+    {
+     "text": "only",
+     "start": 44.574,
+     "end": 44.919
+    },
+    {
+     "text": "ever",
+     "start": 44.928,
+     "end": 45.158
+    },
+    {
+     "text": "rings",
+     "start": 45.167,
+     "end": 45.57
+    },
+    {
+     "text": "twelve.",
+     "start": 45.581,
+     "end": 46.193
+    },
+    {
+     "text": "That",
+     "start": 46.644,
+     "end": 46.817
+    },
+    {
+     "text": "thirteenth",
+     "start": 46.825,
+     "end": 47.41
+    },
+    {
+     "text": "ring",
+     "start": 47.41,
+     "end": 47.746
+    },
+    {
+     "text": "was",
+     "start": 47.746,
+     "end": 47.908
+    },
+    {
+     "text": "for",
+     "start": 47.918,
+     "end": 48.043
+    },
+    {
+     "text": "you.",
+     "start": 48.052,
+     "end": 48.359
+    }
+   ]
+  },
+  {
+   "id": "l01",
+   "text": "For me? I didn't move!",
+   "start": 48.678,
+   "end": 49.949,
+   "words": [
+    {
+     "text": "For",
+     "start": 48.708,
+     "end": 48.818
+    },
+    {
+     "text": "me?",
+     "start": 48.828,
+     "end": 49.026
+    },
+    {
+     "text": "I",
+     "start": 49.036,
+     "end": 49.156
+    },
+    {
+     "text": "didn't",
+     "start": 49.165,
+     "end": 49.343
+    },
+    {
+     "text": "move!",
+     "start": 49.353,
+     "end": 49.888
+    }
+   ]
+  },
+  {
+   "id": "k02",
+   "text": "No. But you looked at it. Nobody looks at the Bell Keeper.",
+   "start": 50.17,
+   "end": 53.799,
+   "words": [
+    {
+     "text": "No.",
+     "start": 50.189,
+     "end": 50.588
+    },
+    {
+     "text": "But",
+     "start": 50.588,
+     "end": 50.987
+    },
+    {
+     "text": "you",
+     "start": 50.987,
+     "end": 51.06
+    },
+    {
+     "text": "looked",
+     "start": 51.06,
+     "end": 51.318
+    },
+    {
+     "text": "at",
+     "start": 51.318,
+     "end": 51.619
+    },
+    {
+     "text": "it.",
+     "start": 51.628,
+     "end": 51.748
+    },
+    {
+     "text": "Nobody",
+     "start": 52.159,
+     "end": 52.599
+    },
+    {
+     "text": "looks",
+     "start": 52.608,
+     "end": 52.828
+    },
+    {
+     "text": "at",
+     "start": 52.828,
+     "end": 52.911
+    },
+    {
+     "text": "the",
+     "start": 52.911,
+     "end": 52.975
+    },
+    {
+     "text": "Bell",
+     "start": 52.984,
+     "end": 53.251
+    },
+    {
+     "text": "Keeper.",
+     "start": 53.258,
+     "end": 53.699
+    }
+   ]
+  },
+  {
+   "id": "k03",
+   "text": "Thirty years ago, a boy named Samuel moved during the bell. He was the Mayor's son. He didn't die. He became the Bell Keeper.",
+   "start": 54.019,
+   "end": 63.119,
+   "words": [
+    {
+     "text": "Thirty",
+     "start": 54.044,
+     "end": 54.43
+    },
+    {
+     "text": "years",
+     "start": 54.44,
+     "end": 54.778
+    },
+    {
+     "text": "ago,",
+     "start": 54.789,
+     "end": 55.175
+    },
+    {
+     "text": "a",
+     "start": 55.184,
+     "end": 55.234
+    },
+    {
+     "text": "boy",
+     "start": 55.234,
+     "end": 55.631
+    },
+    {
+     "text": "named",
+     "start": 55.641,
+     "end": 55.968
+    },
+    {
+     "text": "Samuel",
+     "start": 55.977,
+     "end": 56.503
+    },
+    {
+     "text": "moved",
+     "start": 56.514,
+     "end": 57.058
+    },
+    {
+     "text": "during",
+     "start": 57.058,
+     "end": 57.326
+    },
+    {
+     "text": "the",
+     "start": 57.326,
+     "end": 57.385
+    },
+    {
+     "text": "bell.",
+     "start": 57.395,
+     "end": 57.892
+    },
+    {
+     "text": "He",
+     "start": 58.416,
+     "end": 58.555
+    },
+    {
+     "text": "was",
+     "start": 58.565,
+     "end": 58.744
+    },
+    {
+     "text": "the",
+     "start": 58.754,
+     "end": 58.822
+    },
+    {
+     "text": "Mayor's",
+     "start": 58.822,
+     "end": 59.517
+    },
+    {
+     "text": "son.",
+     "start": 59.517,
+     "end": 60.209
+    },
+    {
+     "text": "He",
+     "start": 60.209,
+     "end": 60.31
+    },
+    {
+     "text": "didn't",
+     "start": 60.32,
+     "end": 60.627
+    },
+    {
+     "text": "die.",
+     "start": 60.637,
+     "end": 61.143
+    },
+    {
+     "text": "He",
+     "start": 61.499,
+     "end": 61.599
+    },
+    {
+     "text": "became",
+     "start": 61.608,
+     "end": 62.026
+    },
+    {
+     "text": "the",
+     "start": 62.035,
+     "end": 62.114
+    },
+    {
+     "text": "Bell",
+     "start": 62.124,
+     "end": 62.471
+    },
+    {
+     "text": "Keeper.",
+     "start": 62.481,
+     "end": 62.997
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "text": "So the Keeper is a person?",
+   "start": 63.339,
+   "end": 64.757,
+   "words": [
+    {
+     "text": "So",
+     "start": 63.361,
+     "end": 63.517
+    },
+    {
+     "text": "the",
+     "start": 63.527,
+     "end": 63.586
+    },
+    {
+     "text": "Keeper",
+     "start": 63.595,
+     "end": 63.946
+    },
+    {
+     "text": "is",
+     "start": 63.946,
+     "end": 64.054
+    },
+    {
+     "text": "a",
+     "start": 64.054,
+     "end": 64.103
+    },
+    {
+     "text": "person?",
+     "start": 64.102,
+     "end": 64.687
+    }
+   ]
+  },
+  {
+   "id": "k04",
+   "text": "It was. And every Keeper wants a replacement. Tonight, it's coming to take your place in the tower, so Samuel can go free.",
+   "start": 64.977,
+   "end": 73.603,
+   "words": [
+    {
+     "text": "It",
+     "start": 64.997,
+     "end": 65.086
+    },
+    {
+     "text": "was.",
+     "start": 65.096,
+     "end": 65.72
+    },
+    {
+     "text": "And",
+     "start": 65.72,
+     "end": 66.206
+    },
+    {
+     "text": "every",
+     "start": 66.206,
+     "end": 66.542
+    },
+    {
+     "text": "Keeper",
+     "start": 66.552,
+     "end": 66.949
+    },
+    {
+     "text": "wants",
+     "start": 66.959,
+     "end": 67.315
+    },
+    {
+     "text": "a",
+     "start": 67.315,
+     "end": 67.365
+    },
+    {
+     "text": "replacement.",
+     "start": 67.335,
+     "end": 68.146
+    },
+    {
+     "text": "Tonight,",
+     "start": 68.602,
+     "end": 69.098
+    },
+    {
+     "text": "it's",
+     "start": 69.137,
+     "end": 69.315
+    },
+    {
+     "text": "coming",
+     "start": 69.325,
+     "end": 69.662
+    },
+    {
+     "text": "to",
+     "start": 69.672,
+     "end": 69.752
+    },
+    {
+     "text": "take",
+     "start": 69.761,
+     "end": 70.087
+    },
+    {
+     "text": "your",
+     "start": 70.097,
+     "end": 70.207
+    },
+    {
+     "text": "place",
+     "start": 70.216,
+     "end": 70.593
+    },
+    {
+     "text": "in",
+     "start": 70.602,
+     "end": 70.701
+    },
+    {
+     "text": "the",
+     "start": 70.711,
+     "end": 70.781
+    },
+    {
+     "text": "tower,",
+     "start": 70.781,
+     "end": 71.326
+    },
+    {
+     "text": "so",
+     "start": 71.326,
+     "end": 71.869
+    },
+    {
+     "text": "Samuel",
+     "start": 71.869,
+     "end": 72.534
+    },
+    {
+     "text": "can",
+     "start": 72.543,
+     "end": 72.742
+    },
+    {
+     "text": "go",
+     "start": 72.751,
+     "end": 72.929
+    },
+    {
+     "text": "free.",
+     "start": 72.939,
+     "end": 73.505
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "text": "And Brick?",
+   "start": 73.824,
+   "end": 74.519,
+   "words": [
+    {
+     "text": "And",
+     "start": 73.845,
+     "end": 73.943
+    },
+    {
+     "text": "Brick?",
+     "start": 73.943,
+     "end": 74.452
+    }
+   ]
+  },
+  {
+   "id": "k05",
+   "text": "Everyone who gets taken is kept up in the bell tower. Frozen. Still alive.",
+   "start": 74.74,
+   "end": 80.283,
+   "words": [
+    {
+     "text": "Everyone",
+     "start": 74.759,
+     "end": 75.188
+    },
+    {
+     "text": "who",
+     "start": 75.197,
+     "end": 75.305
+    },
+    {
+     "text": "gets",
+     "start": 75.316,
+     "end": 75.598
+    },
+    {
+     "text": "taken",
+     "start": 75.607,
+     "end": 76.016
+    },
+    {
+     "text": "is",
+     "start": 76.016,
+     "end": 76.174
+    },
+    {
+     "text": "kept",
+     "start": 76.174,
+     "end": 76.456
+    },
+    {
+     "text": "up",
+     "start": 76.465,
+     "end": 76.621
+    },
+    {
+     "text": "in",
+     "start": 76.631,
+     "end": 76.729
+    },
+    {
+     "text": "the",
+     "start": 76.738,
+     "end": 76.788
+    },
+    {
+     "text": "bell",
+     "start": 76.797,
+     "end": 77.087
+    },
+    {
+     "text": "tower.",
+     "start": 77.098,
+     "end": 77.42
+    },
+    {
+     "text": "Frozen.",
+     "start": 78.112,
+     "end": 78.823
+    },
+    {
+     "text": "Still",
+     "start": 79.076,
+     "end": 79.408
+    },
+    {
+     "text": "alive.",
+     "start": 79.418,
+     "end": 80.09
+    }
+   ]
+  },
+  {
+   "id": "k06",
+   "text": "Listen carefully. The Keeper can't see. It only hears movement. And the bell is its heart. If the bell can't ring at midnight, the Keeper loses its power.",
+   "start": 80.502,
+   "end": 91.153,
+   "words": [
+    {
+     "text": "Listen",
+     "start": 80.526,
+     "end": 80.885
+    },
+    {
+     "text": "carefully.",
+     "start": 80.895,
+     "end": 81.571
+    },
+    {
+     "text": "The",
+     "start": 82.021,
+     "end": 82.103
+    },
+    {
+     "text": "Keeper",
+     "start": 82.113,
+     "end": 82.471
+    },
+    {
+     "text": "can't",
+     "start": 82.481,
+     "end": 82.852
+    },
+    {
+     "text": "see.",
+     "start": 82.861,
+     "end": 83.434
+    },
+    {
+     "text": "It",
+     "start": 83.873,
+     "end": 83.987
+    },
+    {
+     "text": "only",
+     "start": 83.997,
+     "end": 84.386
+    },
+    {
+     "text": "hears",
+     "start": 84.396,
+     "end": 84.786
+    },
+    {
+     "text": "movement.",
+     "start": 84.796,
+     "end": 85.431
+    },
+    {
+     "text": "And",
+     "start": 85.665,
+     "end": 85.799
+    },
+    {
+     "text": "the",
+     "start": 85.809,
+     "end": 85.872
+    },
+    {
+     "text": "bell",
+     "start": 85.881,
+     "end": 86.26
+    },
+    {
+     "text": "is",
+     "start": 86.26,
+     "end": 86.72
+    },
+    {
+     "text": "its",
+     "start": 86.72,
+     "end": 87.181
+    },
+    {
+     "text": "heart.",
+     "start": 87.181,
+     "end": 87.641
+    },
+    {
+     "text": "If",
+     "start": 87.641,
+     "end": 87.796
+    },
+    {
+     "text": "the",
+     "start": 87.806,
+     "end": 87.888
+    },
+    {
+     "text": "bell",
+     "start": 87.888,
+     "end": 88.245
+    },
+    {
+     "text": "can't",
+     "start": 88.245,
+     "end": 88.604
+    },
+    {
+     "text": "ring",
+     "start": 88.604,
+     "end": 88.901
+    },
+    {
+     "text": "at",
+     "start": 88.911,
+     "end": 89.003
+    },
+    {
+     "text": "midnight,",
+     "start": 89.014,
+     "end": 89.566
+    },
+    {
+     "text": "the",
+     "start": 89.577,
+     "end": 89.669
+    },
+    {
+     "text": "Keeper",
+     "start": 89.679,
+     "end": 90.058
+    },
+    {
+     "text": "loses",
+     "start": 90.069,
+     "end": 90.611
+    },
+    {
+     "text": "its",
+     "start": 90.62,
+     "end": 90.784
+    },
+    {
+     "text": "power.",
+     "start": 90.795,
+     "end": 91.092
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "text": "I told Tobi and Zara everything.",
+   "start": 91.373,
+   "end": 93.365,
+   "words": [
+    {
+     "text": "I",
+     "start": 91.397,
+     "end": 91.484
+    },
+    {
+     "text": "told",
+     "start": 91.493,
+     "end": 91.699
+    },
+    {
+     "text": "Tobi",
+     "start": 91.699,
+     "end": 91.998
+    },
+    {
+     "text": "and",
+     "start": 91.998,
+     "end": 92.297
+    },
+    {
+     "text": "Zara",
+     "start": 92.297,
+     "end": 92.598
+    },
+    {
+     "text": "everything.",
+     "start": 92.598,
+     "end": 93.293
+    }
+   ]
+  },
+  {
+   "id": "t01",
+   "text": "So your plan is to climb the haunted tower, at midnight, on purpose?",
+   "start": 93.584,
+   "end": 97.787,
+   "words": [
+    {
+     "text": "So",
+     "start": 93.606,
+     "end": 93.735
+    },
+    {
+     "text": "your",
+     "start": 93.746,
+     "end": 93.883
+    },
+    {
+     "text": "plan",
+     "start": 93.894,
+     "end": 94.35
+    },
+    {
+     "text": "is",
+     "start": 94.361,
+     "end": 94.488
+    },
+    {
+     "text": "to",
+     "start": 94.498,
+     "end": 94.587
+    },
+    {
+     "text": "climb",
+     "start": 94.597,
+     "end": 94.933
+    },
+    {
+     "text": "the",
+     "start": 94.943,
+     "end": 95.003
+    },
+    {
+     "text": "haunted",
+     "start": 95.013,
+     "end": 95.398
+    },
+    {
+     "text": "tower,",
+     "start": 95.408,
+     "end": 95.934
+    },
+    {
+     "text": "at",
+     "start": 96.073,
+     "end": 96.221
+    },
+    {
+     "text": "midnight,",
+     "start": 96.23,
+     "end": 96.785
+    },
+    {
+     "text": "on",
+     "start": 96.894,
+     "end": 97.081
+    },
+    {
+     "text": "purpose?",
+     "start": 97.092,
+     "end": 97.716
+    }
+   ]
+  },
+  {
+   "id": "z01",
+   "text": "I'm coming. Somebody has to make sure you two don't mess it up.",
+   "start": 98.007,
+   "end": 101.299,
+   "words": [
+    {
+     "text": "I'm",
+     "start": 98.026,
+     "end": 98.218
+    },
+    {
+     "text": "coming.",
+     "start": 98.228,
+     "end": 98.719
+    },
+    {
+     "text": "Somebody",
+     "start": 98.758,
+     "end": 99.23
+    },
+    {
+     "text": "has",
+     "start": 99.239,
+     "end": 99.451
+    },
+    {
+     "text": "to",
+     "start": 99.46,
+     "end": 99.562
+    },
+    {
+     "text": "make",
+     "start": 99.572,
+     "end": 99.752
+    },
+    {
+     "text": "sure",
+     "start": 99.762,
+     "end": 99.912
+    },
+    {
+     "text": "you",
+     "start": 99.922,
+     "end": 100.053
+    },
+    {
+     "text": "two",
+     "start": 100.064,
+     "end": 100.292
+    },
+    {
+     "text": "don't",
+     "start": 100.304,
+     "end": 100.494
+    },
+    {
+     "text": "mess",
+     "start": 100.504,
+     "end": 100.805
+    },
+    {
+     "text": "it",
+     "start": 100.815,
+     "end": 100.945
+    },
+    {
+     "text": "up.",
+     "start": 100.955,
+     "end": 101.215
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "text": "Fine. But if I die, I'm haunting both of you.",
+   "start": 101.518,
+   "end": 104.369,
+   "words": [
+    {
+     "text": "Fine.",
+     "start": 101.539,
+     "end": 102.001
+    },
+    {
+     "text": "But",
+     "start": 102.011,
+     "end": 102.138
+    },
+    {
+     "text": "if",
+     "start": 102.149,
+     "end": 102.258
+    },
+    {
+     "text": "I",
+     "start": 102.268,
+     "end": 102.366
+    },
+    {
+     "text": "die,",
+     "start": 102.375,
+     "end": 102.878
+    },
+    {
+     "text": "I'm",
+     "start": 102.878,
+     "end": 103.145
+    },
+    {
+     "text": "haunting",
+     "start": 103.145,
+     "end": 103.587
+    },
+    {
+     "text": "both",
+     "start": 103.596,
+     "end": 103.891
+    },
+    {
+     "text": "of",
+     "start": 103.901,
+     "end": 104.029
+    },
+    {
+     "text": "you.",
+     "start": 104.039,
+     "end": 104.295
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "text": "At eleven fifty, we snuck into the tower.",
+   "start": 104.589,
+   "end": 107.035,
+   "words": [
+    {
+     "text": "At",
+     "start": 104.608,
+     "end": 104.718
+    },
+    {
+     "text": "eleven",
+     "start": 104.728,
+     "end": 105.115
+    },
+    {
+     "text": "fifty,",
+     "start": 105.124,
+     "end": 105.68
+    },
+    {
+     "text": "we",
+     "start": 105.72,
+     "end": 105.84
+    },
+    {
+     "text": "snuck",
+     "start": 105.85,
+     "end": 106.207
+    },
+    {
+     "text": "into",
+     "start": 106.216,
+     "end": 106.347
+    },
+    {
+     "text": "the",
+     "start": 106.356,
+     "end": 106.435
+    },
+    {
+     "text": "tower.",
+     "start": 106.445,
+     "end": 106.971
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "text": "That's when we saw them. Dozens of people, frozen like statues. Some had been there for years. And there was Brick.",
+   "start": 107.255,
+   "end": 113.402,
+   "words": [
+    {
+     "text": "That's",
+     "start": 107.277,
+     "end": 107.505
+    },
+    {
+     "text": "when",
+     "start": 107.505,
+     "end": 107.63
+    },
+    {
+     "text": "we",
+     "start": 107.63,
+     "end": 107.695
+    },
+    {
+     "text": "saw",
+     "start": 107.705,
+     "end": 107.981
+    },
+    {
+     "text": "them.",
+     "start": 107.991,
+     "end": 108.258
+    },
+    {
+     "text": "Dozens",
+     "start": 108.267,
+     "end": 108.638
+    },
+    {
+     "text": "of",
+     "start": 108.648,
+     "end": 108.703
+    },
+    {
+     "text": "people,",
+     "start": 108.714,
+     "end": 109.104
+    },
+    {
+     "text": "frozen",
+     "start": 109.113,
+     "end": 109.589
+    },
+    {
+     "text": "like",
+     "start": 109.599,
+     "end": 109.827
+    },
+    {
+     "text": "statues.",
+     "start": 109.837,
+     "end": 110.512
+    },
+    {
+     "text": "Some",
+     "start": 110.702,
+     "end": 110.95
+    },
+    {
+     "text": "had",
+     "start": 110.959,
+     "end": 111.111
+    },
+    {
+     "text": "been",
+     "start": 111.121,
+     "end": 111.322
+    },
+    {
+     "text": "there",
+     "start": 111.329,
+     "end": 111.492
+    },
+    {
+     "text": "for",
+     "start": 111.501,
+     "end": 111.644
+    },
+    {
+     "text": "years.",
+     "start": 111.653,
+     "end": 112.252
+    },
+    {
+     "text": "And",
+     "start": 112.263,
+     "end": 112.395
+    },
+    {
+     "text": "there",
+     "start": 112.405,
+     "end": 112.501
+    },
+    {
+     "text": "was",
+     "start": 112.51,
+     "end": 112.672
+    },
+    {
+     "text": "Brick.",
+     "start": 112.672,
+     "end": 113.328
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "text": "He looks so peaceful. Can we leave him for one more day?",
+   "start": 113.621,
+   "end": 116.661,
+   "words": [
+    {
+     "text": "He",
+     "start": 113.641,
+     "end": 113.71
+    },
+    {
+     "text": "looks",
+     "start": 113.72,
+     "end": 113.994
+    },
+    {
+     "text": "so",
+     "start": 114.005,
+     "end": 114.182
+    },
+    {
+     "text": "peaceful.",
+     "start": 114.192,
+     "end": 114.862
+    },
+    {
+     "text": "Can",
+     "start": 114.949,
+     "end": 115.097
+    },
+    {
+     "text": "we",
+     "start": 115.107,
+     "end": 115.187
+    },
+    {
+     "text": "leave",
+     "start": 115.196,
+     "end": 115.421
+    },
+    {
+     "text": "him",
+     "start": 115.431,
+     "end": 115.599
+    },
+    {
+     "text": "for",
+     "start": 115.608,
+     "end": 115.736
+    },
+    {
+     "text": "one",
+     "start": 115.745,
+     "end": 115.943
+    },
+    {
+     "text": "more",
+     "start": 115.953,
+     "end": 116.188
+    },
+    {
+     "text": "day?",
+     "start": 116.198,
+     "end": 116.581
+    }
+   ]
+  },
+  {
+   "id": "z02",
+   "text": "Tobi!",
+   "start": 116.88,
+   "end": 117.63,
+   "words": [
+    {
+     "text": "Tobi!",
+     "start": 116.901,
+     "end": 117.559
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "text": "We climbed to the top. The bell was huge. Zara pointed at the heavy metal piece inside it, the part that hits the bell.",
+   "start": 117.85,
+   "end": 125.028,
+   "words": [
+    {
+     "text": "We",
+     "start": 117.87,
+     "end": 117.98
+    },
+    {
+     "text": "climbed",
+     "start": 117.991,
+     "end": 118.359
+    },
+    {
+     "text": "to",
+     "start": 118.368,
+     "end": 118.446
+    },
+    {
+     "text": "the",
+     "start": 118.456,
+     "end": 118.546
+    },
+    {
+     "text": "top.",
+     "start": 118.556,
+     "end": 119.024
+    },
+    {
+     "text": "The",
+     "start": 119.202,
+     "end": 119.292
+    },
+    {
+     "text": "bell",
+     "start": 119.302,
+     "end": 119.62
+    },
+    {
+     "text": "was",
+     "start": 119.63,
+     "end": 119.799
+    },
+    {
+     "text": "huge.",
+     "start": 119.809,
+     "end": 120.475
+    },
+    {
+     "text": "Zara",
+     "start": 120.475,
+     "end": 121.111
+    },
+    {
+     "text": "pointed",
+     "start": 121.111,
+     "end": 121.748
+    },
+    {
+     "text": "at",
+     "start": 121.748,
+     "end": 121.827
+    },
+    {
+     "text": "the",
+     "start": 121.837,
+     "end": 121.887
+    },
+    {
+     "text": "heavy",
+     "start": 121.897,
+     "end": 122.245
+    },
+    {
+     "text": "metal",
+     "start": 122.255,
+     "end": 122.573
+    },
+    {
+     "text": "piece",
+     "start": 122.584,
+     "end": 122.901
+    },
+    {
+     "text": "inside",
+     "start": 122.911,
+     "end": 123.438
+    },
+    {
+     "text": "it,",
+     "start": 123.438,
+     "end": 123.598
+    },
+    {
+     "text": "the",
+     "start": 123.598,
+     "end": 123.698
+    },
+    {
+     "text": "part",
+     "start": 123.707,
+     "end": 124.036
+    },
+    {
+     "text": "that",
+     "start": 124.045,
+     "end": 124.183
+    },
+    {
+     "text": "hits",
+     "start": 124.193,
+     "end": 124.461
+    },
+    {
+     "text": "the",
+     "start": 124.471,
+     "end": 124.541
+    },
+    {
+     "text": "bell.",
+     "start": 124.55,
+     "end": 124.959
+    }
+   ]
+  },
+  {
+   "id": "z03",
+   "text": "If we pull that out, it can't ring.",
+   "start": 125.247,
+   "end": 127.251,
+   "words": [
+    {
+     "text": "If",
+     "start": 125.267,
+     "end": 125.406
+    },
+    {
+     "text": "we",
+     "start": 125.416,
+     "end": 125.494
+    },
+    {
+     "text": "pull",
+     "start": 125.505,
+     "end": 125.752
+    },
+    {
+     "text": "that",
+     "start": 125.761,
+     "end": 125.969
+    },
+    {
+     "text": "out,",
+     "start": 125.979,
+     "end": 126.285
+    },
+    {
+     "text": "it",
+     "start": 126.285,
+     "end": 126.413
+    },
+    {
+     "text": "can't",
+     "start": 126.413,
+     "end": 126.788
+    },
+    {
+     "text": "ring.",
+     "start": 126.798,
+     "end": 127.174
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "text": "Then we heard footsteps coming up the stairs. It was eleven fifty nine.",
+   "start": 127.47,
+   "end": 131.44,
+   "words": [
+    {
+     "text": "Then",
+     "start": 127.494,
+     "end": 127.652
+    },
+    {
+     "text": "we",
+     "start": 127.663,
+     "end": 127.79
+    },
+    {
+     "text": "heard",
+     "start": 127.8,
+     "end": 128.049
+    },
+    {
+     "text": "footsteps",
+     "start": 128.059,
+     "end": 128.634
+    },
+    {
+     "text": "coming",
+     "start": 128.644,
+     "end": 128.931
+    },
+    {
+     "text": "up",
+     "start": 128.941,
+     "end": 129.021
+    },
+    {
+     "text": "the",
+     "start": 129.031,
+     "end": 129.091
+    },
+    {
+     "text": "stairs.",
+     "start": 129.1,
+     "end": 129.685
+    },
+    {
+     "text": "It",
+     "start": 129.964,
+     "end": 130.053
+    },
+    {
+     "text": "was",
+     "start": 130.062,
+     "end": 130.212
+    },
+    {
+     "text": "eleven",
+     "start": 130.222,
+     "end": 130.608
+    },
+    {
+     "text": "fifty",
+     "start": 130.618,
+     "end": 130.907
+    },
+    {
+     "text": "nine.",
+     "start": 130.917,
+     "end": 131.362
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "text": "The Keeper was here. It couldn't see us, but if we moved, it would hear.",
+   "start": 131.661,
+   "end": 135.145,
+   "words": [
+    {
+     "text": "The",
+     "start": 131.691,
+     "end": 131.751
+    },
+    {
+     "text": "Keeper",
+     "start": 131.762,
+     "end": 132.077
+    },
+    {
+     "text": "was",
+     "start": 132.087,
+     "end": 132.284
+    },
+    {
+     "text": "here.",
+     "start": 132.294,
+     "end": 132.66
+    },
+    {
+     "text": "It",
+     "start": 132.66,
+     "end": 132.907
+    },
+    {
+     "text": "couldn't",
+     "start": 132.907,
+     "end": 133.154
+    },
+    {
+     "text": "see",
+     "start": 133.164,
+     "end": 133.332
+    },
+    {
+     "text": "us,",
+     "start": 133.332,
+     "end": 133.63
+    },
+    {
+     "text": "but",
+     "start": 133.63,
+     "end": 133.757
+    },
+    {
+     "text": "if",
+     "start": 133.767,
+     "end": 133.875
+    },
+    {
+     "text": "we",
+     "start": 133.884,
+     "end": 133.975
+    },
+    {
+     "text": "moved,",
+     "start": 133.984,
+     "end": 134.469
+    },
+    {
+     "text": "it",
+     "start": 134.478,
+     "end": 134.558
+    },
+    {
+     "text": "would",
+     "start": 134.568,
+     "end": 134.687
+    },
+    {
+     "text": "hear.",
+     "start": 134.696,
+     "end": 135.073
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "text": "Then Tobi did the bravest thing I've ever seen him do.",
+   "start": 135.366,
+   "end": 138.278,
+   "words": [
+    {
+     "text": "Then",
+     "start": 135.39,
+     "end": 135.58
+    },
+    {
+     "text": "Tobi",
+     "start": 135.58,
+     "end": 136.026
+    },
+    {
+     "text": "did",
+     "start": 136.026,
+     "end": 136.156
+    },
+    {
+     "text": "the",
+     "start": 136.166,
+     "end": 136.217
+    },
+    {
+     "text": "bravest",
+     "start": 136.224,
+     "end": 136.703
+    },
+    {
+     "text": "thing",
+     "start": 136.713,
+     "end": 137.011
+    },
+    {
+     "text": "I've",
+     "start": 137.02,
+     "end": 137.22
+    },
+    {
+     "text": "ever",
+     "start": 137.231,
+     "end": 137.458
+    },
+    {
+     "text": "seen",
+     "start": 137.469,
+     "end": 137.726
+    },
+    {
+     "text": "him",
+     "start": 137.736,
+     "end": 137.886
+    },
+    {
+     "text": "do.",
+     "start": 137.896,
+     "end": 138.213
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "text": "He threw his phone down the stairs and made it play the loudest song he had.",
+   "start": 138.498,
+   "end": 142.385,
+   "words": [
+    {
+     "text": "He",
+     "start": 138.531,
+     "end": 138.609
+    },
+    {
+     "text": "threw",
+     "start": 138.619,
+     "end": 138.845
+    },
+    {
+     "text": "his",
+     "start": 138.856,
+     "end": 139.002
+    },
+    {
+     "text": "phone",
+     "start": 139.012,
+     "end": 139.317
+    },
+    {
+     "text": "down",
+     "start": 139.326,
+     "end": 139.513
+    },
+    {
+     "text": "the",
+     "start": 139.523,
+     "end": 139.573
+    },
+    {
+     "text": "stairs",
+     "start": 139.581,
+     "end": 140.171
+    },
+    {
+     "text": "and",
+     "start": 140.18,
+     "end": 140.338
+    },
+    {
+     "text": "made",
+     "start": 140.347,
+     "end": 140.514
+    },
+    {
+     "text": "it",
+     "start": 140.514,
+     "end": 140.573
+    },
+    {
+     "text": "play",
+     "start": 140.573,
+     "end": 140.858
+    },
+    {
+     "text": "the",
+     "start": 140.868,
+     "end": 140.946
+    },
+    {
+     "text": "loudest",
+     "start": 140.956,
+     "end": 141.437
+    },
+    {
+     "text": "song",
+     "start": 141.447,
+     "end": 141.762
+    },
+    {
+     "text": "he",
+     "start": 141.772,
+     "end": 141.879
+    },
+    {
+     "text": "had.",
+     "start": 141.888,
+     "end": 142.311
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "text": "Don't judge my music.",
+   "start": 142.605,
+   "end": 144.264,
+   "words": [
+    {
+     "text": "Don't",
+     "start": 142.63,
+     "end": 142.906
+    },
+    {
+     "text": "judge",
+     "start": 142.944,
+     "end": 143.383
+    },
+    {
+     "text": "my",
+     "start": 143.393,
+     "end": 143.594
+    },
+    {
+     "text": "music.",
+     "start": 143.603,
+     "end": 144.148
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "text": "The Keeper went after the sound. That gave us a few seconds.",
+   "start": 144.485,
+   "end": 147.869,
+   "words": [
+    {
+     "text": "The",
+     "start": 144.504,
+     "end": 144.583
+    },
+    {
+     "text": "Keeper",
+     "start": 144.593,
+     "end": 144.949
+    },
+    {
+     "text": "went",
+     "start": 144.949,
+     "end": 145.215
+    },
+    {
+     "text": "after",
+     "start": 145.215,
+     "end": 145.502
+    },
+    {
+     "text": "the",
+     "start": 145.512,
+     "end": 145.59
+    },
+    {
+     "text": "sound.",
+     "start": 145.6,
+     "end": 146.124
+    },
+    {
+     "text": "That",
+     "start": 146.332,
+     "end": 146.558
+    },
+    {
+     "text": "gave",
+     "start": 146.569,
+     "end": 146.835
+    },
+    {
+     "text": "us",
+     "start": 146.845,
+     "end": 146.973
+    },
+    {
+     "text": "a",
+     "start": 146.983,
+     "end": 147.033
+    },
+    {
+     "text": "few",
+     "start": 147.024,
+     "end": 147.209
+    },
+    {
+     "text": "seconds.",
+     "start": 147.22,
+     "end": 147.803
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "text": "I climbed up into the bell and grabbed the metal piece. It was heavy. My hands were shaking.",
+   "start": 148.09,
+   "end": 153.265,
+   "words": [
+    {
+     "text": "I",
+     "start": 148.112,
+     "end": 148.21
+    },
+    {
+     "text": "climbed",
+     "start": 148.221,
+     "end": 148.62
+    },
+    {
+     "text": "up",
+     "start": 148.63,
+     "end": 148.779
+    },
+    {
+     "text": "into",
+     "start": 148.789,
+     "end": 148.929
+    },
+    {
+     "text": "the",
+     "start": 148.938,
+     "end": 149.009
+    },
+    {
+     "text": "bell",
+     "start": 149.019,
+     "end": 149.328
+    },
+    {
+     "text": "and",
+     "start": 149.338,
+     "end": 149.468
+    },
+    {
+     "text": "grabbed",
+     "start": 149.468,
+     "end": 149.828
+    },
+    {
+     "text": "the",
+     "start": 149.828,
+     "end": 149.897
+    },
+    {
+     "text": "metal",
+     "start": 149.907,
+     "end": 150.206
+    },
+    {
+     "text": "piece.",
+     "start": 150.216,
+     "end": 150.765
+    },
+    {
+     "text": "It",
+     "start": 150.895,
+     "end": 150.985
+    },
+    {
+     "text": "was",
+     "start": 150.994,
+     "end": 151.143
+    },
+    {
+     "text": "heavy.",
+     "start": 151.154,
+     "end": 151.603
+    },
+    {
+     "text": "My",
+     "start": 151.892,
+     "end": 152.131
+    },
+    {
+     "text": "hands",
+     "start": 152.142,
+     "end": 152.521
+    },
+    {
+     "text": "were",
+     "start": 152.532,
+     "end": 152.61
+    },
+    {
+     "text": "shaking.",
+     "start": 152.62,
+     "end": 153.198
+    }
+   ]
+  },
+  {
+   "id": "n21",
+   "text": "Then midnight came. The bell started to swing.",
+   "start": 153.484,
+   "end": 155.831,
+   "words": [
+    {
+     "text": "Then",
+     "start": 153.505,
+     "end": 153.859
+    },
+    {
+     "text": "midnight",
+     "start": 153.859,
+     "end": 154.222
+    },
+    {
+     "text": "came.",
+     "start": 154.229,
+     "end": 154.592
+    },
+    {
+     "text": "The",
+     "start": 154.662,
+     "end": 154.733
+    },
+    {
+     "text": "bell",
+     "start": 154.733,
+     "end": 154.994
+    },
+    {
+     "text": "started",
+     "start": 154.994,
+     "end": 155.254
+    },
+    {
+     "text": "to",
+     "start": 155.254,
+     "end": 155.307
+    },
+    {
+     "text": "swing.",
+     "start": 155.316,
+     "end": 155.758
+    }
+   ]
+  },
+  {
+   "id": "n22",
+   "text": "And the Keeper heard me.",
+   "start": 156.051,
+   "end": 157.274,
+   "words": [
+    {
+     "text": "And",
+     "start": 156.072,
+     "end": 156.178
+    },
+    {
+     "text": "the",
+     "start": 156.189,
+     "end": 156.238
+    },
+    {
+     "text": "Keeper",
+     "start": 156.246,
+     "end": 156.586
+    },
+    {
+     "text": "heard",
+     "start": 156.595,
+     "end": 156.889
+    },
+    {
+     "text": "me.",
+     "start": 156.9,
+     "end": 157.2
+    }
+   ]
+  },
+  {
+   "id": "n23",
+   "text": "I pulled as hard as I could.",
+   "start": 157.494,
+   "end": 159.048,
+   "words": [
+    {
+     "text": "I",
+     "start": 157.515,
+     "end": 157.602
+    },
+    {
+     "text": "pulled",
+     "start": 157.612,
+     "end": 157.915
+    },
+    {
+     "text": "as",
+     "start": 157.925,
+     "end": 158.044
+    },
+    {
+     "text": "hard",
+     "start": 158.053,
+     "end": 158.317
+    },
+    {
+     "text": "as",
+     "start": 158.327,
+     "end": 158.424
+    },
+    {
+     "text": "I",
+     "start": 158.434,
+     "end": 158.522
+    },
+    {
+     "text": "could.",
+     "start": 158.532,
+     "end": 158.984
+    }
+   ]
+  },
+  {
+   "id": "n24",
+   "text": "The bell swung. But it made no sound.",
+   "start": 159.268,
+   "end": 161.18,
+   "words": [
+    {
+     "text": "The",
+     "start": 159.289,
+     "end": 159.347
+    },
+    {
+     "text": "bell",
+     "start": 159.357,
+     "end": 159.559
+    },
+    {
+     "text": "swung.",
+     "start": 159.559,
+     "end": 159.875
+    },
+    {
+     "text": "But",
+     "start": 159.875,
+     "end": 160.191
+    },
+    {
+     "text": "it",
+     "start": 160.191,
+     "end": 160.248
+    },
+    {
+     "text": "made",
+     "start": 160.258,
+     "end": 160.413
+    },
+    {
+     "text": "no",
+     "start": 160.423,
+     "end": 160.586
+    },
+    {
+     "text": "sound.",
+     "start": 160.597,
+     "end": 161.101
+    }
+   ]
+  },
+  {
+   "id": "n25",
+   "text": "The Keeper stopped right in front of me. Then it started to crack, like old stone.",
+   "start": 161.401,
+   "end": 165.847,
+   "words": [
+    {
+     "text": "The",
+     "start": 161.422,
+     "end": 161.512
+    },
+    {
+     "text": "Keeper",
+     "start": 161.521,
+     "end": 161.879
+    },
+    {
+     "text": "stopped",
+     "start": 161.888,
+     "end": 162.295
+    },
+    {
+     "text": "right",
+     "start": 162.305,
+     "end": 162.601
+    },
+    {
+     "text": "in",
+     "start": 162.612,
+     "end": 162.721
+    },
+    {
+     "text": "front",
+     "start": 162.73,
+     "end": 162.959
+    },
+    {
+     "text": "of",
+     "start": 162.969,
+     "end": 163.019
+    },
+    {
+     "text": "me.",
+     "start": 163.028,
+     "end": 163.315
+    },
+    {
+     "text": "Then",
+     "start": 163.544,
+     "end": 163.712
+    },
+    {
+     "text": "it",
+     "start": 163.722,
+     "end": 163.803
+    },
+    {
+     "text": "started",
+     "start": 163.812,
+     "end": 164.139
+    },
+    {
+     "text": "to",
+     "start": 164.148,
+     "end": 164.219
+    },
+    {
+     "text": "crack,",
+     "start": 164.228,
+     "end": 164.733
+    },
+    {
+     "text": "like",
+     "start": 164.744,
+     "end": 164.941
+    },
+    {
+     "text": "old",
+     "start": 164.952,
+     "end": 165.16
+    },
+    {
+     "text": "stone.",
+     "start": 165.17,
+     "end": 165.775
+    }
+   ]
+  },
+  {
+   "id": "n26",
+   "text": "And when the darkness fell away, it was just a boy. Samuel. The same boy from Kai's photo. He hadn't aged a day.",
+   "start": 166.067,
+   "end": 172.921,
+   "words": [
+    {
+     "text": "And",
+     "start": 166.091,
+     "end": 166.288
+    },
+    {
+     "text": "when",
+     "start": 166.288,
+     "end": 166.338
+    },
+    {
+     "text": "the",
+     "start": 166.308,
+     "end": 166.368
+    },
+    {
+     "text": "darkness",
+     "start": 166.378,
+     "end": 166.845
+    },
+    {
+     "text": "fell",
+     "start": 166.855,
+     "end": 167.063
+    },
+    {
+     "text": "away,",
+     "start": 167.073,
+     "end": 167.461
+    },
+    {
+     "text": "it",
+     "start": 167.471,
+     "end": 167.541
+    },
+    {
+     "text": "was",
+     "start": 167.55,
+     "end": 167.719
+    },
+    {
+     "text": "just",
+     "start": 167.729,
+     "end": 167.967
+    },
+    {
+     "text": "a",
+     "start": 167.977,
+     "end": 168.028
+    },
+    {
+     "text": "boy.",
+     "start": 167.996,
+     "end": 168.873
+    },
+    {
+     "text": "Samuel.",
+     "start": 168.873,
+     "end": 169.517
+    },
+    {
+     "text": "The",
+     "start": 169.567,
+     "end": 169.646
+    },
+    {
+     "text": "same",
+     "start": 169.656,
+     "end": 170.004
+    },
+    {
+     "text": "boy",
+     "start": 170.013,
+     "end": 170.292
+    },
+    {
+     "text": "from",
+     "start": 170.303,
+     "end": 170.502
+    },
+    {
+     "text": "Kai's",
+     "start": 170.502,
+     "end": 170.928
+    },
+    {
+     "text": "photo.",
+     "start": 170.928,
+     "end": 171.425
+    },
+    {
+     "text": "He",
+     "start": 171.584,
+     "end": 171.701
+    },
+    {
+     "text": "hadn't",
+     "start": 171.712,
+     "end": 172.02
+    },
+    {
+     "text": "aged",
+     "start": 172.03,
+     "end": 172.418
+    },
+    {
+     "text": "a",
+     "start": 172.428,
+     "end": 172.478
+    },
+    {
+     "text": "day.",
+     "start": 172.457,
+     "end": 172.845
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "text": "Is it over?",
+   "start": 173.141,
+   "end": 174.279,
+   "words": [
+    {
+     "text": "Is",
+     "start": 173.164,
+     "end": 173.377
+    },
+    {
+     "text": "it",
+     "start": 173.377,
+     "end": 173.791
+    },
+    {
+     "text": "over?",
+     "start": 173.791,
+     "end": 174.201
+    }
+   ]
+  },
+  {
+   "id": "n27",
+   "text": "Downstairs, everyone started waking up.",
+   "start": 174.499,
+   "end": 176.69,
+   "words": [
+    {
+     "text": "Downstairs,",
+     "start": 174.52,
+     "end": 175.133
+    },
+    {
+     "text": "everyone",
+     "start": 175.144,
+     "end": 175.668
+    },
+    {
+     "text": "started",
+     "start": 175.668,
+     "end": 175.985
+    },
+    {
+     "text": "waking",
+     "start": 175.985,
+     "end": 176.391
+    },
+    {
+     "text": "up.",
+     "start": 176.401,
+     "end": 176.628
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "text": "Why is everyone staring at me? And whose terrible song is that?",
+   "start": 176.909,
+   "end": 180.501,
+   "words": [
+    {
+     "text": "Why",
+     "start": 176.933,
+     "end": 177.16
+    },
+    {
+     "text": "is",
+     "start": 177.171,
+     "end": 177.356
+    },
+    {
+     "text": "everyone",
+     "start": 177.367,
+     "end": 177.744
+    },
+    {
+     "text": "staring",
+     "start": 177.754,
+     "end": 178.269
+    },
+    {
+     "text": "at",
+     "start": 178.279,
+     "end": 178.387
+    },
+    {
+     "text": "me?",
+     "start": 178.396,
+     "end": 178.744
+    },
+    {
+     "text": "And",
+     "start": 178.851,
+     "end": 178.952
+    },
+    {
+     "text": "whose",
+     "start": 178.961,
+     "end": 179.149
+    },
+    {
+     "text": "terrible",
+     "start": 179.16,
+     "end": 179.585
+    },
+    {
+     "text": "song",
+     "start": 179.594,
+     "end": 179.992
+    },
+    {
+     "text": "is",
+     "start": 180.001,
+     "end": 180.138
+    },
+    {
+     "text": "that?",
+     "start": 180.149,
+     "end": 180.436
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "text": "Nobody's.",
+   "start": 180.721,
+   "end": 181.745,
+   "words": [
+    {
+     "text": "Nobody's.",
+     "start": 180.744,
+     "end": 181.671
+    }
+   ]
+  },
+  {
+   "id": "n28",
+   "text": "The Mayor came running. When he saw Samuel, he just fell to his knees and held him. Thirty years. He'd been keeping that rule to protect the town, and hiding the truth the whole time.",
+   "start": 181.965,
+   "end": 192.384,
+   "words": [
+    {
+     "text": "The",
+     "start": 181.988,
+     "end": 182.058
+    },
+    {
+     "text": "Mayor",
+     "start": 182.068,
+     "end": 182.386
+    },
+    {
+     "text": "came",
+     "start": 182.397,
+     "end": 182.694
+    },
+    {
+     "text": "running.",
+     "start": 182.705,
+     "end": 183.152
+    },
+    {
+     "text": "When",
+     "start": 183.152,
+     "end": 183.435
+    },
+    {
+     "text": "he",
+     "start": 183.435,
+     "end": 183.719
+    },
+    {
+     "text": "saw",
+     "start": 183.719,
+     "end": 183.986
+    },
+    {
+     "text": "Samuel,",
+     "start": 183.997,
+     "end": 184.613
+    },
+    {
+     "text": "he",
+     "start": 184.623,
+     "end": 184.753
+    },
+    {
+     "text": "just",
+     "start": 184.763,
+     "end": 184.991
+    },
+    {
+     "text": "fell",
+     "start": 185.0,
+     "end": 185.219
+    },
+    {
+     "text": "to",
+     "start": 185.229,
+     "end": 185.349
+    },
+    {
+     "text": "his",
+     "start": 185.359,
+     "end": 185.546
+    },
+    {
+     "text": "knees",
+     "start": 185.557,
+     "end": 185.995
+    },
+    {
+     "text": "and",
+     "start": 186.005,
+     "end": 186.095
+    },
+    {
+     "text": "held",
+     "start": 186.105,
+     "end": 186.384
+    },
+    {
+     "text": "him.",
+     "start": 186.393,
+     "end": 186.611
+    },
+    {
+     "text": "Thirty",
+     "start": 186.83,
+     "end": 187.278
+    },
+    {
+     "text": "years.",
+     "start": 187.288,
+     "end": 187.844
+    },
+    {
+     "text": "He'd",
+     "start": 188.133,
+     "end": 188.272
+    },
+    {
+     "text": "been",
+     "start": 188.282,
+     "end": 188.412
+    },
+    {
+     "text": "keeping",
+     "start": 188.422,
+     "end": 188.809
+    },
+    {
+     "text": "that",
+     "start": 188.819,
+     "end": 188.988
+    },
+    {
+     "text": "rule",
+     "start": 188.998,
+     "end": 189.326
+    },
+    {
+     "text": "to",
+     "start": 189.336,
+     "end": 189.436
+    },
+    {
+     "text": "protect",
+     "start": 189.446,
+     "end": 189.813
+    },
+    {
+     "text": "the",
+     "start": 189.823,
+     "end": 189.903
+    },
+    {
+     "text": "town,",
+     "start": 189.913,
+     "end": 190.44
+    },
+    {
+     "text": "and",
+     "start": 190.45,
+     "end": 190.579
+    },
+    {
+     "text": "hiding",
+     "start": 190.589,
+     "end": 190.927
+    },
+    {
+     "text": "the",
+     "start": 190.938,
+     "end": 191.006
+    },
+    {
+     "text": "truth",
+     "start": 191.017,
+     "end": 191.365
+    },
+    {
+     "text": "the",
+     "start": 191.376,
+     "end": 191.444
+    },
+    {
+     "text": "whole",
+     "start": 191.454,
+     "end": 191.744
+    },
+    {
+     "text": "time.",
+     "start": 191.753,
+     "end": 192.309
+    }
+   ]
+  },
+  {
+   "id": "n29",
+   "text": "I looked over and saw Kai, standing in the dark, smiling like he knew this would happen all along.",
+   "start": 192.605,
+   "end": 197.941,
+   "words": [
+    {
+     "text": "I",
+     "start": 192.628,
+     "end": 192.728
+    },
+    {
+     "text": "looked",
+     "start": 192.738,
+     "end": 192.986
+    },
+    {
+     "text": "over",
+     "start": 192.995,
+     "end": 193.284
+    },
+    {
+     "text": "and",
+     "start": 193.294,
+     "end": 193.383
+    },
+    {
+     "text": "saw",
+     "start": 193.393,
+     "end": 193.642
+    },
+    {
+     "text": "Kai,",
+     "start": 193.642,
+     "end": 194.268
+    },
+    {
+     "text": "standing",
+     "start": 194.268,
+     "end": 194.766
+    },
+    {
+     "text": "in",
+     "start": 194.776,
+     "end": 194.845
+    },
+    {
+     "text": "the",
+     "start": 194.854,
+     "end": 194.914
+    },
+    {
+     "text": "dark,",
+     "start": 194.925,
+     "end": 195.382
+    },
+    {
+     "text": "smiling",
+     "start": 195.471,
+     "end": 196.127
+    },
+    {
+     "text": "like",
+     "start": 196.138,
+     "end": 196.316
+    },
+    {
+     "text": "he",
+     "start": 196.326,
+     "end": 196.396
+    },
+    {
+     "text": "knew",
+     "start": 196.407,
+     "end": 196.574
+    },
+    {
+     "text": "this",
+     "start": 196.583,
+     "end": 196.775
+    },
+    {
+     "text": "would",
+     "start": 196.784,
+     "end": 196.892
+    },
+    {
+     "text": "happen",
+     "start": 196.902,
+     "end": 197.22
+    },
+    {
+     "text": "all",
+     "start": 197.231,
+     "end": 197.421
+    },
+    {
+     "text": "along.",
+     "start": 197.43,
+     "end": 197.877
+    }
+   ]
+  },
+  {
+   "id": "n30",
+   "text": "That Sunday, the Mayor stood up and said three words.",
+   "start": 198.16,
+   "end": 200.788,
+   "words": [
+    {
+     "text": "That",
+     "start": 198.181,
+     "end": 198.35
+    },
+    {
+     "text": "Sunday,",
+     "start": 198.35,
+     "end": 198.784
+    },
+    {
+     "text": "the",
+     "start": 198.784,
+     "end": 198.853
+    },
+    {
+     "text": "Mayor",
+     "start": 198.864,
+     "end": 199.15
+    },
+    {
+     "text": "stood",
+     "start": 199.16,
+     "end": 199.417
+    },
+    {
+     "text": "up",
+     "start": 199.428,
+     "end": 199.596
+    },
+    {
+     "text": "and",
+     "start": 199.605,
+     "end": 199.714
+    },
+    {
+     "text": "said",
+     "start": 199.724,
+     "end": 199.95
+    },
+    {
+     "text": "three",
+     "start": 199.961,
+     "end": 200.178
+    },
+    {
+     "text": "words.",
+     "start": 200.188,
+     "end": 200.723
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "text": "The rule's gone.",
+   "start": 201.009,
+   "end": 202.597,
+   "words": [
+    {
+     "text": "The",
+     "start": 201.028,
+     "end": 201.169
+    },
+    {
+     "text": "rule's",
+     "start": 201.169,
+     "end": 201.926
+    },
+    {
+     "text": "gone.",
+     "start": 201.926,
+     "end": 202.511
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "text": "Hey, Leo. Thanks for saving me.",
+   "start": 202.817,
+   "end": 204.854,
+   "words": [
+    {
+     "text": "Hey,",
+     "start": 202.87,
+     "end": 203.298
+    },
+    {
+     "text": "Leo.",
+     "start": 203.298,
+     "end": 203.726
+    },
+    {
+     "text": "Thanks",
+     "start": 203.726,
+     "end": 204.016
+    },
+    {
+     "text": "for",
+     "start": 204.025,
+     "end": 204.139
+    },
+    {
+     "text": "saving",
+     "start": 204.147,
+     "end": 204.493
+    },
+    {
+     "text": "me.",
+     "start": 204.5,
+     "end": 204.773
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "text": "No problem.",
+   "start": 205.074,
+   "end": 206.007,
+   "words": [
+    {
+     "text": "No",
+     "start": 205.094,
+     "end": 205.321
+    },
+    {
+     "text": "problem.",
+     "start": 205.331,
+     "end": 205.911
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "text": "Doesn't mean we're friends.",
+   "start": 206.227,
+   "end": 207.847,
+   "words": [
+    {
+     "text": "Doesn't",
+     "start": 206.291,
+     "end": 206.6
+    },
+    {
+     "text": "mean",
+     "start": 206.61,
+     "end": 206.873
+    },
+    {
+     "text": "we're",
+     "start": 206.883,
+     "end": 207.061
+    },
+    {
+     "text": "friends.",
+     "start": 207.071,
+     "end": 207.757
+    }
+   ]
+  },
+  {
+   "id": "n31",
+   "text": "He's still a bully. But he says hi to me now.",
+   "start": 208.068,
+   "end": 210.491,
+   "words": [
+    {
+     "text": "He's",
+     "start": 208.097,
+     "end": 208.434
+    },
+    {
+     "text": "still",
+     "start": 208.434,
+     "end": 208.699
+    },
+    {
+     "text": "a",
+     "start": 208.708,
+     "end": 208.759
+    },
+    {
+     "text": "bully.",
+     "start": 208.753,
+     "end": 209.188
+    },
+    {
+     "text": "But",
+     "start": 209.225,
+     "end": 209.348
+    },
+    {
+     "text": "he",
+     "start": 209.357,
+     "end": 209.42
+    },
+    {
+     "text": "says",
+     "start": 209.427,
+     "end": 209.641
+    },
+    {
+     "text": "hi",
+     "start": 209.648,
+     "end": 209.88
+    },
+    {
+     "text": "to",
+     "start": 209.889,
+     "end": 209.979
+    },
+    {
+     "text": "me",
+     "start": 209.986,
+     "end": 210.066
+    },
+    {
+     "text": "now.",
+     "start": 210.075,
+     "end": 210.43
+    }
+   ]
+  }
+ ]
+}

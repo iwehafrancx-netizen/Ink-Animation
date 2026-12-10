@@ -22,6 +22,7 @@ interface Spec {
 }
 const M = (id: string) => staticFile(`scarecrow/models/${id}.glb`);
 const P = (id: string) => staticFile(`scarecrow/ph/${id}/${id}.gltf`);
+const Q = (id: string) => staticFile(`bell/ph/${id}/${id}.gltf`);
 export const SPEC: Record<string, Spec> = {
 	// farm buildings (Quaternius)
 	fb_Barn: {l: 12},
@@ -134,6 +135,59 @@ export const SPEC: Record<string, Spec> = {
 	vintage_oil_lamp: {h: 0.32, url: P('vintage_oil_lamp')},
 	wooden_barrels_01: {h: 1.0, url: P('wooden_barrels_01')},
 	CashRegister_01: {h: 0.35, url: P('CashRegister_01')},
+	// ---- The Midnight Bell (public/bell/ph, Poly Haven CC0)
+	street_lamp_02: {h: 4.6, url: Q('street_lamp_02')},
+	bl_lamp: {h: 4.4, url: Q('street_lamp_01')},
+	fire_hydrant: {h: 0.75, url: Q('fire_hydrant')},
+	metal_trash_can: {h: 0.9, url: Q('metal_trash_can')},
+	modular_street_seating: {l: 2.0, url: Q('modular_street_seating')},
+	utility_box_01: {h: 1.3, url: Q('utility_box_01')},
+	water_manhole_cover: {l: 0.8, url: Q('water_manhole_cover')},
+	covered_car: {l: 4.4, url: Q('covered_car')},
+	concrete_road_barrier: {l: 2.0, url: Q('concrete_road_barrier')},
+	shrub_01: {h: 1.1, url: Q('shrub_01')},
+	bl_shrub: {h: 0.9, url: Q('shrub_02')},
+	plastic_monobloc_chair_01: {h: 0.82, url: Q('plastic_monobloc_chair_01')},
+	Megaphone_01: {l: 0.4, url: Q('Megaphone_01')},
+	painted_wooden_table: {h: 0.78, url: Q('painted_wooden_table')},
+	vintage_grandfather_clock_01: {h: 2.1, url: Q('vintage_grandfather_clock_01')},
+	mantel_clock_01: {h: 0.3, url: Q('mantel_clock_01')},
+	wall_clock: {h: 0.4, url: Q('wall_clock')},
+	vintage_telephone_wall_clock: {h: 0.7, url: Q('vintage_telephone_wall_clock')},
+	alarm_clock_01: {h: 0.16, url: Q('alarm_clock_01')},
+	pocket_watch: {l: 0.07, url: Q('pocket_watch')},
+	wooden_bookshelf_worn: {h: 2.0, url: Q('wooden_bookshelf_worn')},
+	book_encyclopedia_set_01: {l: 0.5, url: Q('book_encyclopedia_set_01')},
+	wooden_display_shelves_01: {h: 1.9, url: Q('wooden_display_shelves_01')},
+	bl_register: {h: 0.35, url: Q('CashRegister_01')},
+	magnifying_glass_01: {l: 0.22, url: Q('magnifying_glass_01')},
+	desk_lamp_arm_01: {h: 0.5, url: Q('desk_lamp_arm_01')},
+	bl_oil_lamp: {h: 0.32, url: Q('vintage_oil_lamp')},
+	ArmChair_01: {h: 0.95, url: Q('ArmChair_01')},
+	bl_photo: {h: 0.26, url: Q('standing_picture_frame_01')},
+	vintage_cabinet_01: {h: 1.6, url: Q('vintage_cabinet_01')},
+	WoodenTable_02: {h: 0.8, url: Q('WoodenTable_02')},
+	SchoolDesk_01: {h: 0.75, url: Q('SchoolDesk_01')},
+	SchoolChair_01: {h: 0.8, url: Q('SchoolChair_01')},
+	standing_chalkboard_01: {h: 1.8, url: Q('standing_chalkboard_01')},
+	fire_alarm: {h: 0.2, url: Q('fire_alarm')},
+	mounted_fluorescent_lights: {l: 1.2, url: Q('mounted_fluorescent_lights')},
+	korean_fire_extinguisher_01: {h: 0.55, url: Q('korean_fire_extinguisher_01')},
+	WetFloorSign_01: {h: 0.62, url: Q('WetFloorSign_01')},
+	bl_ladder: {h: 3.2, url: Q('wooden_ladder')},
+	wooden_ladder_02: {h: 3.0, url: Q('wooden_ladder_02')},
+	lantern_chandelier_01: {h: 1.0, url: Q('lantern_chandelier_01')},
+	caged_hanging_light: {h: 0.5, url: Q('caged_hanging_light')},
+	bl_crate: {h: 0.6, url: Q('wooden_crate_01')},
+	wooden_crate_02: {h: 0.5, url: Q('wooden_crate_02')},
+	worn_metal_rack: {h: 1.8, url: Q('worn_metal_rack')},
+	large_castle_door: {h: 3.6, url: Q('large_castle_door')},
+	bl_barrels: {h: 1.0, url: Q('wooden_barrels_01')},
+	vintage_flashlight: {l: 0.22, url: Q('vintage_flashlight')},
+	Chandelier_01: {h: 1.0, url: Q('Chandelier_01')},
+	bl_bench: {l: 1.6, url: Q('painted_wooden_bench')},
+	bl_trunk: {h: 3.0, url: Q('dead_tree_trunk')},
+	bl_facade: {h: 12, url: Q('modular_urban_apartments_facade')},
 	// a real 3D T-shirt (Sketchfab CC-BY 'Shirt' by storyboardwithlee): Grandad's Ronaldo 7 shirt, washing
 	shirt: {h: 1},
 };
@@ -181,6 +235,9 @@ export const TEXS: Record<string, string> = {
 	grass: 'leafy_grass_diff.jpg', mud: 'brown_mud_02_diff.jpg', ground: 'forrest_ground_01_diff.jpg', planks: 'weathered_planks_diff.jpg',
 	greyPlanks: 'wood_planks_grey_diff.jpg', roof: 'roof_tiles_14_diff.jpg', floor: 'plank_flooring_04_diff.jpg', wall: 'wood_plank_wall_diff.jpg',
 	skyDay: 'sky_day.jpg', skySunset: 'sky_sunset.jpg',
+	church: 'bell/tex/castle_wall_slates_diff.jpg', cobble: 'bell/tex/cobblestone_floor_08_diff.jpg', asphalt: 'bell/tex/asphalt_02_diff.jpg',
+	brick: 'bell/tex/red_brick_03_diff.jpg', oldFloor: 'bell/tex/old_wood_floor_diff.jpg', plaster: 'bell/tex/plastered_wall_02_diff.jpg',
+	tiles: 'bell/tex/floor_tiles_06_diff.jpg', slate: 'bell/tex/grey_roof_tiles_diff.jpg', mwood: 'bell/tex/medieval_wood_diff.jpg', paint: 'bell/tex/painted_plaster_wall_diff.jpg',
 };
 const TEXB = new Map<string, THREE.Texture>();
 const TEXC = new Map<string, THREE.Texture>();
@@ -206,7 +263,7 @@ export const loadGlbs = async (ids: string[]) => {
 		Object.entries(TEXS)
 			.filter(([k]) => !TEXB.has(k))
 			.map(async ([k, f]) => {
-				const t = await tl.loadAsync(staticFile(`scarecrow/tex/${f}`));
+				const t = await tl.loadAsync(staticFile(f.includes('/') ? f : `scarecrow/tex/${f}`));
 				t.colorSpace = THREE.SRGBColorSpace;
 				TEXB.set(k, t);
 			}),

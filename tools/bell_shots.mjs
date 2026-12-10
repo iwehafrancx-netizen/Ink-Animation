@@ -1,0 +1,12 @@
+import {build} from 'esbuild';
+await build({entryPoints: ['src/episodes/bell/Bell.tsx'], bundle: true, platform: 'node', format: 'esm', outfile: 'out/bell_probe.bundle.mjs', jsx: 'automatic', loader: {'.png': 'empty', '.glb': 'empty', '.woff': 'empty', '.woff2': 'empty', '.css': 'empty', '.ttf': 'empty'}, logLevel: 'error', external: ['three', 'react', 'remotion', '@react-three/*', '@remotion/*', 'postprocessing']});
+globalThis.window = {addEventListener() {}, removeEventListener() {}, location: {href: ''}}; globalThis.document = globalThis.document ?? {createElement: () => ({getContext: () => null})};
+const m = await import(process.cwd() + '/out/bell_probe.bundle.mjs?' + Date.now());
+const S = m.__DBG.SHOTS; S.forEach((s, i) => { if (!isFinite(s.at)) console.log('NAN', i, S[i - 1]?.at); });
+for (let i = 1; i < S.length; i++) if (S[i].at - S[i - 1].at < 0.3) console.log('SHORT', S[i - 1].at.toFixed(2), S[i].at.toFixed(2));
+console.log('shots', S.length);
+const fr = (x) => Math.round(x * 60);
+const st = S.map((s, i) => (i === 0 ? 0 : fr(s.at)));
+S.forEach((s, i) => { const n = S[i + 1]; const end = n ? st[i + 1] + (n.fade ?? 6) : 10590; if (end - st[i] <= 0) console.log('ZERO', i, s.at, n?.at, n?.fade, n?.trans); });
+console.log(S.slice(0, 4).map((s) => [s.at, s.fade, s.trans]));
+if (process.argv[2]) console.log(S.map((s) => s.at.toFixed(2)).join(' '));
