@@ -243,3 +243,13 @@ place must grab attention (a class full of kids, a bedroom at night).
 - [ ] 6-9 big detailed places, many houses, rooms fully furnished, 20+ kids where kids gather
 - [ ] Whole bodies in every shot; nothing cut or hidden; monster's hat on his head
 - [ ] 4+ full 360 orbits round people who are close together
+
+## 13. USER WRITES THE SCRIPTS NOW (user order, Dec 10 2026) - read before every video
+- The user writes every script and decides the scenes/events. Claude does NOT write scripts anymore.
+- Before building: read the user's script slowly, understand every line, and reread it while building. Every
+  scene, action and description in it must appear on screen exactly as written (if the script says "tall", it is tall).
+- NEW PLACES every video: never reuse a set from an earlier video. Build big, separate places (many houses, streets,
+  rooms) - one for each scene the script needs; never pack the whole story into one scene. Then add the characters.
+- Monsters/creatures look like REAL monsters (realistic, detailed, creature-film style, real size from the script),
+  NOT Roblox blocks. Humans stay Roblox avatars.
+- When the user says "go": build everything straight through and send it. Ask NO more questions after "go".
