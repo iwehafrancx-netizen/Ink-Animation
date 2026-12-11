@@ -233,8 +233,20 @@ reg('hall', 'leoB', {...LEO, start: [-0.4, 0, 0.4], yaw0: yawTo([-0.4, 0, 0.4], 
 reg('hall', 'tobiB', {...TOBI, start: [-1.3, 0, -0.5], yaw0: yawTo([-1.3, 0, -0.5], BRICK_P), vis: BRICK_V, keys: [k(0, P({la: [d(20), 0, d(-10)], head: [d(4), 0, 0]}))], faces: [f(0, 'sus')]}, 'stand');
 reg('hall', 'daniels', {avatar: 'gary', fs: 'crowd', size: 1.12, start: [-10, 0, 1.8], yaw0: PI / 2, vis: [[N13 - 0.05, N14 - 0.05]], moves: [mv(N13, N14, [-4, 0, 1.8])], faces: [f(0, 'neutral')]});
 const CRY_V: [number, number][] = [[Z02 - 0.05, N15 - 0.05]];
-reg('hall', 'zaraCry', {...ZARA, start: [2.0, 0, -1.6], yaw0: yawTo([2.0, 0, -1.6], [3.4, 0, -0.6]), vis: CRY_V, talk: ['z02'], keys: [k(0, CRY), k(Z02 + 1.4, P({lh: [-0.3, 0.6, -0.9], rh: [0.3, 0.6, -0.9], hw: [1, 1, 0], head: [d(-20), 0, 0]})), k(T02, CRY)], faces: [f(0, 'teary')]});
-reg('hall', 'tobiCry', {...TOBI, start: [3.4, 0, -0.6], yaw0: yawTo([3.4, 0, -0.6], [2.0, 0, -1.6]), vis: CRY_V, talk: ['t02'], keys: [k(0, SCARED), k(T02, P({la: [d(70), 0, d(-30)], le: [d(40), 0, 0], ra: [d(70), 0, d(30)], re: [d(40), 0, 0], head: [d(-4), 0, 0]}), 'pop')], faces: [f(0, 'worried'), f(T02, 'terror')]});
+const ZC: V3 = [-0.4, 0, 0.9];
+const TC: V3 = [1.0, 0, 1.6];
+const T_FAULT = WT('z02', 'my');
+const T_THERE = WT('z02', 'put');
+reg('hall', 'zaraCry', {
+	...ZARA, start: ZC, yaw0: yawTo(ZC, TC), vis: CRY_V, talk: ['z02'],
+	keys: [k(0, P({head: [d(-28), 0, 0], la: [d(14), 0, d(-4)], ra: [d(14), 0, d(4)]})), k(T_FAULT - 0.1, P({rh: [0.05, 1.15, -0.3], hw: [0, 1, 0], head: [d(-12), 0, 0]}), 'pop'), k(T_THERE, P({ra: [d(70), d(-30), d(-10)], re: [d(15), 0, 0], head: [d(-8), d(-20), 0]}), 'pop'), k(T02, CRY)],
+	faces: [f(0, 'teary')],
+});
+reg('hall', 'tobiCry', {
+	...TOBI, start: TC, yaw0: yawTo(TC, ZC), vis: CRY_V, talk: ['t02'],
+	keys: [k(0, P({head: [d(-10), 0, 0]})), k(T02, P({lh: [-0.3, 1.1, -0.6], rh: [0.3, 1.1, -0.6], hw: [1, 1, 0], head: [d(-2), 0, 0]}), 'pop'), k(T02 + 1.0, P({la: [d(50), 0, d(-20)], ra: [d(50), 0, d(20)], le: [d(40), 0, 0], re: [d(40), 0, 0], head: [d(-6), d(10), 0]}), 'pop')],
+	faces: [f(0, 'worried'), f(T02, 'sus'), f(T02 + 1.0, 'worried')],
+});
 // kids walking past in the hall scenes
 [[-10, 1.9, 1], [9, -1.8, -1], [-6, -2.0, 1]].forEach(([x, z, dir], i) => {
 	const av = AV[(i * 5 + 3) % AV.length];
@@ -680,11 +692,11 @@ S(N12 - 0.05, drone([st(N12 - 0.05, [0, 1.4, 1.0], PI + 0.15, 6, 6.6, {fov: 60})
 S(T_MISSED + 0.6, drone([st(T_MISSED + 0.6, [4.6, 1.1, 5.6], -0.9, 16, 3.6, {fov: 60, creep: 0})]), 'cinema', SCI);
 // Scene 12: Brick in the hall; Mr. Daniels walks past
 S(B01 - 0.05, onTwo('hall', 'brick', 'leoB', B01, {dist: 5.0, pitch: 8, fov: 54}), 'hall', SHL);
-S(T_DANIELS - 0.3, run('hall', 'daniels', {yaw: PI / 2 + 0.7, dist: 5.4, pitch: 8, fov: 54, up: -0.4}), 'hall', SHL);
+S(T_DANIELS - 0.3, run('hall', 'daniels', {yaw: PI / 2 + 1.3, dist: 5.0, pitch: 18, fov: 54, up: -0.4}), 'hall', SHL);
 // Scene 13: another empty desk
 S(N14 - 0.05, drone([st(N14 - 0.05, [0, 1.0, 0], PI, 24, 8.0, {fov: 56}), st(T_FOUND, DS(GIRL_DESK), PI + 0.4, 26, 4.0, {fov: 52})]), 'class', SCL);
 // Scene 14: Zara crying, Tobi scared: fly from her face to his
-S(Z02 - 0.05, drone([st(Z02 - 0.05, hd('hall', 'zaraCry', Z02, -0.3), 0.3, 6, 3.6, {fov: 52}), st(T02 - 0.1, hd('hall', 'tobiCry', T02, -0.3), -0.7, 6, 3.6, {fov: 52})]), 'hall', SHL);
+S(Z02 - 0.05, drone([st(Z02 - 0.05, [ZC[0], 1.2, ZC[2]], yawTo(ZC, TC) + 0.9, 14, 3.4, {fov: 54}), st(T02 - 0.1, [TC[0], 1.2, TC[2]], yawTo(TC, ZC) - 0.9, 14, 3.4, {fov: 54})]), 'hall', SHL);
 // Scene 15-16: Friday night at Tobi's: snacks, the laptop; Leo falls asleep
 S(N15 - 0.05, drone([st(N15 - 0.05, [1.7, 0.8, 1.3], -0.6, 22, 4.4, {fov: 60}), st(N16, [1.6, 0.6, 1.2], -0.9, 30, 4.0, {fov: 60})]), 'tobiroom', STR);
 // Scene 17-19: morning: muddy hands; the empty bed, the torn blanket; Leo calm: 360 round him
