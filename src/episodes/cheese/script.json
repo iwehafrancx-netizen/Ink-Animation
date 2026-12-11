@@ -1,0 +1,335 @@
+{
+ "title": "Say Cheese",
+ "voice": "am_adam+am_puck",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In my school, nobody uses a phone camera. No teacher made that rule. The students did.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n02",
+   "text": "A few years ago, a boy named Marcus took a photo of the hallway at night. The next day, his desk was empty. Then it happened again, and again. Every kid who took a picture at school was gone by morning.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n03",
+   "text": "The older kids say that when a camera points at the thing doing this and it smiles, it changes. Its real face comes out. That's why nobody takes pictures anymore. Nobody wants to find out who it is.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n04",
+   "text": "At home, my mom always says the same things.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "m01",
+   "text": "Leo, wipe your feet. You're tracking mud through my house again. And eat something!",
+   "voice": "af_heart",
+   "speed": 0.9,
+   "pause": 0.3,
+   "speaker": "M"
+  },
+  {
+   "id": "n05",
+   "text": "I never eat breakfast. I'm just never hungry in the morning. And my jaw always hurts when I wake up. Mom says I grind my teeth.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n06",
+   "text": "Once a year, the school takes one official photo. Everyone lines up, the photographer says, say cheese, and everyone smiles. If the thing were one of us, it would show up. But it never has.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n07",
+   "text": "Funny thing. I'm not in any of them. First year, I had the flu. Second year, Mom wouldn't let me go. She said, not this year, baby, and wouldn't explain. Third year, Tobi and I skipped to go to the lake. Bad luck, I guess.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n08",
+   "text": "This year, three more kids went missing. So Tobi and Zara came up with a plan.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "z01",
+   "text": "We hide cameras everywhere. Hallways, classrooms, the gym. Then we watch every student.",
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pause": 0.3,
+   "speaker": "Z"
+  },
+  {
+   "id": "t01",
+   "text": "If it's in this school, we'll catch it.",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.3,
+   "speaker": "T"
+  },
+  {
+   "id": "n09",
+   "text": "Zara hid twelve cameras around the school. I wanted to help, but I got sick that whole week. Of course I did.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n10",
+   "text": "They watched hours of footage. Every student, every teacher. Nothing. Nobody looked strange. Nobody smiled at the cameras. But then, who smiles at a camera they don't know is there?",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n11",
+   "text": "Then Zara had a new idea. The whole class was going to the cinema to see Night Runner 3. She hid a camera by the screen, facing all of us in the dark.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n12",
+   "text": "They checked every face. Still nothing. I missed most of the movie, though. I went to buy popcorn, and the line was really long.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "b01",
+   "text": "You're wasting your time. It's one of the teachers. Has to be.",
+   "voice": "am_onyx",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "B"
+  },
+  {
+   "id": "n13",
+   "text": "Brick was sure it was Mr. Daniels, the gym teacher, because he's always at school late at night. Honestly, I started to think Brick might be right.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n14",
+   "text": "Then another kid went missing. She'd found one of Zara's hidden cameras in the bathroom and picked it up to look at it. Gone by morning.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "z02",
+   "text": "This is my fault. I put that camera there.",
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pause": 0.3,
+   "speaker": "Z"
+  },
+  {
+   "id": "t02",
+   "text": "We stop now. No more cameras.",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.3,
+   "speaker": "T"
+  },
+  {
+   "id": "n15",
+   "text": "But Tobi didn't really stop. That Friday, I slept over at his house. We stayed up watching the footage one more time, looking for anything we'd missed.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n16",
+   "text": "I fell asleep around midnight. Tobi was still watching the screen.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n17",
+   "text": "When I woke up, my feet were muddy again. My jaw hurt worse than ever.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n18",
+   "text": "Tobi's bed was empty. The blanket was torn in half.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n19",
+   "text": "I should have been scared. My best friend was gone. But I wasn't. I just felt full. Like I'd eaten a big meal.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n20",
+   "text": "Then I saw a little red light on Tobi's bookshelf. A camera. He never told me he had one in his room.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n21",
+   "text": "I opened the footage from last night.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n22",
+   "text": "At 3 a.m., I was asleep on the floor. Then Tobi got out of bed.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n23",
+   "text": "He walked over to me with his phone. He was shaking.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "t03",
+   "text": "I'm sorry, Leo. I have to know.",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.3,
+   "speaker": "T"
+  },
+  {
+   "id": "t04",
+   "text": "Say cheese.",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.3,
+   "speaker": "T"
+  },
+  {
+   "id": "n24",
+   "text": "And I smiled. In my sleep. A smile way too wide for my face.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n25",
+   "text": "Then my face changed.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n26",
+   "text": "I watched it ten times. The mud. Being sick every photo day. My mom saying, not this year, baby. She knew. She always knew.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n27",
+   "text": "All this time, I was looking for the monster. I never thought to look at myself.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n28",
+   "text": "So I deleted it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n29",
+   "text": "On Monday, I went to school like nothing happened. What else could I do?",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n30",
+   "text": "Zara sat next to me. She didn't say hi. She just looked at my shoes. There was still a little mud on them.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "n31",
+   "text": "Then, under the desk, she pulled out her phone.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  },
+  {
+   "id": "z03",
+   "text": "Tobi sent me a copy before he went to sleep. Say cheese, Leo.",
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pause": 0.3,
+   "speaker": "Z"
+  },
+  {
+   "id": "n32",
+   "text": "And I tried so hard not to smile.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.3,
+   "speaker": "N"
+  }
+ ]
+}

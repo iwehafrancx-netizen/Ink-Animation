@@ -1,0 +1,3978 @@
+{
+ "duration": 230.766,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In my school, nobody uses a phone camera. No teacher made that rule. The students did.",
+   "start": 0.25,
+   "end": 5.658,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.25,
+     "end": 0.348
+    },
+    {
+     "text": "my",
+     "start": 0.359,
+     "end": 0.538
+    },
+    {
+     "text": "school,",
+     "start": 0.549,
+     "end": 0.975
+    },
+    {
+     "text": "nobody",
+     "start": 0.984,
+     "end": 1.381
+    },
+    {
+     "text": "uses",
+     "start": 1.391,
+     "end": 1.729
+    },
+    {
+     "text": "a",
+     "start": 1.739,
+     "end": 1.789
+    },
+    {
+     "text": "phone",
+     "start": 1.798,
+     "end": 2.175
+    },
+    {
+     "text": "camera.",
+     "start": 2.185,
+     "end": 2.603
+    },
+    {
+     "text": "No",
+     "start": 2.801,
+     "end": 3.029
+    },
+    {
+     "text": "teacher",
+     "start": 3.039,
+     "end": 3.455
+    },
+    {
+     "text": "made",
+     "start": 3.466,
+     "end": 3.734
+    },
+    {
+     "text": "that",
+     "start": 3.744,
+     "end": 3.942
+    },
+    {
+     "text": "rule.",
+     "start": 3.952,
+     "end": 4.309
+    },
+    {
+     "text": "The",
+     "start": 4.556,
+     "end": 4.637
+    },
+    {
+     "text": "students",
+     "start": 4.647,
+     "end": 5.173
+    },
+    {
+     "text": "did.",
+     "start": 5.183,
+     "end": 5.571
+    }
+   ]
+  },
+  {
+   "id": "n02",
+   "text": "A few years ago, a boy named Marcus took a photo of the hallway at night. The next day, his desk was empty. Then it happened again, and again. Every kid who took a picture at school was gone by morning.",
+   "start": 5.957,
+   "end": 18.499,
+   "words": [
+    {
+     "text": "A",
+     "start": 5.979,
+     "end": 6.029
+    },
+    {
+     "text": "few",
+     "start": 6.029,
+     "end": 6.23
+    },
+    {
+     "text": "years",
+     "start": 6.239,
+     "end": 6.539
+    },
+    {
+     "text": "ago,",
+     "start": 6.549,
+     "end": 6.929
+    },
+    {
+     "text": "a",
+     "start": 6.939,
+     "end": 6.989
+    },
+    {
+     "text": "boy",
+     "start": 6.989,
+     "end": 7.338
+    },
+    {
+     "text": "named",
+     "start": 7.348,
+     "end": 7.667
+    },
+    {
+     "text": "Marcus",
+     "start": 7.677,
+     "end": 8.237
+    },
+    {
+     "text": "took",
+     "start": 8.247,
+     "end": 8.418
+    },
+    {
+     "text": "a",
+     "start": 8.427,
+     "end": 8.476
+    },
+    {
+     "text": "photo",
+     "start": 8.457,
+     "end": 9.006
+    },
+    {
+     "text": "of",
+     "start": 9.015,
+     "end": 9.107
+    },
+    {
+     "text": "the",
+     "start": 9.116,
+     "end": 9.175
+    },
+    {
+     "text": "hallway",
+     "start": 9.186,
+     "end": 9.706
+    },
+    {
+     "text": "at",
+     "start": 9.716,
+     "end": 9.825
+    },
+    {
+     "text": "night.",
+     "start": 9.835,
+     "end": 10.284
+    },
+    {
+     "text": "The",
+     "start": 10.694,
+     "end": 10.784
+    },
+    {
+     "text": "next",
+     "start": 10.794,
+     "end": 11.084
+    },
+    {
+     "text": "day,",
+     "start": 11.093,
+     "end": 11.423
+    },
+    {
+     "text": "his",
+     "start": 11.434,
+     "end": 11.673
+    },
+    {
+     "text": "desk",
+     "start": 11.683,
+     "end": 12.063
+    },
+    {
+     "text": "was",
+     "start": 12.073,
+     "end": 12.243
+    },
+    {
+     "text": "empty.",
+     "start": 12.253,
+     "end": 12.762
+    },
+    {
+     "text": "Then",
+     "start": 13.101,
+     "end": 13.291
+    },
+    {
+     "text": "it",
+     "start": 13.302,
+     "end": 13.381
+    },
+    {
+     "text": "happened",
+     "start": 13.391,
+     "end": 13.751
+    },
+    {
+     "text": "again,",
+     "start": 13.761,
+     "end": 14.24
+    },
+    {
+     "text": "and",
+     "start": 14.251,
+     "end": 14.411
+    },
+    {
+     "text": "again.",
+     "start": 14.42,
+     "end": 14.89
+    },
+    {
+     "text": "Every",
+     "start": 15.319,
+     "end": 15.558
+    },
+    {
+     "text": "kid",
+     "start": 15.569,
+     "end": 15.889
+    },
+    {
+     "text": "who",
+     "start": 15.898,
+     "end": 15.978
+    },
+    {
+     "text": "took",
+     "start": 15.987,
+     "end": 16.149
+    },
+    {
+     "text": "a",
+     "start": 16.158,
+     "end": 16.208
+    },
+    {
+     "text": "picture",
+     "start": 16.198,
+     "end": 16.646
+    },
+    {
+     "text": "at",
+     "start": 16.646,
+     "end": 16.738
+    },
+    {
+     "text": "school",
+     "start": 16.738,
+     "end": 17.157
+    },
+    {
+     "text": "was",
+     "start": 17.166,
+     "end": 17.317
+    },
+    {
+     "text": "gone",
+     "start": 17.326,
+     "end": 17.767
+    },
+    {
+     "text": "by",
+     "start": 17.776,
+     "end": 17.936
+    },
+    {
+     "text": "morning.",
+     "start": 17.947,
+     "end": 18.437
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "text": "The older kids say that when a camera points at the thing doing this and it smiles, it changes. Its real face comes out. That's why nobody takes pictures anymore. Nobody wants to find out who it is.",
+   "start": 18.799,
+   "end": 30.755,
+   "words": [
+    {
+     "text": "The",
+     "start": 18.823,
+     "end": 18.933
+    },
+    {
+     "text": "older",
+     "start": 18.944,
+     "end": 19.231
+    },
+    {
+     "text": "kids",
+     "start": 19.241,
+     "end": 19.6
+    },
+    {
+     "text": "say",
+     "start": 19.611,
+     "end": 19.9
+    },
+    {
+     "text": "that",
+     "start": 19.91,
+     "end": 20.059
+    },
+    {
+     "text": "when",
+     "start": 20.068,
+     "end": 20.228
+    },
+    {
+     "text": "a",
+     "start": 20.238,
+     "end": 20.288
+    },
+    {
+     "text": "camera",
+     "start": 20.268,
+     "end": 20.697
+    },
+    {
+     "text": "points",
+     "start": 20.697,
+     "end": 20.937
+    },
+    {
+     "text": "at",
+     "start": 20.937,
+     "end": 21.174
+    },
+    {
+     "text": "the",
+     "start": 21.174,
+     "end": 21.245
+    },
+    {
+     "text": "thing",
+     "start": 21.255,
+     "end": 21.605
+    },
+    {
+     "text": "doing",
+     "start": 21.615,
+     "end": 21.934
+    },
+    {
+     "text": "this",
+     "start": 21.943,
+     "end": 22.233
+    },
+    {
+     "text": "and",
+     "start": 22.242,
+     "end": 22.342
+    },
+    {
+     "text": "it",
+     "start": 22.342,
+     "end": 22.75
+    },
+    {
+     "text": "smiles,",
+     "start": 22.75,
+     "end": 23.16
+    },
+    {
+     "text": "it",
+     "start": 23.16,
+     "end": 23.267
+    },
+    {
+     "text": "changes.",
+     "start": 23.278,
+     "end": 23.967
+    },
+    {
+     "text": "Its",
+     "start": 24.326,
+     "end": 24.486
+    },
+    {
+     "text": "real",
+     "start": 24.495,
+     "end": 24.834
+    },
+    {
+     "text": "face",
+     "start": 24.844,
+     "end": 25.173
+    },
+    {
+     "text": "comes",
+     "start": 25.184,
+     "end": 25.512
+    },
+    {
+     "text": "out.",
+     "start": 25.522,
+     "end": 25.84
+    },
+    {
+     "text": "That's",
+     "start": 26.14,
+     "end": 26.359
+    },
+    {
+     "text": "why",
+     "start": 26.369,
+     "end": 26.558
+    },
+    {
+     "text": "nobody",
+     "start": 26.568,
+     "end": 27.017
+    },
+    {
+     "text": "takes",
+     "start": 27.027,
+     "end": 27.335
+    },
+    {
+     "text": "pictures",
+     "start": 27.346,
+     "end": 27.854
+    },
+    {
+     "text": "anymore.",
+     "start": 27.854,
+     "end": 28.712
+    },
+    {
+     "text": "Nobody",
+     "start": 28.712,
+     "end": 29.11
+    },
+    {
+     "text": "wants",
+     "start": 29.12,
+     "end": 29.399
+    },
+    {
+     "text": "to",
+     "start": 29.409,
+     "end": 29.479
+    },
+    {
+     "text": "find",
+     "start": 29.489,
+     "end": 29.799
+    },
+    {
+     "text": "out",
+     "start": 29.808,
+     "end": 29.968
+    },
+    {
+     "text": "who",
+     "start": 29.977,
+     "end": 30.147
+    },
+    {
+     "text": "it",
+     "start": 30.157,
+     "end": 30.228
+    },
+    {
+     "text": "is.",
+     "start": 30.237,
+     "end": 30.685
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "text": "At home, my mom always says the same things.",
+   "start": 31.054,
+   "end": 33.565,
+   "words": [
+    {
+     "text": "At",
+     "start": 31.075,
+     "end": 31.184
+    },
+    {
+     "text": "home,",
+     "start": 31.195,
+     "end": 31.522
+    },
+    {
+     "text": "my",
+     "start": 31.532,
+     "end": 31.671
+    },
+    {
+     "text": "mom",
+     "start": 31.68,
+     "end": 32.016
+    },
+    {
+     "text": "always",
+     "start": 32.026,
+     "end": 32.383
+    },
+    {
+     "text": "says",
+     "start": 32.393,
+     "end": 32.633
+    },
+    {
+     "text": "the",
+     "start": 32.64,
+     "end": 32.72
+    },
+    {
+     "text": "same",
+     "start": 32.73,
+     "end": 32.998
+    },
+    {
+     "text": "things.",
+     "start": 33.008,
+     "end": 33.504
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "text": "Leo, wipe your feet. You're tracking mud through my house again. And eat something!",
+   "start": 33.865,
+   "end": 38.662,
+   "words": [
+    {
+     "text": "Leo,",
+     "start": 33.886,
+     "end": 34.655
+    },
+    {
+     "text": "wipe",
+     "start": 34.655,
+     "end": 34.96
+    },
+    {
+     "text": "your",
+     "start": 34.969,
+     "end": 35.053
+    },
+    {
+     "text": "feet.",
+     "start": 35.062,
+     "end": 35.506
+    },
+    {
+     "text": "You're",
+     "start": 35.802,
+     "end": 35.913
+    },
+    {
+     "text": "tracking",
+     "start": 35.922,
+     "end": 36.312
+    },
+    {
+     "text": "mud",
+     "start": 36.312,
+     "end": 36.529
+    },
+    {
+     "text": "through",
+     "start": 36.529,
+     "end": 36.747
+    },
+    {
+     "text": "my",
+     "start": 36.747,
+     "end": 36.867
+    },
+    {
+     "text": "house",
+     "start": 36.876,
+     "end": 37.19
+    },
+    {
+     "text": "again.",
+     "start": 37.2,
+     "end": 37.59
+    },
+    {
+     "text": "And",
+     "start": 37.794,
+     "end": 37.914
+    },
+    {
+     "text": "eat",
+     "start": 37.924,
+     "end": 38.126
+    },
+    {
+     "text": "something!",
+     "start": 38.136,
+     "end": 38.598
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "text": "I never eat breakfast. I'm just never hungry in the morning. And my jaw always hurts when I wake up. Mom says I grind my teeth.",
+   "start": 38.962,
+   "end": 47.039,
+   "words": [
+    {
+     "text": "I",
+     "start": 38.982,
+     "end": 39.081
+    },
+    {
+     "text": "never",
+     "start": 39.091,
+     "end": 39.386
+    },
+    {
+     "text": "eat",
+     "start": 39.397,
+     "end": 39.593
+    },
+    {
+     "text": "breakfast.",
+     "start": 39.603,
+     "end": 40.223
+    },
+    {
+     "text": "I'm",
+     "start": 40.223,
+     "end": 40.459
+    },
+    {
+     "text": "just",
+     "start": 40.459,
+     "end": 40.697
+    },
+    {
+     "text": "never",
+     "start": 40.706,
+     "end": 40.972
+    },
+    {
+     "text": "hungry",
+     "start": 40.983,
+     "end": 41.434
+    },
+    {
+     "text": "in",
+     "start": 41.444,
+     "end": 41.543
+    },
+    {
+     "text": "the",
+     "start": 41.552,
+     "end": 41.603
+    },
+    {
+     "text": "morning.",
+     "start": 41.612,
+     "end": 42.152
+    },
+    {
+     "text": "And",
+     "start": 42.37,
+     "end": 42.507
+    },
+    {
+     "text": "my",
+     "start": 42.517,
+     "end": 42.665
+    },
+    {
+     "text": "jaw",
+     "start": 42.675,
+     "end": 43.059
+    },
+    {
+     "text": "always",
+     "start": 43.069,
+     "end": 43.473
+    },
+    {
+     "text": "hurts",
+     "start": 43.482,
+     "end": 43.818
+    },
+    {
+     "text": "when",
+     "start": 43.828,
+     "end": 43.956
+    },
+    {
+     "text": "I",
+     "start": 43.965,
+     "end": 44.044
+    },
+    {
+     "text": "wake",
+     "start": 44.054,
+     "end": 44.35
+    },
+    {
+     "text": "up.",
+     "start": 44.359,
+     "end": 44.625
+    },
+    {
+     "text": "Mom",
+     "start": 45.039,
+     "end": 45.364
+    },
+    {
+     "text": "says",
+     "start": 45.373,
+     "end": 45.64
+    },
+    {
+     "text": "I",
+     "start": 45.65,
+     "end": 45.747
+    },
+    {
+     "text": "grind",
+     "start": 45.757,
+     "end": 46.201
+    },
+    {
+     "text": "my",
+     "start": 46.21,
+     "end": 46.377
+    },
+    {
+     "text": "teeth.",
+     "start": 46.387,
+     "end": 46.911
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "text": "Once a year, the school takes one official photo. Everyone lines up, the photographer says, say cheese, and everyone smiles. If the thing were one of us, it would show up. But it never has.",
+   "start": 47.34,
+   "end": 58.48,
+   "words": [
+    {
+     "text": "Once",
+     "start": 47.362,
+     "end": 47.62
+    },
+    {
+     "text": "a",
+     "start": 47.629,
+     "end": 47.68
+    },
+    {
+     "text": "year,",
+     "start": 47.67,
+     "end": 47.928
+    },
+    {
+     "text": "the",
+     "start": 47.939,
+     "end": 48.039
+    },
+    {
+     "text": "school",
+     "start": 48.049,
+     "end": 48.428
+    },
+    {
+     "text": "takes",
+     "start": 48.437,
+     "end": 48.757
+    },
+    {
+     "text": "one",
+     "start": 48.766,
+     "end": 48.975
+    },
+    {
+     "text": "official",
+     "start": 48.985,
+     "end": 49.393
+    },
+    {
+     "text": "photo.",
+     "start": 49.403,
+     "end": 50.001
+    },
+    {
+     "text": "Everyone",
+     "start": 50.32,
+     "end": 50.759
+    },
+    {
+     "text": "lines",
+     "start": 50.768,
+     "end": 51.197
+    },
+    {
+     "text": "up,",
+     "start": 51.206,
+     "end": 51.445
+    },
+    {
+     "text": "the",
+     "start": 51.455,
+     "end": 51.545
+    },
+    {
+     "text": "photographer",
+     "start": 51.555,
+     "end": 52.242
+    },
+    {
+     "text": "says,",
+     "start": 52.252,
+     "end": 52.72
+    },
+    {
+     "text": "say",
+     "start": 52.731,
+     "end": 52.989
+    },
+    {
+     "text": "cheese,",
+     "start": 52.998,
+     "end": 53.596
+    },
+    {
+     "text": "and",
+     "start": 53.607,
+     "end": 53.716
+    },
+    {
+     "text": "everyone",
+     "start": 53.726,
+     "end": 54.155
+    },
+    {
+     "text": "smiles.",
+     "start": 54.165,
+     "end": 54.893
+    },
+    {
+     "text": "If",
+     "start": 55.22,
+     "end": 55.34
+    },
+    {
+     "text": "the",
+     "start": 55.35,
+     "end": 55.44
+    },
+    {
+     "text": "thing",
+     "start": 55.45,
+     "end": 55.738
+    },
+    {
+     "text": "were",
+     "start": 55.738,
+     "end": 55.829
+    },
+    {
+     "text": "one",
+     "start": 55.829,
+     "end": 55.988
+    },
+    {
+     "text": "of",
+     "start": 55.998,
+     "end": 56.068
+    },
+    {
+     "text": "us,",
+     "start": 56.078,
+     "end": 56.246
+    },
+    {
+     "text": "it",
+     "start": 56.256,
+     "end": 56.316
+    },
+    {
+     "text": "would",
+     "start": 56.326,
+     "end": 56.456
+    },
+    {
+     "text": "show",
+     "start": 56.466,
+     "end": 56.784
+    },
+    {
+     "text": "up.",
+     "start": 56.794,
+     "end": 57.014
+    },
+    {
+     "text": "But",
+     "start": 57.382,
+     "end": 57.482
+    },
+    {
+     "text": "it",
+     "start": 57.493,
+     "end": 57.552
+    },
+    {
+     "text": "never",
+     "start": 57.561,
+     "end": 57.82
+    },
+    {
+     "text": "has.",
+     "start": 57.831,
+     "end": 58.408
+    }
+   ]
+  },
+  {
+   "id": "n07",
+   "text": "Funny thing. I'm not in any of them. First year, I had the flu. Second year, Mom wouldn't let me go. She said, not this year, baby, and wouldn't explain. Third year, Tobi and I skipped to go to the lake. Bad luck, I guess.",
+   "start": 58.781,
+   "end": 71.123,
+   "words": [
+    {
+     "text": "Funny",
+     "start": 58.812,
+     "end": 59.12
+    },
+    {
+     "text": "thing.",
+     "start": 59.13,
+     "end": 59.479
+    },
+    {
+     "text": "I'm",
+     "start": 59.489,
+     "end": 59.66
+    },
+    {
+     "text": "not",
+     "start": 59.669,
+     "end": 59.857
+    },
+    {
+     "text": "in",
+     "start": 59.868,
+     "end": 59.947
+    },
+    {
+     "text": "any",
+     "start": 59.957,
+     "end": 60.116
+    },
+    {
+     "text": "of",
+     "start": 60.126,
+     "end": 60.197
+    },
+    {
+     "text": "them.",
+     "start": 60.206,
+     "end": 60.425
+    },
+    {
+     "text": "First",
+     "start": 60.434,
+     "end": 60.844
+    },
+    {
+     "text": "year,",
+     "start": 60.853,
+     "end": 61.052
+    },
+    {
+     "text": "I",
+     "start": 61.062,
+     "end": 61.172
+    },
+    {
+     "text": "had",
+     "start": 61.182,
+     "end": 61.411
+    },
+    {
+     "text": "the",
+     "start": 61.421,
+     "end": 61.47
+    },
+    {
+     "text": "flu.",
+     "start": 61.48,
+     "end": 61.949
+    },
+    {
+     "text": "Second",
+     "start": 62.277,
+     "end": 62.646
+    },
+    {
+     "text": "year,",
+     "start": 62.646,
+     "end": 62.894
+    },
+    {
+     "text": "Mom",
+     "start": 62.894,
+     "end": 63.272
+    },
+    {
+     "text": "wouldn't",
+     "start": 63.281,
+     "end": 63.482
+    },
+    {
+     "text": "let",
+     "start": 63.492,
+     "end": 63.642
+    },
+    {
+     "text": "me",
+     "start": 63.651,
+     "end": 63.751
+    },
+    {
+     "text": "go.",
+     "start": 63.761,
+     "end": 64.189
+    },
+    {
+     "text": "She",
+     "start": 64.368,
+     "end": 64.516
+    },
+    {
+     "text": "said,",
+     "start": 64.527,
+     "end": 64.785
+    },
+    {
+     "text": "not",
+     "start": 64.796,
+     "end": 65.025
+    },
+    {
+     "text": "this",
+     "start": 65.035,
+     "end": 65.254
+    },
+    {
+     "text": "year,",
+     "start": 65.264,
+     "end": 65.464
+    },
+    {
+     "text": "baby,",
+     "start": 65.473,
+     "end": 65.891
+    },
+    {
+     "text": "and",
+     "start": 65.901,
+     "end": 66.001
+    },
+    {
+     "text": "wouldn't",
+     "start": 66.011,
+     "end": 66.23
+    },
+    {
+     "text": "explain.",
+     "start": 66.239,
+     "end": 66.877
+    },
+    {
+     "text": "Third",
+     "start": 67.255,
+     "end": 67.525
+    },
+    {
+     "text": "year,",
+     "start": 67.534,
+     "end": 67.774
+    },
+    {
+     "text": "Tobi",
+     "start": 67.774,
+     "end": 68.047
+    },
+    {
+     "text": "and",
+     "start": 68.047,
+     "end": 68.322
+    },
+    {
+     "text": "I",
+     "start": 68.322,
+     "end": 68.594
+    },
+    {
+     "text": "skipped",
+     "start": 68.594,
+     "end": 68.869
+    },
+    {
+     "text": "to",
+     "start": 68.869,
+     "end": 68.959
+    },
+    {
+     "text": "go",
+     "start": 68.968,
+     "end": 69.098
+    },
+    {
+     "text": "to",
+     "start": 69.108,
+     "end": 69.157
+    },
+    {
+     "text": "the",
+     "start": 69.166,
+     "end": 69.237
+    },
+    {
+     "text": "lake.",
+     "start": 69.247,
+     "end": 69.616
+    },
+    {
+     "text": "Bad",
+     "start": 69.884,
+     "end": 70.132
+    },
+    {
+     "text": "luck,",
+     "start": 70.143,
+     "end": 70.422
+    },
+    {
+     "text": "I",
+     "start": 70.431,
+     "end": 70.532
+    },
+    {
+     "text": "guess.",
+     "start": 70.541,
+     "end": 71.049
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "text": "This year, three more kids went missing. So Tobi and Zara came up with a plan.",
+   "start": 71.423,
+   "end": 76.27,
+   "words": [
+    {
+     "text": "This",
+     "start": 71.443,
+     "end": 71.679
+    },
+    {
+     "text": "year,",
+     "start": 71.69,
+     "end": 71.908
+    },
+    {
+     "text": "three",
+     "start": 71.919,
+     "end": 72.244
+    },
+    {
+     "text": "more",
+     "start": 72.253,
+     "end": 72.52
+    },
+    {
+     "text": "kids",
+     "start": 72.53,
+     "end": 72.914
+    },
+    {
+     "text": "went",
+     "start": 72.925,
+     "end": 73.113
+    },
+    {
+     "text": "missing.",
+     "start": 73.122,
+     "end": 73.558
+    },
+    {
+     "text": "So",
+     "start": 73.558,
+     "end": 73.935
+    },
+    {
+     "text": "Tobi",
+     "start": 73.935,
+     "end": 74.313
+    },
+    {
+     "text": "and",
+     "start": 74.313,
+     "end": 74.692
+    },
+    {
+     "text": "Zara",
+     "start": 74.692,
+     "end": 75.069
+    },
+    {
+     "text": "came",
+     "start": 75.069,
+     "end": 75.345
+    },
+    {
+     "text": "up",
+     "start": 75.356,
+     "end": 75.494
+    },
+    {
+     "text": "with",
+     "start": 75.504,
+     "end": 75.603
+    },
+    {
+     "text": "a",
+     "start": 75.613,
+     "end": 75.663
+    },
+    {
+     "text": "plan.",
+     "start": 75.654,
+     "end": 76.196
+    }
+   ]
+  },
+  {
+   "id": "z01",
+   "text": "We hide cameras everywhere. Hallways, classrooms, the gym. Then we watch every student.",
+   "start": 76.57,
+   "end": 81.383,
+   "words": [
+    {
+     "text": "We",
+     "start": 76.591,
+     "end": 76.651
+    },
+    {
+     "text": "hide",
+     "start": 76.651,
+     "end": 76.929
+    },
+    {
+     "text": "cameras",
+     "start": 76.929,
+     "end": 77.366
+    },
+    {
+     "text": "everywhere.",
+     "start": 77.375,
+     "end": 77.969
+    },
+    {
+     "text": "Hallways,",
+     "start": 77.969,
+     "end": 78.703
+    },
+    {
+     "text": "classrooms,",
+     "start": 78.703,
+     "end": 79.368
+    },
+    {
+     "text": "the",
+     "start": 79.377,
+     "end": 79.456
+    },
+    {
+     "text": "gym.",
+     "start": 79.466,
+     "end": 79.882
+    },
+    {
+     "text": "Then",
+     "start": 79.882,
+     "end": 80.051
+    },
+    {
+     "text": "we",
+     "start": 80.051,
+     "end": 80.15
+    },
+    {
+     "text": "watch",
+     "start": 80.161,
+     "end": 80.506
+    },
+    {
+     "text": "every",
+     "start": 80.517,
+     "end": 80.785
+    },
+    {
+     "text": "student.",
+     "start": 80.794,
+     "end": 81.31
+    }
+   ]
+  },
+  {
+   "id": "t01",
+   "text": "If it's in this school, we'll catch it.",
+   "start": 81.682,
+   "end": 83.816,
+   "words": [
+    {
+     "text": "If",
+     "start": 81.702,
+     "end": 81.998
+    },
+    {
+     "text": "it's",
+     "start": 81.998,
+     "end": 82.293
+    },
+    {
+     "text": "in",
+     "start": 82.293,
+     "end": 82.428
+    },
+    {
+     "text": "this",
+     "start": 82.428,
+     "end": 82.524
+    },
+    {
+     "text": "school,",
+     "start": 82.524,
+     "end": 82.93
+    },
+    {
+     "text": "we'll",
+     "start": 82.93,
+     "end": 83.105
+    },
+    {
+     "text": "catch",
+     "start": 83.105,
+     "end": 83.448
+    },
+    {
+     "text": "it.",
+     "start": 83.456,
+     "end": 83.639
+    }
+   ]
+  },
+  {
+   "id": "n09",
+   "text": "Zara hid twelve cameras around the school. I wanted to help, but I got sick that whole week. Of course I did.",
+   "start": 84.117,
+   "end": 90.474,
+   "words": [
+    {
+     "text": "Zara",
+     "start": 84.14,
+     "end": 84.618
+    },
+    {
+     "text": "hid",
+     "start": 84.618,
+     "end": 85.095
+    },
+    {
+     "text": "twelve",
+     "start": 85.095,
+     "end": 85.377
+    },
+    {
+     "text": "cameras",
+     "start": 85.387,
+     "end": 85.846
+    },
+    {
+     "text": "around",
+     "start": 85.855,
+     "end": 86.117
+    },
+    {
+     "text": "the",
+     "start": 86.126,
+     "end": 86.176
+    },
+    {
+     "text": "school.",
+     "start": 86.184,
+     "end": 86.623
+    },
+    {
+     "text": "I",
+     "start": 86.885,
+     "end": 86.97
+    },
+    {
+     "text": "wanted",
+     "start": 86.979,
+     "end": 87.24
+    },
+    {
+     "text": "to",
+     "start": 87.251,
+     "end": 87.305
+    },
+    {
+     "text": "help,",
+     "start": 87.316,
+     "end": 87.588
+    },
+    {
+     "text": "but",
+     "start": 87.598,
+     "end": 87.738
+    },
+    {
+     "text": "I",
+     "start": 87.747,
+     "end": 87.803
+    },
+    {
+     "text": "got",
+     "start": 87.812,
+     "end": 88.039
+    },
+    {
+     "text": "sick",
+     "start": 88.046,
+     "end": 88.347
+    },
+    {
+     "text": "that",
+     "start": 88.357,
+     "end": 88.516
+    },
+    {
+     "text": "whole",
+     "start": 88.525,
+     "end": 88.778
+    },
+    {
+     "text": "week.",
+     "start": 88.787,
+     "end": 89.144
+    },
+    {
+     "text": "Of",
+     "start": 89.415,
+     "end": 89.518
+    },
+    {
+     "text": "course",
+     "start": 89.527,
+     "end": 89.885
+    },
+    {
+     "text": "I",
+     "start": 89.892,
+     "end": 89.986
+    },
+    {
+     "text": "did.",
+     "start": 89.996,
+     "end": 90.389
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "text": "They watched hours of footage. Every student, every teacher. Nothing. Nobody looked strange. Nobody smiled at the cameras. But then, who smiles at a camera they don't know is there?",
+   "start": 90.774,
+   "end": 101.999,
+   "words": [
+    {
+     "text": "They",
+     "start": 90.797,
+     "end": 90.897
+    },
+    {
+     "text": "watched",
+     "start": 90.906,
+     "end": 91.325
+    },
+    {
+     "text": "hours",
+     "start": 91.335,
+     "end": 91.693
+    },
+    {
+     "text": "of",
+     "start": 91.703,
+     "end": 91.772
+    },
+    {
+     "text": "footage.",
+     "start": 91.783,
+     "end": 92.34
+    },
+    {
+     "text": "Every",
+     "start": 92.42,
+     "end": 92.68
+    },
+    {
+     "text": "student,",
+     "start": 92.689,
+     "end": 93.177
+    },
+    {
+     "text": "every",
+     "start": 93.187,
+     "end": 93.486
+    },
+    {
+     "text": "teacher.",
+     "start": 93.495,
+     "end": 94.084
+    },
+    {
+     "text": "Nothing.",
+     "start": 94.292,
+     "end": 94.86
+    },
+    {
+     "text": "Nobody",
+     "start": 95.127,
+     "end": 95.596
+    },
+    {
+     "text": "looked",
+     "start": 95.596,
+     "end": 95.915
+    },
+    {
+     "text": "strange.",
+     "start": 95.915,
+     "end": 96.603
+    },
+    {
+     "text": "Nobody",
+     "start": 96.841,
+     "end": 97.279
+    },
+    {
+     "text": "smiled",
+     "start": 97.279,
+     "end": 97.603
+    },
+    {
+     "text": "at",
+     "start": 97.603,
+     "end": 97.926
+    },
+    {
+     "text": "the",
+     "start": 97.926,
+     "end": 97.986
+    },
+    {
+     "text": "cameras.",
+     "start": 97.997,
+     "end": 98.634
+    },
+    {
+     "text": "But",
+     "start": 98.972,
+     "end": 99.112
+    },
+    {
+     "text": "then,",
+     "start": 99.122,
+     "end": 99.45
+    },
+    {
+     "text": "who",
+     "start": 99.46,
+     "end": 99.668
+    },
+    {
+     "text": "smiles",
+     "start": 99.679,
+     "end": 100.247
+    },
+    {
+     "text": "at",
+     "start": 100.247,
+     "end": 100.317
+    },
+    {
+     "text": "a",
+     "start": 100.317,
+     "end": 100.367
+    },
+    {
+     "text": "camera",
+     "start": 100.367,
+     "end": 100.775
+    },
+    {
+     "text": "they",
+     "start": 100.785,
+     "end": 100.935
+    },
+    {
+     "text": "don't",
+     "start": 100.944,
+     "end": 101.173
+    },
+    {
+     "text": "know",
+     "start": 101.183,
+     "end": 101.332
+    },
+    {
+     "text": "is",
+     "start": 101.332,
+     "end": 101.552
+    },
+    {
+     "text": "there?",
+     "start": 101.552,
+     "end": 101.92
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "text": "Then Zara had a new idea. The whole class was going to the cinema to see Night Runner 3. She hid a camera by the screen, facing all of us in the dark.",
+   "start": 102.3,
+   "end": 111.57,
+   "words": [
+    {
+     "text": "Then",
+     "start": 102.326,
+     "end": 102.573
+    },
+    {
+     "text": "Zara",
+     "start": 102.573,
+     "end": 102.81
+    },
+    {
+     "text": "had",
+     "start": 102.81,
+     "end": 103.048
+    },
+    {
+     "text": "a",
+     "start": 103.048,
+     "end": 103.288
+    },
+    {
+     "text": "new",
+     "start": 103.288,
+     "end": 103.555
+    },
+    {
+     "text": "idea.",
+     "start": 103.565,
+     "end": 104.16
+    },
+    {
+     "text": "The",
+     "start": 104.419,
+     "end": 104.498
+    },
+    {
+     "text": "whole",
+     "start": 104.508,
+     "end": 104.755
+    },
+    {
+     "text": "class",
+     "start": 104.764,
+     "end": 105.192
+    },
+    {
+     "text": "was",
+     "start": 105.203,
+     "end": 105.351
+    },
+    {
+     "text": "going",
+     "start": 105.361,
+     "end": 105.659
+    },
+    {
+     "text": "to",
+     "start": 105.668,
+     "end": 105.758
+    },
+    {
+     "text": "the",
+     "start": 105.768,
+     "end": 105.847
+    },
+    {
+     "text": "cinema",
+     "start": 105.856,
+     "end": 106.343
+    },
+    {
+     "text": "to",
+     "start": 106.353,
+     "end": 106.452
+    },
+    {
+     "text": "see",
+     "start": 106.462,
+     "end": 106.7
+    },
+    {
+     "text": "Night",
+     "start": 106.7,
+     "end": 107.229
+    },
+    {
+     "text": "Runner",
+     "start": 107.229,
+     "end": 107.76
+    },
+    {
+     "text": "3.",
+     "start": 107.76,
+     "end": 108.287
+    },
+    {
+     "text": "She",
+     "start": 108.287,
+     "end": 108.446
+    },
+    {
+     "text": "hid",
+     "start": 108.446,
+     "end": 108.555
+    },
+    {
+     "text": "a",
+     "start": 108.555,
+     "end": 108.605
+    },
+    {
+     "text": "camera",
+     "start": 108.596,
+     "end": 108.962
+    },
+    {
+     "text": "by",
+     "start": 108.973,
+     "end": 109.16
+    },
+    {
+     "text": "the",
+     "start": 109.17,
+     "end": 109.24
+    },
+    {
+     "text": "screen,",
+     "start": 109.249,
+     "end": 109.756
+    },
+    {
+     "text": "facing",
+     "start": 109.766,
+     "end": 110.261
+    },
+    {
+     "text": "all",
+     "start": 110.271,
+     "end": 110.52
+    },
+    {
+     "text": "of",
+     "start": 110.53,
+     "end": 110.599
+    },
+    {
+     "text": "us",
+     "start": 110.609,
+     "end": 110.778
+    },
+    {
+     "text": "in",
+     "start": 110.789,
+     "end": 110.887
+    },
+    {
+     "text": "the",
+     "start": 110.897,
+     "end": 110.965
+    },
+    {
+     "text": "dark.",
+     "start": 110.976,
+     "end": 111.481
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "text": "They checked every face. Still nothing. I missed most of the movie, though. I went to buy popcorn, and the line was really long.",
+   "start": 111.87,
+   "end": 119.067,
+   "words": [
+    {
+     "text": "They",
+     "start": 111.894,
+     "end": 112.051
+    },
+    {
+     "text": "checked",
+     "start": 112.061,
+     "end": 112.388
+    },
+    {
+     "text": "every",
+     "start": 112.398,
+     "end": 112.636
+    },
+    {
+     "text": "face.",
+     "start": 112.646,
+     "end": 113.13
+    },
+    {
+     "text": "Still",
+     "start": 113.14,
+     "end": 113.389
+    },
+    {
+     "text": "nothing.",
+     "start": 113.398,
+     "end": 113.835
+    },
+    {
+     "text": "I",
+     "start": 114.15,
+     "end": 114.249
+    },
+    {
+     "text": "missed",
+     "start": 114.26,
+     "end": 114.565
+    },
+    {
+     "text": "most",
+     "start": 114.576,
+     "end": 114.872
+    },
+    {
+     "text": "of",
+     "start": 114.882,
+     "end": 114.932
+    },
+    {
+     "text": "the",
+     "start": 114.942,
+     "end": 115.001
+    },
+    {
+     "text": "movie,",
+     "start": 115.011,
+     "end": 115.378
+    },
+    {
+     "text": "though.",
+     "start": 115.388,
+     "end": 115.723
+    },
+    {
+     "text": "I",
+     "start": 116.05,
+     "end": 116.13
+    },
+    {
+     "text": "went",
+     "start": 116.139,
+     "end": 116.317
+    },
+    {
+     "text": "to",
+     "start": 116.328,
+     "end": 116.397
+    },
+    {
+     "text": "buy",
+     "start": 116.407,
+     "end": 116.645
+    },
+    {
+     "text": "popcorn,",
+     "start": 116.656,
+     "end": 117.358
+    },
+    {
+     "text": "and",
+     "start": 117.358,
+     "end": 117.486
+    },
+    {
+     "text": "the",
+     "start": 117.486,
+     "end": 117.546
+    },
+    {
+     "text": "line",
+     "start": 117.556,
+     "end": 118.02
+    },
+    {
+     "text": "was",
+     "start": 118.031,
+     "end": 118.17
+    },
+    {
+     "text": "really",
+     "start": 118.179,
+     "end": 118.486
+    },
+    {
+     "text": "long.",
+     "start": 118.496,
+     "end": 118.971
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "text": "You're wasting your time. It's one of the teachers. Has to be.",
+   "start": 119.367,
+   "end": 122.544,
+   "words": [
+    {
+     "text": "You're",
+     "start": 119.389,
+     "end": 119.49
+    },
+    {
+     "text": "wasting",
+     "start": 119.499,
+     "end": 119.915
+    },
+    {
+     "text": "your",
+     "start": 119.925,
+     "end": 120.006
+    },
+    {
+     "text": "time.",
+     "start": 120.015,
+     "end": 120.522
+    },
+    {
+     "text": "It's",
+     "start": 120.532,
+     "end": 120.68
+    },
+    {
+     "text": "one",
+     "start": 120.689,
+     "end": 120.83
+    },
+    {
+     "text": "of",
+     "start": 120.84,
+     "end": 120.9
+    },
+    {
+     "text": "the",
+     "start": 120.91,
+     "end": 120.978
+    },
+    {
+     "text": "teachers.",
+     "start": 120.988,
+     "end": 121.684
+    },
+    {
+     "text": "Has",
+     "start": 121.754,
+     "end": 121.923
+    },
+    {
+     "text": "to",
+     "start": 121.934,
+     "end": 122.012
+    },
+    {
+     "text": "be.",
+     "start": 122.022,
+     "end": 122.45
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "text": "Brick was sure it was Mr. Daniels, the gym teacher, because he's always at school late at night. Honestly, I started to think Brick might be right.",
+   "start": 122.845,
+   "end": 131.223,
+   "words": [
+    {
+     "text": "Brick",
+     "start": 122.866,
+     "end": 123.142
+    },
+    {
+     "text": "was",
+     "start": 123.153,
+     "end": 123.262
+    },
+    {
+     "text": "sure",
+     "start": 123.273,
+     "end": 123.588
+    },
+    {
+     "text": "it",
+     "start": 123.588,
+     "end": 123.639
+    },
+    {
+     "text": "was",
+     "start": 123.609,
+     "end": 123.767
+    },
+    {
+     "text": "Mr.",
+     "start": 123.777,
+     "end": 124.114
+    },
+    {
+     "text": "Daniels,",
+     "start": 124.123,
+     "end": 124.727
+    },
+    {
+     "text": "the",
+     "start": 124.738,
+     "end": 124.846
+    },
+    {
+     "text": "gym",
+     "start": 124.856,
+     "end": 125.223
+    },
+    {
+     "text": "teacher,",
+     "start": 125.232,
+     "end": 125.746
+    },
+    {
+     "text": "because",
+     "start": 125.875,
+     "end": 126.133
+    },
+    {
+     "text": "he's",
+     "start": 126.143,
+     "end": 126.302
+    },
+    {
+     "text": "always",
+     "start": 126.311,
+     "end": 126.736
+    },
+    {
+     "text": "at",
+     "start": 126.746,
+     "end": 126.845
+    },
+    {
+     "text": "school",
+     "start": 126.855,
+     "end": 127.3
+    },
+    {
+     "text": "late",
+     "start": 127.31,
+     "end": 127.538
+    },
+    {
+     "text": "at",
+     "start": 127.548,
+     "end": 127.656
+    },
+    {
+     "text": "night.",
+     "start": 127.666,
+     "end": 128.122
+    },
+    {
+     "text": "Honestly,",
+     "start": 128.597,
+     "end": 129.191
+    },
+    {
+     "text": "I",
+     "start": 129.201,
+     "end": 129.31
+    },
+    {
+     "text": "started",
+     "start": 129.32,
+     "end": 129.685
+    },
+    {
+     "text": "to",
+     "start": 129.696,
+     "end": 129.765
+    },
+    {
+     "text": "think",
+     "start": 129.775,
+     "end": 130.082
+    },
+    {
+     "text": "Brick",
+     "start": 130.092,
+     "end": 130.339
+    },
+    {
+     "text": "might",
+     "start": 130.348,
+     "end": 130.577
+    },
+    {
+     "text": "be",
+     "start": 130.588,
+     "end": 130.705
+    },
+    {
+     "text": "right.",
+     "start": 130.715,
+     "end": 131.141
+    }
+   ]
+  },
+  {
+   "id": "n14",
+   "text": "Then another kid went missing. She'd found one of Zara's hidden cameras in the bathroom and picked it up to look at it. Gone by morning.",
+   "start": 131.524,
+   "end": 139.165,
+   "words": [
+    {
+     "text": "Then",
+     "start": 131.546,
+     "end": 131.736
+    },
+    {
+     "text": "another",
+     "start": 131.745,
+     "end": 132.044
+    },
+    {
+     "text": "kid",
+     "start": 132.054,
+     "end": 132.363
+    },
+    {
+     "text": "went",
+     "start": 132.373,
+     "end": 132.622
+    },
+    {
+     "text": "missing.",
+     "start": 132.633,
+     "end": 133.15
+    },
+    {
+     "text": "She'd",
+     "start": 133.15,
+     "end": 133.589
+    },
+    {
+     "text": "found",
+     "start": 133.589,
+     "end": 133.897
+    },
+    {
+     "text": "one",
+     "start": 133.908,
+     "end": 134.017
+    },
+    {
+     "text": "of",
+     "start": 134.027,
+     "end": 134.087
+    },
+    {
+     "text": "Zara's",
+     "start": 134.087,
+     "end": 134.675
+    },
+    {
+     "text": "hidden",
+     "start": 134.675,
+     "end": 134.984
+    },
+    {
+     "text": "cameras",
+     "start": 134.995,
+     "end": 135.542
+    },
+    {
+     "text": "in",
+     "start": 135.552,
+     "end": 135.652
+    },
+    {
+     "text": "the",
+     "start": 135.662,
+     "end": 135.723
+    },
+    {
+     "text": "bathroom",
+     "start": 135.732,
+     "end": 136.289
+    },
+    {
+     "text": "and",
+     "start": 136.3,
+     "end": 136.419
+    },
+    {
+     "text": "picked",
+     "start": 136.428,
+     "end": 136.678
+    },
+    {
+     "text": "it",
+     "start": 136.689,
+     "end": 136.757
+    },
+    {
+     "text": "up",
+     "start": 136.768,
+     "end": 136.917
+    },
+    {
+     "text": "to",
+     "start": 136.926,
+     "end": 137.017
+    },
+    {
+     "text": "look",
+     "start": 137.026,
+     "end": 137.225
+    },
+    {
+     "text": "at",
+     "start": 137.236,
+     "end": 137.426
+    },
+    {
+     "text": "it.",
+     "start": 137.436,
+     "end": 137.665
+    },
+    {
+     "text": "Gone",
+     "start": 138.113,
+     "end": 138.412
+    },
+    {
+     "text": "by",
+     "start": 138.421,
+     "end": 138.613
+    },
+    {
+     "text": "morning.",
+     "start": 138.622,
+     "end": 139.081
+    }
+   ]
+  },
+  {
+   "id": "z02",
+   "text": "This is my fault. I put that camera there.",
+   "start": 139.465,
+   "end": 141.963,
+   "words": [
+    {
+     "text": "This",
+     "start": 139.493,
+     "end": 139.738
+    },
+    {
+     "text": "is",
+     "start": 139.747,
+     "end": 139.905
+    },
+    {
+     "text": "my",
+     "start": 139.915,
+     "end": 140.092
+    },
+    {
+     "text": "fault.",
+     "start": 140.102,
+     "end": 140.574
+    },
+    {
+     "text": "I",
+     "start": 140.654,
+     "end": 140.761
+    },
+    {
+     "text": "put",
+     "start": 140.77,
+     "end": 140.967
+    },
+    {
+     "text": "that",
+     "start": 140.977,
+     "end": 141.183
+    },
+    {
+     "text": "camera",
+     "start": 141.193,
+     "end": 141.548
+    },
+    {
+     "text": "there.",
+     "start": 141.557,
+     "end": 141.892
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "text": "We stop now. No more cameras.",
+   "start": 142.263,
+   "end": 144.461,
+   "words": [
+    {
+     "text": "We",
+     "start": 142.286,
+     "end": 142.405
+    },
+    {
+     "text": "stop",
+     "start": 142.412,
+     "end": 142.775
+    },
+    {
+     "text": "now.",
+     "start": 142.785,
+     "end": 143.175
+    },
+    {
+     "text": "No",
+     "start": 143.215,
+     "end": 143.459
+    },
+    {
+     "text": "more",
+     "start": 143.468,
+     "end": 143.684
+    },
+    {
+     "text": "cameras.",
+     "start": 143.694,
+     "end": 144.398
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "text": "But Tobi didn't really stop. That Friday, I slept over at his house. We stayed up watching the footage one more time, looking for anything we'd missed.",
+   "start": 144.762,
+   "end": 153.366,
+   "words": [
+    {
+     "text": "But",
+     "start": 144.782,
+     "end": 144.912
+    },
+    {
+     "text": "Tobi",
+     "start": 144.912,
+     "end": 145.409
+    },
+    {
+     "text": "didn't",
+     "start": 145.409,
+     "end": 145.636
+    },
+    {
+     "text": "really",
+     "start": 145.647,
+     "end": 145.965
+    },
+    {
+     "text": "stop.",
+     "start": 145.974,
+     "end": 146.452
+    },
+    {
+     "text": "That",
+     "start": 146.79,
+     "end": 146.969
+    },
+    {
+     "text": "Friday,",
+     "start": 146.979,
+     "end": 147.506
+    },
+    {
+     "text": "I",
+     "start": 147.516,
+     "end": 147.635
+    },
+    {
+     "text": "slept",
+     "start": 147.645,
+     "end": 148.064
+    },
+    {
+     "text": "over",
+     "start": 148.073,
+     "end": 148.351
+    },
+    {
+     "text": "at",
+     "start": 148.361,
+     "end": 148.411
+    },
+    {
+     "text": "his",
+     "start": 148.42,
+     "end": 148.55
+    },
+    {
+     "text": "house.",
+     "start": 148.56,
+     "end": 149.037
+    },
+    {
+     "text": "We",
+     "start": 149.365,
+     "end": 149.474
+    },
+    {
+     "text": "stayed",
+     "start": 149.484,
+     "end": 149.782
+    },
+    {
+     "text": "up",
+     "start": 149.792,
+     "end": 149.962
+    },
+    {
+     "text": "watching",
+     "start": 149.971,
+     "end": 150.329
+    },
+    {
+     "text": "the",
+     "start": 150.339,
+     "end": 150.389
+    },
+    {
+     "text": "footage",
+     "start": 150.398,
+     "end": 150.767
+    },
+    {
+     "text": "one",
+     "start": 150.777,
+     "end": 150.995
+    },
+    {
+     "text": "more",
+     "start": 151.005,
+     "end": 151.254
+    },
+    {
+     "text": "time,",
+     "start": 151.264,
+     "end": 151.731
+    },
+    {
+     "text": "looking",
+     "start": 151.74,
+     "end": 152.039
+    },
+    {
+     "text": "for",
+     "start": 152.049,
+     "end": 152.227
+    },
+    {
+     "text": "anything",
+     "start": 152.237,
+     "end": 152.626
+    },
+    {
+     "text": "we'd",
+     "start": 152.636,
+     "end": 152.824
+    },
+    {
+     "text": "missed.",
+     "start": 152.834,
+     "end": 153.301
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "text": "I fell asleep around midnight. Tobi was still watching the screen.",
+   "start": 153.667,
+   "end": 157.407,
+   "words": [
+    {
+     "text": "I",
+     "start": 153.686,
+     "end": 153.797
+    },
+    {
+     "text": "fell",
+     "start": 153.806,
+     "end": 154.033
+    },
+    {
+     "text": "asleep",
+     "start": 154.044,
+     "end": 154.441
+    },
+    {
+     "text": "around",
+     "start": 154.45,
+     "end": 154.798
+    },
+    {
+     "text": "midnight.",
+     "start": 154.808,
+     "end": 155.305
+    },
+    {
+     "text": "Tobi",
+     "start": 155.305,
+     "end": 155.912
+    },
+    {
+     "text": "was",
+     "start": 155.912,
+     "end": 156.049
+    },
+    {
+     "text": "still",
+     "start": 156.06,
+     "end": 156.319
+    },
+    {
+     "text": "watching",
+     "start": 156.328,
+     "end": 156.725
+    },
+    {
+     "text": "the",
+     "start": 156.734,
+     "end": 156.785
+    },
+    {
+     "text": "screen.",
+     "start": 156.794,
+     "end": 157.342
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "text": "When I woke up, my feet were muddy again. My jaw hurt worse than ever.",
+   "start": 157.706,
+   "end": 161.729,
+   "words": [
+    {
+     "text": "When",
+     "start": 157.728,
+     "end": 157.847
+    },
+    {
+     "text": "I",
+     "start": 157.856,
+     "end": 157.937
+    },
+    {
+     "text": "woke",
+     "start": 157.947,
+     "end": 158.246
+    },
+    {
+     "text": "up,",
+     "start": 158.256,
+     "end": 158.493
+    },
+    {
+     "text": "my",
+     "start": 158.504,
+     "end": 158.644
+    },
+    {
+     "text": "feet",
+     "start": 158.655,
+     "end": 158.931
+    },
+    {
+     "text": "were",
+     "start": 158.942,
+     "end": 159.023
+    },
+    {
+     "text": "muddy",
+     "start": 159.032,
+     "end": 159.399
+    },
+    {
+     "text": "again.",
+     "start": 159.399,
+     "end": 160.037
+    },
+    {
+     "text": "My",
+     "start": 160.037,
+     "end": 160.216
+    },
+    {
+     "text": "jaw",
+     "start": 160.226,
+     "end": 160.534
+    },
+    {
+     "text": "hurt",
+     "start": 160.544,
+     "end": 160.813
+    },
+    {
+     "text": "worse",
+     "start": 160.823,
+     "end": 161.142
+    },
+    {
+     "text": "than",
+     "start": 161.151,
+     "end": 161.301
+    },
+    {
+     "text": "ever.",
+     "start": 161.31,
+     "end": 161.649
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "text": "Tobi's bed was empty. The blanket was torn in half.",
+   "start": 162.029,
+   "end": 165.14,
+   "words": [
+    {
+     "text": "Tobi's",
+     "start": 162.049,
+     "end": 162.789
+    },
+    {
+     "text": "bed",
+     "start": 162.789,
+     "end": 163.006
+    },
+    {
+     "text": "was",
+     "start": 163.015,
+     "end": 163.146
+    },
+    {
+     "text": "empty.",
+     "start": 163.155,
+     "end": 163.66
+    },
+    {
+     "text": "The",
+     "start": 163.771,
+     "end": 163.851
+    },
+    {
+     "text": "blanket",
+     "start": 163.86,
+     "end": 164.207
+    },
+    {
+     "text": "was",
+     "start": 164.216,
+     "end": 164.347
+    },
+    {
+     "text": "torn",
+     "start": 164.356,
+     "end": 164.564
+    },
+    {
+     "text": "in",
+     "start": 164.573,
+     "end": 164.626
+    },
+    {
+     "text": "half.",
+     "start": 164.635,
+     "end": 165.043
+    }
+   ]
+  },
+  {
+   "id": "n19",
+   "text": "I should have been scared. My best friend was gone. But I wasn't. I just felt full. Like I'd eaten a big meal.",
+   "start": 165.441,
+   "end": 171.337,
+   "words": [
+    {
+     "text": "I",
+     "start": 165.467,
+     "end": 165.684
+    },
+    {
+     "text": "should",
+     "start": 165.684,
+     "end": 165.903
+    },
+    {
+     "text": "have",
+     "start": 165.903,
+     "end": 166.12
+    },
+    {
+     "text": "been",
+     "start": 166.12,
+     "end": 166.262
+    },
+    {
+     "text": "scared.",
+     "start": 166.273,
+     "end": 166.778
+    },
+    {
+     "text": "My",
+     "start": 166.787,
+     "end": 166.966
+    },
+    {
+     "text": "best",
+     "start": 166.975,
+     "end": 167.237
+    },
+    {
+     "text": "friend",
+     "start": 167.248,
+     "end": 167.471
+    },
+    {
+     "text": "was",
+     "start": 167.48,
+     "end": 167.603
+    },
+    {
+     "text": "gone.",
+     "start": 167.612,
+     "end": 168.061
+    },
+    {
+     "text": "But",
+     "start": 168.071,
+     "end": 168.184
+    },
+    {
+     "text": "I",
+     "start": 168.191,
+     "end": 168.267
+    },
+    {
+     "text": "wasn't.",
+     "start": 168.277,
+     "end": 168.774
+    },
+    {
+     "text": "I",
+     "start": 169.017,
+     "end": 169.111
+    },
+    {
+     "text": "just",
+     "start": 169.12,
+     "end": 169.328
+    },
+    {
+     "text": "felt",
+     "start": 169.335,
+     "end": 169.551
+    },
+    {
+     "text": "full.",
+     "start": 169.562,
+     "end": 169.972
+    },
+    {
+     "text": "Like",
+     "start": 170.03,
+     "end": 170.226
+    },
+    {
+     "text": "I'd",
+     "start": 170.235,
+     "end": 170.375
+    },
+    {
+     "text": "eaten",
+     "start": 170.385,
+     "end": 170.62
+    },
+    {
+     "text": "a",
+     "start": 170.629,
+     "end": 170.68
+    },
+    {
+     "text": "big",
+     "start": 170.667,
+     "end": 170.882
+    },
+    {
+     "text": "meal.",
+     "start": 170.892,
+     "end": 171.266
+    }
+   ]
+  },
+  {
+   "id": "n20",
+   "text": "Then I saw a little red light on Tobi's bookshelf. A camera. He never told me he had one in his room.",
+   "start": 171.636,
+   "end": 177.821,
+   "words": [
+    {
+     "text": "Then",
+     "start": 171.659,
+     "end": 171.867
+    },
+    {
+     "text": "I",
+     "start": 171.877,
+     "end": 171.977
+    },
+    {
+     "text": "saw",
+     "start": 171.987,
+     "end": 172.206
+    },
+    {
+     "text": "a",
+     "start": 172.206,
+     "end": 172.345
+    },
+    {
+     "text": "little",
+     "start": 172.345,
+     "end": 172.614
+    },
+    {
+     "text": "red",
+     "start": 172.624,
+     "end": 172.873
+    },
+    {
+     "text": "light",
+     "start": 172.883,
+     "end": 173.154
+    },
+    {
+     "text": "on",
+     "start": 173.163,
+     "end": 173.352
+    },
+    {
+     "text": "Tobi's",
+     "start": 173.352,
+     "end": 173.939
+    },
+    {
+     "text": "bookshelf.",
+     "start": 173.939,
+     "end": 174.597
+    },
+    {
+     "text": "A",
+     "start": 174.597,
+     "end": 174.985
+    },
+    {
+     "text": "camera.",
+     "start": 174.985,
+     "end": 175.562
+    },
+    {
+     "text": "He",
+     "start": 175.833,
+     "end": 175.922
+    },
+    {
+     "text": "never",
+     "start": 175.932,
+     "end": 176.192
+    },
+    {
+     "text": "told",
+     "start": 176.201,
+     "end": 176.47
+    },
+    {
+     "text": "me",
+     "start": 176.48,
+     "end": 176.579
+    },
+    {
+     "text": "he",
+     "start": 176.589,
+     "end": 176.699
+    },
+    {
+     "text": "had",
+     "start": 176.709,
+     "end": 176.918
+    },
+    {
+     "text": "one",
+     "start": 176.918,
+     "end": 177.128
+    },
+    {
+     "text": "in",
+     "start": 177.128,
+     "end": 177.197
+    },
+    {
+     "text": "his",
+     "start": 177.207,
+     "end": 177.336
+    },
+    {
+     "text": "room.",
+     "start": 177.346,
+     "end": 177.756
+    }
+   ]
+  },
+  {
+   "id": "n21",
+   "text": "I opened the footage from last night.",
+   "start": 178.121,
+   "end": 180.036,
+   "words": [
+    {
+     "text": "I",
+     "start": 178.142,
+     "end": 178.268
+    },
+    {
+     "text": "opened",
+     "start": 178.268,
+     "end": 178.569
+    },
+    {
+     "text": "the",
+     "start": 178.569,
+     "end": 178.636
+    },
+    {
+     "text": "footage",
+     "start": 178.646,
+     "end": 179.083
+    },
+    {
+     "text": "from",
+     "start": 179.093,
+     "end": 179.239
+    },
+    {
+     "text": "last",
+     "start": 179.249,
+     "end": 179.57
+    },
+    {
+     "text": "night.",
+     "start": 179.579,
+     "end": 179.968
+    }
+   ]
+  },
+  {
+   "id": "n22",
+   "text": "At 3 a.m., I was asleep on the floor. Then Tobi got out of bed.",
+   "start": 180.336,
+   "end": 184.415,
+   "words": [
+    {
+     "text": "At",
+     "start": 180.357,
+     "end": 180.475
+    },
+    {
+     "text": "3",
+     "start": 180.475,
+     "end": 180.781
+    },
+    {
+     "text": "a.m.,",
+     "start": 180.781,
+     "end": 181.431
+    },
+    {
+     "text": "I",
+     "start": 181.6,
+     "end": 181.669
+    },
+    {
+     "text": "was",
+     "start": 181.678,
+     "end": 181.847
+    },
+    {
+     "text": "asleep",
+     "start": 181.856,
+     "end": 182.221
+    },
+    {
+     "text": "on",
+     "start": 182.231,
+     "end": 182.348
+    },
+    {
+     "text": "the",
+     "start": 182.358,
+     "end": 182.408
+    },
+    {
+     "text": "floor.",
+     "start": 182.419,
+     "end": 182.871
+    },
+    {
+     "text": "Then",
+     "start": 182.871,
+     "end": 183.16
+    },
+    {
+     "text": "Tobi",
+     "start": 183.16,
+     "end": 183.451
+    },
+    {
+     "text": "got",
+     "start": 183.451,
+     "end": 183.739
+    },
+    {
+     "text": "out",
+     "start": 183.739,
+     "end": 183.849
+    },
+    {
+     "text": "of",
+     "start": 183.858,
+     "end": 183.917
+    },
+    {
+     "text": "bed.",
+     "start": 183.927,
+     "end": 184.321
+    }
+   ]
+  },
+  {
+   "id": "n23",
+   "text": "He walked over to me with his phone. He was shaking.",
+   "start": 184.714,
+   "end": 187.288,
+   "words": [
+    {
+     "text": "He",
+     "start": 184.753,
+     "end": 184.824
+    },
+    {
+     "text": "walked",
+     "start": 184.833,
+     "end": 185.149
+    },
+    {
+     "text": "over",
+     "start": 185.158,
+     "end": 185.336
+    },
+    {
+     "text": "to",
+     "start": 185.346,
+     "end": 185.425
+    },
+    {
+     "text": "me",
+     "start": 185.435,
+     "end": 185.542
+    },
+    {
+     "text": "with",
+     "start": 185.553,
+     "end": 185.671
+    },
+    {
+     "text": "his",
+     "start": 185.682,
+     "end": 185.839
+    },
+    {
+     "text": "phone.",
+     "start": 185.849,
+     "end": 186.284
+    },
+    {
+     "text": "He",
+     "start": 186.391,
+     "end": 186.501
+    },
+    {
+     "text": "was",
+     "start": 186.511,
+     "end": 186.608
+    },
+    {
+     "text": "shaking.",
+     "start": 186.619,
+     "end": 187.221
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "text": "I'm sorry, Leo. I have to know.",
+   "start": 187.587,
+   "end": 189.719,
+   "words": [
+    {
+     "text": "I'm",
+     "start": 187.613,
+     "end": 187.767
+    },
+    {
+     "text": "sorry,",
+     "start": 187.776,
+     "end": 188.217
+    },
+    {
+     "text": "Leo.",
+     "start": 188.217,
+     "end": 188.751
+    },
+    {
+     "text": "I",
+     "start": 188.751,
+     "end": 188.847
+    },
+    {
+     "text": "have",
+     "start": 188.858,
+     "end": 189.086
+    },
+    {
+     "text": "to",
+     "start": 189.095,
+     "end": 189.201
+    },
+    {
+     "text": "know.",
+     "start": 189.211,
+     "end": 189.622
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "text": "Say cheese.",
+   "start": 190.018,
+   "end": 191.227,
+   "words": [
+    {
+     "text": "Say",
+     "start": 190.041,
+     "end": 190.596
+    },
+    {
+     "text": "cheese.",
+     "start": 190.596,
+     "end": 191.149
+    }
+   ]
+  },
+  {
+   "id": "n24",
+   "text": "And I smiled. In my sleep. A smile way too wide for my face.",
+   "start": 191.528,
+   "end": 195.642,
+   "words": [
+    {
+     "text": "And",
+     "start": 191.55,
+     "end": 191.668
+    },
+    {
+     "text": "I",
+     "start": 191.678,
+     "end": 191.768
+    },
+    {
+     "text": "smiled.",
+     "start": 191.779,
+     "end": 192.41
+    },
+    {
+     "text": "In",
+     "start": 192.421,
+     "end": 192.511
+    },
+    {
+     "text": "my",
+     "start": 192.52,
+     "end": 192.668
+    },
+    {
+     "text": "sleep.",
+     "start": 192.678,
+     "end": 193.112
+    },
+    {
+     "text": "A",
+     "start": 193.45,
+     "end": 193.5
+    },
+    {
+     "text": "smile",
+     "start": 193.499,
+     "end": 193.924
+    },
+    {
+     "text": "way",
+     "start": 193.934,
+     "end": 194.142
+    },
+    {
+     "text": "too",
+     "start": 194.152,
+     "end": 194.39
+    },
+    {
+     "text": "wide",
+     "start": 194.399,
+     "end": 194.706
+    },
+    {
+     "text": "for",
+     "start": 194.717,
+     "end": 194.845
+    },
+    {
+     "text": "my",
+     "start": 194.854,
+     "end": 195.023
+    },
+    {
+     "text": "face.",
+     "start": 195.033,
+     "end": 195.567
+    }
+   ]
+  },
+  {
+   "id": "n25",
+   "text": "Then my face changed.",
+   "start": 195.942,
+   "end": 197.226,
+   "words": [
+    {
+     "text": "Then",
+     "start": 195.969,
+     "end": 196.316
+    },
+    {
+     "text": "my",
+     "start": 196.316,
+     "end": 196.435
+    },
+    {
+     "text": "face",
+     "start": 196.443,
+     "end": 196.695
+    },
+    {
+     "text": "changed.",
+     "start": 196.702,
+     "end": 197.148
+    }
+   ]
+  },
+  {
+   "id": "n26",
+   "text": "I watched it ten times. The mud. Being sick every photo day. My mom saying, not this year, baby. She knew. She always knew.",
+   "start": 197.525,
+   "end": 205.046,
+   "words": [
+    {
+     "text": "I",
+     "start": 197.549,
+     "end": 197.629
+    },
+    {
+     "text": "watched",
+     "start": 197.639,
+     "end": 197.998
+    },
+    {
+     "text": "it",
+     "start": 198.008,
+     "end": 198.108
+    },
+    {
+     "text": "ten",
+     "start": 198.117,
+     "end": 198.347
+    },
+    {
+     "text": "times.",
+     "start": 198.357,
+     "end": 198.886
+    },
+    {
+     "text": "The",
+     "start": 198.896,
+     "end": 198.984
+    },
+    {
+     "text": "mud.",
+     "start": 198.984,
+     "end": 199.494
+    },
+    {
+     "text": "Being",
+     "start": 199.494,
+     "end": 199.713
+    },
+    {
+     "text": "sick",
+     "start": 199.723,
+     "end": 200.023
+    },
+    {
+     "text": "every",
+     "start": 200.034,
+     "end": 200.301
+    },
+    {
+     "text": "photo",
+     "start": 200.312,
+     "end": 200.771
+    },
+    {
+     "text": "day.",
+     "start": 200.781,
+     "end": 201.159
+    },
+    {
+     "text": "My",
+     "start": 201.529,
+     "end": 201.668
+    },
+    {
+     "text": "mom",
+     "start": 201.678,
+     "end": 202.008
+    },
+    {
+     "text": "saying,",
+     "start": 202.017,
+     "end": 202.397
+    },
+    {
+     "text": "not",
+     "start": 202.407,
+     "end": 202.606
+    },
+    {
+     "text": "this",
+     "start": 202.615,
+     "end": 202.846
+    },
+    {
+     "text": "year,",
+     "start": 202.855,
+     "end": 203.044
+    },
+    {
+     "text": "baby.",
+     "start": 203.055,
+     "end": 203.524
+    },
+    {
+     "text": "She",
+     "start": 203.535,
+     "end": 203.743
+    },
+    {
+     "text": "knew.",
+     "start": 203.753,
+     "end": 204.032
+    },
+    {
+     "text": "She",
+     "start": 204.042,
+     "end": 204.252
+    },
+    {
+     "text": "always",
+     "start": 204.263,
+     "end": 204.651
+    },
+    {
+     "text": "knew.",
+     "start": 204.662,
+     "end": 204.95
+    }
+   ]
+  },
+  {
+   "id": "n27",
+   "text": "All this time, I was looking for the monster. I never thought to look at myself.",
+   "start": 205.347,
+   "end": 209.619,
+   "words": [
+    {
+     "text": "All",
+     "start": 205.371,
+     "end": 205.578
+    },
+    {
+     "text": "this",
+     "start": 205.587,
+     "end": 205.764
+    },
+    {
+     "text": "time,",
+     "start": 205.774,
+     "end": 206.147
+    },
+    {
+     "text": "I",
+     "start": 206.158,
+     "end": 206.248
+    },
+    {
+     "text": "was",
+     "start": 206.257,
+     "end": 206.414
+    },
+    {
+     "text": "looking",
+     "start": 206.424,
+     "end": 206.748
+    },
+    {
+     "text": "for",
+     "start": 206.758,
+     "end": 206.865
+    },
+    {
+     "text": "the",
+     "start": 206.875,
+     "end": 206.944
+    },
+    {
+     "text": "monster.",
+     "start": 206.953,
+     "end": 207.544
+    },
+    {
+     "text": "I",
+     "start": 207.869,
+     "end": 207.938
+    },
+    {
+     "text": "never",
+     "start": 207.948,
+     "end": 208.224
+    },
+    {
+     "text": "thought",
+     "start": 208.233,
+     "end": 208.498
+    },
+    {
+     "text": "to",
+     "start": 208.508,
+     "end": 208.588
+    },
+    {
+     "text": "look",
+     "start": 208.597,
+     "end": 208.794
+    },
+    {
+     "text": "at",
+     "start": 208.794,
+     "end": 208.862
+    },
+    {
+     "text": "myself.",
+     "start": 208.862,
+     "end": 209.531
+    }
+   ]
+  },
+  {
+   "id": "n28",
+   "text": "So I deleted it.",
+   "start": 209.917,
+   "end": 211.025,
+   "words": [
+    {
+     "text": "So",
+     "start": 209.944,
+     "end": 210.132
+    },
+    {
+     "text": "I",
+     "start": 210.141,
+     "end": 210.245
+    },
+    {
+     "text": "deleted",
+     "start": 210.256,
+     "end": 210.688
+    },
+    {
+     "text": "it.",
+     "start": 210.697,
+     "end": 210.954
+    }
+   ]
+  },
+  {
+   "id": "n29",
+   "text": "On Monday, I went to school like nothing happened. What else could I do?",
+   "start": 211.325,
+   "end": 215.233,
+   "words": [
+    {
+     "text": "On",
+     "start": 211.346,
+     "end": 211.494
+    },
+    {
+     "text": "Monday,",
+     "start": 211.505,
+     "end": 211.972
+    },
+    {
+     "text": "I",
+     "start": 211.981,
+     "end": 212.079
+    },
+    {
+     "text": "went",
+     "start": 212.09,
+     "end": 212.269
+    },
+    {
+     "text": "to",
+     "start": 212.28,
+     "end": 212.329
+    },
+    {
+     "text": "school",
+     "start": 212.338,
+     "end": 212.735
+    },
+    {
+     "text": "like",
+     "start": 212.744,
+     "end": 212.923
+    },
+    {
+     "text": "nothing",
+     "start": 212.933,
+     "end": 213.249
+    },
+    {
+     "text": "happened.",
+     "start": 213.26,
+     "end": 213.827
+    },
+    {
+     "text": "What",
+     "start": 214.103,
+     "end": 214.262
+    },
+    {
+     "text": "else",
+     "start": 214.272,
+     "end": 214.49
+    },
+    {
+     "text": "could",
+     "start": 214.5,
+     "end": 214.65
+    },
+    {
+     "text": "I",
+     "start": 214.659,
+     "end": 214.75
+    },
+    {
+     "text": "do?",
+     "start": 214.759,
+     "end": 215.145
+    }
+   ]
+  },
+  {
+   "id": "n30",
+   "text": "Zara sat next to me. She didn't say hi. She just looked at my shoes. There was still a little mud on them.",
+   "start": 215.534,
+   "end": 221.37,
+   "words": [
+    {
+     "text": "Zara",
+     "start": 215.556,
+     "end": 216.05
+    },
+    {
+     "text": "sat",
+     "start": 216.05,
+     "end": 216.545
+    },
+    {
+     "text": "next",
+     "start": 216.545,
+     "end": 216.779
+    },
+    {
+     "text": "to",
+     "start": 216.787,
+     "end": 216.871
+    },
+    {
+     "text": "me.",
+     "start": 216.88,
+     "end": 217.16
+    },
+    {
+     "text": "She",
+     "start": 217.207,
+     "end": 217.338
+    },
+    {
+     "text": "didn't",
+     "start": 217.347,
+     "end": 217.534
+    },
+    {
+     "text": "say",
+     "start": 217.543,
+     "end": 217.785
+    },
+    {
+     "text": "hi.",
+     "start": 217.796,
+     "end": 218.262
+    },
+    {
+     "text": "She",
+     "start": 218.355,
+     "end": 218.494
+    },
+    {
+     "text": "just",
+     "start": 218.503,
+     "end": 218.719
+    },
+    {
+     "text": "looked",
+     "start": 218.728,
+     "end": 218.98
+    },
+    {
+     "text": "at",
+     "start": 218.989,
+     "end": 219.04
+    },
+    {
+     "text": "my",
+     "start": 219.045,
+     "end": 219.196
+    },
+    {
+     "text": "shoes.",
+     "start": 219.203,
+     "end": 219.745
+    },
+    {
+     "text": "There",
+     "start": 219.931,
+     "end": 220.015
+    },
+    {
+     "text": "was",
+     "start": 220.025,
+     "end": 220.108
+    },
+    {
+     "text": "still",
+     "start": 220.117,
+     "end": 220.453
+    },
+    {
+     "text": "a",
+     "start": 220.453,
+     "end": 220.503
+    },
+    {
+     "text": "little",
+     "start": 220.474,
+     "end": 220.622
+    },
+    {
+     "text": "mud",
+     "start": 220.622,
+     "end": 220.85
+    },
+    {
+     "text": "on",
+     "start": 220.85,
+     "end": 221.078
+    },
+    {
+     "text": "them.",
+     "start": 221.078,
+     "end": 221.292
+    }
+   ]
+  },
+  {
+   "id": "n31",
+   "text": "Then, under the desk, she pulled out her phone.",
+   "start": 221.669,
+   "end": 223.828,
+   "words": [
+    {
+     "text": "Then,",
+     "start": 221.692,
+     "end": 221.907
+    },
+    {
+     "text": "under",
+     "start": 221.918,
+     "end": 222.086
+    },
+    {
+     "text": "the",
+     "start": 222.095,
+     "end": 222.184
+    },
+    {
+     "text": "desk,",
+     "start": 222.193,
+     "end": 222.608
+    },
+    {
+     "text": "she",
+     "start": 222.619,
+     "end": 222.765
+    },
+    {
+     "text": "pulled",
+     "start": 222.775,
+     "end": 223.061
+    },
+    {
+     "text": "out",
+     "start": 223.07,
+     "end": 223.179
+    },
+    {
+     "text": "her",
+     "start": 223.189,
+     "end": 223.267
+    },
+    {
+     "text": "phone.",
+     "start": 223.278,
+     "end": 223.76
+    }
+   ]
+  },
+  {
+   "id": "z03",
+   "text": "Tobi sent me a copy before he went to sleep. Say cheese, Leo.",
+   "start": 224.127,
+   "end": 228.092,
+   "words": [
+    {
+     "text": "Tobi",
+     "start": 224.147,
+     "end": 224.423
+    },
+    {
+     "text": "sent",
+     "start": 224.423,
+     "end": 224.698
+    },
+    {
+     "text": "me",
+     "start": 224.698,
+     "end": 224.973
+    },
+    {
+     "text": "a",
+     "start": 224.973,
+     "end": 225.25
+    },
+    {
+     "text": "copy",
+     "start": 225.25,
+     "end": 225.667
+    },
+    {
+     "text": "before",
+     "start": 225.677,
+     "end": 225.965
+    },
+    {
+     "text": "he",
+     "start": 225.975,
+     "end": 226.064
+    },
+    {
+     "text": "went",
+     "start": 226.074,
+     "end": 226.243
+    },
+    {
+     "text": "to",
+     "start": 226.253,
+     "end": 226.322
+    },
+    {
+     "text": "sleep.",
+     "start": 226.333,
+     "end": 226.759
+    },
+    {
+     "text": "Say",
+     "start": 226.759,
+     "end": 227.179
+    },
+    {
+     "text": "cheese,",
+     "start": 227.179,
+     "end": 227.597
+    },
+    {
+     "text": "Leo.",
+     "start": 227.597,
+     "end": 228.016
+    }
+   ]
+  },
+  {
+   "id": "n32",
+   "text": "And I tried so hard not to smile.",
+   "start": 228.391,
+   "end": 230.465,
+   "words": [
+    {
+     "text": "And",
+     "start": 228.411,
+     "end": 228.718
+    },
+    {
+     "text": "I",
+     "start": 228.718,
+     "end": 229.025
+    },
+    {
+     "text": "tried",
+     "start": 229.025,
+     "end": 229.332
+    },
+    {
+     "text": "so",
+     "start": 229.332,
+     "end": 229.499
+    },
+    {
+     "text": "hard",
+     "start": 229.507,
+     "end": 229.769
+    },
+    {
+     "text": "not",
+     "start": 229.776,
+     "end": 229.922
+    },
+    {
+     "text": "to",
+     "start": 229.928,
+     "end": 229.988
+    },
+    {
+     "text": "smile.",
+     "start": 229.995,
+     "end": 230.409
+    }
+   ]
+  }
+ ]
+}
