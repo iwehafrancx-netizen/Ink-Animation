@@ -413,7 +413,7 @@ const ClassS: React.FC<{t: number}> = ({t}) => {
 		<>
 			{night ? <RoomLights night focus={[0, 1, -2]} lamp={0.15} h={CLS.h} /> : <TodLights tod={0} focus={[0, 1, 0]} area={9} />}
 			{night ? <ambientLight intensity={0.35} color="#4a5aa8" /> : <pointLight position={[0, 3.4, 0]} intensity={5} color="#fff1dc" distance={14} decay={1.3} />}
-			{flash && <pointLight position={[0.6, 1.8, -4.3]} intensity={60} color="#ffffff" distance={18} decay={1.2} />}
+			{flash && <pointLight position={[0.6, 1.8, -4.3]} intensity={28} color="#ffffff" distance={18} decay={1.2} />}
 			<ClassBig t={t} />
 			{/* scratched words on the desk */}
 			<group position={[DESK_POS[SIGN_DESK][0], 0.79, DESK_POS[SIGN_DESK][2]]} rotation={[-PI / 2, 0, 0]}>
@@ -711,7 +711,7 @@ S(N23 - 0.05, drone([st(N23 - 0.05, [(TOBI_AT[0] + BAG[0]) / 2, 0.8, BAG[2]], 0.
 S(N24 - 0.05, drone([st(N24 - 0.05, [BAG[0] - 0.75, 0.35, BAG[2]], PI / 2 + 0.25, 62, 1.6, {fov: 46, creep: 0.2})]), 'tobiroom', STR);
 S(T_CHANGE, ring(() => [BAG[0], 2.0, BAG[2]], T_CHANGE, T_BLACK - T_CHANGE, {yaw0: 0.4, dist: 2.9, pitch: 6, fov: 66, turns: 0.5}), 'tobiroom', STR);
 // Scene 27: black screen + scream (the Black overlay); Scene 28-30: Leo frozen at the laptop; his hands; deleted
-S(N26_, drone([st(N26_, hd('tobiroom', 'leoM', N26_, -0.4), PI - 0.4, 6, 3.6, {fov: 52}), st(N27 - 0.1, hd('tobiroom', 'leoM', N27, -0.6), PI + 0.6, 18, 3.2, {fov: 52})]), 'tobiroom', STR);
+S(N26_, drone([st(N26_, [LAPTOP[0], 1.0, LAPTOP[2] + 0.35], -0.8, 6, 2.4, {fov: 52}), st(N27 - 0.1, [LAPTOP[0], 1.0, LAPTOP[2] + 0.35], -1.25, 4, 2.0, {fov: 52})]), 'tobiroom', STR);
 S(N28 - 0.05, drone([st(N28 - 0.05, [LAPTOP[0], 0.95, LAPTOP[2]], 0.6, 16, 2.4, {fov: 48})]), 'tobiroom', STR);
 // Scene 31-35: Monday: the quiet class, Tobi's desk empty; Zara sits; the shoes; the phone under the desk; the curl of the smile
 S(N29 - 0.05, drone([st(N29 - 0.05, [0, 1.0, 1.5], PI, 22, 8.0, {fov: 56}), st(N29 + 2.0, DS(TOBI_SEAT), PI + 0.3, 24, 4.4, {fov: 54})]), 'class', SCL);

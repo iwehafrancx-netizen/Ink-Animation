@@ -187,7 +187,7 @@ export const SPEC: Record<string, Spec> = {
 	croissant: {l: 0.14, url: Q('croissant')},
 	projector_screen: {l: 3.0, url: Q('projector_screen')},
 	sofa_02: {l: 2.1, url: Q('sofa_02')},
-	metal_office_desk: {l: 1.4, url: Q('metal_office_desk')},
+	metal_office_desk: {l: 1.93, url: Q('metal_office_desk')},
 	painted_wooden_shelves: {h: 1.8, url: Q('painted_wooden_shelves')},
 	potted_plant_01: {h: 0.9, url: Q('potted_plant_01')},
 	potted_plant_02: {h: 0.7, url: Q('potted_plant_02')},
