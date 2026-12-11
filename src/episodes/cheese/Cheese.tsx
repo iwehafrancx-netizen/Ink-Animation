@@ -85,7 +85,8 @@ const T03 = LS('t03');
 const T04 = LS('t04');
 const N24 = LS('n24');
 const N25 = LS('n25');
-const T_BLACK = LE('n25') + 0.5;
+const N26_ = LS('n26');
+const T_BLACK = N26_ - 1.6;
 const N26 = LS('n26');
 const N27 = LS('n27');
 const T_HANDS = WT('n27', 'i', 6);
@@ -178,10 +179,10 @@ const GROUP: V3 = [-2, 0, 0.6];
 	reg('hall', `wh${i}`, {avatar: av, fs: FS_OF(av), size: 1.08, start: p, yaw0: yawTo(p, GROUP), vis: WHISP, keys: [k(0, i % 2 ? WHISPER : P({head: [d(-10), 0, d(8)]})), k(N03 + 3 + i * 0.4, i % 2 ? 'idle' : WHISPER)], faces: [f(0, 'sus'), f(WT('n03', 'its'), 'terror')]});
 });
 const PHOTO_V: [number, number][] = [[N06 - 0.05, N08 - 0.05]];
-const PHOTO_X = [-9, -6.5, -4];
+const PHOTO_X = [4.5, 7, 9.5];
 reg('hall', 'leoPh', {
-	...LEO, start: [-1.5, 0, 0.8], yaw0: -PI / 2, vis: PHOTO_V,
-	moves: [mv(N07, N07 + 1.4, [-6.5, 0, -1.6])],
+	...LEO, start: [2.5, 0, 0.8], yaw0: PI / 2, vis: PHOTO_V,
+	moves: [mv(N07, N07 + 1.4, [7, 0, -1.6])],
 	turns: [tn(N07 + 1.45, PI)],
 	keys: [k(0, 'idle'), k(N07 + 1.5, POINT, 'pop'), k(N07 + 3.5, HANDS_HIPS), k(WT('n07', 'second'), P({head: [d(-10), 0, d(10)]})), k(WT('n07', 'third'), P({...HANDS_HIPS, head: [d(6), 0, d(-10)]}))],
 	faces: [f(0, 'neutral'), f(N07, 'think'), f(WT('n07', 'second'), 'worried'), f(WT('n07', 'third'), 'smile')],
@@ -260,7 +261,7 @@ reg('tobiroom', 'leoF', {
 	faces: [f(0, 'smile'), f(N16 - 0.4, 'sleep'), f(N16 + 1.0, 'sleep')],
 	ground: true,
 });
-const MORN: [number, number][] = [[N17 - 0.05, N22 - 0.05], [T_BLACK + 2.0, N29 - 0.05]];
+const MORN: [number, number][] = [[N17 - 0.05, N22 - 0.05], [N26_, N29 - 0.05]];
 reg('tobiroom', 'leoM', {
 	...LEO, start: [BAG[0], 0, BAG[2]], yaw0: PI / 2, vis: MORN,
 	moves: [mv(N18 - 0.1, N18 + 0.9, [0.2, 0, -0.6]), mv(N20 + 0.8, N20 + 2.2, [-2.2, 0, -0.4]), mv(N21, N21 + 1.2, [DESK[0] - 0.1, 0, DESK[2] + 0.6])],
@@ -268,9 +269,9 @@ reg('tobiroom', 'leoM', {
 	keys: [
 		k(0, LIE()), k(N17 + 0.6, RISE, 'pop'), k(N17 + 1.4, PALMS, 'pop'), k(WT('n17', 'my', 5), P({...PALMS, rh: [0.25, 1.35, -0.35], hw: [0, 1, 0]})), k(N18 - 0.15, 'idle'), k(N18 + 1.0, LOOK_DOWN, 'pop'),
 		k(N19, P({head: [d(4), 0, 0]})), k(T_FULL, P({lh: [-0.1, 0.6, -0.55], rh: [0.1, 0.6, -0.55], hw: [1, 1, 0], head: [d(6), 0, 0]})), k(N20 + 0.3, POINT, 'pop'), k(N20 + 2.3, LOOK_UP), k(N21 + 1.3, TYPE, 'pop'),
-		k(T_BLACK + 2.0, TYPE), k(N26 + 0.4, P(SIT({head: [d(-6), 0, 0]}))), k(T_HANDS, P(SIT({lh: [-0.2, 0.5, -0.7], rh: [0.2, 0.5, -0.7], hw: [1, 1, 0], head: [d(-40), 0, 0]}))), k(N28, TYPE, 'pop'),
+		k(N26_, TYPE), k(N26 + 0.4, P(SIT({head: [d(-6), 0, 0]}))), k(T_HANDS, P(SIT({lh: [-0.2, 0.5, -0.7], rh: [0.2, 0.5, -0.7], hw: [1, 1, 0], head: [d(-40), 0, 0]}))), k(N28, TYPE, 'pop'),
 	],
-	faces: [f(0, 'sleep'), f(N17 + 0.6, 'neutral'), f(N17 + 1.4, 'sus'), f(N18 + 0.9, 'shock'), f(N19, 'neutral'), f(T_FULL, 'sg1'), f(N20, 'sus'), f(T_CAMERA20, 'shock'), f(N21, 'worried'), f(T_BLACK + 2.0, 'terror'), f(N27, 'worried'), f(N28, 'neutral')],
+	faces: [f(0, 'sleep'), f(N17 + 0.6, 'neutral'), f(N17 + 1.4, 'sus'), f(N18 + 0.9, 'shock'), f(N19, 'neutral'), f(T_FULL, 'sg1'), f(N20, 'sus'), f(T_CAMERA20, 'shock'), f(N21, 'worried'), f(N26_, 'terror'), f(N27, 'worried'), f(N28, 'neutral')],
 	lHand: (t) => (t < N21 ? muddy() : null),
 	rHand: (t) => (t < N21 ? muddy() : null),
 	ground: true,
@@ -285,11 +286,11 @@ reg('tobiroom', 'leoSleep', {
 	ground: true,
 });
 // the beast stands up and grows: three sizes swap (taller, thinner); veins all over; the smile still widening
-[[1.15, 0.86, 0, 0.35], [1.35, 0.74, 0.35, 0.7], [1.6, 0.62, 0.7, 9]].forEach(([size, slim, a0, a1], i) => {
+[[1.15, 0.86, 0, 0.6], [1.35, 0.74, 0.6, 1.2], [1.6, 0.62, 1.2, 9]].forEach(([size, slim, a0, a1], i) => {
 	reg('tobiroom', `beast${i}`, {
 		avatar: 'leo_beast', fs: 'leo', size, slim, start: [BAG[0], 0, BAG[2]], yaw0: yawTo([BAG[0], 0, BAG[2]], [2.4, 0, 0.4]), vis: [[T_CHANGE + a0, Math.min(T_CHANGE + a1, T_BLACK)]],
-		keys: [k(0, i === 0 ? RISE : BEAST), k(T_CHANGE + 0.3, BEAST), k(T_CHANGE + 0.9, BEAST2, 'pop')],
-		faces: [f(0, 'mg0'), f(T_CHANGE + 0.3, 'mg1'), f(T_CHANGE + 0.6, 'mg2'), f(T_CHANGE + 0.85, 'mg3'), f(T_CHANGE + 1.0, 'beast')],
+		keys: [k(0, i === 0 ? RISE : BEAST), k(T_CHANGE + 0.6, BEAST), k(T_CHANGE + 1.6, BEAST2, 'pop')],
+		faces: [f(0, 'mg0'), f(T_CHANGE + 0.5, 'mg1'), f(T_CHANGE + 1.0, 'mg2'), f(T_CHANGE + 1.4, 'mg3'), f(T_CHANGE + 1.8, 'beast')],
 	});
 });
 const TOBI_NIGHT: V3 = [TOBI_BED[0] + 0.7, 0, TOBI_BED[2] + 0.4];
@@ -388,14 +389,14 @@ const Lunch: React.FC<{t: number}> = ({t}) => (
 	</>
 );
 const TobiRoom: React.FC<{t: number}> = ({t}) => {
-	const footage = t >= N22 - 0.1 && t < T_BLACK + 2.0;
+	const footage = t >= N22 - 0.1 && t < N26_;
 	const night = footage || (t >= N15 - 0.1 && t < N17);
 	const flash = footage && t >= T04 + 0.6 && t < T04 + 0.85;
 	const deleted = t >= N28 + 0.4;
 	return (
 		<>
 			<RoomLights night={night} focus={[0, 1, -1]} lamp={night ? 0.3 : 1} h={BED.h} />
-			{night ? <ambientLight intensity={footage ? 1.4 : 0.5} color={footage ? '#c8ffc8' : '#5a6cc8'} /> : <pointLight position={[2.0, 2.0, -0.6]} color="#fff2dc" intensity={3} distance={9} decay={1.2} />}
+			{night ? <ambientLight intensity={footage ? 1.4 : 1.0} color={footage ? '#c8ffc8' : '#5a6cc8'} /> : <pointLight position={[2.0, 2.0, -0.6]} color="#fff2dc" intensity={3} distance={9} decay={1.2} />}
 			{!footage && night && <pointLight position={[LAPTOP[0], 1.2, LAPTOP[2]]} color="#9ac0ff" intensity={2.5} distance={4} />}
 			{flash && <pointLight position={[TOBI_AT[0], 1.6, TOBI_AT[2]]} intensity={50} color="#ffffff" distance={10} />}
 			<Bedroom t={t} who="jake" night={night ? 1 : 0} />
@@ -424,7 +425,8 @@ const Cinema: React.FC<{t: number}> = ({t}) => {
 	const scr = 0.6 + 0.4 * Math.abs(Math.sin(t * 1.7));
 	return (
 		<>
-			<ambientLight intensity={0.25} color="#5060a0" />
+			<ambientLight intensity={0.8} color="#7080c0" />
+			<pointLight position={[0, 4.5, 3]} intensity={6} color="#a8b8ff" distance={20} decay={1.2} />
 			<pointLight position={[0, 3, -5]} intensity={8 * scr} color="#9ab8ff" distance={20} decay={1.2} />
 			<pointLight position={[6, 2.5, 5.4]} intensity={2} color="#ffd8a0" distance={5} />
 			<mesh position={[0, 0, 0]} rotation={[-PI / 2, 0, 0]}><planeGeometry args={[CIN.w, CIN.d]} /><meshStandardMaterial color="#3a1418" roughness={0.9} /></mesh>
@@ -481,7 +483,7 @@ S(N03 - 0.05, ring(() => [GROUP[0], 1.4, GROUP[2]], N03 - 0.05, N04 - N03, {yaw0
 // Scene 4: home in the morning: Mom at the sink -> fly to Leo at the table
 S(N04 - 0.05, drone([st(N04 - 0.05, [1.4, 1.2, -1.4], 0.6, 16, 6.0, {fov: 56}), st(M01, [MOM_P[0], 1.5, MOM_P[2]], -0.4, 8, 4.0, {fov: 52}), st(N05 - 0.1, [LEO_T[0], 1.1, LEO_T[2]], 0.9, 12, 4.0, {fov: 52})]), 'parlour', SHM);
 // Scene 5-6: the photo wall; Leo in none of them
-S(N06 - 0.05, drone([st(N06 - 0.05, [-6.5, 1.7, -HALL.d / 2], 0.0, 4, 6.0, {fov: 54}), st(T_IF6, [-6.5, 1.7, -HALL.d / 2], 0.45, 6, 4.4, {fov: 52})]), 'hall', SHL);
+S(N06 - 0.05, drone([st(N06 - 0.05, [7, 1.7, -HALL.d / 2], 0.0, 4, 6.0, {fov: 54}), st(T_IF6, [7, 1.7, -HALL.d / 2], 0.45, 6, 4.4, {fov: 52})]), 'hall', SHL);
 S(N07 - 0.05, onTwo('hall', 'leoPh', 'leoPh', N07, {yaw: 0.5, dist: 4.4, pitch: 8, fov: 54}), 'hall', SHL);
 // Scene 7: lunch: the plan: 360 round the three
 S(N08 - 0.05, ring(() => [TBL[0], 1.0, TBL[2]], N08 - 0.05, T01 - N08, {yaw0: PI, dist: 4.4, pitch: 18, fov: 54, turns: 1}), 'library', SLU);
@@ -492,8 +494,8 @@ S(T_SICK - 0.05, drone([st(T_SICK - 0.05, [SOFA_P[0], 0.9, SOFA_P[2]], PI + 0.5,
 // Scene 9: Tobi's room, watching the footage
 S(N10 - 0.05, drone([st(N10 - 0.05, [DESK[0] - 0.5, 1.1, DESK[2]], PI / 2 + 0.6, 16, 4.4, {fov: 54}), st(T_WHO, [LAPTOP[0], 0.95, LAPTOP[2]], 0.5, 18, 2.6, {fov: 48})]), 'tobiroom', STR);
 // Scene 10-11: the cinema: rows of faces; Zara hides the camera; fly along to Leo's empty seat; Leo at the popcorn line
-S(N11 - 0.05, drone([st(N11 - 0.05, [0, 2.4, 1], 0.0, 12, 9.5, {fov: 56}), st(T_HID11, [-1.2, 1.2, -5.4], 0.4, 10, 4.4, {fov: 54})]), 'cinema', SCI);
-S(N12 - 0.05, drone([st(N12 - 0.05, [-2.5, 1.4, ROW_Z(1)], PI + 0.1, 8, 4.6, {fov: 54}), st(T_MISSED - 0.4, [-4.9 + LEO_CIN.c * 1.4, ROW_Y(LEO_CIN.r) + 0.7, ROW_Z(LEO_CIN.r)], PI + 0.3, 14, 3.6, {fov: 52}), st(T_MISSED + 0.6, [6.2, 1.3, 5.4], PI - 0.4, 6, 4.4, {fov: 52})]), 'cinema', SCI);
+S(N11 - 0.05, drone([st(N11 - 0.05, [0, 2.4, 1], 0.0, 12, 9.5, {fov: 56}), st(T_HID11, [-1.2, 1.4, -5.4], 0.6, 18, 5.6, {fov: 56})]), 'cinema', SCI);
+S(N12 - 0.05, drone([st(N12 - 0.05, [-2.5, 1.4, ROW_Z(1)], 0.2, 24, 6.0, {fov: 56}), st(T_MISSED - 0.4, [-4.9 + LEO_CIN.c * 1.4, ROW_Y(LEO_CIN.r) + 0.7, ROW_Z(LEO_CIN.r)], 0.3, 26, 4.2, {fov: 52}), st(T_MISSED + 0.6, [6.2, 1.3, 5.4], PI - 0.4, 6, 4.4, {fov: 52})]), 'cinema', SCI);
 // Scene 12: Brick in the hall; Mr. Daniels walks past
 S(B01 - 0.05, onTwo('hall', 'brick', 'leoB', B01, {dist: 5.0, pitch: 8, fov: 54}), 'hall', SHL);
 S(T_DANIELS - 0.3, run('hall', 'daniels', {yaw: PI / 2 + 0.7, dist: 5.4, pitch: 8, fov: 54, up: -0.4}), 'hall', SHL);
@@ -515,14 +517,14 @@ S(N23 - 0.05, drone([st(N23 - 0.05, [(TOBI_AT[0] + BAG[0]) / 2, 0.8, BAG[2]], 0.
 S(N24 - 0.05, drone([st(N24 - 0.05, [BAG[0] - 0.75, 0.35, BAG[2]], PI / 2 + 0.25, 62, 1.6, {fov: 46, creep: 0.2})]), 'tobiroom', STR);
 S(T_CHANGE, ring(() => [BAG[0], 1.6, BAG[2]], T_CHANGE, T_BLACK - T_CHANGE, {yaw0: 1.2, dist: 4.4, pitch: 4, fov: 58, turns: 0.6}), 'tobiroom', STR);
 // Scene 27: black screen + scream (the Black overlay); Scene 28-30: Leo frozen at the laptop; his hands; deleted
-S(T_BLACK + 2.0, drone([st(T_BLACK + 2.0, hd('tobiroom', 'leoM', T_BLACK + 2.0, -0.4), PI - 0.4, 6, 3.6, {fov: 52}), st(N27 - 0.1, hd('tobiroom', 'leoM', N27, -0.6), PI + 0.6, 18, 3.2, {fov: 52})]), 'tobiroom', STR);
+S(N26_, drone([st(N26_, hd('tobiroom', 'leoM', N26_, -0.4), PI - 0.4, 6, 3.6, {fov: 52}), st(N27 - 0.1, hd('tobiroom', 'leoM', N27, -0.6), PI + 0.6, 18, 3.2, {fov: 52})]), 'tobiroom', STR);
 S(N28 - 0.05, drone([st(N28 - 0.05, [LAPTOP[0], 0.95, LAPTOP[2]], 0.6, 16, 2.4, {fov: 48})]), 'tobiroom', STR);
 // Scene 31-35: Monday: the quiet class, Tobi's desk empty; Zara sits; the shoes; the phone under the desk; the curl of the smile
 S(N29 - 0.05, drone([st(N29 - 0.05, [0, 1.0, 1.5], PI, 22, 8.0, {fov: 56}), st(N29 + 2.0, DS(TOBI_SEAT), PI + 0.3, 24, 4.4, {fov: 54})]), 'class', SCL);
 S(N30 - 0.05, onTwo('class', 'leoMon', 'zaraMon', N30 + 1.8, {dist: 4.4, pitch: 14, fov: 54}), 'class', SCL);
-S(N31 - 0.05, drone([st(N31 - 0.05, [(DESK_POS[LEO_SEAT][0] + DESK_POS[ZARA_SEAT][0]) / 2, 0.5, DESK_POS[ZARA_SEAT][2] + 0.6], PI + 0.2, 10, 2.8, {fov: 50})]), 'class', SCL);
-S(Z03 - 0.05, onA('class', 'zaraMon', Z03, {yaw: PI - 0.9 + PI, dist: 3.2, pitch: 6, up: -0.3, fov: 48, push: -0.1}), 'class', SCL);
-S(N32 - 0.05, onA('class', 'leoMon', N32, {yaw: PI + 0.9 + PI, dist: 2.6, pitch: 4, up: -0.25, fov: 44, push: -0.15}), 'class', SCL);
+S(N31 - 0.05, drone([st(N31 - 0.05, [(DESK_POS[LEO_SEAT][0] + DESK_POS[ZARA_SEAT][0]) / 2, 0.55, DESK_POS[ZARA_SEAT][2] + 0.6], PI / 2 + 0.3, 16, 3.2, {fov: 52})]), 'class', SCL);
+S(Z03 - 0.05, onA('class', 'zaraMon', Z03, {off: 0.4, dist: 3.4, pitch: 16, up: -0.3, fov: 48, push: -0.1}), 'class', SCL);
+S(N32 - 0.05, onA('class', 'leoMon', N32, {off: 0.2, dist: 2.6, pitch: 16, up: -0.25, fov: 44, push: -0.15}), 'class', SCL);
 void [LOOK_UP, PHONE, POINT_DOWN, SHOTS, MODEL];
 
 SHOTS.sort((a, b) => (a.at as number) - (b.at as number));
@@ -533,7 +535,7 @@ SHOTS.sort((a, b) => (a.at as number) - (b.at as number));
 	const lerp = (a: number, b: number, u: number) => a + (b - a) * u;
 	for (let i = 1; i < SHOTS.length; i++) {
 		const t0 = SHOTS[i].at as number;
-		const sameTime = !(t0 >= T_NEXT - 0.1 && t0 < T_NEXT + 0.1) && !(t0 >= N22 - 0.1 && t0 < N22 + 0.1) && !(t0 >= T_BLACK + 1.9 && t0 < T_BLACK + 2.1) && !(t0 >= N17 - 0.1 && t0 < N17 + 0.1) && !(t0 >= N14 - 0.1 && t0 < N14 + 0.1) && !(t0 >= N29 - 0.1 && t0 < N29 + 0.1);
+		const sameTime = !(t0 >= T_NEXT - 0.1 && t0 < T_NEXT + 0.1) && !(t0 >= N22 - 0.1 && t0 < N22 + 0.1) && !(t0 >= N26_ - 0.1 && t0 < N26_ + 0.1) && !(t0 >= N17 - 0.1 && t0 < N17 + 0.1) && !(t0 >= N14 - 0.1 && t0 < N14 + 0.1) && !(t0 >= N29 - 0.1 && t0 < N29 + 0.1);
 		if (info[i - 1].pl !== info[i].pl || !sameTime || t0 - (SHOTS[i - 1].at as number) > 30) continue;
 		const own = SHOTS[i].pose!;
 		const prev = SHOTS[i - 1].pose!;
@@ -564,7 +566,7 @@ const ClipGate: React.FC<{children: React.ReactNode}> = ({children}) => {
 /** black screens (scene 27 + the end), the night-vision look + REC timestamp on the footage */
 const Overlay: React.FC = () => {
 	const t = useCurrentFrame() / FPS;
-	const black = (t >= T_BLACK && t < T_BLACK + 2.0) || t >= T_END_BLACK;
+	const black = (t >= T_BLACK && t < N26_) || t >= T_END_BLACK;
 	const footage = t >= N22 - 0.05 && t < T_BLACK;
 	const glitch = t >= T_CHANGE + 0.9 && t < T_BLACK && Math.floor(t * 20) % 3 === 0;
 	if (black) return <AbsoluteFill style={{backgroundColor: '#000'}} />;

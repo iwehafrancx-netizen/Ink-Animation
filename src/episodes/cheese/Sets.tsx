@@ -334,7 +334,6 @@ const SchoolBuilding: React.FC<{night: number}> = ({night}) => {
 			<B p={[1.05, 1.4, 6.2]} s={[2.0, 2.8, 0.06]} m={std('#cfe4ff', 0.5)} />
 			<B p={[0, 3.6, 7.2]} s={[6, 0.25, 2.6]} m={std('#e8ecf2', 0.8)} />
 			<Sign p={[0, 4.25, 6.1]} w={9} h={1.1} txt="SNOWBROOK SCHOOL" bg="#1e3a7a" font={60} />
-			<Lights from={[-22, 9.0, 6.2]} to={[22, 9.0, 6.2]} n={46} t={0} />
 			{/* steps */}
 			<B p={[0, 0.12, 7.6]} s={[6, 0.24, 1.2]} m={std('#c3c8cf', 0.9)} />
 		</group>
@@ -435,8 +434,6 @@ export const SchoolGrounds: React.FC<{t: number; night: number}> = ({t, night}) 
 		<G id="car_NormalCar1" p={[16, 0, 35]} yaw={PI / 2} />
 		<G id="car_Taxi" p={[-30, 0, 35]} yaw={PI / 2} />
 		<RbModel id={MODEL.snowman} pos={[-16, 0, 20]} yaw={0.4} scale={ST * 0.7} />
-		<RbModel id={MODEL.xmasTree} pos={[6, 0, -8.5]} yaw={0.3} scale={TREE_S(5)} />
-		<RbModel id={MODEL.xmasTree} pos={[-6, 0, -8.5]} yaw={1.3} scale={TREE_S(5)} />
 		<SnowFall t={t} c={[0, 0, 14]} r={20} n={500} />
 	</group>
 );
@@ -478,7 +475,6 @@ export const ClassBig: React.FC<{t: number}> = ({t}) => {
 					<planeGeometry args={[5.0, 1.62]} />
 				</mesh>
 				<Banner p={[0, 3.25, 0.02]} text="CLASS 5B" w={2.8} />
-				<Lights from={[-7.5, 3.6, 0.05]} to={[7.5, 3.6, 0.05]} n={26} t={t} />
 				<RbModel id={MODEL.clock} pos={[4.4, 2.9, 0.05]} />
 			</group>
 			{/* teacher's desk */}
@@ -515,7 +511,6 @@ export const ClassBig: React.FC<{t: number}> = ({t}) => {
 			{/* shelves, posters, tree, plants */}
 			<RbModel id={MODEL.bookshelf} pos={[CLS.w / 2 - 0.4, 0, -3.5]} yaw={-PI / 2} />
 			<RbModel id={MODEL.bookshelf} pos={[CLS.w / 2 - 0.4, 0, 0.5]} yaw={-PI / 2} />
-			<RbModel id={MODEL.xmasTree} pos={[CLS.w / 2 - 1.1, 0, 4.6]} yaw={1} scale={TREE_S(2.6)} />
 			<RbModel id={MODEL.presents} pos={[CLS.w / 2 - 2.1, 0, 5.4]} yaw={0.2} scale={GIFTS_S(1.0)} />
 			<G id="hi_Houseplant_1" p={[-CLS.w / 2 + 0.5, 0, -5.8]} />
 			<G id="hi_Houseplant_1" p={[-CLS.w / 2 + 0.5, 0, 5.8]} />
@@ -608,7 +603,7 @@ export const Corridor: React.FC<{t: number; night?: boolean}> = ({t, night}) => 
 				<Sign p={[0, 3.25, 0.36]} w={2.4} h={0.36} txt="SNOWBROOK CHAMPIONS" bg="#1e3a7a" font={46} />
 			</group>
 			{/* notice board, fire extinguisher, bench, windows at the ends, Christmas lights */}
-			<Sign p={[0.1, 1.7, -HALL.d / 2 + 0.13]} w={1.8} h={1.2} txt="SANTA'S GROTTO" bg="#2f7a3f" font={52} />
+			<Sign p={[0.1, 1.7, -HALL.d / 2 + 0.13]} w={1.8} h={1.2} txt="PHOTO DAY FRIDAY" bg="#2f5a9a" font={52} />
 			<B p={[-1.9, 0.9, -HALL.d / 2 + 0.2]} s={[0.22, 0.6, 0.22]} m={std('#c8202a', 0.4)} round={0.08} />
 			<RbModel id={MODEL.bench} pos={[2.2, 0, -HALL.d / 2 + 0.7]} />
 			{[-1, 1].map((s) => (
@@ -616,7 +611,6 @@ export const Corridor: React.FC<{t: number; night?: boolean}> = ({t, night}) => 
 					<OpenWindow p={[0, 0, 0]} w={1.8} h={1.6} night={night ? 1 : 0} />
 				</group>
 			))}
-			<Lights from={[-12.5, 3.4, -HALL.d / 2 + 0.15]} to={[12.5, 3.4, -HALL.d / 2 + 0.15]} n={40} t={t} />
 			{[-9, -3, 3, 9].map((x) => (
 				<mesh key={x} position={[x, HALL.h - 0.05, 0]} material={glow(night ? [0.6, 0.6, 0.55] : [1.6, 1.6, 1.5])}>
 					<boxGeometry args={[2.4, 0.06, 0.4]} />
@@ -762,7 +756,6 @@ export const Parlour: React.FC<{t: number}> = ({t}) => {
 			<G id="hi_Houseplant_1" p={[-PAR.w / 2 + 0.5, 0, 2.8]} s={1.3} />
 			<G id="hi_Fireplace" p={[PAR.w / 2 - 0.4, 0, -2.4]} yaw={-PI / 2} s={1.2} />
 			<pointLight position={[PAR.w / 2 - 1.0, 0.5, -2.4]} color="#ff8a3a" intensity={1.6} distance={3} />
-			<RbModel id={MODEL.xmasTree} pos={[2.6, 0, -PAR.d / 2 + 0.9]} yaw={0.5} scale={TREE_S(2.4)} />
 			<RbModel id={MODEL.presents} pos={[2.4, 0, -PAR.d / 2 + 1.7]} yaw={0.2} scale={GIFTS_S(1.0)} />
 			<G id="hi_Light_Ceiling1" p={[SOFA_P[0], PAR.h - 0.5, -0.5]} />
 			{[[-3.4, '#7a9ac8'], [-2.4, '#e0a020'], [0.8, '#c86a6a']].map(([x, c]) => (
@@ -772,7 +765,6 @@ export const Parlour: React.FC<{t: number}> = ({t}) => {
 				<OpenWindow p={[0, 0, 0]} w={2.0} h={1.6} night={0} />
 				<Curtains p={[0, -0.95, 0]} w={2.0} h={2.2} col="#7a2a2a" t={t} />
 			</group>
-			<Lights from={[-4.8, 3.0, -PAR.d / 2 + 0.15]} to={[4.8, 3.0, -PAR.d / 2 + 0.15]} n={24} t={t} />
 			{/* stockings on the fireplace */}
 			{[-0.5, 0, 0.5].map((z, i) => (
 				<B key={z} p={[PAR.w / 2 - 0.75, 1.35, -2.4 + z]} s={[0.06, 0.38, 0.2]} m={std(['#c8202a', '#2f7a3f', '#2f5ea8'][i], 0.9)} round={0.03} />
@@ -1095,9 +1087,7 @@ export const Library: React.FC<{t: number}> = ({t}) => {
 			{[0, 1, 2].map((k) => <B key={k} p={[NEWS_DESK[0] + 0.5, 0.82 + k * 0.012, NEWS_DESK[2] + 0.1]} s={[0.6, 0.012, 0.8]} m={std('#ddd4bc', 0.9)} r={[0, k * 0.2, 0]} />)}
 			<Sign p={[0, 3.2, -LIB.d / 2 + 0.13]} w={4.2} h={0.7} txt="TOWN LIBRARY" bg="#2f5a3a" fg="#f2e8c8" font={70} />
 			<Sign p={[5.6, 2.7, -LIB.d / 2 + 0.13]} w={2.0} h={0.5} txt="OLD NEWSPAPERS" bg="#5a3a22" fg="#f2e8c8" font={48} />
-			<RbModel id={MODEL.xmasTree} pos={[-6.2, 0, 4.6]} yaw={0.4} scale={TREE_S(2.6)} />
 			<G id="hi_Houseplant_1" p={[6.8, 0, 5.2]} s={1.4} />
-			<Lights from={[-7.8, 3.9, -LIB.d / 2 + 0.15]} to={[7.8, 3.9, -LIB.d / 2 + 0.15]} n={30} t={t} />
 			{[-4, 0, 4].map((x) => <G key={x} id="hi_Light_Ceiling1" p={[x, LIB.h - 0.5, 0.5]} />)}
 		</Room>
 	);
@@ -1114,7 +1104,6 @@ export const TownSquare: React.FC<{t: number; night: number; mode: 'count' | 'li
 			<circleGeometry args={[18, 48]} />
 		</mesh>
 		<BigScreen p={SQ_SCREEN} mode={mode} w={10} />
-		<RbModel id={MODEL.xmasTree} pos={[-11, 0, -9]} yaw={0.3} scale={TREE_S(9)} />
 		<pointLight position={[-11, 5, -7]} color="#ffd08a" intensity={night ? 5 : 1} distance={16} />
 		{/* market stalls */}
 		{[[-14, 2, '#c8202a'], [14, 0, '#2f7a3f'], [13, 7, '#2f5ea8'], [-13, 8, '#e0a020']].map(([x, z, c], i) => (
@@ -1122,7 +1111,6 @@ export const TownSquare: React.FC<{t: number; night: number; mode: 'count' | 'li
 				<B p={[0, 0.5, 0]} s={[3, 1, 1.2]} m={std('#8a5a34', 0.7)} />
 				{[-1.4, 1.4].map((k) => <B key={k} p={[k, 1.4, -0.5]} s={[0.12, 2.8, 0.12]} m={std('#6a4022', 0.7)} />)}
 				<B p={[0, 2.85, -0.1]} s={[3.3, 0.12, 1.8]} m={std(c as string, 0.7)} r={[0.2, 0, 0]} />
-				<Lights from={[-1.5, 2.6, 0.6]} to={[1.5, 2.6, 0.6]} n={8} t={t} />
 			</group>
 		))}
 		{/* lamp posts round the square */}
