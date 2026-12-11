@@ -926,7 +926,7 @@ S(T05 - 0.05, onA('tower', 'tobiDn', T05, {off: 0.2, dist: 2.4, pitch: 3, up: -0
 // ---- n28: the Mayor came running; saw Samuel; knees; held him (orbit 360 round them); 30 years; hiding the truth
 S(N28 - 0.05, (t) => drone([st(t, hd('town', 'mayorRun', t, -0.4), PI - 0.5, 8, 5.4, {fov: 54})])(t), 'town', STW);
 S(T_SAW - 0.05, onA('town', 'samOut', T_SAW, {yaw: 0.3, dist: 3.0, pitch: 4, up: -0.3, fov: 46}), 'town', STW);
-S(T_KNEES - 0.05, ring(() => [MAYOR_HUG[0], 1.0, (MAYOR_HUG[2] + SAM_OUT[2]) / 2], T_KNEES - 0.05, T_HIDING - T_KNEES + 0.05, {yaw0: PI / 2, dist: 4.2, pitch: 10, fov: 52}), 'town', STW);
+S(T_KNEES - 0.05, ring(() => [MAYOR_HUG[0], 1.0, (MAYOR_HUG[2] + SAM_OUT[2]) / 2], T_KNEES - 0.05, T_HIDING - T_KNEES + 0.05, {yaw0: PI / 2, dist: 5.6, pitch: 26, fov: 50, dir: -1, turns: 0.3}), 'town', STW);
 S(T_HIDING - 0.05, drone([st(T_HIDING - 0.05, [0.5, 1.4, TOWER_DOOR[2] + 3], 0.25, 10, 9.0, {fov: 54, creep: 0.8})]), 'town', STW);
 // ---- n29: Kai standing in the dark, smiling
 S(N29 - 0.05, drone([st(N29 - 0.05, [-3, 1.4, -72], 0.8, 6, 10, {fov: 52, drift: 3})]), 'town', STW);
