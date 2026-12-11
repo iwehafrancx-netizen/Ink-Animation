@@ -58,7 +58,11 @@ reread it while building. (Old versions live in git history only; never use them
 - Girls' and women's faces: pick the RIGHT expression for the moment and keep it. Never flick between
   random faces.
 
-## 8. Before sending
+## 8. Captions (user order, Dec 11 2026)
+- Every video has on-screen captions: the spoken words appear on screen, timed to the voice, big and easy to
+  read on a phone, never covering faces.
+
+## 9. Before sending
 - Watch the whole video (tools/watch_video.sh) and fix anything wrong.
 - Send with every finished video: the MP4, the upload pack (title, description with #shorts first, YouTube
   settings), the subtitles as a plain .txt, the spoken words in a code block in the chat, and the render time.
