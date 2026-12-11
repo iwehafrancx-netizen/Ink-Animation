@@ -179,10 +179,10 @@ const GROUP: V3 = [-2, 0, 0.6];
 	reg('hall', `wh${i}`, {avatar: av, fs: FS_OF(av), size: 1.08, start: p, yaw0: yawTo(p, GROUP), vis: WHISP, keys: [k(0, i % 2 ? WHISPER : P({head: [d(-10), 0, d(8)]})), k(N03 + 3 + i * 0.4, i % 2 ? 'idle' : WHISPER)], faces: [f(0, 'sus'), f(WT('n03', 'its'), 'terror')]});
 });
 const PHOTO_V: [number, number][] = [[N06 - 0.05, N08 - 0.05]];
-const PHOTO_X = [4.5, 7, 9.5];
+const PHOTO_X = [-11.6, -10.3, -9.0];
 reg('hall', 'leoPh', {
-	...LEO, start: [2.5, 0, 0.8], yaw0: PI / 2, vis: PHOTO_V,
-	moves: [mv(N07, N07 + 1.4, [7, 0, -1.6])],
+	...LEO, start: [-6.5, 0, 0.8], yaw0: -PI / 2, vis: PHOTO_V,
+	moves: [mv(N07, N07 + 1.4, [-10.3, 0, -1.4])],
 	turns: [tn(N07 + 1.45, PI)],
 	keys: [k(0, 'idle'), k(N07 + 1.5, POINT, 'pop'), k(N07 + 3.5, HANDS_HIPS), k(WT('n07', 'second'), P({head: [d(-10), 0, d(10)]})), k(WT('n07', 'third'), P({...HANDS_HIPS, head: [d(6), 0, d(-10)]}))],
 	faces: [f(0, 'neutral'), f(N07, 'think'), f(WT('n07', 'second'), 'worried'), f(WT('n07', 'third'), 'smile')],
@@ -351,8 +351,8 @@ const Hall: React.FC<{t: number}> = ({t}) => (
 		{/* the official class photos (Leo in none of them) */}
 		{PHOTO_X.map((x, i) => (
 			<group key={x} position={[x, 1.7, -HALL.d / 2 + 0.08]}>
-				<B p={[0, 0, 0]} s={[1.7, 1.15, 0.05]} m={std('#3a2a1a', 0.6)} />
-				<Sign p={[0, 0.02, 0.03]} w={1.5} h={0.95} txt={`CLASS PHOTO ${2023 + i}`} bg={['#6a8ab8', '#7a9a6a', '#b88a6a'][i]} fg="#ffffff" font={60} />
+				<B p={[0, 0, 0]} s={[1.2, 0.85, 0.05]} m={std('#3a2a1a', 0.6)} />
+				<Sign p={[0, 0.02, 0.03]} w={1.05} h={0.7} txt={`CLASS PHOTO ${2023 + i}`} bg={['#6a8ab8', '#7a9a6a', '#b88a6a'][i]} fg="#ffffff" font={60} />
 			</group>
 		))}
 		{/* Zara's hidden cameras: a plant pot + a vent */}
@@ -483,7 +483,7 @@ S(N03 - 0.05, ring(() => [GROUP[0], 1.4, GROUP[2]], N03 - 0.05, N04 - N03, {yaw0
 // Scene 4: home in the morning: Mom at the sink -> fly to Leo at the table
 S(N04 - 0.05, drone([st(N04 - 0.05, [1.4, 1.2, -1.4], 0.6, 16, 6.0, {fov: 56}), st(M01, [MOM_P[0], 1.5, MOM_P[2]], -0.4, 8, 4.0, {fov: 52}), st(N05 - 0.1, [LEO_T[0], 1.1, LEO_T[2]], 0.9, 12, 4.0, {fov: 52})]), 'parlour', SHM);
 // Scene 5-6: the photo wall; Leo in none of them
-S(N06 - 0.05, drone([st(N06 - 0.05, [7, 1.7, -HALL.d / 2], 0.0, 4, 6.0, {fov: 54}), st(T_IF6, [7, 1.7, -HALL.d / 2], 0.45, 6, 4.4, {fov: 52})]), 'hall', SHL);
+S(N06 - 0.05, drone([st(N06 - 0.05, [-10.3, 1.7, -HALL.d / 2], 0.0, 4, 5.0, {fov: 54}), st(T_IF6, [-10.3, 1.7, -HALL.d / 2], 0.45, 6, 4.4, {fov: 52})]), 'hall', SHL);
 S(N07 - 0.05, onTwo('hall', 'leoPh', 'leoPh', N07, {yaw: 0.5, dist: 4.4, pitch: 8, fov: 54}), 'hall', SHL);
 // Scene 7: lunch: the plan: 360 round the three
 S(N08 - 0.05, ring(() => [TBL[0], 1.0, TBL[2]], N08 - 0.05, T01 - N08, {yaw0: PI, dist: 4.4, pitch: 18, fov: 54, turns: 1}), 'library', SLU);
