@@ -377,6 +377,7 @@ const LEO_CIN = {r: 2, c: 4};
 for (let r = 0; r < 4; r++)
 	for (let c = 0; c < 8; c++) {
 		if (r === LEO_CIN.r && c === LEO_CIN.c) continue;
+		if (r === 3 && c >= 5) continue; // keep the popcorn-line view clear
 		if ((r * 8 + c) % 5 === 3) continue;
 		const i = r * 8 + c;
 		const av = AV[(i * 5 + r) % AV.length];
@@ -384,7 +385,13 @@ for (let r = 0; r < 4; r++)
 		reg('cinema', `cs${i}`, {avatar: av, fs: FS_OF(av), start: p, yaw0: PI, vis: CIN_V, keys: [k(0, SIT({head: [d(8), 0, 0]})), k(N11 + 3 + hash(i) * 6, SIT({head: [d(8), d(20), 0], ra: [d(50), 0, d(-6)], re: [d(70), 0, 0]})), k(N12 + hash(i) * 3, SIT({head: [d(8), 0, 0]}))], faces: [f(0, i % 3 ? 'shock' : 'neutral')], ground: true});
 	}
 reg('cinema', 'zaraCin', {...ZARA, start: [-5.8, 0, -4.4], yaw0: PI, vis: [[N11 - 0.05, N12 - 0.05]], moves: [mv(T_HID11 - 0.6, T_HID11 + 0.4, [-1.2, 0, -5.4])], turns: [tn(T_HID11 + 0.45, PI)], keys: [k(0, 'idle'), k(T_HID11 + 0.5, PLACE, 'pop'), k(T_HID11 + 1.6, 'idle')], faces: [f(0, 'sus')]});
-reg('cinema', 'leoPop', {...LEO, start: [6.2, 0, 5.4], yaw0: PI, vis: [[T_MISSED - 0.05, B01 - 0.05]], keys: [k(0, P({rh: [0.3, 0.6, -0.9], lh: [-0.3, 0.6, -0.9], hw: [1, 1, 0], head: [d(-4), 0, 0]}))], faces: [f(0, 'smile')], rHand: () => <mesh position={[-0.3, -0.1, -0.1]}><boxGeometry args={[0.35, 0.45, 0.35]} /><meshStandardMaterial color="#d8282a" /></mesh>}, 'stand');
+const STAND: V3 = [6.55, 0, 5.5];
+const LINE = (i: number): V3 => [5.3 - i * 0.8, 0, 5.4];
+[0].forEach((i) => {
+	const av = AV[(i * 7 + 4) % AV.length];
+	reg('cinema', `ln${i}`, {avatar: av, fs: FS_OF(av), start: LINE(i), yaw0: PI / 2, vis: [[T_MISSED - 0.05, B01 - 0.05]], keys: [k(0, 'idle'), k(T_MISSED + 1 + i * 0.7, P({head: [d(-10), d(i % 2 ? 25 : -25), 0]})), k(T_MISSED + 2.2 + i * 0.5, 'idle')], faces: [f(0, 'neutral')]}, 'stand');
+});
+reg('cinema', 'leoPop', {...LEO, start: LINE(1), yaw0: PI / 2, vis: [[T_MISSED - 0.05, B01 - 0.05]], keys: [k(0, P({head: [d(-6), d(-20), 0]})), k(T_MISSED + 1.6, P({...HANDS_HIPS, head: [d(14), 0, d(10)]}), 'pop'), k(T_MISSED + 3.0, P({head: [d(-4), d(20), 0]}))], faces: [f(0, 'neutral'), f(T_MISSED + 1.6, 'worried')]});
 
 // ================================================================ scene builders
 const ClassS: React.FC<{t: number}> = ({t}) => {
@@ -528,11 +535,74 @@ const TobiRoom: React.FC<{t: number}> = ({t}) => {
 		</>
 	);
 };
+const movieTex = (t: number) => {
+	const c = document.createElement('canvas');
+	c.width = 640;
+	c.height = 294;
+	const g = c.getContext('2d')!;
+	const sky = g.createLinearGradient(0, 0, 0, 294);
+	sky.addColorStop(0, '#0a1430');
+	sky.addColorStop(1, '#2a3a6a');
+	g.fillStyle = sky;
+	g.fillRect(0, 0, 640, 294);
+	g.fillStyle = '#f4f0d8';
+	g.beginPath();
+	g.arc(520, 60, 30, 0, PI * 2);
+	g.fill();
+	const off = (t * 60) % 640;
+	for (let i = 0; i < 14; i++) {
+		const x = ((i * 70 - off + 1280) % 840) - 100;
+		const h = 90 + ((i * 53) % 90);
+		g.fillStyle = '#0c0f1c';
+		g.fillRect(x, 294 - h, 62, h);
+		g.fillStyle = '#e8c060';
+		for (let w = 0; w < 6; w++) if ((i + w) % 3) g.fillRect(x + 8 + (w % 3) * 18, 294 - h + 14 + Math.floor(w / 3) * 24, 8, 10);
+	}
+	// the runner jumping between roofs
+	const ph = t * 6;
+	const ry = 150 - Math.abs(Math.sin(ph * 0.5)) * 30;
+	g.fillStyle = '#000';
+	g.fillRect(300, ry, 16, 30);
+	g.fillRect(302, ry - 14, 12, 12);
+	g.fillRect(296 + Math.sin(ph) * 8, ry + 30, 6, 20);
+	g.fillRect(310 - Math.sin(ph) * 8, ry + 30, 6, 20);
+	g.fillStyle = 'rgba(255,255,255,0.85)';
+	g.font = 'bold 22px sans-serif';
+	g.fillText('NIGHT RUNNER 3', 20, 30);
+	const tx = new THREE.CanvasTexture(c);
+	tx.colorSpace = THREE.SRGBColorSpace;
+	return tx;
+};
+const MOVIE = new Map<number, THREE.Material>();
+const movieMat = (t: number) => {
+	const k = Math.floor(t * 10);
+	let m = MOVIE.get(k);
+	if (!m) {
+		if (MOVIE.size > 300) MOVIE.clear();
+		m = new THREE.MeshBasicMaterial({map: movieTex(k / 10), toneMapped: false});
+		MOVIE.set(k, m);
+	}
+	return m;
+};
+const Popcorn: React.FC<{p: V3}> = ({p}) => (
+	<group position={p}>
+		{[0, 1, 2, 3, 4, 5].map((i) => (
+			<mesh key={i} position={[0, 0.11, 0]} rotation={[0, (i * PI) / 3, 0]}>
+				<cylinderGeometry args={[0.09, 0.07, 0.22, 6, 1, true, 0, PI / 3]} />
+				<meshStandardMaterial color={i % 2 ? '#d81e28' : '#f4f4f4'} side={THREE.DoubleSide} />
+			</mesh>
+		))}
+		<mesh position={[0, 0.24, 0]}>
+			<sphereGeometry args={[0.09, 12, 8]} />
+			<meshStandardMaterial color="#f2d890" roughness={1} />
+		</mesh>
+	</group>
+);
 const Cinema: React.FC<{t: number}> = ({t}) => {
 	const scr = 0.6 + 0.4 * Math.abs(Math.sin(t * 1.7));
 	return (
 		<>
-			<ambientLight intensity={0.8} color="#7080c0" />
+			<ambientLight intensity={1.3} color="#7080c0" />
 			<pointLight position={[0, 4.5, 3]} intensity={6} color="#a8b8ff" distance={20} decay={1.2} />
 			<pointLight position={[0, 3, -5]} intensity={8 * scr} color="#9ab8ff" distance={20} decay={1.2} />
 			<pointLight position={[6, 2.5, 5.4]} intensity={2} color="#ffd8a0" distance={5} />
@@ -541,23 +611,27 @@ const Cinema: React.FC<{t: number}> = ({t}) => {
 				<mesh key={i} position={[x, y, z]} rotation={[0, r, 0]}><planeGeometry args={[CIN.w, CIN.h]} /><meshStandardMaterial color="#2a1a22" roughness={0.9} /></mesh>
 			))}
 			<mesh position={[0, CIN.h, 0]} rotation={[PI / 2, 0, 0]}><planeGeometry args={[CIN.w, CIN.d]} /><meshStandardMaterial color="#120c10" /></mesh>
-			<Sign p={[0, 3.2, -CIN.d / 2 + 0.05]} w={10} h={4.6} txt={'NIGHT RUNNER 3'} bg="#1a3a6a" fg="#e8f0ff" font={80} glowing />
-			{/* rows of red seats (stepped) */}
+			{/* the screen: the movie playing (Night Runner 3: a runner on the rooftops at night) */}
+			<mesh position={[0, 3.2, -CIN.d / 2 + 0.05]} material={movieMat(t)}>
+				<planeGeometry args={[10, 4.6]} />
+			</mesh>
+			{/* stepped floor + rows of real armchairs (red) */}
 			{[0, 1, 2, 3].map((r) => (
 				<group key={r}>
 					<B p={[0, ROW_Y(r) / 2, ROW_Z(r) + 0.2]} s={[CIN.w - 1, ROW_Y(r) + 0.01, 1.6]} m={std('#2a1216', 0.9)} />
 					{[0, 1, 2, 3, 4, 5, 6, 7].map((c) => (
-						<group key={c} position={[-4.9 + c * 1.4, ROW_Y(r), ROW_Z(r)]}>
-							<B p={[0, 0.42, 0.05]} s={[0.9, 0.12, 0.7]} m={std('#a01820', 0.8)} />
-							<B p={[0, 0.8, 0.4]} s={[0.9, 0.8, 0.12]} m={std('#a01820', 0.8)} />
-						</group>
+						<G key={c} id="ArmChair_01" p={[-4.9 + c * 1.4, ROW_Y(r), ROW_Z(r)]} yaw={PI} tint="#c02028" />
 					))}
 				</group>
 			))}
-			{/* Zara's little camera by the screen */}
-			{t >= T_HID11 + 0.5 && <mesh position={[-1.2, 1.0, -CIN.d / 2 + 0.6]}><sphereGeometry args={[0.04, 8, 8]} /><meshBasicMaterial color="#ff2020" toneMapped={false} /></mesh>}
-			{/* the popcorn stand at the back */}
-			<B p={[6.2, 0.55, 6.4]} s={[1.6, 1.1, 0.7]} m={std('#c8202a', 0.6)} />
+			{/* Zara's hidden camera under the screen, facing the seats */}
+			{t >= T_HID11 + 0.5 && <HiddenCam p={[-1.2, 0.55, -CIN.d / 2 + 0.5]} yaw={0} t={t} />}
+			{/* the snack stand at the back: real counter, till, popcorn tubs */}
+			<G id="modern_wooden_cabinet" p={STAND} yaw={-PI / 2} s={1.2} />
+			<G id="CashRegister_01" p={[STAND[0] - 0.05, 1.0, STAND[2] - 0.6]} yaw={-PI / 2} />
+			{[0, 1, 2, 3].map((i) => <Popcorn key={i} p={[STAND[0] - 0.05, 1.0, STAND[2] + 0.1 + i * 0.25]} />)}
+			<Sign p={[CIN.w / 2 - 0.08, 2.4, STAND[2]]} yaw={-PI / 2} w={2.4} h={0.6} txt="SNACKS" bg="#c8202a" glowing />
+			<pointLight position={[STAND[0] - 1.5, 2.4, STAND[2]]} intensity={4} color="#ffd8a0" distance={6} />
 			<Cast pl="cinema" t={t} night />
 			<Post night sat={0.1} />
 		</>
@@ -601,8 +675,9 @@ S(T_SICK - 0.05, drone([st(T_SICK - 0.05, [K.SOFA[0], 0.6, K.SOFA[2] - 0.3], PI 
 // Scene 9: Tobi's room, watching the footage
 S(N10 - 0.05, drone([st(N10 - 0.05, [DESK[0] - 0.5, 1.1, DESK[2] + 0.5], -1.0, 20, 3.8, {fov: 60}), st(T_WHO, [LAPTOP[0], 0.9, LAPTOP[2]], 0.35, 40, 2.3, {fov: 52})]), 'tobiroom', STR);
 // Scene 10-11: the cinema: rows of faces; Zara hides the camera; fly along to Leo's empty seat; Leo at the popcorn line
-S(N11 - 0.05, drone([st(N11 - 0.05, [0, 2.4, 1], 0.0, 12, 9.5, {fov: 56}), st(T_HID11, [-1.2, 1.4, -5.4], 0.6, 18, 5.6, {fov: 56})]), 'cinema', SCI);
-S(N12 - 0.05, drone([st(N12 - 0.05, [-2.5, 1.4, ROW_Z(1)], 0.2, 24, 6.0, {fov: 56}), st(T_MISSED - 0.4, [-4.9 + LEO_CIN.c * 1.4, ROW_Y(LEO_CIN.r) + 0.7, ROW_Z(LEO_CIN.r)], 0.3, 26, 4.2, {fov: 52}), st(T_MISSED + 0.6, [6.2, 1.3, 5.4], PI - 0.4, 6, 4.4, {fov: 52})]), 'cinema', SCI);
+S(N11 - 0.05, drone([st(N11 - 0.05, [0, 1.4, 0.8], PI, 8, 6.4, {fov: 60}), st(T_HID11 - 0.3, [-1.2, 0.8, -6.0], 0.5, 14, 3.0, {fov: 56})]), 'cinema', SCI);
+S(N12 - 0.05, drone([st(N12 - 0.05, [0, 1.4, 1.0], PI + 0.15, 6, 6.6, {fov: 60}), st(T_MISSED - 0.4, [-4.9 + LEO_CIN.c * 1.4, ROW_Y(LEO_CIN.r) + 0.7, ROW_Z(LEO_CIN.r)], PI + 0.2, 16, 3.2, {fov: 54})]), 'cinema', SCI);
+S(T_MISSED + 0.6, drone([st(T_MISSED + 0.6, [4.6, 1.1, 5.6], -0.9, 16, 3.6, {fov: 60, creep: 0})]), 'cinema', SCI);
 // Scene 12: Brick in the hall; Mr. Daniels walks past
 S(B01 - 0.05, onTwo('hall', 'brick', 'leoB', B01, {dist: 5.0, pitch: 8, fov: 54}), 'hall', SHL);
 S(T_DANIELS - 0.3, run('hall', 'daniels', {yaw: PI / 2 + 0.7, dist: 5.4, pitch: 8, fov: 54, up: -0.4}), 'hall', SHL);
@@ -634,6 +709,7 @@ S(Z03 - 0.05, drone([st(Z03 - 0.05, [DESK_POS[ZARA_SEAT][0], 1.0, DESK_POS[ZARA_
 S(N32 - 0.05, drone([st(N32 - 0.05, [DESK_POS[LEO_SEAT][0], 1.0, DESK_POS[LEO_SEAT][2] + 0.62], PI - 0.25, 10, 2.6, {fov: 46, creep: 0.6})]), 'class', SCL);
 void [LOOK_UP, PHONE, POINT_DOWN, SHOTS, MODEL];
 
+const NO_BLEND = [T_MISSED + 0.6];
 SHOTS.sort((a, b) => (a.at as number) - (b.at as number));
 // THE BOOK: inside one place every shot flies from where the last one was (no jump cuts); a new place = a cut.
 {
@@ -642,7 +718,7 @@ SHOTS.sort((a, b) => (a.at as number) - (b.at as number));
 	const lerp = (a: number, b: number, u: number) => a + (b - a) * u;
 	for (let i = 1; i < SHOTS.length; i++) {
 		const t0 = SHOTS[i].at as number;
-		const sameTime = !(t0 >= T_NEXT - 0.1 && t0 < T_NEXT + 0.1) && !(t0 >= N22 - 0.1 && t0 < N22 + 0.1) && !(t0 >= N26_ - 0.1 && t0 < N26_ + 0.1) && !(t0 >= N17 - 0.1 && t0 < N17 + 0.1) && !(t0 >= N14 - 0.1 && t0 < N14 + 0.1) && !(t0 >= N29 - 0.1 && t0 < N29 + 0.1);
+		const sameTime = !(t0 >= T_NEXT - 0.1 && t0 < T_NEXT + 0.1) && !(t0 >= N22 - 0.1 && t0 < N22 + 0.1) && !(t0 >= N26_ - 0.1 && t0 < N26_ + 0.1) && !(t0 >= N17 - 0.1 && t0 < N17 + 0.1) && !(t0 >= N14 - 0.1 && t0 < N14 + 0.1) && !(t0 >= N29 - 0.1 && t0 < N29 + 0.1) && !NO_BLEND.some((x) => Math.abs(t0 - x) < 0.1);
 		if (info[i - 1].pl !== info[i].pl || !sameTime || t0 - (SHOTS[i - 1].at as number) > 30) continue;
 		const own = SHOTS[i].pose!;
 		const prev = SHOTS[i - 1].pose!;
@@ -671,8 +747,16 @@ const ClipGate: React.FC<{children: React.ReactNode}> = ({children}) => {
 	return ok ? <>{children}</> : null;
 };
 /** black screens (scene 27 + the end), the night-vision look + REC timestamp on the footage */
+const DBG = false;
+const DebugCam: React.FC<{t: number}> = ({t}) => {
+	let i = 0;
+	while (i < SHOTS.length - 1 && (SHOTS[i + 1].at as number) <= t) i++;
+	const c = SHOTS[i].pose!(t);
+	return <div style={{position: 'absolute', top: 300, left: 20, color: '#0f0', fontSize: 40, background: '#000'}}>{`shot ${i} at ${(SHOTS[i].at as number).toFixed(2)} ${SHOT_INFO.slice().sort((a, b) => a.t - b.t)[i].pl} t=${t.toFixed(2)} pos ${c.pos.map((v) => v.toFixed(1)).join(',')} look ${c.look.map((v) => v.toFixed(1)).join(',')}`}</div>;
+};
 const Overlay: React.FC = () => {
 	const t = useCurrentFrame() / FPS;
+	if (DBG) return <DebugCam t={t} />;
 	const black = (t >= T_BLACK && t < N26_) || t >= T_END_BLACK;
 	const footage = t >= N22 - 0.05 && t < T_BLACK;
 	const glitch = t >= T_CHANGE + 0.9 && t < T_BLACK && Math.floor(t * 20) % 3 === 0;
@@ -690,7 +774,7 @@ const Overlay: React.FC = () => {
 };
 const AVATAR_LIST = [...new Set(Object.values(ALL).flatMap((c) => Object.values(c).map((a) => a.avatar)))];
 const MODELS = [MODEL.xmasTree, MODEL.presents, MODEL.desk, MODEL.clock, MODEL.bookshelf, MODEL.lamp, MODEL.pine, MODEL.fence, MODEL.mailbox, MODEL.snowman, MODEL.bench, MODEL.trash, MODEL.bush, MODEL.bus, MODEL.trophy];
-const GLBS = ['desk_lamp_arm_01', 'alarm_clock_01', 'WoodenTable_02', 'Camera_01', 'bl_bench', 'modern_wooden_cabinet', 'coffee_table_round_01', 'SchoolDesk_01', 'SchoolChair_01', 'metal_office_desk', 'binder_notebook', 'stationery_supplies', 'dining_chair_02', 'security_camera_01', 'security_camera_02', 'book_encyclopedia_set_01', 'wooden_bookshelf_worn', 'classic_laptop', 'carved_wooden_plate', 'wooden_spoon', 'wooden_bowl_01', 'GothicBed_01', 'throw_pillows_01', 'electric_stove', 'vintage_microwave', 'vintage_electric_kettle', 'jug_01', 'dining_table', 'ArmChair_01', 'Sofa_01', 'sofa_02', 'television_02', 'ClassicNightstand_01', 'drawer_cabinet', 'potted_plant_01', 'potted_plant_02', 'wall_clock', 'painted_wooden_shelves', 'food_apple_01', 'croissant', 'office_notepads', 'hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
+const GLBS = ['CashRegister_01', 'desk_lamp_arm_01', 'alarm_clock_01', 'WoodenTable_02', 'Camera_01', 'bl_bench', 'modern_wooden_cabinet', 'coffee_table_round_01', 'SchoolDesk_01', 'SchoolChair_01', 'metal_office_desk', 'binder_notebook', 'stationery_supplies', 'dining_chair_02', 'security_camera_01', 'security_camera_02', 'book_encyclopedia_set_01', 'wooden_bookshelf_worn', 'classic_laptop', 'carved_wooden_plate', 'wooden_spoon', 'wooden_bowl_01', 'GothicBed_01', 'throw_pillows_01', 'electric_stove', 'vintage_microwave', 'vintage_electric_kettle', 'jug_01', 'dining_table', 'ArmChair_01', 'Sofa_01', 'sofa_02', 'television_02', 'ClassicNightstand_01', 'drawer_cabinet', 'potted_plant_01', 'potted_plant_02', 'wall_clock', 'painted_wooden_shelves', 'food_apple_01', 'croissant', 'office_notepads', 'hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
 export const CheeseShort: React.FC = () => (
 	<InkFrame>
 		<ClipGate>
