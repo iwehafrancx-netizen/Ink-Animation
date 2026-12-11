@@ -24,6 +24,7 @@ import {
 import {BED, BED_P, Bedroom, ClassBig, CLS, Corridor, DESK_POS, HALL, Laptop, LIB, Library, PAR, Parlour, SOFA_P, Sign, OldPhoto} from './Sets';
 import FILES from './facefiles.json';
 import * as K from './Kitchen';
+import {Canteen, Seat} from './Canteen';
 import {G} from '../scarecrow/Glb';
 
 export const CHEESE_FPS = FPS;
@@ -294,12 +295,13 @@ reg('parlour', 'leoSick', {...LEO, start: [K.SOFA[0] + 0.05, 0.42, K.SOFA[2] - 0
 ROOM_BOX.library = [[-LIB.w / 2 + 0.3, 0.35, -LIB.d / 2 + 0.3], [LIB.w / 2 - 0.3, LIB.h - 0.3, LIB.d / 2 - 0.3]];
 const LUNCH_V: [number, number][] = [[N08 - 0.05, N09 - 0.05]];
 const TBL: V3 = [-3.5, 0, 2.6];
-reg('library', 'zaraL', {...ZARA, start: [TBL[0] - 0.9, 0, TBL[2] + 0.9], yaw0: PI - 0.4, vis: LUNCH_V, talk: ['z01'], keys: [k(0, SIT(WHISPER)), k(Z01, SIT({ra: [d(80), 0, d(-30)], re: [d(40), 0, 0], head: [d(4), 0, 0]}), 'pop'), k(Z01 + 2.2, SIT({la: [d(80), 0, d(30)], le: [d(40), 0, 0]}), 'pop')], faces: [f(0, 'sus'), f(Z01, 'think')], ground: true});
-reg('library', 'tobiL', {...TOBI, start: [TBL[0] + 0.9, 0, TBL[2] + 0.9], yaw0: PI + 0.4, vis: LUNCH_V, talk: ['t01'], keys: [k(0, SIT(WHISPER)), k(T01, SIT({ra: [d(100), 0, d(-20)], re: [d(20), 0, 0], head: [d(6), 0, 0]}), 'pop')], faces: [f(0, 'sus'), f(T01, 'smile')], ground: true});
-reg('library', 'leoL', {...LEO, start: [TBL[0], 0, TBL[2] - 0.9], yaw0: 0, vis: LUNCH_V, keys: [k(0, SIT({head: [d(-6), 0, 0]}))], faces: [f(0, 'neutral'), f(T01, 'smile')], ground: true});
-[[-3.5 + 4.5, 1.7], [4.5, 2.6], [4.5, 3.4]].forEach(([x, z], i) => {
+reg('library', 'zaraL', {...ZARA, start: [TBL[0] - 0.5, 0, TBL[2] + 0.75], yaw0: PI, vis: LUNCH_V, talk: ['z01'], keys: [k(0, SIT(WHISPER)), k(Z01, SIT({ra: [d(80), 0, d(-30)], re: [d(40), 0, 0], head: [d(4), 0, 0]}), 'pop'), k(Z01 + 2.2, SIT({la: [d(80), 0, d(30)], le: [d(40), 0, 0]}), 'pop')], faces: [f(0, 'sus'), f(Z01, 'think')], ground: true});
+reg('library', 'tobiL', {...TOBI, start: [TBL[0] + 0.5, 0, TBL[2] + 0.75], yaw0: PI, vis: LUNCH_V, talk: ['t01'], keys: [k(0, SIT({head: [d(-6), d(-20), 0]})), k(WT('z01', 'then'), SIT({head: [d(-4), d(10), 0]})), k(T01, SIT({ra: [d(100), 0, d(-20)], re: [d(20), 0, 0], head: [d(6), 0, 0]}), 'pop')], faces: [f(0, 'sus'), f(T01, 'smile')], ground: true});
+reg('library', 'leoL', {...LEO, start: [TBL[0], 0, TBL[2] - 0.75], yaw0: 0, vis: LUNCH_V, keys: [k(0, SIT({head: [d(-6), 0, 0]}))], faces: [f(0, 'neutral'), f(T01, 'smile')], ground: true});
+const LUNCH_KIDS: [number, number, number][] = [[2.2, 1.85, 0], [3.0, 1.85, 0], [3.8, 1.85, 0], [2.6, 3.35, PI], [3.4, 3.35, PI], [-4.2, -0.85, PI], [-2.8, -2.35, 0], [3.2, -0.85, PI]];
+LUNCH_KIDS.forEach(([x, z, yaw], i) => {
 	const av = AV[(i * 3 + 2) % AV.length];
-	reg('library', `lk${i}`, {avatar: av, fs: FS_OF(av), start: [x, 0, z], yaw0: i % 2 ? 0 : PI, vis: LUNCH_V, keys: [k(0, SIT({head: [d(-14), 0, 0]}))], faces: [f(0, 'smile')], ground: true});
+	reg('library', `lk${i}`, {avatar: av, fs: FS_OF(av), start: [x, 0, z], yaw0: yaw, vis: LUNCH_V, keys: [k(0, SIT({head: [d(-14), d(i % 2 ? 20 : -20), 0]})), k(N08 + 1 + hash(i) * 2, SIT({ra: [d(60), 0, d(-6)], re: [d(70), 0, 0], head: [d(-20), 0, 0]})), k(N08 + 3 + hash(i) * 2, SIT({head: [d(-6), d(i % 2 ? -25 : 25), 0]}))], faces: [f(0, i % 3 ? 'smile' : 'happy')], ground: true});
 });
 
 // ================================================================ TOBI'S ROOM: watching footage (n10); Friday night (n15-n16); morning (n17-n21, n26-n28);
@@ -494,12 +496,16 @@ const Home: React.FC<{t: number}> = ({t}) => (
 		<Post sat={0.18} />
 	</>
 );
+const LUNCH_SEATS: Seat[] = [
+	{p: [TBL[0] - 0.5, 0, TBL[2] + 0.75], yaw: PI}, {p: [TBL[0] + 0.5, 0, TBL[2] + 0.75], yaw: PI}, {p: [TBL[0], 0, TBL[2] - 0.75], yaw: 0},
+	...LUNCH_KIDS.map(([x, z, yaw]) => ({p: [x, 0, z] as V3, yaw})),
+];
 const Lunch: React.FC<{t: number}> = ({t}) => (
 	<>
 		<RoomLights night={false} focus={[0, 1, 0]} lamp={1} h={LIB.h} />
-		<pointLight position={[0, 3.6, 1]} intensity={3} color="#fff0d8" distance={14} decay={1.3} />
-		<Library t={t} />
-		{[[-0.3, 0.1], [0.3, 0.1], [0, -0.3]].map(([x, z], i) => <mesh key={i} position={[TBL[0] + x, 0.8, TBL[2] + z]}><boxGeometry args={[0.34, 0.03, 0.26]} /><meshStandardMaterial color={['#5a8ac8', '#c85a5a', '#6ac85a'][i]} /></mesh>)}
+		<pointLight position={[-3, 3.6, 2]} intensity={4} color="#fff0d8" distance={14} decay={1.3} />
+		<pointLight position={[3, 3.6, 0]} intensity={4} color="#fff0d8" distance={14} decay={1.3} />
+		<Canteen seats={LUNCH_SEATS} />
 		<Cast pl="library" t={t} />
 		<Post sat={0.18} />
 	</>
@@ -602,8 +608,8 @@ S(N04 - 0.05, drone([st(N04 - 0.05, [1.2, 1.0, -1.0], 0.35, 16, 5.0, {fov: 58}),
 S(N06 - 0.05, drone([st(N06 - 0.05, [5.55, 1.0, -1.8], 0.25, 18, 5.0, {fov: 58}), st(T_CHEESE - 0.4, [5.55, 1.1, -2.1], 0.2, 14, 4.3, {fov: 56}), st(T_IF6, [-2.1, 1.7, -HALL.d / 2], 0.0, 4, 3.0, {fov: 54})]), 'hall', SHL);
 S(N07 - 0.05, drone([st(N07 - 0.05, [-2.1, 1.4, -2.6], 0.55, 8, 4.2, {fov: 56})]), 'hall', SHL);
 // Scene 7: lunch: the plan: 360 round the three
-S(N08 - 0.05, ring(() => [TBL[0], 1.0, TBL[2]], N08 - 0.05, T01 - N08, {yaw0: PI, dist: 4.4, pitch: 18, fov: 54, turns: 1}), 'library', SLU);
-S(T01 - 0.05, onA('library', 'tobiL', T01, {off: 0.3, dist: 3.4, pitch: 8, up: -0.4, fov: 50, push: -0.1}), 'library', SLU);
+S(N08 - 0.05, drone([st(N08 - 0.05, [TBL[0], 1.0, TBL[2]], 0.9, 26, 5.2, {fov: 58}), st(Z01 - 0.2, [TBL[0] - 0.2, 1.0, TBL[2] + 0.5], PI - 0.45, 18, 3.4, {fov: 54}), st(WT('z01', 'then'), [TBL[0], 1.0, TBL[2] + 0.4], PI - 0.15, 18, 3.6, {fov: 54})]), 'library', SLU);
+S(T01 - 0.05, drone([st(T01 - 0.05, [TBL[0] + 0.4, 1.0, TBL[2] + 0.6], PI + 0.35, 14, 2.9, {fov: 52})]), 'library', SLU);
 // Scene 8: Zara hides cameras in the hall (follow her); Leo sick at home
 S(N09 - 0.05, drone([st(N09 - 0.05, [6, 1.2, -0.4], 0.3, 10, 6.0, {fov: 56}), st(N09 + 1.4, [4, 1.1, -2.4], 0.2, 12, 5.0, {fov: 54}), st(N09 + 3.3, [-1, 1.1, -2.4], -0.2, 12, 5.0, {fov: 54})]), 'hall', SHL);
 S(T_SICK - 0.05, drone([st(T_SICK - 0.05, [K.SOFA[0], 0.6, K.SOFA[2] - 0.3], PI / 2 + 0.25, 24, 4.6, {fov: 56, creep: 0.4})]), 'parlour', SHM);
@@ -699,7 +705,7 @@ const Overlay: React.FC = () => {
 };
 const AVATAR_LIST = [...new Set(Object.values(ALL).flatMap((c) => Object.values(c).map((a) => a.avatar)))];
 const MODELS = [MODEL.xmasTree, MODEL.presents, MODEL.desk, MODEL.clock, MODEL.bookshelf, MODEL.lamp, MODEL.pine, MODEL.fence, MODEL.mailbox, MODEL.snowman, MODEL.bench, MODEL.trash, MODEL.bush, MODEL.bus, MODEL.trophy];
-const GLBS = ['Camera_01', 'bl_bench', 'modern_wooden_cabinet', 'coffee_table_round_01', 'SchoolDesk_01', 'SchoolChair_01', 'metal_office_desk', 'binder_notebook', 'stationery_supplies', 'dining_chair_02', 'security_camera_01', 'security_camera_02', 'book_encyclopedia_set_01', 'wooden_bookshelf_worn', 'classic_laptop', 'carved_wooden_plate', 'wooden_spoon', 'wooden_bowl_01', 'GothicBed_01', 'throw_pillows_01', 'electric_stove', 'vintage_microwave', 'vintage_electric_kettle', 'jug_01', 'dining_table', 'ArmChair_01', 'Sofa_01', 'sofa_02', 'television_02', 'ClassicNightstand_01', 'drawer_cabinet', 'potted_plant_01', 'potted_plant_02', 'wall_clock', 'painted_wooden_shelves', 'food_apple_01', 'croissant', 'office_notepads', 'hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
+const GLBS = ['WoodenTable_02', 'Camera_01', 'bl_bench', 'modern_wooden_cabinet', 'coffee_table_round_01', 'SchoolDesk_01', 'SchoolChair_01', 'metal_office_desk', 'binder_notebook', 'stationery_supplies', 'dining_chair_02', 'security_camera_01', 'security_camera_02', 'book_encyclopedia_set_01', 'wooden_bookshelf_worn', 'classic_laptop', 'carved_wooden_plate', 'wooden_spoon', 'wooden_bowl_01', 'GothicBed_01', 'throw_pillows_01', 'electric_stove', 'vintage_microwave', 'vintage_electric_kettle', 'jug_01', 'dining_table', 'ArmChair_01', 'Sofa_01', 'sofa_02', 'television_02', 'ClassicNightstand_01', 'drawer_cabinet', 'potted_plant_01', 'potted_plant_02', 'wall_clock', 'painted_wooden_shelves', 'food_apple_01', 'croissant', 'office_notepads', 'hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
 export const CheeseShort: React.FC = () => (
 	<InkFrame>
 		<ClipGate>
