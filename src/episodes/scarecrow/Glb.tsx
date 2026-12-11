@@ -170,6 +170,7 @@ export const SPEC: Record<string, Spec> = {
 	SchoolDesk_01: {h: 0.75, url: Q('SchoolDesk_01')},
 	SchoolChair_01: {h: 0.8, url: Q('SchoolChair_01')},
 	// ---- Say Cheese remake (Poly Haven CC0)
+	Camera_01: {h: 1.55, url: Q('Camera_01')},
 	security_camera_01: {l: 0.22, url: Q('security_camera_01')},
 	security_camera_02: {l: 0.22, url: Q('security_camera_02')},
 	classic_laptop: {l: 0.34, url: Q('classic_laptop')},

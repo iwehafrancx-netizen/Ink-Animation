@@ -176,16 +176,42 @@ const WHISP: [number, number][] = [[N03 - 0.05, N04 - 0.05]];
 const GROUP: V3 = [-2, 0, 0.6];
 [0, 1, 2, 3, 4].forEach((i) => {
 	const a = (i / 5) * PI * 2;
-	const p: V3 = [GROUP[0] + Math.sin(a) * 1.0, 0, GROUP[2] + Math.cos(a) * 1.0];
+	const p: V3 = [GROUP[0] + Math.sin(a) * 1.25, 0, GROUP[2] + Math.cos(a) * 1.25];
 	const av = ['bk2', 'tess', 'remy', 'lily', 'bk4'][i];
 	reg('hall', `wh${i}`, {avatar: av, fs: FS_OF(av), size: 1.08, start: p, yaw0: yawTo(p, GROUP), vis: WHISP, keys: [k(0, i % 2 ? WHISPER : P({head: [d(-10), 0, d(8)]})), k(N03 + 3 + i * 0.4, i % 2 ? 'idle' : WHISPER)], faces: [f(0, 'sus'), f(WT('n03', 'its'), 'terror')]});
 });
 const PHOTO_V: [number, number][] = [[N06 - 0.05, N08 - 0.05]];
-const PHOTO_X = [-11.6, -10.3, -9.0];
+const PHOTO_X = [-3.4, -2.1, -0.8];
+// photo day (n06): the class lines up on two real benches, a photographer with a real camera on a tripod; flash on "say cheese"
+const T_CHEESE = WT('n06', 'cheese');
+const PD_V: [number, number][] = [[N06 - 0.05, T_IF6 + 0.9]];
+const PD_FRONT = (i: number): V3 => [4.2 + i * 0.66, 0, -1.6];
+const PD_BACK = (i: number): V3 => [3.95 + i * 0.66, 0.45, -2.6];
+const PHOTOG: V3 = [4.3, 0, 1.6];
+for (let i = 0; i < 11; i++) {
+	const front = i < 5;
+	const to = front ? PD_FRONT(i) : PD_BACK(i - 5);
+	const from: V3 = [to[0] + (hash(i + 40) - 0.5) * 3, 0, to[2] + 1.6 + hash(i + 50) * 1.2];
+	const av = AV[(i * 5 + 2) % AV.length];
+	const arrive = T_LINES + 0.2 + hash(i + 60) * 0.5;
+	reg('hall', `pd${i}`, {
+		avatar: av, fs: FS_OF(av), start: from, yaw0: yawTo(from, to), vis: PD_V,
+		moves: [mv(N06 + 0.2 + hash(i) * 0.6, arrive, to)],
+		turns: [tn(arrive + 0.05, 0)],
+		keys: [k(0, 'idle'), k(arrive + 0.1, P({head: [d(4), 0, 0]}), 'pop'), k(T_CHEESE - 0.3, front ? P({head: [d(6), 0, 0], la: [d(20), 0, d(-6)]}) : P({head: [d(8), 0, d(4)]}))],
+		faces: [f(0, 'neutral'), f(T_CHEESE - 0.25, 'happy')],
+	});
+}
+reg('hall', 'photog', {
+	avatar: 'fogg', fs: 'crowd', start: PHOTOG, yaw0: PI, vis: PD_V, talk: [],
+	keys: [k(0, P({ra: [d(80), 0, d(-10)], re: [d(20), 0, 0], head: [d(4), 0, 0]})), k(T_LINES, P({ra: [d(120), 0, d(-20)], re: [d(10), 0, 0], head: [d(6), 0, 0]}), 'pop'), k(T_CHEESE - 0.6, P({rh: [0.15, 1.45, -0.5], lh: [-0.15, 1.45, -0.5], hw: [1, 1, 0], head: [d(-6), 0, 0]}), 'pop')],
+	faces: [f(0, 'smile'), f(T_CHEESE - 0.6, 'happy')],
+	rHand: (t) => (t > T_CHEESE - 0.7 ? <group scale={0.18}><G id="Camera_01" p={[0.6, -0.4, -0.4]} yaw={PI} /></group> : null),
+});
 reg('hall', 'leoPh', {
-	...LEO, start: [-6.5, 0, 0.8], yaw0: -PI / 2, vis: PHOTO_V,
-	moves: [mv(N07, N07 + 1.4, [-10.3, 0, -1.4])],
-	turns: [tn(N07 + 1.45, PI)],
+	...LEO, start: [1.6, 0, 0.6], yaw0: -PI / 2, vis: [[N07 - 0.05, N08 - 0.05]],
+	moves: [mv(N07 - 0.2, N07 + 1.6, [-2.1, 0, -2.0])],
+	turns: [tn(N07 + 1.65, PI), tn(N07 + 3.4, 0.7)],
 	keys: [k(0, 'idle'), k(N07 + 1.5, POINT, 'pop'), k(N07 + 3.5, HANDS_HIPS), k(WT('n07', 'second'), P({head: [d(-10), 0, d(10)]})), k(WT('n07', 'third'), P({...HANDS_HIPS, head: [d(6), 0, d(-10)]}))],
 	faces: [f(0, 'neutral'), f(N07, 'think'), f(WT('n07', 'second'), 'worried'), f(WT('n07', 'third'), 'smile')],
 });
@@ -210,7 +236,7 @@ reg('hall', 'tobiCry', {...TOBI, start: [3.4, 0, -0.6], yaw0: yawTo([3.4, 0, -0.
 // kids walking past in the hall scenes
 [[-10, 1.9, 1], [9, -1.8, -1], [-6, -2.0, 1]].forEach(([x, z, dir], i) => {
 	const av = AV[(i * 5 + 3) % AV.length];
-	reg('hall', `walk${i}`, {avatar: av, fs: FS_OF(av), start: [x, 0, z], yaw0: dir > 0 ? PI / 2 : -PI / 2, vis: [...PHOTO_V, ...BRICK_V], moves: [mv(N06, N08, [x + dir * 14, 0, z]), mv(B01, N14, [x, 0, z])], faces: [f(0, 'neutral')]});
+	reg('hall', `walk${i}`, {avatar: av, fs: FS_OF(av), start: [x, 0, z], yaw0: dir > 0 ? PI / 2 : -PI / 2, vis: BRICK_V, moves: [mv(B01, N14, [x + dir * 6, 0, z])], faces: [f(0, 'neutral')]});
 });
 
 // ================================================================ HOME (parlour, morning): Mom at the sink, Leo at the table; Leo sick (n09)
@@ -376,6 +402,61 @@ const ClassS: React.FC<{t: number}> = ({t}) => {
 		</>
 	);
 };
+const photoTex = (i: number) => {
+	const c = document.createElement('canvas');
+	c.width = 512;
+	c.height = 360;
+	const g = c.getContext('2d')!;
+	const bg = g.createLinearGradient(0, 0, 0, 360);
+	bg.addColorStop(0, ['#8aa2c8', '#8fae86', '#c8a07a'][i]);
+	bg.addColorStop(1, '#3a3a44');
+	g.fillStyle = bg;
+	g.fillRect(0, 0, 512, 360);
+	const skin = ['#f2c9a0', '#d9a47a', '#a8724a', '#f5d6b8', '#7a4a2a'];
+	const shirt = ['#c83a3a', '#3a6ac8', '#e8c23a', '#3aa85a', '#8a3ac8', '#e87a2a', '#ffffff', '#222222'];
+	for (let r = 0; r < 3; r++)
+		for (let k = 0; k < 9; k++) {
+			const x = 40 + k * 54 + (r % 2) * 14;
+			const y = 70 + r * 85;
+			g.fillStyle = shirt[(k * 3 + r * 5 + i) % shirt.length];
+			g.fillRect(x - 18, y + 22, 36, 44);
+			g.fillStyle = skin[(k + r * 2 + i) % skin.length];
+			g.fillRect(x - 14, y - 6, 28, 28);
+			g.fillStyle = '#111';
+			g.fillRect(x - 7, y + 3, 4, 4);
+			g.fillRect(x + 3, y + 3, 4, 4);
+			g.fillRect(x - 6, y + 13, 12, 2);
+		}
+	g.fillStyle = '#fff';
+	g.font = 'bold 26px Montserrat, sans-serif';
+	g.textAlign = 'center';
+	g.fillText(`CLASS PHOTO ${2023 + i}`, 256, 345);
+	const t = new THREE.CanvasTexture(c);
+	t.colorSpace = THREE.SRGBColorSpace;
+	return t;
+};
+const PHOTO_MATS: THREE.Material[] = [];
+const ClassPhoto: React.FC<{i: number}> = ({i}) => {
+	if (!PHOTO_MATS[i]) PHOTO_MATS[i] = new THREE.MeshStandardMaterial({map: photoTex(i), roughness: 0.5});
+	return (
+		<mesh position={[0, 0, 0.03]} material={PHOTO_MATS[i]}>
+			<planeGeometry args={[1.08, 0.76]} />
+		</mesh>
+	);
+};
+/** a real security camera model with a small blinking red light */
+export const HiddenCam: React.FC<{p: V3; yaw?: number; t: number; s?: number}> = ({p, yaw = 0, t, s = 1}) => (
+	<group position={p} rotation={[0, yaw, 0]} scale={s}>
+		<G id="security_camera_01" p={[0, 0, 0]} yaw={0} />
+		{Math.floor(t * 1.5) % 2 === 0 && (
+			<mesh position={[0.05, 0.06, 0.11]}>
+				<sphereGeometry args={[0.012, 10, 8]} />
+				<meshBasicMaterial color="#ff1a1a" toneMapped={false} />
+			</mesh>
+		)}
+		<pointLight position={[0.05, 0.06, 0.14]} intensity={0.25} distance={0.8} color="#ff2020" />
+	</group>
+);
 const Hall: React.FC<{t: number}> = ({t}) => (
 	<>
 		<RoomLights night={false} focus={[0, 1, -1]} lamp={1} h={HALL.h} />
@@ -384,15 +465,22 @@ const Hall: React.FC<{t: number}> = ({t}) => (
 		<Corridor t={t} />
 		{/* the official class photos (Leo in none of them) */}
 		{PHOTO_X.map((x, i) => (
-			<group key={x} position={[x, 1.7, -HALL.d / 2 + 0.08]}>
-				<B p={[0, 0, 0]} s={[1.2, 0.85, 0.05]} m={std('#3a2a1a', 0.6)} />
-				<Sign p={[0, 0.02, 0.03]} w={1.05} h={0.7} txt={`CLASS PHOTO ${2023 + i}`} bg={['#6a8ab8', '#7a9a6a', '#b88a6a'][i]} fg="#ffffff" font={60} />
+			<group key={x} position={[x, 1.7, -HALL.d / 2 + 0.1]}>
+				<B p={[0, 0, 0]} s={[1.2, 0.9, 0.05]} m={std('#3a2a1a', 0.6)} />
+				<ClassPhoto i={i} />
 			</group>
 		))}
-		{/* Zara's hidden cameras: a plant pot + a vent */}
-		{t >= N09 + 1.5 && <OldPhoto p={[4, 1.0, -HALL.d / 2 + 0.2]} />}
-		{t >= N09 + 1.4 && <mesh position={[4, 1.05, -HALL.d / 2 + 0.25]}><sphereGeometry args={[0.03, 8, 8]} /><meshBasicMaterial color="#ff2020" toneMapped={false} /></mesh>}
-		{t >= N09 + 3.4 && <mesh position={[-1, 1.05, -HALL.d / 2 + 0.25]}><sphereGeometry args={[0.03, 8, 8]} /><meshBasicMaterial color="#ff2020" toneMapped={false} /></mesh>}
+		{/* photo day: two real benches, the photographer's real camera on its tripod, the flash */}
+		{t >= PD_V[0][0] && t < PD_V[0][1] && (
+			<>
+				<G id="bl_bench" p={[4.85, 0, -2.55]} yaw={0} />
+				<G id="bl_bench" p={[6.55, 0, -2.55]} yaw={0} />
+				{t >= T_CHEESE && t < T_CHEESE + 0.25 && <pointLight position={[PHOTOG[0], 1.6, PHOTOG[2] - 0.8]} intensity={60} distance={12} color="#ffffff" />}
+			</>
+		)}
+		{/* Zara's hidden cameras: real security cameras with a red light, on top of the lockers + the trophy cabinet */}
+		{t >= N09 + 1.6 && <HiddenCam p={[4.0, 2.05, -HALL.d / 2 + 0.35]} yaw={0.3} t={t} />}
+		{t >= N09 + 3.5 && <HiddenCam p={[-1.0, 2.05, -HALL.d / 2 + 0.35]} yaw={-0.3} t={t} />}
 		<Cast pl="hall" t={t} />
 		<Post sat={0.18} />
 	</>
@@ -507,12 +595,12 @@ S(0, drone([st(0, [0, 1.0, 0], PI, 30, 8.5, {fov: 56}), st(T_STUDENTS - 0.6, DS(
 S(N02 - 0.05, drone([st(N02 - 0.05, [0.5, 1.2, -3.5], PI + 0.6, 12, 5.0, {fov: 54, creep: 0.8}), st(T_PHOTO, [0.5, 1.4, -3.5], PI - 0.4, 8, 4.0, {fov: 52})]), 'class', SCL);
 S(T_NEXT - 0.05, drone([st(T_NEXT - 0.05, DS(MARCUS), PI - 0.4, 24, 4.0, {fov: 52}), st(T_AGAIN, [0, 1.0, 0], PI, 26, 8.0, {fov: 56})]), 'class', SCL);
 // Scene 3: students whispering in the hall: 360 round the group
-S(N03 - 0.05, ring(() => [GROUP[0], 1.4, GROUP[2]], N03 - 0.05, N04 - N03, {yaw0: 0.4, dist: 4.6, pitch: 14, fov: 54}), 'hall', SHL);
+S(N03 - 0.05, drone([st(N03 - 0.05, [GROUP[0], 1.1, GROUP[2]], PI / 2 - 0.7, 22, 4.6, {fov: 58}), st(N03 + 4.0, [GROUP[0], 1.1, GROUP[2]], PI / 2 + 0.1, 20, 4.3, {fov: 58}), st(WT('n03', 'its'), [GROUP[0], 1.2, GROUP[2]], PI / 2 + 0.7, 16, 3.9, {fov: 56})]), 'hall', SHL);
 // Scene 4: home in the morning: Mom at the sink -> fly to Leo at the table
 S(N04 - 0.05, drone([st(N04 - 0.05, [1.2, 1.0, -1.0], 0.35, 16, 5.0, {fov: 58}), st(M01, [1.55, 1.2, -1.0], Math.atan2(LEO_STOP[0] - MOM_P[0], LEO_STOP[2] - MOM_P[2]) + 0.3, 10, 5.4, {fov: 56}), st(T_TRACK, [0.4, 0.5, 1.5], 0.9, 32, 3.6, {fov: 54}), st(T_EAT + 0.2, [1.2, 1.0, -1.0], 0.35, 16, 4.6, {fov: 56}), st(N05 + 0.2, [K.LEO_CHAIR[0], 1.0, K.LEO_CHAIR[2] - 0.2], PI - 0.3, 22, 3.3, {fov: 52}), st(T_GRIND - 0.3, [1.6, 1.2, -2.0], -0.35, 10, 4.2, {fov: 56})]), 'parlour', SHM);
 // Scene 5-6: the photo wall; Leo in none of them
-S(N06 - 0.05, drone([st(N06 - 0.05, [-10.3, 1.7, -HALL.d / 2], 0.0, 4, 5.0, {fov: 54}), st(T_IF6, [-10.3, 1.7, -HALL.d / 2], 0.45, 6, 4.4, {fov: 52})]), 'hall', SHL);
-S(N07 - 0.05, onTwo('hall', 'leoPh', 'leoPh', N07, {yaw: 0.5, dist: 4.4, pitch: 8, fov: 54}), 'hall', SHL);
+S(N06 - 0.05, drone([st(N06 - 0.05, [5.55, 1.0, -1.8], 0.25, 18, 5.0, {fov: 58}), st(T_CHEESE - 0.4, [5.55, 1.1, -2.1], 0.2, 14, 4.3, {fov: 56}), st(T_IF6, [-2.1, 1.7, -HALL.d / 2], 0.0, 4, 3.0, {fov: 54})]), 'hall', SHL);
+S(N07 - 0.05, drone([st(N07 - 0.05, [-2.1, 1.4, -2.6], 0.55, 8, 4.2, {fov: 56})]), 'hall', SHL);
 // Scene 7: lunch: the plan: 360 round the three
 S(N08 - 0.05, ring(() => [TBL[0], 1.0, TBL[2]], N08 - 0.05, T01 - N08, {yaw0: PI, dist: 4.4, pitch: 18, fov: 54, turns: 1}), 'library', SLU);
 S(T01 - 0.05, onA('library', 'tobiL', T01, {off: 0.3, dist: 3.4, pitch: 8, up: -0.4, fov: 50, push: -0.1}), 'library', SLU);
@@ -611,7 +699,7 @@ const Overlay: React.FC = () => {
 };
 const AVATAR_LIST = [...new Set(Object.values(ALL).flatMap((c) => Object.values(c).map((a) => a.avatar)))];
 const MODELS = [MODEL.xmasTree, MODEL.presents, MODEL.desk, MODEL.clock, MODEL.bookshelf, MODEL.lamp, MODEL.pine, MODEL.fence, MODEL.mailbox, MODEL.snowman, MODEL.bench, MODEL.trash, MODEL.bush, MODEL.bus, MODEL.trophy];
-const GLBS = ['modern_wooden_cabinet', 'coffee_table_round_01', 'SchoolDesk_01', 'SchoolChair_01', 'metal_office_desk', 'binder_notebook', 'stationery_supplies', 'dining_chair_02', 'security_camera_01', 'security_camera_02', 'book_encyclopedia_set_01', 'wooden_bookshelf_worn', 'classic_laptop', 'carved_wooden_plate', 'wooden_spoon', 'wooden_bowl_01', 'GothicBed_01', 'throw_pillows_01', 'electric_stove', 'vintage_microwave', 'vintage_electric_kettle', 'jug_01', 'dining_table', 'ArmChair_01', 'Sofa_01', 'sofa_02', 'television_02', 'ClassicNightstand_01', 'drawer_cabinet', 'potted_plant_01', 'potted_plant_02', 'wall_clock', 'painted_wooden_shelves', 'food_apple_01', 'croissant', 'office_notepads', 'hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
+const GLBS = ['Camera_01', 'bl_bench', 'modern_wooden_cabinet', 'coffee_table_round_01', 'SchoolDesk_01', 'SchoolChair_01', 'metal_office_desk', 'binder_notebook', 'stationery_supplies', 'dining_chair_02', 'security_camera_01', 'security_camera_02', 'book_encyclopedia_set_01', 'wooden_bookshelf_worn', 'classic_laptop', 'carved_wooden_plate', 'wooden_spoon', 'wooden_bowl_01', 'GothicBed_01', 'throw_pillows_01', 'electric_stove', 'vintage_microwave', 'vintage_electric_kettle', 'jug_01', 'dining_table', 'ArmChair_01', 'Sofa_01', 'sofa_02', 'television_02', 'ClassicNightstand_01', 'drawer_cabinet', 'potted_plant_01', 'potted_plant_02', 'wall_clock', 'painted_wooden_shelves', 'food_apple_01', 'croissant', 'office_notepads', 'hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
 export const CheeseShort: React.FC = () => (
 	<InkFrame>
 		<ClipGate>
