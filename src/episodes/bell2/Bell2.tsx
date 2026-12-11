@@ -760,7 +760,7 @@ const TowerS: React.FC<{t: number}> = ({t}) => {
 	const fallU = cl((t - T_DROP) / 0.4);
 	return (
 		<>
-			<RoomLights night focus={[0, TOP + 3, 0]} lamp={0.6} h={TI.roof} />
+			<RoomLights night focus={[0, TOP + 3, 0]} lamp={1.5} h={TI.roof} />
 			<color attach="background" args={['#05070f']} />
 			<TowerInside t={t} swing={swingAt(t)} shake={shakeAt(t)} clap={Math.sin((t - T_SWING) * 2.3 - 0.6) * 0.05} clapper={clapperAt(t)} ladder={ladder} heart={heart} phone={phone} />
 			{flying && (
