@@ -18,6 +18,17 @@ reread it while building. (Old versions live in git history only; never use them
   face, even if the next person stands behind. No cut.
 - Cut only when there is truly no other way (a new day, a new place far away), and even then rarely.
 
+### When to CHANGE SCENES (cut) and when to MOVE / go 360 (user order, Dec 11 2026)
+- CHANGE SCENES (cut) when the script changes scene: a new [Scene] with a new place, a new time (morning,
+  Friday night, Monday), a flashback, footage on a screen, a black screen. Never fly the camera through walls
+  or across town to get there: cut.
+- MOVE the camera (fly, no cut) inside one place: from one speaker to the next, to the thing the voice names,
+  following someone walking.
+- Go 360 (orbit) on big moments that stand still in one spot: a reveal, a transformation, a person frozen in
+  shock, a group plan, a new place shown for the first time.
+- The camera must NEVER go behind a wall, a block or a building, and nothing may stand between the camera and
+  the people. Check every shot: if something blocks the view, move the camera or cut.
+
 ## 3. Distance: keep the camera back
 - Never close to people. Keep the camera at a distance and angle where EVERYBODY in the scene is seen,
   whole bodies, nobody cut off.
@@ -30,7 +41,10 @@ reread it while building. (Old versions live in git history only; never use them
 - Everything that is not a person looks realistic: real 3D models for every object (a couch is a real couch model).
 
 ## 5. The monster
-- Monsters are NOT Roblox. Go online, find a real scary 3D monster model that is free to use, and use it.
+- If the script's monster is one of our Roblox people (a person who transforms): it stays a RIGGED Roblox
+  character that moves with real animations. When it transforms it grows TALL (not huge, tall and thin), its
+  smile gets wider and wider and wider, its eyes turn scary, and blood-like veins/marks spread over its body.
+- Other monsters are NOT Roblox. Go online, find a real scary 3D monster model that is free to use, and use it.
 - Match the script: if it says tall, it is tall and towering over people. It must look scary.
 
 ## 6. Things move for real
