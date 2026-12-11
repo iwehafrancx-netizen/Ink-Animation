@@ -25,6 +25,7 @@ import {BED, BED_P, Bedroom, ClassBig, CLS, Corridor, DESK_POS, HALL, Laptop, LI
 import FILES from './facefiles.json';
 import * as K from './Kitchen';
 import {Canteen, Seat} from './Canteen';
+import * as TR from './TobiRoom';
 import {G} from '../scarecrow/Glb';
 
 export const CHEESE_FPS = FPS;
@@ -307,16 +308,16 @@ LUNCH_KIDS.forEach(([x, z, yaw], i) => {
 // ================================================================ TOBI'S ROOM: watching footage (n10); Friday night (n15-n16); morning (n17-n21, n26-n28);
 // the night-vision footage (n22-n25)
 ROOM_BOX.tobiroom = [[-BED.w / 2 + 0.3, 0.35, -BED.d / 2 + 0.3], [BED.w / 2 - 0.3, BED.h - 0.3, BED.d / 2 - 0.3]];
-const DESK: V3 = [2.9, 0, 1.4];
-const LAPTOP: V3 = [2.75, 0.77, 1.3];
-const SHELF_RED: V3 = [-BED.w / 2 + 0.45, 1.6, -0.6];
-const BAG: V3 = [0.2, 0, 0.6]; // Leo's sleeping bag on the floor
-const TOBI_BED: V3 = [BED_P[0], 0, BED_P[2] + 0.2];
+const DESK: V3 = [TR.T_CHAIR[0], 0, TR.T_CHAIR[2] - 0.6];
+const LAPTOP: V3 = TR.T_LAPTOP;
+const SHELF_RED: V3 = TR.T_CAM;
+const BAG: V3 = TR.T_BAG; // Leo's sleeping bag on the floor
+const TOBI_BED: V3 = [TR.T_BED[0], 0, TR.T_BED[2] + 0.2];
 const N10V: [number, number][] = [[N10 - 0.05, N11 - 0.05]];
-reg('tobiroom', 'tobiW', {...TOBI, start: [DESK[0] - 0.1, 0, DESK[2] + 0.6], yaw0: PI, vis: N10V, keys: [k(0, TYPE)], faces: [f(0, 'sus'), f(T_WHO, 'think')], ground: true});
-reg('tobiroom', 'zaraW', {...ZARA, start: [DESK[0] - 0.9, 0, DESK[2] + 0.8], yaw0: PI - 0.4, vis: N10V, keys: [k(0, P({lh: [-0.3, 0.6, -0.9], rh: [0.3, 0.6, -0.9], hw: [1, 1, 0], head: [d(-24), 0, 0]})), k(T_WHO, P({...HANDS_HIPS, head: [d(-10), d(-30), 0]}))], faces: [f(0, 'sus'), f(T_WHO, 'think')]}, 'stand');
+reg('tobiroom', 'tobiW', {...TOBI, start: [DESK[0], 0, DESK[2] + 0.6], yaw0: PI, vis: N10V, keys: [k(0, TYPE)], faces: [f(0, 'sus'), f(T_WHO, 'think')], ground: true});
+reg('tobiroom', 'zaraW', {...ZARA, start: [DESK[0] + 0.65, 0, DESK[2] + 0.85], yaw0: PI + 0.5, vis: N10V, keys: [k(0, P({waist: [d(-12), 0, 0], head: [d(-18), 0, 0], la: [d(10), 0, d(-6)], ra: [d(10), 0, d(6)]})), k(T_WHO, P({...HANDS_HIPS, head: [d(-10), d(-30), 0]}))], faces: [f(0, 'sus'), f(T_WHO, 'think')]}, 'stand');
 const FRI: [number, number][] = [[N15 - 0.05, N17 - 0.05]];
-reg('tobiroom', 'tobiF', {...TOBI, start: [BAG[0] + 1.0, 0, BAG[2] + 0.3], yaw0: yawTo([BAG[0] + 1.0, 0, BAG[2] + 0.3], LAPTOP), vis: FRI, keys: [k(0, SIT({rh: [0.25, 0.4, -0.9], lh: [-0.25, 0.4, -0.9], hw: [1, 1, 0], head: [d(-14), 0, 0], rootY: -2.05}))], faces: [f(0, 'sus'), f(N16, 'think')], ground: true});
+reg('tobiroom', 'tobiF', {...TOBI, start: [DESK[0], 0, DESK[2] + 0.6], yaw0: PI, vis: FRI, keys: [k(0, TYPE)], faces: [f(0, 'sus'), f(N16, 'think')], ground: true});
 reg('tobiroom', 'leoF', {
 	...LEO, start: [BAG[0], 0, BAG[2] + 0.4], yaw0: yawTo([BAG[0], 0, BAG[2]], LAPTOP), vis: FRI,
 	keys: [k(0, SIT({head: [d(-14), 0, 0], rootY: -2.05})), k(N16 - 0.4, P({...YAWN, ...SIT({rootY: -2.05})}), 'pop'), k(N16 + 1.0, LIE(), 'pop')],
@@ -326,8 +327,8 @@ reg('tobiroom', 'leoF', {
 const MORN: [number, number][] = [[N17 - 0.05, N22 - 0.05], [N26_, N29 - 0.05]];
 reg('tobiroom', 'leoM', {
 	...LEO, start: [BAG[0], 0, BAG[2]], yaw0: PI / 2, vis: MORN,
-	moves: [mv(N18 - 0.1, N18 + 0.9, [0.2, 0, -0.6]), mv(N20 + 0.8, N20 + 2.2, [-2.2, 0, -0.4]), mv(N21, N21 + 1.2, [DESK[0] - 0.1, 0, DESK[2] + 0.6])],
-	turns: [tn(N18 + 0.95, yawTo([0.2, 0, -0.6], TOBI_BED)), tn(N20 + 0.3, yawTo([0.2, 0, -0.6], SHELF_RED)), tn(N20 + 2.25, -PI / 2), tn(N21 + 1.25, PI)],
+	moves: [mv(N18 - 0.1, N18 + 0.9, [0.2, 0, -0.6]), mv(N20 + 0.8, N20 + 2.2, [-2.5, 0, 0.75]), mv(N21, N21 + 1.2, [DESK[0], 0, DESK[2] + 0.6])],
+	turns: [tn(N18 + 0.95, yawTo([0.2, 0, -0.6], TOBI_BED)), tn(N20 + 0.3, yawTo([0.2, 0, -0.6], [SHELF_RED[0], 0, SHELF_RED[2]])), tn(N20 + 2.25, -PI / 2), tn(N21 + 1.25, PI)],
 	keys: [
 		k(0, LIE()), k(N17 + 0.6, RISE, 'pop'), k(N17 + 1.4, PALMS, 'pop'), k(WT('n17', 'my', 5), P({...PALMS, rh: [0.25, 1.35, -0.35], hw: [0, 1, 0]})), k(N18 - 0.15, 'idle'), k(N18 + 1.0, LOOK_DOWN, 'pop'),
 		k(N19, P({head: [d(4), 0, 0]})), k(T_FULL, P({lh: [-0.1, 0.6, -0.55], rh: [0.1, 0.6, -0.55], hw: [1, 1, 0], head: [d(6), 0, 0]})), k(N20 + 0.3, POINT, 'pop'), k(N20 + 2.3, LOOK_UP), k(N21 + 1.3, TYPE, 'pop'),
@@ -518,26 +519,10 @@ const TobiRoom: React.FC<{t: number}> = ({t}) => {
 	return (
 		<>
 			<RoomLights night={night} focus={[0, 1, -1]} lamp={night ? 0.3 : 1} h={BED.h} />
-			{night ? <ambientLight intensity={footage ? 1.4 : 1.0} color={footage ? '#c8ffc8' : '#5a6cc8'} /> : <pointLight position={[2.0, 2.0, -0.6]} color="#fff2dc" intensity={3} distance={9} decay={1.2} />}
+			{night ? <ambientLight intensity={footage ? 1.4 : 1.7} color={footage ? '#c8ffc8' : '#8a96d8'} /> : <pointLight position={[2.0, 2.0, -0.6]} color="#fff2dc" intensity={3} distance={9} decay={1.2} />}
 			{!footage && night && <pointLight position={[LAPTOP[0], 1.2, LAPTOP[2]]} color="#9ac0ff" intensity={2.5} distance={4} />}
 			{flash && <pointLight position={[TOBI_AT[0], 1.6, TOBI_AT[2]]} intensity={50} color="#ffffff" distance={10} />}
-			<Bedroom t={t} who="jake" night={night ? 1 : 0} />
-			{/* Tobi's bed: the torn blanket in the morning */}
-			{!night && t > N17 && (
-				<group position={[TOBI_BED[0], 0.62, TOBI_BED[2] + 0.3]}>
-					<mesh position={[-0.25, 0, 0]} rotation={[-PI / 2, 0, 0.3]}><planeGeometry args={[0.8, 1.1]} /><meshStandardMaterial color="#7a3a3a" side={THREE.DoubleSide} /></mesh>
-					<mesh position={[0.45, -0.2, 0.5]} rotation={[-PI / 2 + 0.4, 0, -0.5]}><planeGeometry args={[0.7, 0.9]} /><meshStandardMaterial color="#7a3a3a" side={THREE.DoubleSide} /></mesh>
-				</group>
-			)}
-			{/* sleeping bag + snacks; mud on the floor in the morning */}
-			<mesh position={[BAG[0], 0.04, BAG[2]]} rotation={[-PI / 2, 0, PI / 2]}><planeGeometry args={[0.8, 2.0]} /><meshStandardMaterial color="#2f6a9a" /></mesh>
-			{t < N17 && t >= N15 - 0.1 && <mesh position={[BAG[0] + 0.6, 0.06, BAG[2] + 0.9]}><boxGeometry args={[0.3, 0.12, 0.2]} /><meshStandardMaterial color="#e8a020" /></mesh>}
-			{!night && t > N17 && [0, 1, 2, 3, 4].map((i) => <mesh key={i} position={[BAG[0] + 0.6 + i * 0.35, 0.012, BAG[2] - 0.6 - i * 0.25]} rotation={[-PI / 2, 0, 0.9]}><planeGeometry args={[0.16, 0.3]} /><meshStandardMaterial color="#3a2614" roughness={1} /></mesh>)}
-			{/* the hidden camera: red light on the bookshelf */}
-			<mesh position={SHELF_RED}><sphereGeometry args={[0.035, 10, 10]} /><meshBasicMaterial color="#ff2020" toneMapped={false} /></mesh>
-			<pointLight position={[SHELF_RED[0] + 0.2, SHELF_RED[1], SHELF_RED[2]]} color="#ff2020" intensity={0.6} distance={1.5} />
-			<Laptop p={LAPTOP} yaw={PI - 0.3} live={!deleted} />
-			{deleted && <Sign p={[LAPTOP[0] - 0.05, LAPTOP[1] + 0.22, LAPTOP[2] - 0.1]} yaw={PI - 0.3} w={0.36} h={0.2} txt="File deleted." bg="#1a1c22" fg="#ffffff" font={90} glowing />}
+			<TR.TobiRoomSet t={t} night={night} torn={t > N17 - 0.1 && !footage} screen={deleted ? 'deleted' : t >= N21 ? 'file' : 'cctv'} mud={!night && t > N17 - 0.1 && !footage} camOn={!deleted} />
 			<Cast pl="tobiroom" t={t} night={night} />
 			<Post night={night} sat={footage ? -0.9 : night ? 0.08 : 0.16} />
 		</>
@@ -614,7 +599,7 @@ S(T01 - 0.05, drone([st(T01 - 0.05, [TBL[0] + 0.4, 1.0, TBL[2] + 0.6], PI + 0.35
 S(N09 - 0.05, drone([st(N09 - 0.05, [6, 1.2, -0.4], 0.3, 10, 6.0, {fov: 56}), st(N09 + 1.4, [4, 1.1, -2.4], 0.2, 12, 5.0, {fov: 54}), st(N09 + 3.3, [-1, 1.1, -2.4], -0.2, 12, 5.0, {fov: 54})]), 'hall', SHL);
 S(T_SICK - 0.05, drone([st(T_SICK - 0.05, [K.SOFA[0], 0.6, K.SOFA[2] - 0.3], PI / 2 + 0.25, 24, 4.6, {fov: 56, creep: 0.4})]), 'parlour', SHM);
 // Scene 9: Tobi's room, watching the footage
-S(N10 - 0.05, drone([st(N10 - 0.05, [DESK[0] - 0.5, 1.1, DESK[2]], PI / 2 + 0.6, 16, 4.4, {fov: 54}), st(T_WHO, [LAPTOP[0], 0.95, LAPTOP[2]], 0.5, 18, 2.6, {fov: 48})]), 'tobiroom', STR);
+S(N10 - 0.05, drone([st(N10 - 0.05, [DESK[0] - 0.5, 1.1, DESK[2] + 0.5], -1.0, 20, 3.8, {fov: 60}), st(T_WHO, [LAPTOP[0], 0.9, LAPTOP[2]], 0.35, 40, 2.3, {fov: 52})]), 'tobiroom', STR);
 // Scene 10-11: the cinema: rows of faces; Zara hides the camera; fly along to Leo's empty seat; Leo at the popcorn line
 S(N11 - 0.05, drone([st(N11 - 0.05, [0, 2.4, 1], 0.0, 12, 9.5, {fov: 56}), st(T_HID11, [-1.2, 1.4, -5.4], 0.6, 18, 5.6, {fov: 56})]), 'cinema', SCI);
 S(N12 - 0.05, drone([st(N12 - 0.05, [-2.5, 1.4, ROW_Z(1)], 0.2, 24, 6.0, {fov: 56}), st(T_MISSED - 0.4, [-4.9 + LEO_CIN.c * 1.4, ROW_Y(LEO_CIN.r) + 0.7, ROW_Z(LEO_CIN.r)], 0.3, 26, 4.2, {fov: 52}), st(T_MISSED + 0.6, [6.2, 1.3, 5.4], PI - 0.4, 6, 4.4, {fov: 52})]), 'cinema', SCI);
@@ -626,7 +611,7 @@ S(N14 - 0.05, drone([st(N14 - 0.05, [0, 1.0, 0], PI, 24, 8.0, {fov: 56}), st(T_F
 // Scene 14: Zara crying, Tobi scared: fly from her face to his
 S(Z02 - 0.05, drone([st(Z02 - 0.05, hd('hall', 'zaraCry', Z02, -0.3), 0.3, 6, 3.6, {fov: 52}), st(T02 - 0.1, hd('hall', 'tobiCry', T02, -0.3), -0.7, 6, 3.6, {fov: 52})]), 'hall', SHL);
 // Scene 15-16: Friday night at Tobi's: snacks, the laptop; Leo falls asleep
-S(N15 - 0.05, drone([st(N15 - 0.05, [BAG[0] + 0.5, 0.8, BAG[2] + 0.3], PI - 0.5, 18, 5.0, {fov: 56}), st(N16, [BAG[0] + 0.3, 0.5, BAG[2] + 0.3], PI + 0.4, 30, 4.0, {fov: 54})]), 'tobiroom', STR);
+S(N15 - 0.05, drone([st(N15 - 0.05, [1.7, 0.8, 1.3], -0.6, 22, 4.4, {fov: 60}), st(N16, [1.6, 0.6, 1.2], -0.9, 30, 4.0, {fov: 60})]), 'tobiroom', STR);
 // Scene 17-19: morning: muddy hands; the empty bed, the torn blanket; Leo calm: 360 round him
 S(N17 - 0.05, drone([st(N17 - 0.05, [BAG[0], 0.6, BAG[2]], PI / 2 + 0.4, 26, 3.8, {fov: 54}), st(N18 - 0.2, [BAG[0], 1.0, BAG[2]], PI / 2 - 0.4, 14, 4.0, {fov: 54}), st(N18 + 0.6, [TOBI_BED[0], 0.7, TOBI_BED[2] + 0.4], 0.7, 22, 3.6, {fov: 54})]), 'tobiroom', STR);
 S(N19 - 0.05, ring((t) => hd('tobiroom', 'leoM', t, -0.5), N19 - 0.05, N20 - N19, {yaw0: 0.8, dist: 2.7, pitch: 10, fov: 56}), 'tobiroom', STR);
@@ -705,7 +690,7 @@ const Overlay: React.FC = () => {
 };
 const AVATAR_LIST = [...new Set(Object.values(ALL).flatMap((c) => Object.values(c).map((a) => a.avatar)))];
 const MODELS = [MODEL.xmasTree, MODEL.presents, MODEL.desk, MODEL.clock, MODEL.bookshelf, MODEL.lamp, MODEL.pine, MODEL.fence, MODEL.mailbox, MODEL.snowman, MODEL.bench, MODEL.trash, MODEL.bush, MODEL.bus, MODEL.trophy];
-const GLBS = ['WoodenTable_02', 'Camera_01', 'bl_bench', 'modern_wooden_cabinet', 'coffee_table_round_01', 'SchoolDesk_01', 'SchoolChair_01', 'metal_office_desk', 'binder_notebook', 'stationery_supplies', 'dining_chair_02', 'security_camera_01', 'security_camera_02', 'book_encyclopedia_set_01', 'wooden_bookshelf_worn', 'classic_laptop', 'carved_wooden_plate', 'wooden_spoon', 'wooden_bowl_01', 'GothicBed_01', 'throw_pillows_01', 'electric_stove', 'vintage_microwave', 'vintage_electric_kettle', 'jug_01', 'dining_table', 'ArmChair_01', 'Sofa_01', 'sofa_02', 'television_02', 'ClassicNightstand_01', 'drawer_cabinet', 'potted_plant_01', 'potted_plant_02', 'wall_clock', 'painted_wooden_shelves', 'food_apple_01', 'croissant', 'office_notepads', 'hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
+const GLBS = ['desk_lamp_arm_01', 'alarm_clock_01', 'WoodenTable_02', 'Camera_01', 'bl_bench', 'modern_wooden_cabinet', 'coffee_table_round_01', 'SchoolDesk_01', 'SchoolChair_01', 'metal_office_desk', 'binder_notebook', 'stationery_supplies', 'dining_chair_02', 'security_camera_01', 'security_camera_02', 'book_encyclopedia_set_01', 'wooden_bookshelf_worn', 'classic_laptop', 'carved_wooden_plate', 'wooden_spoon', 'wooden_bowl_01', 'GothicBed_01', 'throw_pillows_01', 'electric_stove', 'vintage_microwave', 'vintage_electric_kettle', 'jug_01', 'dining_table', 'ArmChair_01', 'Sofa_01', 'sofa_02', 'television_02', 'ClassicNightstand_01', 'drawer_cabinet', 'potted_plant_01', 'potted_plant_02', 'wall_clock', 'painted_wooden_shelves', 'food_apple_01', 'croissant', 'office_notepads', 'hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
 export const CheeseShort: React.FC = () => (
 	<InkFrame>
 		<ClipGate>
