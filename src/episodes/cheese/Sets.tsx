@@ -479,16 +479,18 @@ export const ClassBig: React.FC<{t: number}> = ({t}) => {
 			</group>
 			{/* teacher's desk */}
 			<group position={[-4.2, 0, -4.3]}>
-				<B p={[0, 0.76, 0]} s={[2.0, 0.08, 0.9]} m={std('#8a5a3a', 0.6)} />
-				<B p={[0, 0.38, 0.3]} s={[1.9, 0.74, 0.06]} m={std('#7a4a2a', 0.7)} />
-				{[-0.9, 0.9].map((x) => <B key={x} p={[x, 0.38, 0]} s={[0.06, 0.74, 0.85]} m={std('#7a4a2a', 0.7)} />)}
-				<B p={[-0.4, 0.86, 0]} s={[0.4, 0.1, 0.3]} m={std('#c8202a', 0.6)} />
-				<mesh position={[0.5, 0.95, -0.1]} material={std('#e04040', 0.5)}><sphereGeometry args={[0.09, 12, 10]} /></mesh>
-				<G id="hi_Chair_1" p={[0, 0, -0.75]} yaw={0} />
+				<G id="metal_office_desk" p={[0, 0, 0]} yaw={0} />
+				<G id="binder_notebook" p={[-0.35, 0.76, 0.05]} yaw={0.3} />
+				<G id="stationery_supplies" p={[0.4, 0.76, -0.1]} yaw={0} />
+				<G id="dining_chair_02" p={[0, 0, -0.75]} yaw={0} />
 			</group>
 			{/* 24 desks */}
 			{DESK_POS.map((p, i) => (
-				<RbModel key={i} id={MODEL.desk} pos={p} yaw={PI} />
+				<group key={i}>
+					{/* real school desk (Poly Haven) + real school chair behind it; the kid sits facing the board (-z) */}
+					<G id="SchoolDesk_01" p={p} yaw={PI} />
+					<G id="SchoolChair_01" p={[p[0], 0, p[2] + 0.62]} yaw={PI} />
+				</group>
 			))}
 			{/* windows on the left wall (the camera flies in through the middle one) */}
 			{[-4, 0, 4].map((z) => (

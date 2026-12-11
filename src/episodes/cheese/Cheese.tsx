@@ -139,8 +139,8 @@ DESK_POS.forEach((_, i) => {
 	const p = seat(i);
 	const vis: [number, number][] = [...DAY1, ...(i === MARCUS ? [] : NEXTDAY), ...(i === GIRL_DESK ? [] : N14V), ...MONDAY];
 	reg('class', `kid${i}`, {
-		avatar: av, fs: FS_OF(av), start: p, yaw0: 0, vis,
-		turns: [tn(T_NEXT + hash(i), i % 3 === 0 ? 0.8 : 0), tn(N29 + 0.2, (hash(i) - 0.5) * 0.4)],
+		avatar: av, fs: FS_OF(av), start: p, yaw0: PI, vis,
+		turns: [tn(T_NEXT + hash(i), PI + (i % 3 === 0 ? 0.8 : 0)), tn(N29 + 0.2, PI + (hash(i) - 0.5) * 0.4)],
 		keys: [k(0, SIT({head: [d(-10), 0, 0]})), k(T_NEXT + 0.3, SIT({head: [d(-4), d(i % 2 ? 30 : -30), 0]})), k(N14, SIT({head: [d(-6), d(-40), 0]})), k(N29, SIT({head: [d(-16), 0, 0]}))],
 		faces: [f(0, 'neutral'), f(T_NEXT, 'worried'), f(N14, 'worried'), f(N29, 'worried')],
 		ground: true,
@@ -152,16 +152,16 @@ reg('class', 'teacher', {avatar: 'gary', fs: 'crowd', start: [1.6, 0, -CLS.d / 2
 reg('class', 'leoMon', {
 	...LEO, start: [seat(LEO_SEAT)[0], 0, seat(LEO_SEAT)[2] + 3], yaw0: PI, vis: MONDAY,
 	moves: [mv(N29 + 0.1, N29 + 1.8, seat(LEO_SEAT))],
-	turns: [tn(N29 + 1.85, 0), tn(Z03, -0.9)],
-	keys: [k(0, 'idle'), k(N29 + 1.9, SIT({head: [d(-6), 0, 0]}), 'pop'), k(Z03, SIT({head: [d(-4), d(-40), 0]})), k(N32, SIT({head: [d(-2), d(-50), 0]}))],
+	turns: [tn(N29 + 1.85, PI), tn(Z03, PI - 0.5), tn(N32 - 0.3, PI - 0.15)],
+	keys: [k(0, 'idle'), k(N29 + 1.9, SIT({head: [d(-6), 0, 0]}), 'pop'), k(Z03, SIT({head: [d(-4), d(-30), 0]})), k(N32 - 0.3, SIT({head: [d(4), 0, 0], la: [d(40), 0, d(-6)], ra: [d(40), 0, d(6)]}))],
 	faces: [f(0, 'neutral'), f(N30, 'neutral'), f(Z03, 'worried'), f(N32, 'curl'), f(N32 + 0.9, 'sg1')],
 	ground: true,
 });
 reg('class', 'zaraMon', {
 	...ZARA, start: [seat(ZARA_SEAT)[0] + 2.5, 0, seat(ZARA_SEAT)[2] + 2], yaw0: PI, vis: [[N30 - 0.05, END + 1]], talk: ['z03'],
 	moves: [mv(N30, N30 + 1.6, seat(ZARA_SEAT))],
-	turns: [tn(N30 + 1.65, 0), tn(T_SHOES, 0.9)],
-	keys: [k(0, 'idle'), k(N30 + 1.7, SIT({head: [d(-10), 0, 0]}), 'pop'), k(T_SHOES, SIT({head: [d(-40), d(10), 0]})), k(N31, SIT({rh: [0.3, 0.45, -0.7], hw: [0, 1, 0], head: [d(-30), 0, 0]})), k(Z03, SIT({rh: [-0.2, 0.55, -0.6], hw: [0, 1, 0], head: [d(-6), d(30), 0]}))],
+	turns: [tn(N30 + 1.65, PI), tn(T_SHOES, PI + 0.7), tn(Z03 - 0.2, PI + 0.6)],
+	keys: [k(0, 'idle'), k(N30 + 1.7, SIT({head: [d(-10), 0, 0]}), 'pop'), k(T_SHOES, SIT({head: [d(-40), d(10), 0]})), k(N31, SIT({rh: [0.3, 0.45, -0.7], hw: [0, 1, 0], head: [d(-30), 0, 0]})), k(Z03 - 0.2, SIT({rh: [-0.1, 0.95, -0.8], hw: [0, 1, 0], head: [d(10), d(10), 0]}), 'pop')],
 	faces: [f(0, 'teary'), f(T_SHOES, 'sus'), f(Z03, 'worried')],
 	rHand: (t) => (t > N31 ? <PhoneProp lit /> : null),
 	ground: true,
@@ -521,10 +521,10 @@ S(N26_, drone([st(N26_, hd('tobiroom', 'leoM', N26_, -0.4), PI - 0.4, 6, 3.6, {f
 S(N28 - 0.05, drone([st(N28 - 0.05, [LAPTOP[0], 0.95, LAPTOP[2]], 0.6, 16, 2.4, {fov: 48})]), 'tobiroom', STR);
 // Scene 31-35: Monday: the quiet class, Tobi's desk empty; Zara sits; the shoes; the phone under the desk; the curl of the smile
 S(N29 - 0.05, drone([st(N29 - 0.05, [0, 1.0, 1.5], PI, 22, 8.0, {fov: 56}), st(N29 + 2.0, DS(TOBI_SEAT), PI + 0.3, 24, 4.4, {fov: 54})]), 'class', SCL);
-S(N30 - 0.05, onTwo('class', 'leoMon', 'zaraMon', N30 + 1.8, {dist: 4.4, pitch: 14, fov: 54}), 'class', SCL);
-S(N31 - 0.05, drone([st(N31 - 0.05, [(DESK_POS[LEO_SEAT][0] + DESK_POS[ZARA_SEAT][0]) / 2, 0.55, DESK_POS[ZARA_SEAT][2] + 0.6], PI / 2 + 0.3, 16, 3.2, {fov: 52})]), 'class', SCL);
-S(Z03 - 0.05, onA('class', 'zaraMon', Z03, {off: 0.35, dist: 2.6, pitch: 10, up: -0.3, fov: 48, push: -0.1}), 'class', SCL);
-S(N32 - 0.05, onA('class', 'leoMon', N32, {off: -0.35, dist: 2.4, pitch: 10, up: -0.25, fov: 44, push: -0.15}), 'class', SCL);
+S(N30 - 0.05, drone([st(N30 - 0.05, [(DESK_POS[LEO_SEAT][0] + DESK_POS[ZARA_SEAT][0]) / 2, 0.9, DESK_POS[LEO_SEAT][2] + 0.62], PI, 16, 4.2, {fov: 52}), st(T_SHOES, [(DESK_POS[LEO_SEAT][0] + DESK_POS[ZARA_SEAT][0]) / 2, 0.9, DESK_POS[LEO_SEAT][2] + 0.62], PI + 0.15, 22, 3.4, {fov: 50})]), 'class', SCL);
+S(N31 - 0.05, drone([st(N31 - 0.05, [DESK_POS[ZARA_SEAT][0] - 0.3, 0.6, DESK_POS[ZARA_SEAT][2] + 0.62], PI + 0.6, 30, 2.4, {fov: 50})]), 'class', SCL);
+S(Z03 - 0.05, drone([st(Z03 - 0.05, [DESK_POS[ZARA_SEAT][0], 1.0, DESK_POS[ZARA_SEAT][2] + 0.62], PI + 0.35, 12, 2.6, {fov: 48}), st(LE('z03'), [DESK_POS[ZARA_SEAT][0] - 0.4, 1.0, DESK_POS[ZARA_SEAT][2] + 0.62], PI + 0.2, 12, 2.4, {fov: 48})]), 'class', SCL);
+S(N32 - 0.05, drone([st(N32 - 0.05, [DESK_POS[LEO_SEAT][0], 1.0, DESK_POS[LEO_SEAT][2] + 0.62], PI - 0.25, 10, 2.6, {fov: 46, creep: 0.6})]), 'class', SCL);
 void [LOOK_UP, PHONE, POINT_DOWN, SHOTS, MODEL];
 
 SHOTS.sort((a, b) => (a.at as number) - (b.at as number));
@@ -583,7 +583,7 @@ const Overlay: React.FC = () => {
 };
 const AVATAR_LIST = [...new Set(Object.values(ALL).flatMap((c) => Object.values(c).map((a) => a.avatar)))];
 const MODELS = [MODEL.xmasTree, MODEL.presents, MODEL.desk, MODEL.clock, MODEL.bookshelf, MODEL.lamp, MODEL.pine, MODEL.fence, MODEL.mailbox, MODEL.snowman, MODEL.bench, MODEL.trash, MODEL.bush, MODEL.bus, MODEL.trophy];
-const GLBS = ['hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
+const GLBS = ['SchoolDesk_01', 'SchoolChair_01', 'metal_office_desk', 'binder_notebook', 'stationery_supplies', 'dining_chair_02', 'security_camera_01', 'security_camera_02', 'book_encyclopedia_set_01', 'wooden_bookshelf_worn', 'classic_laptop', 'carved_wooden_plate', 'wooden_spoon', 'wooden_bowl_01', 'GothicBed_01', 'throw_pillows_01', 'electric_stove', 'vintage_microwave', 'vintage_electric_kettle', 'jug_01', 'dining_table', 'ArmChair_01', 'Sofa_01', 'sofa_02', 'television_02', 'ClassicNightstand_01', 'drawer_cabinet', 'potted_plant_01', 'potted_plant_02', 'wall_clock', 'painted_wooden_shelves', 'food_apple_01', 'croissant', 'office_notepads', 'hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
 export const CheeseShort: React.FC = () => (
 	<InkFrame>
 		<ClipGate>

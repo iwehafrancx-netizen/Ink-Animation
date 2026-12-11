@@ -174,6 +174,7 @@ export const H = (pl: Place, id: string, up = 0) => (t: number) => headOf(ALL[pl
 export const yawOfA = (pl: Place, id: string) => (t: number) => stateOf(ALL[pl][id], t).yaw;
 export const mouthAt = (t: number) => (MOUTH as number[])[Math.floor(t * 30)] ?? 0;
 const lineAt = (t: number) => TT.lines.find((l) => t >= l.start && t < l.end + 0.05);
+import FF from './facefiles.json';
 export const faceFor = (a: Act, face: string, t: number) => {
 	const fsn = a.fsFn?.(t) ?? a.fs ?? 'crowd';
 	const set = SET[fsn] ?? SET.crowd;
@@ -184,10 +185,13 @@ export const faceFor = (a: Act, face: string, t: number) => {
 	}
 	if (line && a.talk?.includes(line.id)) {
 		if (fsn.startsWith('kai')) return mouthAt(t) > 0.25 ? set.wide ?? set.neutral : set.neutral;
-		if (face !== 'neutral' && set[face]) return set[face];
+		// mouth MOVES on every loud syllable; between syllables the face keeps its feeling
 		const m = mouthAt(t);
-		const step = Math.floor(t / 0.18) % 2;
-		return m > 0.3 && step ? set.talk ?? set.neutral : set.neutral;
+		const rest = set[face] ?? set.neutral;
+		const lv = m > 0.55 ? 3 : m > 0.32 ? 2 : m > 0.12 ? 1 : 0;
+		if (!lv) return rest;
+		const img = (FF as Record<string, string>)[rest + '_talk' + lv] ? rest : (FF as Record<string, string>)[set.neutral + '_talk' + lv] ? set.neutral : 'tse_neutral';
+		return img + '_talk' + lv;
 	}
 	const blink = (t + ((a.start[0] * 3.7 + a.start[2]) % 3)) % 3.4 < 0.1 && (face === 'neutral' || face === 'smile' || face === 'happy') && !(a.fs ?? '').startsWith('kai');
 	if (blink && set.sleep) return set.sleep;
