@@ -11,7 +11,7 @@ const frames = process.argv[2].split(',').map(Number);
 for (const frame of frames) {
 	const dir = `out/preview/fr_${frame}`;
 	fs.rmSync(dir, {recursive: true, force: true});
-	await renderFrames({serveUrl, composition, outputDir: dir, imageFormat: 'png', frameRange: [Math.max(0, frame - 2), frame], scale: 0.25, concurrency: 1, browserExecutable, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 300000, onStart: () => {}, onFrameUpdate: () => {}});
+	await renderFrames({serveUrl, composition, outputDir: dir, imageFormat: 'png', frameRange: [Math.max(0, frame - 2), frame], scale: Number(process.env.SC ?? 0.25), concurrency: 1, browserExecutable, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 300000, onStart: () => {}, onFrameUpdate: () => {}});
 	const fl = fs.readdirSync(dir).filter((f) => f.endsWith('.png')).sort();
 	fs.copyFileSync(path.join(dir, fl[fl.length - 1]), `out/preview/one_${frame}.png`);
 	console.log('done', frame);

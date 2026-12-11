@@ -1,0 +1,439 @@
+{
+ "title": "The Midnight Bell",
+ "voice": "am_adam+am_puck",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, when the midnight bell rings, you have to stand completely still until it stops. If you move, you get taken.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n02",
+   "text": "The Mayor reminds us every Sunday. Nobody ever asks why.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n03",
+   "text": "Last night, me and Tobi were walking home late. Then the bell started.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n04",
+   "text": "We froze. Tobi froze on one leg. I didn't even know he could do that.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n05",
+   "text": "Then I heard footsteps. Something tall was walking down the street, checking every person one by one.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n06",
+   "text": "It stopped right in front of Tobi. I could hear him breathing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n07",
+   "text": "Then it turned and looked straight at me. I didn't move. But I looked back at it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n08",
+   "text": "That's when Brick's phone started ringing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n09",
+   "text": "The bell stopped. The thing was gone. So was Brick.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n10",
+   "text": "The next morning, Kai pulled me into his shop.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "k01",
+   "text": "Leo, the bell rang thirteen times last night. It only ever rings twelve. That thirteenth ring was for you.",
+   "voice": "am_michael",
+   "speed": 0.9,
+   "pause": 0.22,
+   "speaker": "K"
+  },
+  {
+   "id": "l01",
+   "text": "For me? I didn't move!",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "k02",
+   "text": "No. But you looked at it. Nobody looks at the Bell Keeper.",
+   "voice": "am_michael",
+   "speed": 0.9,
+   "pause": 0.22,
+   "speaker": "K"
+  },
+  {
+   "id": "k03",
+   "text": "Thirty years ago, a boy named Samuel moved during the bell. He was the Mayor's son. He didn't die. He became the Bell Keeper.",
+   "voice": "am_michael",
+   "speed": 0.9,
+   "pause": 0.22,
+   "speaker": "K"
+  },
+  {
+   "id": "l02",
+   "text": "So the Keeper is a person?",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "k04",
+   "text": "It was. And every Keeper wants a replacement. Tonight, it's coming to take your place in the tower, so Samuel can go free.",
+   "voice": "am_michael",
+   "speed": 0.9,
+   "pause": 0.22,
+   "speaker": "K"
+  },
+  {
+   "id": "l03",
+   "text": "And Brick?",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "k05",
+   "text": "Everyone who gets taken is kept up in the bell tower. Frozen. Still alive.",
+   "voice": "am_michael",
+   "speed": 0.9,
+   "pause": 0.22,
+   "speaker": "K"
+  },
+  {
+   "id": "k06",
+   "text": "Listen carefully. The Keeper can't see. It only hears movement. And the bell is its heart. If the bell can't ring at midnight, the Keeper loses its power.",
+   "voice": "am_michael",
+   "speed": 0.9,
+   "pause": 0.22,
+   "speaker": "K"
+  },
+  {
+   "id": "n11",
+   "text": "I told Tobi and Zara everything.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "t01",
+   "text": "So your plan is to climb the haunted tower, at midnight, on purpose?",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.22,
+   "speaker": "T"
+  },
+  {
+   "id": "z01",
+   "text": "I'm coming. Somebody has to make sure you two don't mess it up.",
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pause": 0.22,
+   "speaker": "Z"
+  },
+  {
+   "id": "t02",
+   "text": "Fine. But if I die, I'm haunting both of you.",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.22,
+   "speaker": "T"
+  },
+  {
+   "id": "n12",
+   "text": "At eleven fifty, we snuck into the tower.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n13",
+   "text": "That's when we saw them. Dozens of people, frozen like statues. Some had been there for years. And there was Brick.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "t03",
+   "text": "He looks so peaceful. Can we leave him for one more day?",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.22,
+   "speaker": "T"
+  },
+  {
+   "id": "z02",
+   "text": "Tobi!",
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pause": 0.22,
+   "speaker": "Z"
+  },
+  {
+   "id": "n14",
+   "text": "We climbed to the top. The bell was huge. Zara pointed at the heavy metal piece inside it, the part that hits the bell.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "z03",
+   "text": "If we pull that out, it can't ring.",
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pause": 0.22,
+   "speaker": "Z"
+  },
+  {
+   "id": "n15",
+   "text": "Then we heard footsteps coming up the stairs. It was eleven fifty nine.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n16",
+   "text": "The Keeper was here. It couldn't see us, but if we moved, it would hear.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n17",
+   "text": "Then Tobi did the bravest thing I've ever seen him do.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n18",
+   "text": "He threw his phone down the stairs and made it play the loudest song he had.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "t04",
+   "text": "Don't judge my music.",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.22,
+   "speaker": "T"
+  },
+  {
+   "id": "n19",
+   "text": "The Keeper went after the sound. That gave us a few seconds.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n20",
+   "text": "I climbed up into the bell and grabbed the metal piece. It was heavy. My hands were shaking.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n21",
+   "text": "Then midnight came. The bell started to swing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n22",
+   "text": "And the Keeper heard me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n23",
+   "text": "I pulled as hard as I could.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n24",
+   "text": "The bell swung. But it made no sound.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n25",
+   "text": "The Keeper stopped right in front of me. Then it started to crack, like old stone.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n26",
+   "text": "And when the darkness fell away, it was just a boy. Samuel. The same boy from Kai's photo. He hadn't aged a day.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "s01",
+   "text": "Is it over?",
+   "voice": "am_liam",
+   "speed": 0.85,
+   "pause": 0.22,
+   "speaker": "S"
+  },
+  {
+   "id": "n27",
+   "text": "Downstairs, everyone started waking up.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "b01",
+   "text": "Why is everyone staring at me? And whose terrible song is that?",
+   "voice": "am_onyx",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "B"
+  },
+  {
+   "id": "t05",
+   "text": "Nobody's.",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.22,
+   "speaker": "T"
+  },
+  {
+   "id": "n28",
+   "text": "The Mayor came running. When he saw Samuel, he just fell to his knees and held him. Thirty years. He'd been keeping that rule to protect the town, and hiding the truth the whole time.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n29",
+   "text": "I looked over and saw Kai, standing in the dark, smiling like he knew this would happen all along.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "n30",
+   "text": "That Sunday, the Mayor stood up and said three words.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  },
+  {
+   "id": "m01",
+   "text": "The rule's gone.",
+   "voice": "bm_george",
+   "speed": 0.85,
+   "pause": 0.22,
+   "speaker": "M"
+  },
+  {
+   "id": "b02",
+   "text": "Hey, Leo. Thanks for saving me.",
+   "voice": "am_onyx",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "B"
+  },
+  {
+   "id": "l04",
+   "text": "No problem.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "L"
+  },
+  {
+   "id": "b03",
+   "text": "Doesn't mean we're friends.",
+   "voice": "am_onyx",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "B"
+  },
+  {
+   "id": "n31",
+   "text": "He's still a bully. But he says hi to me now.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.22,
+   "speaker": "N"
+  }
+ ]
+}

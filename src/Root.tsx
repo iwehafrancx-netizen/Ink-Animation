@@ -39,6 +39,8 @@ import {RaceShort, RACE_FPS, RACE_FRAMES} from './episodes/race/Race';
 import {CenatShort, CENAT_FPS, CENAT_FRAMES} from './episodes/cenat/Cenat';
 import {SnowShort, SNOW_FPS, SNOW_FRAMES} from './episodes/snow/Snow';
 import {BellShort, BELL_FPS, BELL_FRAMES} from './episodes/bell/Bell';
+import {TestReal} from './episodes/bell2/TestReal';
+import {Bell2Short, BELL2_FPS, BELL2_FRAMES} from './episodes/bell2/Bell2';
 import {Days7, D7_FPS, D7_FRAMES} from './episodes/days7/Days7';
 import {ScModelTest, SC_TEST_FRAMES} from './episodes/scarecrow/ModelTest';
 import {Scarecrow, SC_FPS, SC_FRAMES} from './episodes/scarecrow/Scarecrow';
@@ -91,6 +93,8 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="Cenat" component={CenatShort} durationInFrames={CENAT_FRAMES} fps={CENAT_FPS} width={1080} height={1920} />
 			<Composition id="Snow" component={SnowShort} durationInFrames={SNOW_FRAMES} fps={SNOW_FPS} width={1080} height={1920} />
 			<Composition id="Bell" component={BellShort} durationInFrames={BELL_FRAMES} fps={BELL_FPS} width={1080} height={1920} />
+			<Composition id="Bell2" component={Bell2Short} durationInFrames={BELL2_FRAMES} fps={BELL2_FPS} width={1080} height={1920} />
+			<Composition id="TestReal" component={TestReal} durationInFrames={60} fps={60} width={540} height={960} />
 		<Composition id="RbTest" component={RbTest} durationInFrames={RBTEST_FRAMES} fps={30} width={1080} height={1920} />
 		<Composition id="RbTest2" component={RbTest2} durationInFrames={RBTEST2_FRAMES} fps={30} width={1080} height={1920} />
 	<Composition id="RigTest" component={RigTest} durationInFrames={RIGTEST_FRAMES} fps={30} width={1080} height={1920} />
