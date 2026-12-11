@@ -187,15 +187,16 @@ export const faceFor = (a: Act, face: string, t: number) => {
 		if (fsn.startsWith('kai')) return mouthAt(t) > 0.25 ? set.wide ?? set.neutral : set.neutral;
 		// mouth MOVES on every loud syllable; between syllables the face keeps its feeling
 		const m = mouthAt(t);
-		const rest = set[face] ?? set.neutral;
+		const rest = set[face] ?? ((FF as Record<string, string>)['tse_' + face] ? 'tse_' + face : set.neutral);
 		const lv = m > 0.55 ? 3 : m > 0.32 ? 2 : m > 0.12 ? 1 : 0;
 		if (!lv) return rest;
-		const img = (FF as Record<string, string>)[rest + '_talk' + lv] ? rest : (FF as Record<string, string>)[set.neutral + '_talk' + lv] ? set.neutral : 'tse_neutral';
+		const calm = face === 'neutral' || face === 'smile' || face === 'happy';
+		const img = [rest, 'tse_' + (face === 'teary' || face === 'cry' ? 'sad' : face), calm ? set.neutral : 'tse_worried', 'tse_neutral'].find((c) => (FF as Record<string, string>)[c + '_talk' + lv]) ?? 'tse_neutral';
 		return img + '_talk' + lv;
 	}
 	const blink = (t + ((a.start[0] * 3.7 + a.start[2]) % 3)) % 3.4 < 0.1 && (face === 'neutral' || face === 'smile' || face === 'happy') && !(a.fs ?? '').startsWith('kai');
 	if (blink && set.sleep) return set.sleep;
-	return set[face] ?? set.neutral;
+	return set[face] ?? ((FF as Record<string, string>)['tse_' + face] ? 'tse_' + face : set.neutral);
 };
 
 // ---------------------------------------------------------------- props

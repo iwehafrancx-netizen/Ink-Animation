@@ -27,6 +27,8 @@ import * as K from './Kitchen';
 import {Canteen, Seat} from './Canteen';
 import * as TR from './TobiRoom';
 import {G} from '../scarecrow/Glb';
+import {Captions} from '../../engine/Captions';
+import CAPT from '../../../public/cheese/timings.json';
 
 export const CHEESE_FPS = FPS;
 export const CHEESE_FRAMES = Math.round(END * FPS);
@@ -239,8 +241,8 @@ const T_FAULT = WT('z02', 'my');
 const T_THERE = WT('z02', 'put');
 reg('hall', 'zaraCry', {
 	...ZARA, start: ZC, yaw0: yawTo(ZC, TC), vis: CRY_V, talk: ['z02'],
-	keys: [k(0, P({head: [d(-28), 0, 0], la: [d(14), 0, d(-4)], ra: [d(14), 0, d(4)]})), k(T_FAULT - 0.1, P({rh: [0.05, 1.15, -0.3], hw: [0, 1, 0], head: [d(-12), 0, 0]}), 'pop'), k(T_THERE, P({ra: [d(70), d(-30), d(-10)], re: [d(15), 0, 0], head: [d(-8), d(-20), 0]}), 'pop'), k(T02, CRY)],
-	faces: [f(0, 'teary')],
+	keys: [k(0, P({head: [d(-12), 0, 0], la: [d(14), 0, d(-4)], ra: [d(14), 0, d(4)]})), k(T_FAULT - 0.1, P({rh: [0.05, 0.95, 0.2], hw: [0, 1, 0], head: [d(-12), 0, 0]}), 'pop'), k(T_THERE, P({ra: [d(70), d(-30), d(-10)], re: [d(15), 0, 0], head: [d(-8), d(-20), 0]}), 'pop'), k(T02, CRY)],
+	faces: [f(0, 'sad')],
 });
 reg('hall', 'tobiCry', {
 	...TOBI, start: TC, yaw0: yawTo(TC, ZC), vis: CRY_V, talk: ['t02'],
@@ -696,7 +698,7 @@ S(T_DANIELS - 0.3, run('hall', 'daniels', {yaw: PI / 2 + 1.3, dist: 5.0, pitch: 
 // Scene 13: another empty desk
 S(N14 - 0.05, drone([st(N14 - 0.05, [0, 1.0, 0], PI, 24, 8.0, {fov: 56}), st(T_FOUND, DS(GIRL_DESK), PI + 0.4, 26, 4.0, {fov: 52})]), 'class', SCL);
 // Scene 14: Zara crying, Tobi scared: fly from her face to his
-S(Z02 - 0.05, drone([st(Z02 - 0.05, [ZC[0], 1.2, ZC[2]], yawTo(ZC, TC) + 0.9, 14, 3.4, {fov: 54}), st(T02 - 0.1, [TC[0], 1.2, TC[2]], yawTo(TC, ZC) - 0.9, 14, 3.4, {fov: 54})]), 'hall', SHL);
+S(Z02 - 0.05, drone([st(Z02 - 0.05, [ZC[0], 1.2, ZC[2]], yawTo(ZC, TC) + 0.5, 8, 2.6, {fov: 54}), st(T02 - 0.1, [TC[0], 1.2, TC[2]], yawTo(TC, ZC) + PI + 0.5, 14, 3.4, {fov: 54})]), 'hall', SHL);
 // Scene 15-16: Friday night at Tobi's: snacks, the laptop; Leo falls asleep
 S(N15 - 0.05, drone([st(N15 - 0.05, [1.7, 0.8, 1.3], -0.6, 22, 4.4, {fov: 60}), st(N16, [1.6, 0.6, 1.2], -0.9, 30, 4.0, {fov: 60})]), 'tobiroom', STR);
 // Scene 17-19: morning: muddy hands; the empty bed, the torn blanket; Leo calm: 360 round him
@@ -721,7 +723,7 @@ S(Z03 - 0.05, drone([st(Z03 - 0.05, [DESK_POS[ZARA_SEAT][0], 1.0, DESK_POS[ZARA_
 S(N32 - 0.05, drone([st(N32 - 0.05, [DESK_POS[LEO_SEAT][0], 1.0, DESK_POS[LEO_SEAT][2] + 0.62], PI - 0.25, 10, 2.6, {fov: 46, creep: 0.6})]), 'class', SCL);
 void [LOOK_UP, PHONE, POINT_DOWN, SHOTS, MODEL];
 
-const NO_BLEND = [T_MISSED + 0.6];
+const NO_BLEND = [T_MISSED + 0.6, Z02 - 0.05];
 SHOTS.sort((a, b) => (a.at as number) - (b.at as number));
 // THE BOOK: inside one place every shot flies from where the last one was (no jump cuts); a new place = a cut.
 {
@@ -796,6 +798,7 @@ export const CheeseShort: React.FC = () => (
 						<AbsoluteFill style={{backgroundColor: '#0b1230'}}>
 							<ShotStack shots={SHOTS} tl={tl} real />
 							<Overlay />
+							<Captions timings={CAPT as never} size={76} stroke={14} top="80%" highlight={false} />
 						</AbsoluteFill>
 					</RbxLoader>
 				</ModelLoader>
