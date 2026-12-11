@@ -246,8 +246,8 @@ reg('hall', 'zaraCry', {
 });
 reg('hall', 'tobiCry', {
 	...TOBI, start: TC, yaw0: yawTo(TC, ZC), vis: CRY_V, talk: ['t02'],
-	keys: [k(0, P({head: [d(-10), 0, 0]})), k(T02, P({lh: [-0.3, 1.1, -0.6], rh: [0.3, 1.1, -0.6], hw: [1, 1, 0], head: [d(-2), 0, 0]}), 'pop'), k(T02 + 1.0, P({la: [d(50), 0, d(-20)], ra: [d(50), 0, d(20)], le: [d(40), 0, 0], re: [d(40), 0, 0], head: [d(-6), d(10), 0]}), 'pop')],
-	faces: [f(0, 'worried'), f(T02, 'sus'), f(T02 + 1.0, 'worried')],
+	keys: [k(0, P({head: [d(-10), 0, 0]})), k(T02, P({lh: [-0.35, 0.85, -0.55], rh: [0.35, 0.85, -0.55], hw: [1, 1, 0], head: [d(-2), 0, 0]}), 'pop'), k(T02 + 1.0, P({la: [d(50), 0, d(-20)], ra: [d(50), 0, d(20)], le: [d(40), 0, 0], re: [d(40), 0, 0], head: [d(-6), d(10), 0]}), 'pop')],
+	faces: [f(0, 'worried'), f(T02, 'worried')],
 });
 // kids walking past in the hall scenes
 [[-10, 1.9, 1], [9, -1.8, -1], [-6, -2.0, 1]].forEach(([x, z, dir], i) => {
@@ -698,7 +698,7 @@ S(T_DANIELS - 0.3, run('hall', 'daniels', {yaw: PI / 2 + 1.3, dist: 5.0, pitch: 
 // Scene 13: another empty desk
 S(N14 - 0.05, drone([st(N14 - 0.05, [0, 1.0, 0], PI, 24, 8.0, {fov: 56}), st(T_FOUND, DS(GIRL_DESK), PI + 0.4, 26, 4.0, {fov: 52})]), 'class', SCL);
 // Scene 14: Zara crying, Tobi scared: fly from her face to his
-S(Z02 - 0.05, drone([st(Z02 - 0.05, [ZC[0], 1.2, ZC[2]], yawTo(ZC, TC) + 0.5, 8, 2.6, {fov: 54}), st(T02 - 0.1, [TC[0], 1.2, TC[2]], yawTo(TC, ZC) + PI + 0.5, 14, 3.4, {fov: 54})]), 'hall', SHL);
+S(Z02 - 0.05, drone([st(Z02 - 0.05, [ZC[0], 1.2, ZC[2]], yawTo(ZC, TC) + 0.5, 8, 2.6, {fov: 54}), st(T02 - 0.1, [TC[0], 1.2, TC[2]], yawTo(TC, ZC) + 0.5, 8, 2.4, {fov: 54})]), 'hall', SHL);
 // Scene 15-16: Friday night at Tobi's: snacks, the laptop; Leo falls asleep
 S(N15 - 0.05, drone([st(N15 - 0.05, [1.7, 0.8, 1.3], -0.6, 22, 4.4, {fov: 60}), st(N16, [1.6, 0.6, 1.2], -0.9, 30, 4.0, {fov: 60})]), 'tobiroom', STR);
 // Scene 17-19: morning: muddy hands; the empty bed, the torn blanket; Leo calm: 360 round him
