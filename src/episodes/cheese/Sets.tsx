@@ -440,7 +440,7 @@ export const SchoolGrounds: React.FC<{t: number; night: number}> = ({t, night}) 
 
 // ---------------------------------------------------------------- the big classroom
 export const CLS = {w: 16, d: 13, h: 3.8};
-const tileFloor = (key: string, a: string, b: string, rep: number) =>
+export const tileFloor = (key: string, a: string, b: string, rep: number) =>
 	tm(key, ctex(key, 128, 128, (c, W, H) => {
 		for (let y = 0; y < 2; y++) for (let x = 0; x < 2; x++) {
 			c.fillStyle = (x + y) % 2 ? a : b;

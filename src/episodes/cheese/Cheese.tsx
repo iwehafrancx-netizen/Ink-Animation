@@ -23,6 +23,8 @@ import {
 } from './core';
 import {BED, BED_P, Bedroom, ClassBig, CLS, Corridor, DESK_POS, HALL, Laptop, LIB, Library, PAR, Parlour, SOFA_P, Sign, OldPhoto} from './Sets';
 import FILES from './facefiles.json';
+import * as K from './Kitchen';
+import {G} from '../scarecrow/Glb';
 
 export const CHEESE_FPS = FPS;
 export const CHEESE_FRAMES = Math.round(END * FPS);
@@ -214,21 +216,53 @@ reg('hall', 'tobiCry', {...TOBI, start: [3.4, 0, -0.6], yaw0: yawTo([3.4, 0, -0.
 // ================================================================ HOME (parlour, morning): Mom at the sink, Leo at the table; Leo sick (n09)
 ROOM_BOX.parlour = [[-PAR.w / 2 + 0.3, 0.35, -PAR.d / 2 + 0.3], [PAR.w / 2 - 0.3, PAR.h - 0.3, PAR.d / 2 - 0.3]];
 const HOME_V: [number, number][] = [[N04 - 0.05, N06 - 0.05], [T_SICK - 0.05, N10 - 0.05]];
-const MOM_P: V3 = [2.6, 0, -2.6];
-const LEO_T: V3 = [0.6, 0, -0.4];
+const MOM_P: V3 = [K.STOVE[0], 0, K.STOVE[2] + 0.75];
+const LEO_T: V3 = K.LEO_CHAIR;
+const LEO_IN: V3 = [K.DOOR[0], 0, K.DOOR[2] - 0.6];
+const LEO_STOP: V3 = [0.5, 0, 1.0];
+const T_WIPE = WT('m01', 'wipe');
+const T_TRACK = WT('m01', 'tracking');
+const T_EAT = WT('m01', 'eat');
+const T_NEVER = WT('n05', 'never');
+const T_GRIND = WT('n05', 'mom');
+const STIR = P({rh: [0.25, 0.95, -0.55], hw: [0, 1, 0], lh: [-0.3, 0.9, -0.5], head: [d(-22), 0, 0]});
+const STIR2 = P({rh: [0.1, 0.95, -0.6], hw: [0, 1, 0], lh: [-0.3, 0.9, -0.5], head: [d(-22), 0, 0]});
 reg('parlour', 'mom', {
-	avatar: 'mom', fs: 'mom', start: MOM_P, yaw0: PI * 0.0 + 0.2, vis: HOME_V, talk: ['m01'],
-	turns: [tn(M01 - 0.1, yawTo(MOM_P, LEO_T)), tn(N05 + 0.5, 0.2)],
-	keys: [k(0, P({lh: [-0.3, 0.75, -0.8], rh: [0.3, 0.75, -0.8], hw: [1, 1, 0], head: [d(-20), 0, 0]})), k(M01, P({ra: [d(70), d(20), 0], re: [d(30), 0, 0], head: [d(4), 0, 0]}), 'pop'), k(WT('m01', 'and'), HANDS_HIPS, 'pop'), k(N05 + 0.5, P({lh: [-0.3, 0.75, -0.8], rh: [0.3, 0.75, -0.8], hw: [1, 1, 0], head: [d(-20), 0, 0]}))],
-	faces: [f(0, 'smile'), f(M01, 'sus'), f(WT('m01', 'and'), 'worried'), f(N05, 'smile')],
-}, 'stand');
+	avatar: 'mom', fs: 'mom', start: MOM_P, yaw0: PI, vis: HOME_V, talk: ['m01'],
+	turns: [tn(M01 - 0.15, yawTo(MOM_P, LEO_STOP)), tn(T_EAT + 0.2, yawTo(MOM_P, LEO_T)), tn(LE('n05') - 1.2, PI)],
+	keys: [
+		...shakes(N04 - 0.05, M01 - 0.2, STIR, STIR2, 0.35),
+		k(M01 - 0.1, HANDS_HIPS, 'pop'),
+		k(T_WIPE, POINT_DOWN, 'pop'),
+		k(T_TRACK, P({ra: [d(55), d(-25), d(-6)], re: [d(10), 0, 0], head: [d(-14), d(-15), 0]}), 'pop'),
+		k(T_EAT, P({ra: [d(75), d(10), 0], re: [d(15), 0, 0], head: [d(-4), 0, 0]}), 'pop'),
+		k(T_EAT + 1.2, HANDS_HIPS),
+		k(T_GRIND, P({...HANDS_HIPS, head: [d(-4), d(18), 0]}), 'pop'), k(T_GRIND + 0.35, P({...HANDS_HIPS, head: [d(-4), d(-18), 0]})), k(T_GRIND + 0.7, P({...HANDS_HIPS, head: [d(-4), d(14), 0]})), k(T_GRIND + 1.05, HANDS_HIPS),
+		...shakes(LE('n05') - 1.0, N06, STIR, STIR2, 0.35),
+		k(T_SICK, STIR),
+	],
+	rHand: (t) => (t < M01 - 0.15 || t > LE('n05') - 1.0 ? <G id="wooden_spoon" p={[0, -0.05, 0]} yaw={0} /> : null),
+	faces: [f(0, 'smile'), f(M01 - 0.1, 'sus'), f(T_EAT, 'worried'), f(T_GRIND, 'sus'), f(LE('n05') - 1.0, 'smile')],
+});
 reg('parlour', 'leoHome', {
-	...LEO, start: LEO_T, yaw0: yawTo(LEO_T, MOM_P), vis: [[N04 - 0.05, N06 - 0.05]],
-	keys: [k(0, SIT({head: [d(-20), 0, 0], la: [d(40), 0, d(-6)], le: [d(70), 0, 0]})), k(N05, SIT({head: [d(-6), 0, d(10)]})), k(T_JAW, SIT({rh: [0.25, 1.35, -0.35], hw: [0, 1, 0], head: [d(-4), 0, d(-10)]}))],
-	faces: [f(0, 'sleep'), f(M01 + 1, 'worried'), f(N05, 'neutral'), f(T_JAW, 'worried')],
+	...LEO, start: LEO_IN, yaw0: PI, vis: [[N04 - 0.05, N06 - 0.05]],
+	moves: [mv(N04 + 0.2, N04 + 1.9, LEO_STOP), mv(T_EAT + 0.3, T_EAT + 1.2, [LEO_T[0], 0, LEO_T[2] + 0.35]), mv(T_EAT + 1.25, T_EAT + 1.45, LEO_T)],
+	turns: [tn(N04 + 1.95, yawTo(LEO_STOP, MOM_P)), tn(T_EAT + 1.5, PI)],
+	keys: [
+		k(0, 'idle'),
+		k(T_WIPE + 0.15, P({...LOOK_DOWN, head: [d(-40), 0, 0]}), 'pop'),
+		k(T_TRACK + 0.2, P({head: [d(-20), d(30), 0]})),
+		k(T_EAT, 'idle', 'pop'),
+		k(T_EAT + 1.5, SIT({head: [d(-4), 0, 0]}), 'pop'),
+		k(T_NEVER, SIT({rh: [0.25, 0.8, -0.75], hw: [0, 1, 0], head: [d(-8), 0, 0]}), 'pop'),
+		k(T_NEVER + 0.6, SIT({rh: [0.25, 0.8, -0.45], hw: [0, 1, 0], head: [d(-10), d(-20), 0]})),
+		k(T_JAW, SIT({rh: [0.22, 1.35, -0.3], hw: [0, 1, 0], head: [d(-4), 0, d(-12)]}), 'pop'),
+		k(T_GRIND, SIT({rh: [0.22, 1.35, -0.3], hw: [0, 1, 0], head: [d(-4), d(25), d(-8)]})),
+	],
+	faces: [f(0, 'neutral'), f(T_WIPE, 'worried'), f(T_EAT, 'neutral'), f(T_NEVER, 'sus'), f(T_JAW, 'worried')],
 	ground: true,
 });
-reg('parlour', 'leoSick', {...LEO, start: [SOFA_P[0], 0, SOFA_P[2] - 0.15], yaw0: PI, vis: [[T_SICK - 0.05, N10 - 0.05]], keys: [k(0, SIT({head: [d(-30), 0, d(20)], la: [d(50), 0, d(20)], ra: [d(50), 0, d(-20)], le: [d(90), 0, 0], re: [d(90), 0, 0]}))], faces: [f(0, 'worried')], ground: true});
+reg('parlour', 'leoSick', {...LEO, start: [K.SOFA[0] + 0.05, 0.42, K.SOFA[2] - 0.6], yaw0: 0, vis: [[T_SICK - 0.05, N10 - 0.05]], keys: [k(0, LIE({head: [d(10), d(30), 0]}))], faces: [f(0, 'worried')]});
 
 // ================================================================ LUNCH (library tables as the canteen): the plan
 ROOM_BOX.library = [[-LIB.w / 2 + 0.3, 0.35, -LIB.d / 2 + 0.3], [LIB.w / 2 - 0.3, LIB.h - 0.3, LIB.d / 2 - 0.3]];
@@ -367,13 +401,7 @@ const Home: React.FC<{t: number}> = ({t}) => (
 	<>
 		<RoomLights night={false} focus={[0, 1, -1]} lamp={1} h={PAR.h} />
 		<pointLight position={[1, 2.8, -1]} color="#fff2dc" intensity={3} distance={10} decay={1.3} />
-		<Parlour t={t} />
-		{/* the kitchen table + breakfast bowl Leo doesn't touch; mud footprints */}
-		<B p={[LEO_T[0], 0.74, LEO_T[2] - 0.75]} s={[1.4, 0.06, 0.9]} m={std('#c9a070', 0.6)} />
-		{[[-0.6, -0.35], [0.6, -0.35], [-0.6, 0.35], [0.6, 0.35]].map(([x, z]) => <B key={`${x}${z}`} p={[LEO_T[0] + x, 0.37, LEO_T[2] - 0.75 + z]} s={[0.06, 0.74, 0.06]} m={std('#8a6a4a', 0.6)} />)}
-		<mesh position={[LEO_T[0], 0.82, LEO_T[2] - 0.6]}><cylinderGeometry args={[0.13, 0.08, 0.1, 16]} /><meshStandardMaterial color="#f2f2f2" /></mesh>
-		{[0, 1, 2, 3].map((i) => <mesh key={i} position={[-2.6 + i * 0.7, 0.012, 2.2 - i * 0.6]} rotation={[-PI / 2, 0, 0.5]}><planeGeometry args={[0.16, 0.32]} /><meshStandardMaterial color="#3a2614" roughness={1} /></mesh>)}
-		<B p={[MOM_P[0], 0.45, MOM_P[2] - 0.6]} s={[1.6, 0.9, 0.6]} m={std('#e8e8e8', 0.5)} />
+		<K.Kitchen t={t} />
 		<Cast pl="parlour" t={t} />
 		<Post sat={0.18} />
 	</>
@@ -481,7 +509,7 @@ S(T_NEXT - 0.05, drone([st(T_NEXT - 0.05, DS(MARCUS), PI - 0.4, 24, 4.0, {fov: 5
 // Scene 3: students whispering in the hall: 360 round the group
 S(N03 - 0.05, ring(() => [GROUP[0], 1.4, GROUP[2]], N03 - 0.05, N04 - N03, {yaw0: 0.4, dist: 4.6, pitch: 14, fov: 54}), 'hall', SHL);
 // Scene 4: home in the morning: Mom at the sink -> fly to Leo at the table
-S(N04 - 0.05, drone([st(N04 - 0.05, [1.4, 1.2, -1.4], 0.6, 16, 6.0, {fov: 56}), st(M01, [MOM_P[0], 1.5, MOM_P[2]], -0.4, 8, 4.0, {fov: 52}), st(N05 - 0.1, [LEO_T[0], 1.1, LEO_T[2]], 0.9, 12, 4.0, {fov: 52})]), 'parlour', SHM);
+S(N04 - 0.05, drone([st(N04 - 0.05, [1.2, 1.0, -1.0], 0.35, 16, 5.0, {fov: 58}), st(M01, [1.55, 1.2, -1.0], Math.atan2(LEO_STOP[0] - MOM_P[0], LEO_STOP[2] - MOM_P[2]) + 0.3, 10, 5.4, {fov: 56}), st(T_TRACK, [0.4, 0.5, 1.5], 0.9, 32, 3.6, {fov: 54}), st(T_EAT + 0.2, [1.2, 1.0, -1.0], 0.35, 16, 4.6, {fov: 56}), st(N05 + 0.2, [K.LEO_CHAIR[0], 1.0, K.LEO_CHAIR[2] - 0.2], PI - 0.3, 22, 3.3, {fov: 52}), st(T_GRIND - 0.3, [1.6, 1.2, -2.0], -0.35, 10, 4.2, {fov: 56})]), 'parlour', SHM);
 // Scene 5-6: the photo wall; Leo in none of them
 S(N06 - 0.05, drone([st(N06 - 0.05, [-10.3, 1.7, -HALL.d / 2], 0.0, 4, 5.0, {fov: 54}), st(T_IF6, [-10.3, 1.7, -HALL.d / 2], 0.45, 6, 4.4, {fov: 52})]), 'hall', SHL);
 S(N07 - 0.05, onTwo('hall', 'leoPh', 'leoPh', N07, {yaw: 0.5, dist: 4.4, pitch: 8, fov: 54}), 'hall', SHL);
@@ -490,7 +518,7 @@ S(N08 - 0.05, ring(() => [TBL[0], 1.0, TBL[2]], N08 - 0.05, T01 - N08, {yaw0: PI
 S(T01 - 0.05, onA('library', 'tobiL', T01, {off: 0.3, dist: 3.4, pitch: 8, up: -0.4, fov: 50, push: -0.1}), 'library', SLU);
 // Scene 8: Zara hides cameras in the hall (follow her); Leo sick at home
 S(N09 - 0.05, drone([st(N09 - 0.05, [6, 1.2, -0.4], 0.3, 10, 6.0, {fov: 56}), st(N09 + 1.4, [4, 1.1, -2.4], 0.2, 12, 5.0, {fov: 54}), st(N09 + 3.3, [-1, 1.1, -2.4], -0.2, 12, 5.0, {fov: 54})]), 'hall', SHL);
-S(T_SICK - 0.05, drone([st(T_SICK - 0.05, [SOFA_P[0], 0.9, SOFA_P[2]], PI + 0.5, 14, 4.2, {fov: 54, creep: 0.4})]), 'parlour', SHM);
+S(T_SICK - 0.05, drone([st(T_SICK - 0.05, [K.SOFA[0], 0.6, K.SOFA[2] - 0.3], PI / 2 + 0.25, 24, 4.6, {fov: 56, creep: 0.4})]), 'parlour', SHM);
 // Scene 9: Tobi's room, watching the footage
 S(N10 - 0.05, drone([st(N10 - 0.05, [DESK[0] - 0.5, 1.1, DESK[2]], PI / 2 + 0.6, 16, 4.4, {fov: 54}), st(T_WHO, [LAPTOP[0], 0.95, LAPTOP[2]], 0.5, 18, 2.6, {fov: 48})]), 'tobiroom', STR);
 // Scene 10-11: the cinema: rows of faces; Zara hides the camera; fly along to Leo's empty seat; Leo at the popcorn line
@@ -583,7 +611,7 @@ const Overlay: React.FC = () => {
 };
 const AVATAR_LIST = [...new Set(Object.values(ALL).flatMap((c) => Object.values(c).map((a) => a.avatar)))];
 const MODELS = [MODEL.xmasTree, MODEL.presents, MODEL.desk, MODEL.clock, MODEL.bookshelf, MODEL.lamp, MODEL.pine, MODEL.fence, MODEL.mailbox, MODEL.snowman, MODEL.bench, MODEL.trash, MODEL.bush, MODEL.bus, MODEL.trophy];
-const GLBS = ['SchoolDesk_01', 'SchoolChair_01', 'metal_office_desk', 'binder_notebook', 'stationery_supplies', 'dining_chair_02', 'security_camera_01', 'security_camera_02', 'book_encyclopedia_set_01', 'wooden_bookshelf_worn', 'classic_laptop', 'carved_wooden_plate', 'wooden_spoon', 'wooden_bowl_01', 'GothicBed_01', 'throw_pillows_01', 'electric_stove', 'vintage_microwave', 'vintage_electric_kettle', 'jug_01', 'dining_table', 'ArmChair_01', 'Sofa_01', 'sofa_02', 'television_02', 'ClassicNightstand_01', 'drawer_cabinet', 'potted_plant_01', 'potted_plant_02', 'wall_clock', 'painted_wooden_shelves', 'food_apple_01', 'croissant', 'office_notepads', 'hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
+const GLBS = ['modern_wooden_cabinet', 'coffee_table_round_01', 'SchoolDesk_01', 'SchoolChair_01', 'metal_office_desk', 'binder_notebook', 'stationery_supplies', 'dining_chair_02', 'security_camera_01', 'security_camera_02', 'book_encyclopedia_set_01', 'wooden_bookshelf_worn', 'classic_laptop', 'carved_wooden_plate', 'wooden_spoon', 'wooden_bowl_01', 'GothicBed_01', 'throw_pillows_01', 'electric_stove', 'vintage_microwave', 'vintage_electric_kettle', 'jug_01', 'dining_table', 'ArmChair_01', 'Sofa_01', 'sofa_02', 'television_02', 'ClassicNightstand_01', 'drawer_cabinet', 'potted_plant_01', 'potted_plant_02', 'wall_clock', 'painted_wooden_shelves', 'food_apple_01', 'croissant', 'office_notepads', 'hi_Bed_Single', 'hi_NightStand_1', 'hi_Light_Floor1', 'hi_Carpet_1', 'hi_Drawer_1', 'hi_Bookshelf', 'hi_Shelf_1', 'hi_Chair_1', 'hi_Houseplant_1', 'hi_Couch_Medium1', 'hi_Couch_Small1', 'hi_Table_RoundLarge', 'hi_Fireplace', 'hi_Light_Ceiling1', 'car_SUV', 'car_NormalCar1', 'car_Taxi'];
 export const CheeseShort: React.FC = () => (
 	<InkFrame>
 		<ClipGate>
