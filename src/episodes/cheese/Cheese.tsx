@@ -139,8 +139,8 @@ DESK_POS.forEach((_, i) => {
 	const p = seat(i);
 	const vis: [number, number][] = [...DAY1, ...(i === MARCUS ? [] : NEXTDAY), ...(i === GIRL_DESK ? [] : N14V), ...MONDAY];
 	reg('class', `kid${i}`, {
-		avatar: av, fs: FS_OF(av), start: p, yaw0: PI, vis,
-		turns: [tn(T_NEXT + hash(i), i % 3 === 0 ? PI + 0.8 : PI), tn(N29 + 0.2, PI + (hash(i) - 0.5) * 0.4)],
+		avatar: av, fs: FS_OF(av), start: p, yaw0: 0, vis,
+		turns: [tn(T_NEXT + hash(i), i % 3 === 0 ? 0.8 : 0), tn(N29 + 0.2, (hash(i) - 0.5) * 0.4)],
 		keys: [k(0, SIT({head: [d(-10), 0, 0]})), k(T_NEXT + 0.3, SIT({head: [d(-4), d(i % 2 ? 30 : -30), 0]})), k(N14, SIT({head: [d(-6), d(-40), 0]})), k(N29, SIT({head: [d(-16), 0, 0]}))],
 		faces: [f(0, 'neutral'), f(T_NEXT, 'worried'), f(N14, 'worried'), f(N29, 'worried')],
 		ground: true,
@@ -152,7 +152,7 @@ reg('class', 'teacher', {avatar: 'gary', fs: 'crowd', start: [1.6, 0, -CLS.d / 2
 reg('class', 'leoMon', {
 	...LEO, start: [seat(LEO_SEAT)[0], 0, seat(LEO_SEAT)[2] + 3], yaw0: PI, vis: MONDAY,
 	moves: [mv(N29 + 0.1, N29 + 1.8, seat(LEO_SEAT))],
-	turns: [tn(N29 + 1.85, PI), tn(Z03, PI + 0.9)],
+	turns: [tn(N29 + 1.85, 0), tn(Z03, -0.9)],
 	keys: [k(0, 'idle'), k(N29 + 1.9, SIT({head: [d(-6), 0, 0]}), 'pop'), k(Z03, SIT({head: [d(-4), d(-40), 0]})), k(N32, SIT({head: [d(-2), d(-50), 0]}))],
 	faces: [f(0, 'neutral'), f(N30, 'neutral'), f(Z03, 'worried'), f(N32, 'curl'), f(N32 + 0.9, 'sg1')],
 	ground: true,
@@ -160,7 +160,7 @@ reg('class', 'leoMon', {
 reg('class', 'zaraMon', {
 	...ZARA, start: [seat(ZARA_SEAT)[0] + 2.5, 0, seat(ZARA_SEAT)[2] + 2], yaw0: PI, vis: [[N30 - 0.05, END + 1]], talk: ['z03'],
 	moves: [mv(N30, N30 + 1.6, seat(ZARA_SEAT))],
-	turns: [tn(N30 + 1.65, PI), tn(T_SHOES, PI - 0.9)],
+	turns: [tn(N30 + 1.65, 0), tn(T_SHOES, 0.9)],
 	keys: [k(0, 'idle'), k(N30 + 1.7, SIT({head: [d(-10), 0, 0]}), 'pop'), k(T_SHOES, SIT({head: [d(-40), d(10), 0]})), k(N31, SIT({rh: [0.3, 0.45, -0.7], hw: [0, 1, 0], head: [d(-30), 0, 0]})), k(Z03, SIT({rh: [-0.2, 0.55, -0.6], hw: [0, 1, 0], head: [d(-6), d(30), 0]}))],
 	faces: [f(0, 'teary'), f(T_SHOES, 'sus'), f(Z03, 'worried')],
 	rHand: (t) => (t > N31 ? <PhoneProp lit /> : null),
@@ -489,7 +489,7 @@ S(N07 - 0.05, onTwo('hall', 'leoPh', 'leoPh', N07, {yaw: 0.5, dist: 4.4, pitch: 
 S(N08 - 0.05, ring(() => [TBL[0], 1.0, TBL[2]], N08 - 0.05, T01 - N08, {yaw0: PI, dist: 4.4, pitch: 18, fov: 54, turns: 1}), 'library', SLU);
 S(T01 - 0.05, onA('library', 'tobiL', T01, {off: 0.3, dist: 3.4, pitch: 8, up: -0.4, fov: 50, push: -0.1}), 'library', SLU);
 // Scene 8: Zara hides cameras in the hall (follow her); Leo sick at home
-S(N09 - 0.05, run('hall', 'zaraHide', {yaw: PI - 0.8, dist: 4.6, pitch: 10, fov: 54, up: -0.4}), 'hall', SHL);
+S(N09 - 0.05, drone([st(N09 - 0.05, [6, 1.2, -0.4], 0.3, 10, 6.0, {fov: 56}), st(N09 + 1.4, [4, 1.1, -2.4], 0.2, 12, 5.0, {fov: 54}), st(N09 + 3.3, [-1, 1.1, -2.4], -0.2, 12, 5.0, {fov: 54})]), 'hall', SHL);
 S(T_SICK - 0.05, drone([st(T_SICK - 0.05, [SOFA_P[0], 0.9, SOFA_P[2]], PI + 0.5, 14, 4.2, {fov: 54, creep: 0.4})]), 'parlour', SHM);
 // Scene 9: Tobi's room, watching the footage
 S(N10 - 0.05, drone([st(N10 - 0.05, [DESK[0] - 0.5, 1.1, DESK[2]], PI / 2 + 0.6, 16, 4.4, {fov: 54}), st(T_WHO, [LAPTOP[0], 0.95, LAPTOP[2]], 0.5, 18, 2.6, {fov: 48})]), 'tobiroom', STR);
@@ -507,7 +507,7 @@ S(Z02 - 0.05, drone([st(Z02 - 0.05, hd('hall', 'zaraCry', Z02, -0.3), 0.3, 6, 3.
 S(N15 - 0.05, drone([st(N15 - 0.05, [BAG[0] + 0.5, 0.8, BAG[2] + 0.3], PI - 0.5, 18, 5.0, {fov: 56}), st(N16, [BAG[0] + 0.3, 0.5, BAG[2] + 0.3], PI + 0.4, 30, 4.0, {fov: 54})]), 'tobiroom', STR);
 // Scene 17-19: morning: muddy hands; the empty bed, the torn blanket; Leo calm: 360 round him
 S(N17 - 0.05, drone([st(N17 - 0.05, [BAG[0], 0.6, BAG[2]], PI / 2 + 0.4, 26, 3.8, {fov: 54}), st(N18 - 0.2, [BAG[0], 1.0, BAG[2]], PI / 2 - 0.4, 14, 4.0, {fov: 54}), st(N18 + 0.6, [TOBI_BED[0], 0.7, TOBI_BED[2] + 0.4], 0.7, 22, 3.6, {fov: 54})]), 'tobiroom', STR);
-S(N19 - 0.05, ring((t) => hd('tobiroom', 'leoM', t, -0.5), N19 - 0.05, N20 - N19, {yaw0: 0.8, dist: 3.6, pitch: 8, fov: 52}), 'tobiroom', STR);
+S(N19 - 0.05, ring((t) => hd('tobiroom', 'leoM', t, -0.5), N19 - 0.05, N20 - N19, {yaw0: 0.8, dist: 2.7, pitch: 10, fov: 56}), 'tobiroom', STR);
 // Scene 20-21: the red light on the bookshelf; Leo opens the file
 S(N20 - 0.05, drone([st(N20 - 0.05, hd('tobiroom', 'leoM', N20, -0.4), 1.6, 6, 3.6, {fov: 52}), st(T_CAMERA20 - 0.2, SHELF_RED, PI / 2 - 0.4, 0, 2.6, {fov: 48})]), 'tobiroom', STR);
 S(N21 - 0.05, drone([st(N21 - 0.05, [LAPTOP[0], 1.0, LAPTOP[2]], 0.4, 18, 3.4, {fov: 52})]), 'tobiroom', STR);
@@ -515,7 +515,7 @@ S(N21 - 0.05, drone([st(N21 - 0.05, [LAPTOP[0], 1.0, LAPTOP[2]], 0.4, 18, 3.4, {
 S(N22 - 0.05, drone([st(N22 - 0.05, [0, 0.8, -0.2], 0.9, 30, 4.6, {fov: 58}), st(T_TOBIUP, [TOBI_NIGHT[0], 1.0, TOBI_NIGHT[2]], 0.9, 24, 4.6, {fov: 58})]), 'tobiroom', STR);
 S(N23 - 0.05, drone([st(N23 - 0.05, [(TOBI_AT[0] + BAG[0]) / 2, 0.8, BAG[2]], 0.9, 20, 4.6, {fov: 56}), st(T03, hd('tobiroom', 'tobiN', T03, -0.3), 0.9 - PI / 2, 6, 3.4, {fov: 50})]), 'tobiroom', STR);
 S(N24 - 0.05, drone([st(N24 - 0.05, [BAG[0] - 0.75, 0.35, BAG[2]], PI / 2 + 0.25, 62, 1.6, {fov: 46, creep: 0.2})]), 'tobiroom', STR);
-S(T_CHANGE, ring(() => [BAG[0], 1.6, BAG[2]], T_CHANGE, T_BLACK - T_CHANGE, {yaw0: 1.2, dist: 4.4, pitch: 4, fov: 58, turns: 0.6}), 'tobiroom', STR);
+S(T_CHANGE, ring(() => [BAG[0], 2.0, BAG[2]], T_CHANGE, T_BLACK - T_CHANGE, {yaw0: 0.4, dist: 2.9, pitch: 6, fov: 66, turns: 0.5}), 'tobiroom', STR);
 // Scene 27: black screen + scream (the Black overlay); Scene 28-30: Leo frozen at the laptop; his hands; deleted
 S(N26_, drone([st(N26_, hd('tobiroom', 'leoM', N26_, -0.4), PI - 0.4, 6, 3.6, {fov: 52}), st(N27 - 0.1, hd('tobiroom', 'leoM', N27, -0.6), PI + 0.6, 18, 3.2, {fov: 52})]), 'tobiroom', STR);
 S(N28 - 0.05, drone([st(N28 - 0.05, [LAPTOP[0], 0.95, LAPTOP[2]], 0.6, 16, 2.4, {fov: 48})]), 'tobiroom', STR);
@@ -523,8 +523,8 @@ S(N28 - 0.05, drone([st(N28 - 0.05, [LAPTOP[0], 0.95, LAPTOP[2]], 0.6, 16, 2.4, 
 S(N29 - 0.05, drone([st(N29 - 0.05, [0, 1.0, 1.5], PI, 22, 8.0, {fov: 56}), st(N29 + 2.0, DS(TOBI_SEAT), PI + 0.3, 24, 4.4, {fov: 54})]), 'class', SCL);
 S(N30 - 0.05, onTwo('class', 'leoMon', 'zaraMon', N30 + 1.8, {dist: 4.4, pitch: 14, fov: 54}), 'class', SCL);
 S(N31 - 0.05, drone([st(N31 - 0.05, [(DESK_POS[LEO_SEAT][0] + DESK_POS[ZARA_SEAT][0]) / 2, 0.55, DESK_POS[ZARA_SEAT][2] + 0.6], PI / 2 + 0.3, 16, 3.2, {fov: 52})]), 'class', SCL);
-S(Z03 - 0.05, onA('class', 'zaraMon', Z03, {off: 0.4, dist: 3.4, pitch: 16, up: -0.3, fov: 48, push: -0.1}), 'class', SCL);
-S(N32 - 0.05, onA('class', 'leoMon', N32, {off: 0.2, dist: 2.6, pitch: 16, up: -0.25, fov: 44, push: -0.15}), 'class', SCL);
+S(Z03 - 0.05, onA('class', 'zaraMon', Z03, {off: 0.35, dist: 2.6, pitch: 10, up: -0.3, fov: 48, push: -0.1}), 'class', SCL);
+S(N32 - 0.05, onA('class', 'leoMon', N32, {off: -0.35, dist: 2.4, pitch: 10, up: -0.25, fov: 44, push: -0.15}), 'class', SCL);
 void [LOOK_UP, PHONE, POINT_DOWN, SHOTS, MODEL];
 
 SHOTS.sort((a, b) => (a.at as number) - (b.at as number));
