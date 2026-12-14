@@ -794,7 +794,7 @@ S(N07 - 0.05, drone([st(N07 - 0.05, [0, 1.2, OZM + 0.4], 0.5, 6, 4.2, {fov: 52})
 // 4b. the corridor: Tobi, Zara, Leo: turn between the speakers
 S(T01 - 0.05, drone([st(T01 - 0.05, [-0.3, 0.9, 0.0], -0.9, 10, 6.2, {fov: 54}), st(Z01, [0.3, 0.9, 0.0], 0.9, 10, 6.2, {fov: 54}), st(LE('z01'), [0, 0.9, 0.0], 0.6, 12, 6.6, {fov: 54})]), 'hall', SHAL);
 // 5. homework: the left hand; Mom stares
-S(N08 - 0.05, drone([st(N08 - 0.05, [KTABLE[0] - 0.6, 0.9, KTABLE[2]], 0.9, 16, 5.0, {fov: 52}), st(M02, hd('kitchen', 'mom', M02, -0.5), yawTo(KMOM, KSEAT) + 0.5, 6, 4.0, {fov: 50}), st(L01, [KSEAT[0], 0.6, KSEAT[2]], PI - 0.6, 24, 5.0, {fov: 56}), st(N09 + 1.5, hd('kitchen', 'mom', N09 + 1.5, -0.5), yawTo([-0.6, 0, -0.9], KSEAT) + 0.25, 6, 3.4, {fov: 48})]), 'kitchen', SKIT);
+S(N08 - 0.05, drone([st(N08 - 0.05, [KTABLE[0] - 0.6, 0.9, KTABLE[2]], 0.9, 16, 5.0, {fov: 52}), st(M02, hd('kitchen', 'mom', M02, -0.5), yawTo(KMOM, KSEAT) + 0.5, 6, 4.0, {fov: 50}), st(L01, [KSEAT[0], 0.6, KSEAT[2]], PI - 0.6, 24, 5.0, {fov: 56}), st(N09 + 1.5, [KTABLE[0] - 0.6, 0.9, KTABLE[2]], 0.9, 16, 5.0, {fov: 52})]), 'kitchen', SKIT);
 // 6. knocking under the cloth; the window is shut
 S(N10 - 0.05, drone([st(N10 - 0.05, [-0.6, 1.0, -1.8], 0.5, 12, 4.8, {fov: 52}), st(KNOCK_SOFT[2], [MX, 1.3, MZ + 0.4], 0.2, 6, 3.8, {fov: 50}), st(T_WINDOWS, [-LR.w / 2 + 0.4, 1.4, -1.1], 1.25, 6, 3.8, {fov: 52}), st(LE('n11'), [-1.6, 1.0, -1.4], 1.0, 12, 4.4, {fov: 52})]), 'leoroom', SLEO);
 // 7-8. Brick pushed me into lockers... then Monday: sorry; the friends; Brick's dad; a scared kid
@@ -823,7 +823,7 @@ replay(FB[3], T_SUMMER + 0.6, drone([st(0, [0, 0.8, -0.8], -0.2, 10, 3.6, {fov: 
 S(FB_END, ring((t) => [MX, 1.2, MZ + 0.85 + Math.sin(t) * 0], FB_END, N35 - FB_END, {yaw0: 0.9, dist: 2.9, pitch: 8, fov: 56, turns: 0.5, dir: -1}), 'leoroom', SLEO);
 // 25-27. the door; Mom; "Hi, baby"; she talks to him; Not tonight, baby (flashback); Please
 S(N35 - 0.05, drone([st(N35 - 0.05, [1.6, 1.0, 0.6], -1.3, 12, 5.0, {fov: 60}), st(T_MOMTHERE, hd('leoroom', 'mom', T_MOMTHERE + 0.5, -0.5), -1.3, 12, 4.6, {fov: 60}), st(M03, hd('leoroom', 'mom', M03, -0.5), -1.2, 12, 4.6, {fov: 60}), st(N36, [MX, 1.1, MZ + 1.0], 0.4, 12, 4.4, {fov: 58}), st(M04 + 1.2, [MX, 1.1, MZ + 1.0], 0.4, 10, 4.4, {fov: 56})]), 'leoroom', SLEO);
-replay(N37 - 0.05, M01 - 0.1, drone([st(0, [MX, 1.1, MZ + 1.0], 0.3, 20, 3.6, {fov: 60})]), 'leoroom', SLEO);
+replay(N37 - 0.05, M01 - 0.1, drone([st(0, [MX - 0.8, 1.0, MZ + 1.1], -0.3, 10, 5.6, {fov: 56})]), 'leoroom', SLEO);
 S(T_SHED - 0.05, drone([st(T_SHED - 0.05, [MX, 1.1, MZ + 1.0], 0.4, 10, 4.4, {fov: 58}), st(M05, [MX, 1.1, MZ + 1.0], 0.5, 10, 4.4, {fov: 56})]), 'leoroom', SLEO);
 // 28. he covers the mirror; "I like it out here" (the smile)
 S(N38 - 0.05, drone([st(N38 - 0.05, hd('leoroom', 'leo', N38, -0.5), 0.9, 6, 4.0, {fov: 50}), st(T_PICKED, [MX + 0.2, 0.9, MZ + 1.1], 0.5, 10, 4.2, {fov: 52}), st(T_COVERED, [MX, 1.2, MZ + 0.8], 0.3, 6, 4.2, {fov: 52}), st(L03 - 0.2, hd('leoroom', 'leo', L03, -0.45), 0.25, 4, 3.4, {fov: 48})]), 'leoroom', SLEO);
