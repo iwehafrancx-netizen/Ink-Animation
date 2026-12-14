@@ -23,6 +23,7 @@ interface Spec {
 const M = (id: string) => staticFile(`scarecrow/models/${id}.glb`);
 const P = (id: string) => staticFile(`scarecrow/ph/${id}/${id}.gltf`);
 const Q = (id: string) => staticFile(`bell/ph/${id}/${id}.gltf`);
+const MM = (id: string) => staticFile(`mirror/m/${id}.glb`);
 export const SPEC: Record<string, Spec> = {
 	// farm buildings (Quaternius)
 	fb_Barn: {l: 12},
@@ -219,6 +220,27 @@ export const SPEC: Record<string, Spec> = {
 	bl_bench: {l: 1.6, url: Q('painted_wooden_bench')},
 	bl_trunk: {h: 3.0, url: Q('dead_tree_trunk')},
 	bl_facade: {h: 12, url: Q('modular_urban_apartments_facade')},
+	// ---- The Covered Mirror (CC0: Drummyfish family houses, rgsdev low poly vehicles)
+	mh_house1: {h: 5.98, url: MM('house1')},
+	mh_house2: {h: 6.81, url: MM('house2')},
+	mh_house3: {h: 5.5, url: MM('house3')},
+	mh_house4: {h: 5.71, url: MM('house4')},
+	mh_house5: {h: 5.36, url: MM('house5')},
+	mh_house6: {h: 5.06, url: MM('house6')},
+	mh_ambulance: {l: 6.0, url: MM('ambulance')},
+	mh_sedan: {l: 4.5, url: MM('sedan')},
+	mh_hatchback: {l: 4.1, url: MM('hatchback')},
+	mh_van: {l: 5.2, url: MM('van')},
+	mh_frame: {h: 2.2, url: MM('mirror_frame')},
+	cross_pein_hammer: {h: 0.3, url: Q('cross_pein_hammer')},
+	fancy_picture_frame_01: {l: 0.6, url: Q('fancy_picture_frame_01')},
+	standing_picture_frame_02: {h: 0.27, url: Q('standing_picture_frame_02')},
+	GothicCabinet_01: {h: 2.0, url: Q('GothicCabinet_01')},
+	painted_wooden_cabinet: {h: 1.0, url: Q('painted_wooden_cabinet')},
+	modern_ceiling_lamp_01: {h: 0.5, url: Q('modern_ceiling_lamp_01')},
+	side_table_01: {h: 0.6, url: Q('side_table_01')},
+	WoodenChair_01: {h: 1.05, url: Q('WoodenChair_01')},
+	hanging_picture_frame_03: {h: 0.5, url: Q('hanging_picture_frame_03')},
 	// a real 3D T-shirt (Sketchfab CC-BY 'Shirt' by storyboardwithlee): Grandad's Ronaldo 7 shirt, washing
 	shirt: {h: 1},
 };

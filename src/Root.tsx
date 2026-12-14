@@ -41,6 +41,7 @@ import {CenatShort, CENAT_FPS, CENAT_FRAMES} from './episodes/cenat/Cenat';
 import {SnowShort, SNOW_FPS, SNOW_FRAMES} from './episodes/snow/Snow';
 import {BellShort, BELL_FPS, BELL_FRAMES} from './episodes/bell/Bell';
 import {PropTest} from './episodes/cheese/PropTest';
+import {MirrorShort, MIRROR_FPS, MIRROR_FRAMES} from './episodes/mirror/Mirror';
 import {TestReal} from './episodes/bell2/TestReal';
 import {Bell2Short, BELL2_FPS, BELL2_FRAMES} from './episodes/bell2/Bell2';
 import {Days7, D7_FPS, D7_FRAMES} from './episodes/days7/Days7';
@@ -92,6 +93,7 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="PartyShort" component={PartyShort} durationInFrames={PARTY_FRAMES} fps={PARTY_FPS} width={1080} height={1920} />
 			<Composition id="SantaShort" component={SantaShort} durationInFrames={SANTA_FRAMES} fps={SANTA_FPS} width={1080} height={1920} />
 			<Composition id="Race" component={RaceShort} durationInFrames={RACE_FRAMES} fps={RACE_FPS} width={1080} height={1920} />
+			<Composition id="Mirror" component={MirrorShort} durationInFrames={MIRROR_FRAMES} fps={MIRROR_FPS} width={1080} height={1920} />
 			<Composition id="Cheese" component={CheeseShort} durationInFrames={CHEESE_FRAMES} fps={CHEESE_FPS} width={1080} height={1920} />
 			<Composition id="Cenat" component={CenatShort} durationInFrames={CENAT_FRAMES} fps={CENAT_FPS} width={1080} height={1920} />
 			<Composition id="Snow" component={SnowShort} durationInFrames={SNOW_FRAMES} fps={SNOW_FPS} width={1080} height={1920} />
