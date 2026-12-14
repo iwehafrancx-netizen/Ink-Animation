@@ -1,0 +1,527 @@
+{
+ "title": "The Covered Mirror",
+ "voice": "am_adam+am_puck",
+ "speed": 0.92,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this town, every mirror gets covered at night.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n02",
+   "text": "Because if your reflection moves before you do, it isn't your reflection anymore.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n03",
+   "text": "Nobody knows who started the rule. Everyone just does it. My mom covers mine every night and says the same thing.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "m01",
+   "text": "Not tonight, baby. Goodnight.",
+   "voice": "af_heart",
+   "speed": 0.9,
+   "pause": 0.35,
+   "speaker": "M"
+  },
+  {
+   "id": "n04",
+   "text": "But lately, people have been coming back wrong. Little things.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n05",
+   "text": "A boy in my class started parting his hair on the other side.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n06",
+   "text": "A girl who loved chocolate suddenly couldn't stand the smell of it.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n07",
+   "text": "People say their reflections climbed out in the night and took their place, and the real ones are stuck behind the glass.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "t01",
+   "text": "That's crazy. But I'm still covering my mirror. Twice.",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.35,
+   "speaker": "T"
+  },
+  {
+   "id": "z01",
+   "text": "If it's real, we can figure out who's been swapped. We just have to look for what's different.",
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pause": 0.35,
+   "speaker": "Z"
+  },
+  {
+   "id": "n08",
+   "text": "At home, Mom was watching me do my homework.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "m02",
+   "text": "Since when do you write with your left hand?",
+   "voice": "af_heart",
+   "speed": 0.9,
+   "pause": 0.35,
+   "speaker": "M"
+  },
+  {
+   "id": "l01",
+   "text": "I've always written with this hand, Mom.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "L"
+  },
+  {
+   "id": "n09",
+   "text": "She didn't say anything. She just looked at me for a long time.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n10",
+   "text": "Some nights, I hear knocking from my mirror. Soft. Like knuckles on glass.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n11",
+   "text": "Mom says it's the wind. Our windows are always shut, but I believed her.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n12",
+   "text": "Our first suspect was Brick. For three years, he pushed me into lockers.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n13",
+   "text": "Then one Monday, he just stopped. He even said sorry.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "t02",
+   "text": "Brick saying sorry? That's not Brick. That's a reflection.",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.35,
+   "speaker": "T"
+  },
+  {
+   "id": "b01",
+   "text": "My dad said if I get in trouble one more time, I'm going to military school. Okay? Leave me alone.",
+   "voice": "am_onyx",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "B"
+  },
+  {
+   "id": "n14",
+   "text": "So it wasn't Brick. Just a scared kid.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n15",
+   "text": "Next was the Mayor. Zara saw him smashing every mirror in his house.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n16",
+   "text": "But when we asked around, we found out why. His wife was taken years ago. He just can't stand to look at mirrors anymore.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n17",
+   "text": "Then I noticed Zara was writing with her other hand. For a whole week, I was sure it was her.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "z02",
+   "text": "I fell off my bike, Leo. You were standing right there.",
+   "voice": "af_nova",
+   "speed": 0.95,
+   "pause": 0.35,
+   "speaker": "Z"
+  },
+  {
+   "id": "n18",
+   "text": "I didn't remember that. But I laughed it off.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n19",
+   "text": "Every answer made things more confusing. Walking home that day, an ambulance went by.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "t03",
+   "text": "Did you know they write ambulance backward on the front? So drivers can read it in their mirrors.",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.35,
+   "speaker": "T"
+  },
+  {
+   "id": "l02",
+   "text": "What are you talking about? It looks normal to me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "L"
+  },
+  {
+   "id": "t04",
+   "text": "Very funny.",
+   "voice": "am_echo",
+   "speed": 0.95,
+   "pause": 0.35,
+   "speaker": "T"
+  },
+  {
+   "id": "n20",
+   "text": "I wasn't joking.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n21",
+   "text": "That night, I looked through old family photos, trying to remember Zara falling off her bike.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n22",
+   "text": "I didn't find that. But I found something else.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n23",
+   "text": "In every photo from before I was ten, I wore my watch on my left wrist.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n24",
+   "text": "I looked down. My watch was on my right.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n25",
+   "text": "And some photos were turned face-down.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n26",
+   "text": "When I flipped them over, every one was from the summer I turned ten. The summer I had that bad fever and don't remember anything.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n27",
+   "text": "That night, the knocking came again. Louder than ever. Like someone begging.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n28",
+   "text": "I had to know. So I pulled the cover off.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n29",
+   "text": "My reflection was there. But it wasn't copying me. I was standing still. It was crying.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n30",
+   "text": "It breathed on the glass and wrote something with its finger. It was backward. But I could read it easily. I always could.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n31",
+   "text": "Give it back.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n32",
+   "text": "And then everything made sense. The left hand. The watch. The ambulance. The summer I can't remember.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n33",
+   "text": "I'm not Leo. I'm the reflection. I climbed out when I was ten.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n34",
+   "text": "The real Leo has been behind the glass ever since, knocking. Every night.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n35",
+   "text": "Then I heard the door. Mom was standing there, looking at the mirror. She didn't scream. She didn't even look surprised.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "m03",
+   "text": "Hi, baby.",
+   "voice": "af_heart",
+   "speed": 0.9,
+   "pause": 0.35,
+   "speaker": "M"
+  },
+  {
+   "id": "n36",
+   "text": "She wasn't talking to me. She was talking to him.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "m04",
+   "text": "I've known for five years. I talk to him every night, after you fall asleep. I tell him I'm going to get him out.",
+   "voice": "af_heart",
+   "speed": 0.9,
+   "pause": 0.35,
+   "speaker": "M"
+  },
+  {
+   "id": "n37",
+   "text": "Not tonight, baby. She'd been saying it to him all along.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "m05",
+   "text": "Please. Let him come home.",
+   "voice": "af_heart",
+   "speed": 0.9,
+   "pause": 0.35,
+   "speaker": "M"
+  },
+  {
+   "id": "n38",
+   "text": "I looked at her for a long time. Then I picked up the cloth and covered the mirror.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "l03",
+   "text": "I like it out here.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "L"
+  },
+  {
+   "id": "n39",
+   "text": "At 3 a.m., I woke up. Mom was in my room. She'd pulled the cover off again.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n40",
+   "text": "She pushed her hands into the glass, and it moved like water. She grabbed his hands and pulled.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "m06",
+   "text": "Come on, baby. Come home.",
+   "voice": "af_heart",
+   "speed": 0.9,
+   "pause": 0.35,
+   "speaker": "M"
+  },
+  {
+   "id": "n41",
+   "text": "I jumped up and grabbed her. I don't know why. Maybe because if he came out, I'd have to go back in.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n42",
+   "text": "Then the mirror pulled back. Hard.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n43",
+   "text": "And Mom fell in.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n44",
+   "text": "On the other side, she held him so tight. Five years she'd waited to hug her real son. She finally got to. Just not out here.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n45",
+   "text": "I pressed my hands on the glass. She looked at me one last time. Not angry. Just sad.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n46",
+   "text": "Then they started to fade. Slowly. Until there was nothing left but an empty room.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n47",
+   "text": "The house is quiet now. Nobody covers my mirror at night. Nobody asks why I write with my left hand.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n48",
+   "text": "And the knocking stopped. Forever.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  },
+  {
+   "id": "n49",
+   "text": "Because when I look in the mirror now, there's nobody in it at all. Not even me.",
+   "voice": "am_adam+am_puck",
+   "speed": 0.92,
+   "pause": 0.35,
+   "speaker": "N"
+  }
+ ]
+}
