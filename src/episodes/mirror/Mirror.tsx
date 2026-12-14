@@ -739,7 +739,7 @@ reg('living', 'leo', {
 	rHand: (t) => (
 		<>
 			<Watch />
-			{((t >= N21 + 1.2 && t < N22) || (t >= N23 && t < N24) || (t >= T_FLIP + 0.5 && t < T_SUMMER + 2)) && <Photo p={[0, -0.9, -0.9]} r={[-PI / 2 + 0.4, PI, 0]} kind={t < N22 ? 'family' : t < N24 ? 'watch' : 'summer'} s={3.0} />}
+			{false && <Photo p={[0, -0.9, -0.9]} r={[-PI / 2 + 0.4, PI, 0]} kind={t < N22 ? 'family' : t < N24 ? 'watch' : 'summer'} s={3.0} />}
 		</>
 	),
 	ground: true,
@@ -794,7 +794,7 @@ S(N07 - 0.05, drone([st(N07 - 0.05, [0, 1.2, OZM + 0.4], 0.5, 6, 4.2, {fov: 52})
 // 4b. the corridor: Tobi, Zara, Leo: turn between the speakers
 S(T01 - 0.05, drone([st(T01 - 0.05, [-0.3, 0.9, 0.0], -0.9, 10, 6.2, {fov: 54}), st(Z01, [0.3, 0.9, 0.0], 0.9, 10, 6.2, {fov: 54}), st(LE('z01'), [0, 0.9, 0.0], 0.6, 12, 6.6, {fov: 54})]), 'hall', SHAL);
 // 5. homework: the left hand; Mom stares
-S(N08 - 0.05, drone([st(N08 - 0.05, [KTABLE[0] - 0.6, 0.9, KTABLE[2]], 0.9, 16, 5.0, {fov: 52}), st(M02, hd('kitchen', 'mom', M02, -0.5), yawTo(KMOM, KSEAT) + 0.5, 6, 4.0, {fov: 50}), st(L01, [KSEAT[0], 0.8, KSEAT[2]], -0.6, 20, 4.6, {fov: 56}), st(N09 + 1.5, hd('kitchen', 'mom', N09 + 1.5, -0.5), yawTo([-0.6, 0, -0.9], KSEAT) + 0.25, 6, 3.4, {fov: 48})]), 'kitchen', SKIT);
+S(N08 - 0.05, drone([st(N08 - 0.05, [KTABLE[0] - 0.6, 0.9, KTABLE[2]], 0.9, 16, 5.0, {fov: 52}), st(M02, hd('kitchen', 'mom', M02, -0.5), yawTo(KMOM, KSEAT) + 0.5, 6, 4.0, {fov: 50}), st(L01, [KSEAT[0], 0.45, KSEAT[2]], -0.6, 26, 5.4, {fov: 56}), st(N09 + 1.5, hd('kitchen', 'mom', N09 + 1.5, -0.5), yawTo([-0.6, 0, -0.9], KSEAT) + 0.25, 6, 3.4, {fov: 48})]), 'kitchen', SKIT);
 // 6. knocking under the cloth; the window is shut
 S(N10 - 0.05, drone([st(N10 - 0.05, [-0.6, 1.0, -1.8], 0.5, 12, 4.8, {fov: 52}), st(KNOCK_SOFT[2], [MX, 1.3, MZ + 0.4], 0.2, 6, 3.8, {fov: 50}), st(T_WINDOWS, [-LR.w / 2 + 0.4, 1.4, -1.1], 1.25, 6, 3.8, {fov: 52}), st(LE('n11'), [-1.6, 1.0, -1.4], 1.0, 12, 4.4, {fov: 52})]), 'leoroom', SLEO);
 // 7-8. Brick pushed me into lockers... then Monday: sorry; the friends; Brick's dad; a scared kid
@@ -804,9 +804,9 @@ S(N13 - 0.05, drone([st(N13 - 0.05, [2.0, 1.0, LZ + 0.9], 0.95, 10, 6.0, {fov: 5
 S(N15 - 0.05, drone([st(N15 - 0.05, [-1.6, 1.0, -MY.d / 2 + 1.5], 0.7, 14, 6.0, {fov: 56}), st(SMASH_T[1], [0, 1.0, -MY.d / 2 + 1.5], 0.6, 14, 6.0, {fov: 56}), st(SMASH_T[2] + 0.3, [1.6, 1.0, -MY.d / 2 + 1.5], 0.4, 14, 6.0, {fov: 56})]), 'mayor', SMAY);
 S(N16 - 0.05, drone([st(N16 - 0.05, [0.4, 0.9, 1.9], -2.3, 16, 5.6, {fov: 56}), st(T_WIFE, [MAYOR_SIT[0] - 0.4, 0.8, MAYOR_SIT[2]], -2.5, 16, 4.6, {fov: 54}), st(T_STAND, [MAYOR_SIT[0] - 0.4, 0.8, MAYOR_SIT[2]], -2.2, 16, 4.6, {fov: 54})]), 'mayor', SMAY);
 // 12. Zara writes with her other hand; her arm in a cast; Leo laughs it off
-S(N17 - 0.05, drone([st(N17 - 0.05, [(SEAT(LEO_DESK)[0] + SEAT(ZARA_DESK)[0]) / 2, 0.8, SEAT(LEO_DESK)[2]], PI - 0.1, 30, 3.0, {fov: 64}), st(Z02, [SEAT(ZARA_DESK)[0] - 0.3, 0.8, SEAT(ZARA_DESK)[2]], PI - 0.4, 28, 3.0, {fov: 64}), st(N18, [SEAT(LEO_DESK)[0] + 0.3, 0.8, SEAT(LEO_DESK)[2]], PI + 0.4, 28, 3.0, {fov: 64})]), 'class', SCLS);
+S(N17 - 0.05, drone([st(N17 - 0.05, [(SEAT(LEO_DESK)[0] + SEAT(ZARA_DESK)[0]) / 2, 0.8, SEAT(LEO_DESK)[2]], PI - 1.2, 36, 4.4, {fov: 60}), st(Z02, [SEAT(ZARA_DESK)[0] - 0.3, 0.8, SEAT(ZARA_DESK)[2]], PI - 1.1, 34, 4.2, {fov: 60}), st(N18, [SEAT(LEO_DESK)[0] + 0.3, 0.8, SEAT(LEO_DESK)[2]], PI - 1.3, 34, 4.2, {fov: 60})]), 'class', SCLS);
 // 14. walking home: the ambulance; its front; "looks normal to me"
-S(N19 - 0.05, drone([st(N19 - 0.05, [-4.5, 1.0, SW], 0.9, 10, 7.0, {fov: 54}), st(T_WALK + 1.6, [2.0, 1.0, SW - 1.0], 0.6, 8, 7.5, {fov: 54}), st(T03, [4.0, 1.2, ROAD_HALF / 2 + 1.5], -1.1, 14, 9.5, {fov: 54}), st(T_FRONT + 0.6, [5.5, 1.2, ROAD_HALF / 2 + 1.2], -1.2, 12, 8.5, {fov: 52}), st(L02, [0.6, 0.9, SW + 0.4], 1.9, 16, 6.0, {fov: 54}), st(T04, hd('street', 'tobi', T04, -0.6), 1.6, 16, 6.0, {fov: 54}), st(N20, hd('street', 'leo', N20, -0.6), 1.7, 16, 6.0, {fov: 54})]), 'street', SSTR);
+S(N19 - 0.05, drone([st(N19 - 0.05, [-4.5, 1.0, SW], 0.9, 10, 7.0, {fov: 54}), st(T_WALK + 1.6, [2.0, 1.0, SW - 1.0], 0.6, 8, 7.5, {fov: 54}), st(T03, [4.0, 1.2, ROAD_HALF / 2 + 1.5], -1.1, 14, 9.5, {fov: 54}), st(T_FRONT + 0.6, [5.5, 1.2, ROAD_HALF / 2 + 1.2], -1.2, 12, 8.5, {fov: 52}), st(L02, [0.6, 0.9, SW + 0.4], 1.9, 16, 6.0, {fov: 54}), st(T04, hd('street', 'tobi', T04, -0.6), -1.6, 16, 6.0, {fov: 54}), st(N20, hd('street', 'leo', N20, -0.6), -1.7, 16, 6.0, {fov: 54})]), 'street', SSTR);
 // 15-17. the photos; the watch on the left; now on the right; face-down photos: the summer he turned ten
 S(N21 - 0.05, drone([st(N21 - 0.05, [0, 0.8, -0.4], 0.35, 16, 4.6, {fov: 52}), st(N23, [0, 0.9, -1.0], 0.15, 8, 3.8, {fov: 50}), st(N24, hd('living', 'leo', N24, -0.4), -0.35, 8, 3.4, {fov: 50}), st(N25, [LV_TABLE[0], 0.5, LV_TABLE[2] - 0.2], 0.3, 30, 3.2, {fov: 50}), st(T_SUMMER, [0, 0.8, -0.8], -0.2, 10, 4.0, {fov: 52})]), 'living', SLIV);
 // 18. the knocking, louder; 19. he pulls the cover off; 20. the reflection doesn't copy him: it cries
@@ -815,14 +815,14 @@ S(N27 - 0.05, drone([st(N27 - 0.05, [-0.8, 1.0, -1.7], 0.55, 10, 5.0, {fov: 52})
 S(N30 - 0.05, drone([st(N30 - 0.05, [MX, 1.35, MZ + 0.4], -0.85, 8, 4.4, {fov: 50}), st(T_WROTE + 0.6, [MX, 1.5, MZ + 0.2], -0.8, 8, 4.2, {fov: 48}), st(N31, [MX, 1.55, MZ + 0.2], -0.7, 8, 4.2, {fov: 48})]), 'leoroom', SLEO);
 // 23. everything made sense: flashbacks (left hand / watch / ambulance / summer)
 S(N32 - 0.05, drone([st(N32 - 0.05, [MX, 1.3, MZ + 0.6], 0.85, 8, 4.4, {fov: 50}), st(FB[0], [MX, 1.3, MZ + 0.6], 0.8, 8, 4.4, {fov: 50})]), 'leoroom', SLEO);
-replay(FB[0], WT('l01', 'this'), drone([st(0, [KSEAT[0], 0.8, KSEAT[2]], -0.6, 20, 4.6, {fov: 56})]), 'kitchen', SKIT);
+replay(FB[0], WT('l01', 'this'), drone([st(0, [KSEAT[0], 0.45, KSEAT[2]], -0.6, 26, 5.4, {fov: 56})]), 'kitchen', SKIT);
 replay(FB[1], T_RIGHT, drone([st(0, hd('living', 'leo', T_RIGHT, -0.4), -0.35, 8, 3.2, {fov: 50})]), 'living', SLIV);
 replay(FB[2], T_FRONT + 0.8, drone([st(0, [6.5, 1.2, ROAD_HALF / 2 + 0.6], -1.35, 6, 6.6, {fov: 50})]), 'street', SSTR);
 replay(FB[3], T_SUMMER + 0.6, drone([st(0, [0, 0.8, -0.8], -0.2, 10, 3.6, {fov: 50})]), 'living', SLIV);
 // 24. I'm the reflection: a slow 360 round Leo, the real Leo crying behind the glass, knocking
 S(FB_END, ring((t) => [MX, 1.2, MZ + 0.85 + Math.sin(t) * 0], FB_END, N35 - FB_END, {yaw0: 0.9, dist: 2.9, pitch: 8, fov: 56, turns: 0.5, dir: -1}), 'leoroom', SLEO);
 // 25-27. the door; Mom; "Hi, baby"; she talks to him; Not tonight, baby (flashback); Please
-S(N35 - 0.05, drone([st(N35 - 0.05, [1.6, 1.1, -0.3], -0.6, 8, 4.8, {fov: 54}), st(T_MOMTHERE, [2.6, 1.1, 0.4], -1.0, 6, 4.4, {fov: 52}), st(M03, [1.9, 1.2, -0.8], -0.55, 6, 4.6, {fov: 52}), st(N36, [MX + 0.4, 1.2, MZ + 1.2], 0.35, 6, 4.4, {fov: 52}), st(M04 + 1.2, [MX - 0.3, 1.3, MZ + 0.6], 0.4, 4, 4.0, {fov: 50})]), 'leoroom', SLEO);
+S(N35 - 0.05, drone([st(N35 - 0.05, [1.0, 1.0, 0.2], -1.3, 12, 5.5, {fov: 60}), st(T_MOMTHERE, [1.4, 1.0, 0.6], -1.2, 12, 5.0, {fov: 58}), st(M03, [1.9, 1.2, -0.8], -0.55, 6, 4.6, {fov: 52}), st(N36, [MX + 0.4, 1.2, MZ + 1.2], 0.35, 6, 4.4, {fov: 52}), st(M04 + 1.2, [MX - 0.3, 1.3, MZ + 0.6], 0.4, 4, 4.0, {fov: 50})]), 'leoroom', SLEO);
 replay(N37 - 0.05, M01 - 0.1, drone([st(0, [MX - 0.4, 1.2, MZ + 0.7], 0.35, 6, 4.2, {fov: 50})]), 'leoroom', SLEO);
 S(T_SHED - 0.05, drone([st(T_SHED - 0.05, [MX - 0.3, 1.3, MZ + 0.6], 0.45, 4, 4.0, {fov: 50}), st(M05, [MX - 0.1, 1.1, MZ + 1.0], 0.55, 6, 4.4, {fov: 52})]), 'leoroom', SLEO);
 // 28. he covers the mirror; "I like it out here" (the smile)
