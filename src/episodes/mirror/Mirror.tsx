@@ -247,10 +247,10 @@ const OpenScene: React.FC<{t: number}> = ({t}) => {
 	return (
 		<>
 			<Lit bg="#020308" />
-			<ambientLight intensity={s4 ? 0.22 : 0.05 + 0.1 * lamp} color={s4 ? '#4a5aa8' : '#8090c0'} />
-			<hemisphereLight args={['#6070a8', '#201810', s4 ? 0.35 : 0.08 + 0.3 * lamp]} />
+			<ambientLight intensity={s4 ? 0.6 : 0.05 + 0.1 * lamp} color={s4 ? '#4a5aa8' : '#8090c0'} />
+			<hemisphereLight args={['#6070a8', '#201810', s4 ? 0.9 : 0.08 + 0.3 * lamp]} />
 			{lamp > 0.01 && <pointLight position={[0, OPEN.h - 0.6, 0.0]} color="#ffd9a8" intensity={7 * lamp} distance={9} decay={1.4} />}
-			{s4 && <pointLight position={[0.0, 1.6, OZM - 1.0]} color="#7a9aff" intensity={4 * (0.4 + rip)} distance={6} decay={1.5} />}
+			{s4 && <pointLight position={[0.0, 1.6, OZM - 1.0]} color="#7a9aff" intensity={9 * (0.5 + rip)} distance={8} decay={1.5} />}
 			<mesh position={[0, OPEN.h - 0.32, 0.2]} material={glow(lamp > 0.3 ? [1.8, 1.5, 1.1] : [0.08, 0.07, 0.06])}>
 				<sphereGeometry args={[0.12, 12, 10]} />
 			</mesh>
@@ -260,6 +260,7 @@ const OpenScene: React.FC<{t: number}> = ({t}) => {
 			<MirrorWorld zm={OZM}>
 				<OpenHall inMirror />
 				{lamp > 0.01 && <pointLight position={[0, OPEN.h - 0.6, 0.0]} color="#ffd9a8" intensity={7 * lamp} distance={9} decay={1.4} />}
+				{s4 && <pointLight position={[1.0, 1.8, 1.0]} color="#7a8ad8" intensity={5} distance={8} decay={1.4} />}
 				<pointLight position={[0, 1.6, 0.5]} color="#8090c0" intensity={s4 ? 2.5 : 0.8 + 2 * lamp} distance={7} decay={1.4} />
 				<Cast pl="open" t={t} hide={['stranger', 'climber']} />
 				<Cast pl="oref" t={t} />
@@ -607,7 +608,7 @@ const LZ = -HL.d / 2 + 0.75; // in front of the back lockers
 reg('hall', 'leo', {
 	...LEO, start: [0, 0, 0.5], yaw0: PI, vis: [...HTALK, ...HB],
 	posFn: (t) => (t >= N12 - 0.1 && t < N13 ? (t < T_PUSHED + 0.1 ? [2.0, 0, LZ + 0.5] : [2.0, 0, LZ + 0.5 - 0.25 * ramp(t, T_PUSHED + 0.1, T_PUSHED + 0.3)]) : t >= N13 && t < N15 ? [2.0, 0, LZ + 0.45] : undefined),
-	yawFn: (t) => (t >= N12 - 0.1 && t < N15 ? (t < T02 ? 0 : t < B01 ? -0.6 : t < N14 ? 0.5 : 0.9) : undefined),
+	yawFn: (t) => (t >= N12 - 0.1 && t < N15 ? (t < T02 ? 0.9 : t < B01 ? -0.6 : t < N14 ? 0.5 : 0.9) : undefined),
 	turns: [tn(T01 - 0.1, yawTo([0, 0, 0.5], [-0.9, 0, -0.4])), tn(Z01 - 0.1, yawTo([0, 0, 0.5], [0.9, 0, -0.4]))],
 	keys: [k(0, 'idle'), k(T_PUSHED + 0.1, P({torso: [d(-14), 0, 0], head: [d(10), 0, 0], la: [d(40), 0, d(-30)], ra: [d(40), 0, d(30)]}), 'pop'), k(N13, 'idle', 'pop')],
 	faces: [f(0, 'neutral'), f(T01, 'neutral'), f(Z01, 'think'), f(N12, 'worried'), f(T_PUSHED, 'terror'), f(N13, 'neutral'), f(T_SORRY, 'shock'), f(T02, 'sus'), f(N14, 'worried')],
@@ -630,10 +631,10 @@ reg('hall', 'zara', {
 	talk: ['z01'],
 });
 reg('hall', 'brick', {
-	avatar: 'red', fs: 'crowd', size: 1.12, start: [2.0, 0, LZ + 1.4], yaw0: PI, vis: HB,
+	avatar: 'red', fs: 'crowd', size: 1.12, start: [3.0, 0, LZ + 0.9], yaw0: -PI / 2, vis: HB,
 	posFn: (t) => {
-		if (t < N13) return [2.0, 0, LZ + 1.25 - 0.3 * ramp(t, T_PUSHED - 0.25, T_PUSHED + 0.05)];
-		if (t < T02 - 0.3) return [2.0, 0, LZ + 1.3];
+		if (t < N13) return [3.0 - 0.3 * ramp(t, T_PUSHED - 0.25, T_PUSHED + 0.05), 0, LZ + 0.9];
+		if (t < T02 - 0.3) return [2.9, 0, LZ + 0.9];
 		return undefined;
 	},
 	moves: [mv(T02 - 0.3, T02 + 1.6, [-2.5, 0, 1.0]), mv(B01 - 0.4, B01 + 0.5, [0.9, 0, 0.9]), mv(T_LEAVE + 0.2, N14 + 0.9, [-7.0, 0, -HL.d / 2 + 0.75])],
@@ -785,20 +786,20 @@ const MIRC: V3 = [MX, 1.3, MZ];
 S(0, drone([st(0, [OP[0], 1.15, OZM + 0.4], 0.62, 8, 4.4, {fov: 50}), st(SMILE_T[0], [OP[0] - 0.1, 1.3, OZM + 0.2], 0.42, 5, 3.8, {fov: 50}), st(SMILE_T[8], [OP[0] - 0.1, 1.35, OZM], 0.5, 4, 3.6, {fov: 50}), st(LE('n02'), [OP[0], 1.3, OZM + 0.3], 0.6, 6, 4.2, {fov: 50})]), 'open', SOPEN);
 // 2. the town at night: every mirror covered; then Mom covers Leo's (and says it to the mirror)
 S(N03 - 0.05, drone([st(N03 - 0.05, [-20, 2, 0], -0.4, 26, 26, {fov: 52}), st(T_MYMOM - 0.1, [4, 2, -6], -0.1, 18, 22, {fov: 52})]), 'street', SSTR);
-S(T_MYMOM - 0.05, drone([st(T_MYMOM - 0.05, [-0.6, 1.0, -1.9], 0.3, 12, 5.4, {fov: 56}), st(M01, [MX - 0.6, 1.1, MZ + 1.0], 0.15, 8, 5.0, {fov: 54}), st(T_GOODNIGHT, [-0.8, 1.0, -1.6], 0.3, 12, 5.4, {fov: 56})]), 'leoroom', SLEO);
+S(T_MYMOM - 0.05, drone([st(T_MYMOM - 0.05, [-0.7, 0.9, -1.8], -0.35, 14, 5.8, {fov: 58}), st(M01, [MX - 0.8, 1.0, MZ + 1.1], -0.3, 10, 5.6, {fov: 56}), st(T_GOODNIGHT, [-0.9, 0.9, -1.6], -0.4, 14, 5.8, {fov: 58})]), 'leoroom', SLEO);
 // 3. class: little things: the boy's hair (a mirror-image boy), the girl and the chocolate
 S(N04 - 0.05, drone([st(N04 - 0.05, [0, 1.0, -0.2], 0.0, 18, 8.5, {fov: 54}), st(N05 + 0.4, [SEAT(BOY)[0], 0.9, SEAT(BOY)[2]], 0.2, 12, 4.0, {fov: 50}), st(N06 + 0.3, [SEAT(GIRL)[0] + 0.4, 0.9, SEAT(GIRL)[2]], -0.25, 12, 4.0, {fov: 50})]), 'class', SCLS);
 // 4. a reflection climbs out; the real one is stuck behind the glass
 S(N07 - 0.05, drone([st(N07 - 0.05, [0, 1.2, OZM + 0.4], 0.5, 6, 4.2, {fov: 52}), st(T_REAL - 0.2, [0.4, 1.2, OZM + 0.6], 0.15, 5, 4.0, {fov: 52})]), 'open', SOPEN);
 // 4b. the corridor: Tobi, Zara, Leo: turn between the speakers
-S(T01 - 0.05, drone([st(T01 - 0.05, hd('hall', 'tobi', T01, -0.4), 0.0, 8, 4.4, {fov: 52}), st(Z01, hd('hall', 'zara', Z01, -0.4), -0.35, 8, 4.4, {fov: 52}), st(LE('z01'), [0, 1.0, 0.0], -0.1, 10, 4.8, {fov: 52})]), 'hall', SHAL);
+S(T01 - 0.05, drone([st(T01 - 0.05, [-0.3, 0.9, 0.0], -0.9, 10, 6.2, {fov: 54}), st(Z01, [0.3, 0.9, 0.0], 0.9, 10, 6.2, {fov: 54}), st(LE('z01'), [0, 0.9, 0.0], 0.6, 12, 6.6, {fov: 54})]), 'hall', SHAL);
 // 5. homework: the left hand; Mom stares
-S(N08 - 0.05, drone([st(N08 - 0.05, [KTABLE[0] - 0.6, 0.9, KTABLE[2]], 0.9, 16, 5.0, {fov: 52}), st(M02, hd('kitchen', 'mom', M02, -0.5), yawTo(KMOM, KSEAT) + 0.5, 6, 4.0, {fov: 50}), st(L01, [KSEAT[0], 0.9, KSEAT[2]], -0.6, 8, 3.6, {fov: 50}), st(N09 + 1.5, hd('kitchen', 'mom', N09 + 1.5, -0.5), yawTo([-0.6, 0, -0.9], KSEAT) + 0.25, 6, 3.4, {fov: 48})]), 'kitchen', SKIT);
+S(N08 - 0.05, drone([st(N08 - 0.05, [KTABLE[0] - 0.6, 0.9, KTABLE[2]], 0.9, 16, 5.0, {fov: 52}), st(M02, hd('kitchen', 'mom', M02, -0.5), yawTo(KMOM, KSEAT) + 0.5, 6, 4.0, {fov: 50}), st(L01, [KSEAT[0], 0.9, KSEAT[2]], -0.9, 16, 4.6, {fov: 52}), st(N09 + 1.5, hd('kitchen', 'mom', N09 + 1.5, -0.5), yawTo([-0.6, 0, -0.9], KSEAT) + 0.25, 6, 3.4, {fov: 48})]), 'kitchen', SKIT);
 // 6. knocking under the cloth; the window is shut
 S(N10 - 0.05, drone([st(N10 - 0.05, [-0.6, 1.0, -1.8], 0.5, 12, 4.8, {fov: 52}), st(KNOCK_SOFT[2], [MX, 1.3, MZ + 0.4], 0.2, 6, 3.8, {fov: 50}), st(T_WINDOWS, [-LR.w / 2 + 0.4, 1.4, -1.1], 1.25, 6, 3.8, {fov: 52}), st(LE('n11'), [-1.6, 1.0, -1.4], 1.0, 12, 4.4, {fov: 52})]), 'leoroom', SLEO);
 // 7-8. Brick pushed me into lockers... then Monday: sorry; the friends; Brick's dad; a scared kid
-S(N12 - 0.05, drone([st(N12 - 0.05, [2.0, 1.1, LZ + 0.9], 0.1, 8, 4.6, {fov: 52}), st(T_PUSHED, [2.0, 1.0, LZ + 0.8], -0.25, 8, 4.2, {fov: 52})]), 'hall', SHAL);
-S(N13 - 0.05, drone([st(N13 - 0.05, [2.0, 1.1, LZ + 0.9], 0.45, 8, 4.6, {fov: 52}), st(T02, [1.6, 1.0, LZ + 1.0], 0.2, 8, 5.0, {fov: 54}), st(B01 + 0.4, hd('hall', 'brick', B01 + 0.6, -0.4), -0.9, 6, 4.6, {fov: 52}), st(T_LEAVE + 0.4, [-2.5, 1.0, -0.5], 0.4, 10, 6.0, {fov: 54}), st(N14 + 1.0, [-6.5, 0.8, -HL.d / 2 + 0.8], 0.55, 10, 5.0, {fov: 52})]), 'hall', SHAL);
+S(N12 - 0.05, drone([st(N12 - 0.05, [2.0, 1.0, LZ + 0.9], 0.95, 10, 6.0, {fov: 54}), st(T_PUSHED, [2.0, 0.9, LZ + 0.8], 0.8, 10, 5.6, {fov: 54})]), 'hall', SHAL);
+S(N13 - 0.05, drone([st(N13 - 0.05, [2.0, 1.0, LZ + 0.9], 0.95, 10, 6.0, {fov: 54}), st(T02, [1.8, 0.9, LZ + 1.0], 0.3, 10, 6.2, {fov: 54}), st(B01 + 0.4, [1.4, 0.9, 0.2], -1.0, 10, 6.0, {fov: 54}), st(T_LEAVE + 0.4, [-2.5, 1.0, -0.5], 0.4, 10, 6.0, {fov: 54}), st(N14 + 1.0, [-6.5, 0.8, -HL.d / 2 + 0.8], 0.55, 10, 5.0, {fov: 52})]), 'hall', SHAL);
 // 9-10. the Mayor smashing every mirror; later: his wife; he can't look at mirrors
 S(N15 - 0.05, drone([st(N15 - 0.05, [-2.0, 1.2, -MY.d / 2 + 1.4], 0.35, 8, 5.2, {fov: 54}), st(SMASH_T[1], [0, 1.2, -MY.d / 2 + 1.4], 0.2, 8, 5.4, {fov: 54}), st(SMASH_T[2] + 0.3, [2.0, 1.2, -MY.d / 2 + 1.4], 0.05, 8, 5.4, {fov: 54})]), 'mayor', SMAY);
 S(N16 - 0.05, drone([st(N16 - 0.05, [0.4, 1.0, 1.8], -0.6, 12, 5.6, {fov: 54}), st(T_WIFE, [MAYOR_SIT[0], 0.9, MAYOR_SIT[2]], -0.9, 8, 3.8, {fov: 50}), st(T_STAND, [MAYOR_SIT[0] - 0.3, 0.9, MAYOR_SIT[2] - 0.3], -0.5, 8, 4.0, {fov: 50})]), 'mayor', SMAY);
@@ -814,7 +815,7 @@ S(N27 - 0.05, drone([st(N27 - 0.05, [-0.8, 1.0, -1.7], 0.55, 10, 5.0, {fov: 52})
 S(N30 - 0.05, drone([st(N30 - 0.05, [MX, 1.35, MZ + 0.4], -0.3, 4, 3.8, {fov: 50}), st(T_WROTE + 0.6, [MX, 1.5, MZ + 0.2], -0.15, 3, 3.4, {fov: 48}), st(N31, [MX, 1.55, MZ + 0.2], 0.0, 2, 3.2, {fov: 48})]), 'leoroom', SLEO);
 // 23. everything made sense: flashbacks (left hand / watch / ambulance / summer)
 S(N32 - 0.05, drone([st(N32 - 0.05, [MX, 1.3, MZ + 0.6], 0.35, 4, 3.8, {fov: 50}), st(FB[0], [MX, 1.3, MZ + 0.6], 0.3, 4, 3.6, {fov: 50})]), 'leoroom', SLEO);
-replay(FB[0], WT('l01', 'this'), drone([st(0, [KSEAT[0], 0.9, KSEAT[2]], -0.6, 8, 3.4, {fov: 50})]), 'kitchen', SKIT);
+replay(FB[0], WT('l01', 'this'), drone([st(0, [KSEAT[0], 0.9, KSEAT[2]], -0.9, 16, 4.6, {fov: 52})]), 'kitchen', SKIT);
 replay(FB[1], T_RIGHT, drone([st(0, hd('living', 'leo', T_RIGHT, -0.4), -0.35, 8, 3.2, {fov: 50})]), 'living', SLIV);
 replay(FB[2], T_FRONT + 0.8, drone([st(0, [6.5, 1.2, ROAD_HALF / 2 + 0.6], -1.35, 6, 6.6, {fov: 50})]), 'street', SSTR);
 replay(FB[3], T_SUMMER + 0.6, drone([st(0, [0, 0.8, -0.8], -0.2, 10, 3.6, {fov: 50})]), 'living', SLIV);
