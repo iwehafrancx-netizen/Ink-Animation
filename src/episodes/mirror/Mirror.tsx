@@ -205,7 +205,8 @@ const OZM = -OPEN.d / 2;
 ROOM_BOX.open = [[-OPEN.w / 2 + 0.3, 0.4, -OPEN.d / 2 + 0.6], [OPEN.w / 2 - 0.3, OPEN.h - 0.3, OPEN.d / 2 - 0.25]];
 const OP: V3 = [-0.2, 0, OZM + 1.15];
 const S1: [number, number][] = [[0, N03 - 0.05]];
-const SMILE0 = 2.75;
+const T_IN = LE('n01') + 0.15; // sky opening ends: through the front door into the hallway
+const SMILE0 = T_IN + 0.35;
 const SMILE_T = [0, 0.45, 0.9, 1.35, 1.8, 2.3, 2.8, 3.3, 3.9].map((x) => SMILE0 + x); // s0..s8
 reg('open', 'stranger', {
 	avatar: 'nora', fs: 'girl', start: OP, yaw0: PI, vis: S1,
@@ -474,12 +475,13 @@ const LeoScene: React.FC<{t: number}> = ({t}) => {
 // ================================================================ street: night (scene 2) + walking home (scene 14)
 ROOM_BOX.street = [[-60, 0.6, -8.5], [60, 40, 8.5]];
 const SW = ROAD_HALF + 1.3;
+const AMB_STOP = 10.5;
 const WALK0 = T_WALK - 0.2;
 const WALK1 = WALK0 + 3.0;
 reg('street', 'leo', {
 	...LEO, start: [-7.0, 0, SW], yaw0: PI / 2, vis: [[N19 - 0.05, N21 - 0.05]],
 	moves: [mv(N19, WALK1, [1.0, 0, SW])],
-	turns: [tn(WALK1 + 0.1, PI / 2 + 0.3), tn(T03, -PI / 2 + 0.2), tn(L02 - 0.1, -PI / 2 + 0.5), tn(N20 - 0.1, PI / 2 + 0.3)],
+	turns: [tn(WALK1 + 0.1, yawTo([1.0, 0, SW], [AMB_STOP, 0, ROAD_HALF / 2])), tn(T03 + 0.6, yawTo([1.0, 0, SW], [0.0, 0, SW + 0.9])), tn(L02 - 0.1, yawTo([1.0, 0, SW], [0.0, 0, SW + 0.9])), tn(N20 - 0.1, yawTo([1.0, 0, SW], [0.0, 0, SW + 0.9]))],
 	keys: [k(0, 'idle'), k(L02 + 0.6, POINT, 'pop'), k(LE('l02'), 'idle')],
 	faces: [f(0, 'neutral'), f(T03, 'think'), f(L02, 'neutral'), f(T04, 'neutral'), f(N20, 'neutral')],
 	talk: ['l02'],
@@ -488,13 +490,12 @@ reg('street', 'leo', {
 reg('street', 'tobi', {
 	...TOBI, start: [-8.0, 0, SW + 0.9], yaw0: PI / 2, vis: [[N19 - 0.05, N21 - 0.05]],
 	moves: [mv(N19, WALK1, [0.0, 0, SW + 0.9])],
-	turns: [tn(WALK1 + 0.1, PI / 2 + 0.6), tn(T_FRONT - 0.3, PI / 2 + 0.2), tn(L02, PI / 2 + 1.0), tn(T04 - 0.1, PI / 2 + 1.1)],
+	turns: [tn(WALK1 + 0.1, yawTo([0.0, 0, SW + 0.9], [1.0, 0, SW])), tn(T_FRONT - 0.3, yawTo([0.0, 0, SW + 0.9], [AMB_STOP, 0, ROAD_HALF / 2])), tn(L02, yawTo([0.0, 0, SW + 0.9], [1.0, 0, SW])), tn(T04 - 0.1, yawTo([0.0, 0, SW + 0.9], [1.0, 0, SW]))],
 	keys: [k(0, 'idle'), k(T_FRONT - 0.2, POINT, 'pop'), k(LE('t03'), 'idle'), k(T04, HANDS_HIPS, 'pop')],
 	faces: [f(0, 'neutral'), f(T03, 'think'), f(L02, 'sus'), f(T04, 'laugh')],
 	talk: ['t03', 't04'],
 });
 // the ambulance comes towards them, lights flashing, and stops by the kerb ahead (front towards them)
-const AMB_STOP = 10.5;
 const ambX = (t: number) => {
 	const a = T_WALK + 0.3;
 	const b = T_WALK + 2.6;
@@ -566,7 +567,7 @@ reg('class', 'offer', {avatar: 'ben', fs: 'crowd', start: [SEAT(GIRL)[0] + 0.9, 
 reg('class', 'teacher', {avatar: 'gary', fs: 'crowd', start: [-2.0, 0, -CL.d / 2 + 1.6], yaw0: 0.2, vis: [...S3, ...S12], keys: [k(0, 'idle')], faces: [f(0, 'neutral')]}, 'stand');
 reg('class', 'zara', {
 	...ZARA, start: SEAT(ZARA_DESK), yaw0: PI, vis: S12,
-	turns: [tn(Z02 - 0.2, PI - 1.1), tn(N18 + 0.6, PI - 0.9)],
+	turns: [tn(Z02 - 0.2, yawTo(SEAT(ZARA_DESK), SEAT(LEO_DESK))), tn(N18 + 0.6, yawTo(SEAT(ZARA_DESK), SEAT(LEO_DESK)) + 0.2)],
 	keys: [k(0, WRITE_L), ...alt(N17 + 0.2, Z02 - 0.3, WRITE_L, WRITE_L2, 0.35), k(Z02 - 0.2, P(SIT({...SHOW_CAST})), 'pop'), k(LE('z02'), SIT({head: [d(-4), 0, 0]})), k(T_LAUGH, P(SIT({head: [d(4), 0, 0]})))],
 	faces: [f(0, 'neutral'), f(Z02, 'sus'), f(T_LAUGH, 'happy')],
 	talk: ['z02'],
@@ -580,7 +581,7 @@ reg('class', 'zara', {
 });
 reg('class', 'leo', {
 	...LEO, start: SEAT(LEO_DESK), yaw0: PI, vis: S12,
-	turns: [tn(N17 + 0.3, PI + 0.9), tn(T_LAUGH - 0.1, PI + 0.7)],
+	turns: [tn(N17 + 0.3, yawTo(SEAT(LEO_DESK), SEAT(ZARA_DESK))), tn(T_LAUGH - 0.1, yawTo(SEAT(LEO_DESK), SEAT(ZARA_DESK)) - 0.2)],
 	keys: [k(0, SIT({head: [d(-10), 0, 0]})), k(N17 + 0.3, SIT({head: [d(-20), 0, 0]})), k(Z02, SIT({head: [d(0), 0, 0]})), k(N18, SIT({head: [d(-6), d(-10), 0]})), k(T_LAUGH, P(SIT(LAUGH)), 'pop')],
 	faces: [f(0, 'neutral'), f(N17 + 0.3, 'sus'), f(Z02, 'shock'), f(N18, 'think'), f(T_LAUGH, 'laugh')],
 	rHand: watch,
@@ -608,7 +609,7 @@ const LZ = -HL.d / 2 + 0.75; // in front of the back lockers
 reg('hall', 'leo', {
 	...LEO, start: [0, 0, 0.5], yaw0: PI, vis: [...HTALK, ...HB],
 	posFn: (t) => (t >= N12 - 0.1 && t < N13 ? (t < T_PUSHED + 0.1 ? [2.0, 0, LZ + 0.5] : [2.0, 0, LZ + 0.5 - 0.25 * ramp(t, T_PUSHED + 0.1, T_PUSHED + 0.3)]) : t >= N13 && t < N15 ? [2.0, 0, LZ + 0.45] : undefined),
-	yawFn: (t) => (t >= N12 - 0.1 && t < N15 ? (t < T02 ? 0.9 : t < B01 ? -0.6 : t < N14 ? 0.5 : 0.9) : undefined),
+	yawFn: (t) => (t >= N12 - 0.1 && t < N15 ? (t < T02 ? 0.9 : t < B01 ? yawTo([2.0, 0, LZ + 0.45], [1.1, 0, LZ + 1.3]) : t < T_LEAVE ? yawTo([2.0, 0, LZ + 0.45], [0.9, 0, 0.9]) : -1.4) : undefined),
 	turns: [tn(T01 - 0.1, yawTo([0, 0, 0.5], [-0.9, 0, -0.4])), tn(Z01 - 0.1, yawTo([0, 0, 0.5], [0.9, 0, -0.4]))],
 	keys: [k(0, 'idle'), k(T_PUSHED + 0.1, P({torso: [d(-14), 0, 0], head: [d(10), 0, 0], la: [d(40), 0, d(-30)], ra: [d(40), 0, d(30)]}), 'pop'), k(N13, 'idle', 'pop')],
 	faces: [f(0, 'neutral'), f(T01, 'neutral'), f(Z01, 'think'), f(N12, 'worried'), f(T_PUSHED, 'terror'), f(N13, 'neutral'), f(T_SORRY, 'shock'), f(T02, 'sus'), f(N14, 'worried')],
@@ -617,7 +618,7 @@ reg('hall', 'leo', {
 reg('hall', 'tobi', {
 	...TOBI, start: [-0.9, 0, -0.4], yaw0: yawTo([-0.9, 0, -0.4], [0.1, 0, 0.2]), vis: [...HTALK, [T02 - 0.6, N15 - 0.05]],
 	posFn: (t) => (t >= N12 ? [1.1, 0, LZ + 1.3] : undefined),
-	yawFn: (t) => (t >= N12 ? (t < B01 ? yawTo([1.1, 0, LZ + 1.3], [2.0, 0, LZ + 0.45]) : 0.7) : undefined),
+	yawFn: (t) => (t >= N12 ? (t < B01 ? yawTo([1.1, 0, LZ + 1.3], [2.0, 0, LZ + 0.45]) : t < T_LEAVE ? yawTo([1.1, 0, LZ + 1.3], [0.9, 0, 0.9]) : -1.4) : undefined),
 	keys: [k(0, HANDS_HIPS), k(T01 + 0.6, P({...SCARED})), k(LE('t01'), 'idle'), k(T02, WHISPER, 'pop'), k(B01, 'idle')],
 	faces: [f(0, 'neutral'), f(T01, 'worried'), f(Z01, 'think'), f(T02, 'sus'), f(B01, 'worried')],
 	talk: ['t01', 't02'],
@@ -625,7 +626,7 @@ reg('hall', 'tobi', {
 reg('hall', 'zara', {
 	...ZARA, start: [0.9, 0, -0.4], yaw0: yawTo([0.9, 0, -0.4], [-0.1, 0, 0.2]), vis: [...HTALK, [T02 - 0.6, N15 - 0.05]],
 	posFn: (t) => (t >= N12 ? [2.9, 0, LZ + 1.3] : undefined),
-	yawFn: (t) => (t >= N12 ? (t < B01 ? yawTo([2.9, 0, LZ + 1.3], [2.0, 0, LZ + 0.45]) : 0.2) : undefined),
+	yawFn: (t) => (t >= N12 ? (t < B01 ? yawTo([2.9, 0, LZ + 1.3], [2.0, 0, LZ + 0.45]) : t < T_LEAVE ? yawTo([2.9, 0, LZ + 1.3], [0.9, 0, 0.9]) : -1.4) : undefined),
 	keys: [k(0, 'idle'), k(Z01 + 0.2, POINT, 'pop'), k(Z01 + 1.4, 'idle')],
 	faces: [f(0, 'neutral'), f(Z01, 'think'), f(T02, 'sus'), f(B01, 'worried')],
 	talk: ['z01'],
@@ -783,7 +784,9 @@ const replay = (from: number, src: number, cam: CamFn, pl: Place, scene: (t: num
 const MZ = LR_ZM;
 const MIRC: V3 = [MX, 1.3, MZ];
 // 1. the hallway mirror: the reflection smiles, wider and wider; the light flickers; it moves first
-S(0, drone([st(0, [OP[0], 1.15, OZM + 0.4], 0.62, 8, 4.4, {fov: 50}), st(SMILE_T[0], [OP[0] - 0.1, 1.3, OZM + 0.2], 0.42, 5, 3.8, {fov: 50}), st(SMILE_T[8], [OP[0] - 0.1, 1.35, OZM], 0.5, 4, 3.6, {fov: 50}), st(LE('n02'), [OP[0], 1.3, OZM + 0.3], 0.6, 6, 4.2, {fov: 50})]), 'open', SOPEN);
+// 0. every video opens in the sky (book): high above the town at night, down to the house, in at its door
+S(0, drone([st(0, [3, 2, -11], 0.7, 64, 60, {fov: 50}), st(LS('n01'), [3, 2, -11], 0.35, 40, 30, {fov: 50}), st(T_IN - 0.6, [3, 1.6, -10.4], 0.0, 10, 7, {fov: 50}), st(T_IN, [3, 1.4, -10.4], 0.0, 4, 2.2, {fov: 50})]), 'street', SSTR);
+S(T_IN, drone([st(T_IN, [OP[0], 1.15, OZM + 0.4], 0.62, 8, 4.4, {fov: 50}), st(SMILE_T[0], [OP[0] - 0.1, 1.3, OZM + 0.2], 0.42, 5, 3.8, {fov: 50}), st(SMILE_T[8], [OP[0] - 0.1, 1.35, OZM], 0.5, 4, 3.6, {fov: 50}), st(LE('n02'), [OP[0], 1.3, OZM + 0.3], 0.6, 6, 4.2, {fov: 50})]), 'open', SOPEN);
 // 2. the town at night: every mirror covered; then Mom covers Leo's (and says it to the mirror)
 S(N03 - 0.05, drone([st(N03 - 0.05, [-20, 2, 0], -0.4, 26, 26, {fov: 52}), st(T_MYMOM - 0.1, [4, 2, -6], -0.1, 18, 22, {fov: 52})]), 'street', SSTR);
 S(T_MYMOM - 0.05, drone([st(T_MYMOM - 0.05, [-0.7, 0.9, -1.8], -0.35, 14, 5.8, {fov: 58}), st(M01, [MX - 0.8, 1.0, MZ + 1.1], -0.3, 10, 5.6, {fov: 56}), st(T_GOODNIGHT, [-0.9, 0.9, -1.6], -0.4, 14, 5.8, {fov: 58})]), 'leoroom', SLEO);
@@ -799,14 +802,14 @@ S(N08 - 0.05, drone([st(N08 - 0.05, [KTABLE[0] - 0.6, 0.9, KTABLE[2]], 0.9, 16, 
 S(N10 - 0.05, drone([st(N10 - 0.05, [-0.6, 1.0, -1.8], 0.5, 12, 4.8, {fov: 52}), st(KNOCK_SOFT[2], [MX, 1.3, MZ + 0.4], 0.2, 6, 3.8, {fov: 50}), st(T_WINDOWS, [-LR.w / 2 + 0.4, 1.4, -1.1], 1.25, 6, 3.8, {fov: 52}), st(LE('n11'), [-1.6, 1.0, -1.4], 1.0, 12, 4.4, {fov: 52})]), 'leoroom', SLEO);
 // 7-8. Brick pushed me into lockers... then Monday: sorry; the friends; Brick's dad; a scared kid
 S(N12 - 0.05, drone([st(N12 - 0.05, [2.0, 1.0, LZ + 0.9], 0.95, 10, 6.0, {fov: 54}), st(T_PUSHED, [2.0, 0.9, LZ + 0.8], 0.8, 10, 5.6, {fov: 54})]), 'hall', SHAL);
-S(N13 - 0.05, drone([st(N13 - 0.05, [2.0, 1.0, LZ + 0.9], 0.95, 10, 6.0, {fov: 54}), st(T02, [1.8, 0.9, LZ + 1.0], 0.3, 10, 6.2, {fov: 54}), st(B01 + 0.4, [1.4, 0.9, 0.2], -1.0, 10, 6.0, {fov: 54}), st(T_LEAVE + 0.4, [-2.5, 1.0, -0.5], 0.4, 10, 6.0, {fov: 54}), st(N14 + 1.0, [-6.5, 0.8, -HL.d / 2 + 0.8], 0.55, 10, 5.0, {fov: 52})]), 'hall', SHAL);
+S(N13 - 0.05, drone([st(N13 - 0.05, [2.0, 1.0, LZ + 0.9], 0.95, 10, 6.0, {fov: 54}), st(T02, [1.8, 0.9, LZ + 1.0], 0.3, 10, 6.2, {fov: 54}), st(B01 + 0.4, [1.3, 0.9, -0.4], 2.3, 20, 3.6, {fov: 62}), st(T_LEAVE + 0.4, [-2.5, 1.0, -0.5], 0.4, 10, 6.0, {fov: 54}), st(N14 + 1.0, [-6.5, 0.8, -HL.d / 2 + 0.8], 0.55, 10, 5.0, {fov: 52})]), 'hall', SHAL);
 // 9-10. the Mayor smashing every mirror; later: his wife; he can't look at mirrors
 S(N15 - 0.05, drone([st(N15 - 0.05, [-1.6, 1.0, -MY.d / 2 + 1.5], 0.7, 14, 6.0, {fov: 56}), st(SMASH_T[1], [0, 1.0, -MY.d / 2 + 1.5], 0.6, 14, 6.0, {fov: 56}), st(SMASH_T[2] + 0.3, [1.6, 1.0, -MY.d / 2 + 1.5], 0.4, 14, 6.0, {fov: 56})]), 'mayor', SMAY);
 S(N16 - 0.05, drone([st(N16 - 0.05, [0.4, 0.9, 1.9], -2.3, 16, 5.6, {fov: 56}), st(T_WIFE, [MAYOR_SIT[0] - 0.4, 0.8, MAYOR_SIT[2]], -2.5, 16, 4.6, {fov: 54}), st(T_STAND, [MAYOR_SIT[0] - 0.4, 0.8, MAYOR_SIT[2]], -2.2, 16, 4.6, {fov: 54})]), 'mayor', SMAY);
 // 12. Zara writes with her other hand; her arm in a cast; Leo laughs it off
 S(N17 - 0.05, drone([st(N17 - 0.05, [(SEAT(LEO_DESK)[0] + SEAT(ZARA_DESK)[0]) / 2, 0.8, SEAT(LEO_DESK)[2]], PI - 1.2, 36, 4.4, {fov: 60}), st(Z02, [SEAT(ZARA_DESK)[0] - 0.3, 0.8, SEAT(ZARA_DESK)[2]], PI - 1.1, 34, 4.2, {fov: 60}), st(N18, [SEAT(LEO_DESK)[0] + 0.3, 0.8, SEAT(LEO_DESK)[2]], PI - 1.3, 34, 4.2, {fov: 60})]), 'class', SCLS);
 // 14. walking home: the ambulance; its front; "looks normal to me"
-S(N19 - 0.05, drone([st(N19 - 0.05, [-4.5, 1.0, SW], 0.9, 10, 7.0, {fov: 54}), st(T_WALK + 1.6, [2.0, 1.0, SW - 1.0], 0.6, 8, 7.5, {fov: 54}), st(T03, [4.0, 1.2, ROAD_HALF / 2 + 1.5], -1.1, 14, 9.5, {fov: 54}), st(T_FRONT + 0.6, [5.5, 1.2, ROAD_HALF / 2 + 1.2], -1.2, 12, 8.5, {fov: 52}), st(L02, [0.6, 0.9, SW + 0.4], 1.9, 16, 6.0, {fov: 54}), st(T04, hd('street', 'tobi', T04, -0.6), -1.1, 14, 7.0, {fov: 54}), st(N20, hd('street', 'leo', N20, -0.6), -1.1, 14, 7.0, {fov: 54})]), 'street', SSTR);
+S(N19 - 0.05, drone([st(N19 - 0.05, [-4.5, 1.0, SW], 0.9, 10, 7.0, {fov: 54}), st(T_WALK + 1.6, [2.0, 1.0, SW - 1.0], 0.6, 8, 7.5, {fov: 54}), st(T03, [2.5, 1.1, SW - 0.5], -0.75, 12, 6.5, {fov: 58}), st(T_FRONT + 0.6, [3.0, 1.1, SW - 0.6], -0.8, 20, 7.5, {fov: 58}), st(L02, [0.5, 0.9, SW + 0.45], PI - 0.3, 12, 4.6, {fov: 56}), st(T04, [0.5, 0.9, SW + 0.45], PI - 0.15, 12, 4.4, {fov: 56}), st(N20, [0.5, 0.9, SW + 0.45], PI - 0.35, 12, 4.6, {fov: 56})]), 'street', SSTR);
 // 15-17. the photos; the watch on the left; now on the right; face-down photos: the summer he turned ten
 S(N21 - 0.05, drone([st(N21 - 0.05, [0, 0.8, -0.4], 0.35, 16, 4.6, {fov: 52}), st(N23, [0, 0.9, -1.0], 0.15, 8, 3.8, {fov: 50}), st(N24, hd('living', 'leo', N24, -0.4), -0.35, 8, 3.4, {fov: 50}), st(N25, [LV_TABLE[0], 0.5, LV_TABLE[2] - 0.2], 0.3, 30, 3.2, {fov: 50}), st(T_SUMMER, [0, 0.8, -0.8], -0.2, 10, 4.0, {fov: 52})]), 'living', SLIV);
 // 18. the knocking, louder; 19. he pulls the cover off; 20. the reflection doesn't copy him: it cries
@@ -838,7 +841,7 @@ void [MIRC, LOOK_DOWN, LOOK_WRIST, Cloth, Glass, MayorHouse, LIE];
 
 // ---------------------------------------------------------------- blends inside a place (no jump cuts)
 SHOTS.sort((a, b) => (a.at as number) - (b.at as number));
-const CUTS = [N07 - 0.05, N13 - 0.05, N16 - 0.05, T_SHED - 0.05, N39 - 0.05, N47 - 0.05, N44 - 0.05, N43 - 0.05, FB_END, ...FB.map((x) => x - 0.05), N37 - 0.05];
+const CUTS = [T_IN, N07 - 0.05, N13 - 0.05, N16 - 0.05, T_SHED - 0.05, N39 - 0.05, N47 - 0.05, N44 - 0.05, N43 - 0.05, FB_END, ...FB.map((x) => x - 0.05), N37 - 0.05];
 {
 	const info = [...SHOT_INFO].sort((a, b) => a.t - b.t);
 	const sm = (u: number) => u * u * (3 - 2 * u);
@@ -891,11 +894,13 @@ const Overlay: React.FC = () => {
 	if (DBG) return <DebugCam t={t} />;
 	const black = (t >= LE('n02') + 0.1 && t < N03 - 0.05) || t >= T_END_BLACK;
 	if (black) return <AbsoluteFill style={{backgroundColor: '#000'}} />;
+	const dip = Math.max(0, 1 - Math.abs(t - T_IN) / 0.22); // through the door: a quick dip to black
 	const fb = (t >= FB[0] - 0.05 && t < FB_END) || (t >= N37 - 0.05 && t < T_SHED - 0.05);
 	const flash = [...FB, FB_END, N37, T_SHED].some((x) => t >= x - 0.05 && t < x + 0.08);
 	const io = (a: number, b: number) => Math.min(ramp(t, a, a + 0.25), 1 - ramp(t, b - 0.25, b));
 	return (
 		<>
+			{dip > 0 && <AbsoluteFill style={{backgroundColor: `rgba(0,0,0,${dip})`}} />}
 			{fb && <AbsoluteFill style={{backgroundColor: 'rgba(120,90,50,0.28)', boxShadow: 'inset 0 0 260px 80px rgba(0,0,0,0.85)'}} />}
 			{flash && <AbsoluteFill style={{backgroundColor: 'rgba(255,255,255,0.55)'}} />}
 			{t >= T_WIFE - 0.1 && t < T_STAND && <Inset src={photoURL('wife', 0)} o={io(T_WIFE - 0.1, T_STAND)} />}
