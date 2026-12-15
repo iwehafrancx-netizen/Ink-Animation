@@ -826,7 +826,7 @@ S(N35 - 0.05, drone([st(N35 - 0.05, [1.6, 1.0, 0.6], -1.3, 12, 5.0, {fov: 60}), 
 replay(N37 - 0.05, M01 - 0.1, drone([st(0, [MX - 0.8, 1.0, MZ + 1.1], -0.3, 10, 5.6, {fov: 56})]), 'leoroom', SLEO);
 S(T_SHED - 0.05, drone([st(T_SHED - 0.05, [MX, 1.1, MZ + 1.0], 0.4, 10, 4.4, {fov: 58}), st(M05, [MX, 1.1, MZ + 1.0], -0.6, 12, 4.6, {fov: 56})]), 'leoroom', SLEO);
 // 28. he covers the mirror; "I like it out here" (the smile)
-S(N38 - 0.05, drone([st(N38 - 0.05, hd('leoroom', 'leo', N38, -0.5), 0.9, 6, 4.0, {fov: 50}), st(T_PICKED, [MX + 0.2, 0.9, MZ + 1.1], 0.5, 10, 4.2, {fov: 52}), st(T_COVERED, [MX, 1.2, MZ + 0.8], 0.3, 6, 4.2, {fov: 52}), st(L03 - 0.2, hd('leoroom', 'leo', L03, -0.45), 0.25, 4, 3.4, {fov: 48})]), 'leoroom', SLEO);
+S(N38 - 0.05, drone([st(N38 - 0.05, hd('leoroom', 'leo', N38, -0.5), 0.9, 6, 4.0, {fov: 50}), st(T_PICKED, [MX, 0.9, MZ + 1.2], 0.9, 24, 5.0, {fov: 56}), st(T_COVERED, [MX, 1.0, MZ + 1.0], 0.8, 18, 5.0, {fov: 56}), st(L03 - 0.2, hd('leoroom', 'leo', L03, -0.45), 0.25, 4, 3.4, {fov: 48})]), 'leoroom', SLEO);
 // 29-34. 3 a.m.: Mom pulls him; the water glass; Leo grabs her; the mirror pulls back; Mom falls in
 S(N39 - 0.05, drone([st(N39 - 0.05, [-1.0, 1.0, -1.6], 0.6, 10, 5.0, {fov: 52}), st(T_WOKE, [-0.5, 1.0, -1.6], 0.6, 8, 5.0, {fov: 52}), st(N40, [MX - 0.1, 1.3, MZ + 0.6], 0.55, 6, 4.2, {fov: 50}), st(T_GRAB, [MX, 1.3, MZ + 0.5], 0.35, 4, 3.8, {fov: 50}), st(N41, [MX - 0.1, 1.2, MZ + 1.0], 0.75, 6, 4.4, {fov: 52}), st(N42, [MX, 1.3, MZ + 0.6], 0.45, 4, 4.2, {fov: 52})]), 'leoroom', SLEO);
 S(N43 - 0.05, ring(() => [MX, 1.2, MZ + 0.7], N43 - 0.05, 1.6, {yaw0: 0.45, dist: 3.8, pitch: 4, fov: 52, turns: 0.06}), 'leoroom', SLEO);
