@@ -825,9 +825,9 @@ replay(FB[3], T_SUMMER + 0.6, drone([st(0, [0, 0.8, -0.8], -0.2, 10, 3.6, {fov: 
 // 24. I'm the reflection: a slow 360 round Leo, the real Leo crying behind the glass, knocking
 S(FB_END, ring((t) => [MX, 1.2, MZ + 0.85 + Math.sin(t) * 0], FB_END, N35 - FB_END, {yaw0: 0.9, dist: 2.9, pitch: 8, fov: 56, turns: 0.5, dir: -1}), 'leoroom', SLEO);
 // 25-27. the door; Mom; "Hi, baby"; she talks to him; Not tonight, baby (flashback); Please
-S(N35 - 0.05, drone([st(N35 - 0.05, [1.6, 1.0, 0.6], -1.3, 12, 5.0, {fov: 60}), st(T_MOMTHERE, hd('leoroom', 'mom', T_MOMTHERE + 0.5, -0.5), -1.3, 12, 4.6, {fov: 60}), st(M03, hd('leoroom', 'mom', M03, -0.5), -1.2, 12, 4.6, {fov: 60}), st(N36, [MX, 1.1, MZ + 1.0], 0.4, 12, 4.4, {fov: 58}), st(M04 + 1.2, [MX, 1.1, MZ + 1.0], 0.4, 10, 4.4, {fov: 56})]), 'leoroom', SLEO);
+S(N35 - 0.05, drone([st(N35 - 0.05, [1.6, 1.0, 0.6], -1.3, 12, 5.0, {fov: 60}), st(T_MOMTHERE, hd('leoroom', 'mom', T_MOMTHERE + 0.5, -0.5), -1.3, 12, 4.6, {fov: 60}), st(M03, hd('leoroom', 'mom', M03, -0.5), -1.2, 12, 4.6, {fov: 60}), st(N36, [MX, 1.1, MZ + 1.0], 0.4, 12, 3.4, {fov: 64}), st(M04 + 1.2, [MX, 1.1, MZ + 1.0], 0.4, 10, 3.4, {fov: 62})]), 'leoroom', SLEO);
 replay(N37 - 0.05, M01 - 0.1, drone([st(0, [MX - 0.8, 1.0, MZ + 1.1], -0.3, 10, 5.6, {fov: 56})]), 'leoroom', SLEO);
-S(T_SHED - 0.05, drone([st(T_SHED - 0.05, [MX, 1.1, MZ + 1.0], 0.4, 10, 4.4, {fov: 58}), st(M05, [MX, 1.1, MZ + 1.0], -0.6, 12, 4.6, {fov: 56})]), 'leoroom', SLEO);
+S(T_SHED - 0.05, drone([st(T_SHED - 0.05, [MX, 1.1, MZ + 1.0], 0.4, 10, 3.4, {fov: 62}), st(M05, [MX, 1.1, MZ + 1.0], -0.6, 12, 4.6, {fov: 56})]), 'leoroom', SLEO);
 // 28. he covers the mirror; "I like it out here" (the smile)
 S(N38 - 0.05, drone([st(N38 - 0.05, hd('leoroom', 'leo', N38, -0.5), 0.9, 6, 4.0, {fov: 50}), st(T_PICKED, [MX, 0.9, MZ + 1.2], 0.9, 24, 5.0, {fov: 56}), st(T_COVERED, [MX, 1.0, MZ + 1.0], 0.8, 18, 5.0, {fov: 56}), st(L03 - 0.2, hd('leoroom', 'leo', L03, -0.45), 0.8, 12, 3.0, {fov: 62})]), 'leoroom', SLEO);
 // 29-34. 3 a.m.: Mom pulls him; the water glass; Leo grabs her; the mirror pulls back; Mom falls in
