@@ -1,4708 +1,4708 @@
 {
- "duration": 293.269,
+ "duration": 252.362,
  "lines": [
   {
    "id": "n01",
    "text": "In this town, every mirror gets covered at night.",
-   "start": 2.46,
-   "end": 4.866,
+   "start": 2.69,
+   "end": 4.624,
    "words": [
     {
      "text": "In",
-     "start": 2.46,
-     "end": 2.9
+     "start": 2.69,
+     "end": 2.781
     },
     {
      "text": "this",
-     "start": 2.9,
-     "end": 3.0
+     "start": 2.79,
+     "end": 2.909
     },
     {
      "text": "town,",
-     "start": 3.0,
-     "end": 3.24
+     "start": 2.917,
+     "end": 3.218
     },
     {
      "text": "every",
-     "start": 3.46,
-     "end": 3.56
+     "start": 3.286,
+     "end": 3.474
     },
     {
      "text": "mirror",
-     "start": 3.56,
-     "end": 3.76
+     "start": 3.483,
+     "end": 3.701
     },
     {
      "text": "gets",
-     "start": 3.76,
-     "end": 3.98
+     "start": 3.708,
+     "end": 3.919
     },
     {
      "text": "covered",
-     "start": 3.98,
-     "end": 4.3
+     "start": 3.927,
+     "end": 4.199
     },
     {
      "text": "at",
-     "start": 4.3,
-     "end": 4.42
+     "start": 4.206,
+     "end": 4.244
     },
     {
      "text": "night.",
-     "start": 4.42,
-     "end": 4.58
+     "start": 4.251,
+     "end": 4.568
     }
    ]
   },
   {
    "id": "n02",
    "text": "Because if your reflection moves before you do, it isn't your reflection anymore.",
-   "start": 7.94,
-   "end": 11.874,
+   "start": 7.891,
+   "end": 11.409,
    "words": [
     {
      "text": "Because",
-     "start": 7.94,
-     "end": 8.38
+     "start": 7.907,
+     "end": 8.102
     },
     {
      "text": "if",
-     "start": 8.38,
-     "end": 8.54
+     "start": 8.109,
+     "end": 8.198
     },
     {
      "text": "your",
-     "start": 8.54,
-     "end": 8.66
+     "start": 8.206,
+     "end": 8.316
     },
     {
      "text": "reflection",
-     "start": 8.66,
-     "end": 8.98
+     "start": 8.323,
+     "end": 8.774
     },
     {
      "text": "moves",
-     "start": 8.98,
-     "end": 9.38
+     "start": 8.781,
+     "end": 9.079
     },
     {
      "text": "before",
-     "start": 9.38,
-     "end": 9.74
+     "start": 9.086,
+     "end": 9.329
     },
     {
      "text": "you",
-     "start": 9.74,
-     "end": 9.94
+     "start": 9.336,
+     "end": 9.453
     },
     {
      "text": "do,",
-     "start": 9.94,
-     "end": 10.1
+     "start": 9.461,
+     "end": 9.718
     },
     {
      "text": "it",
-     "start": 10.34,
-     "end": 10.54
+     "start": 9.904,
+     "end": 9.989
     },
     {
      "text": "isn't",
-     "start": 10.54,
-     "end": 10.74
+     "start": 9.989,
+     "end": 10.168
     },
     {
      "text": "your",
-     "start": 10.74,
-     "end": 10.82
+     "start": 10.168,
+     "end": 10.272
     },
     {
      "text": "reflection",
-     "start": 10.82,
-     "end": 11.18
+     "start": 10.279,
+     "end": 10.689
     },
     {
      "text": "anymore.",
-     "start": 11.18,
-     "end": 11.42
+     "start": 10.689,
+     "end": 11.354
     }
    ]
   },
   {
    "id": "n03",
    "text": "Nobody knows who started the rule. Everyone just does it. My mom covers mine every night and says the same thing.",
-   "start": 12.7,
-   "end": 18.744,
+   "start": 12.376,
+   "end": 17.69,
    "words": [
     {
      "text": "Nobody",
-     "start": 12.7,
-     "end": 13.14
+     "start": 12.395,
+     "end": 12.738
     },
     {
      "text": "knows",
-     "start": 13.14,
-     "end": 13.44
+     "start": 12.745,
+     "end": 13.073
     },
     {
      "text": "who",
-     "start": 13.521,
-     "end": 13.705
+     "start": 13.081,
+     "end": 13.15
     },
     {
      "text": "started",
-     "start": 13.705,
-     "end": 13.86
+     "start": 13.158,
+     "end": 13.455
     },
     {
      "text": "the",
-     "start": 13.86,
-     "end": 14.04
+     "start": 13.462,
+     "end": 13.508
     },
     {
      "text": "rule.",
-     "start": 14.04,
-     "end": 14.2
+     "start": 13.516,
+     "end": 13.867
     },
     {
      "text": "Everyone",
-     "start": 14.84,
-     "end": 15.0
+     "start": 14.019,
+     "end": 14.408
     },
     {
      "text": "just",
-     "start": 15.0,
-     "end": 15.3
+     "start": 14.417,
+     "end": 14.637
     },
     {
      "text": "does",
-     "start": 15.3,
-     "end": 15.48
+     "start": 14.637,
+     "end": 14.775
     },
     {
      "text": "it.",
-     "start": 15.48,
-     "end": 15.64
+     "start": 14.775,
+     "end": 14.92
     },
     {
      "text": "My",
-     "start": 16.14,
-     "end": 16.32
+     "start": 15.202,
+     "end": 15.308
     },
     {
      "text": "mom",
-     "start": 16.32,
-     "end": 16.46
+     "start": 15.317,
+     "end": 15.599
     },
     {
      "text": "covers",
-     "start": 16.46,
-     "end": 16.82
+     "start": 15.606,
+     "end": 15.889
     },
     {
      "text": "mine",
-     "start": 16.82,
-     "end": 17.0
+     "start": 15.889,
+     "end": 16.202
     },
     {
      "text": "every",
-     "start": 17.0,
-     "end": 17.32
+     "start": 16.202,
+     "end": 16.415
     },
     {
      "text": "night",
-     "start": 17.32,
-     "end": 17.56
+     "start": 16.423,
+     "end": 16.69
     },
     {
      "text": "and",
-     "start": 17.56,
-     "end": 17.78
+     "start": 16.697,
+     "end": 16.774
     },
     {
      "text": "says",
-     "start": 17.78,
-     "end": 17.92
+     "start": 16.781,
+     "end": 16.98
     },
     {
      "text": "the",
-     "start": 17.92,
-     "end": 18.06
+     "start": 16.989,
+     "end": 17.056
     },
     {
      "text": "same",
-     "start": 18.06,
-     "end": 18.24
+     "start": 17.064,
+     "end": 17.308
     },
     {
      "text": "thing.",
-     "start": 18.24,
-     "end": 18.48
+     "start": 17.316,
+     "end": 17.636
     }
    ]
   },
   {
    "id": "m01",
    "text": "Not tonight, baby. Goodnight.",
-   "start": 18.92,
-   "end": 21.636,
+   "start": 17.957,
+   "end": 19.886,
    "words": [
     {
      "text": "Not",
-     "start": 18.92,
-     "end": 19.34
+     "start": 17.983,
+     "end": 18.184
     },
     {
      "text": "tonight,",
-     "start": 19.34,
-     "end": 19.58
+     "start": 18.193,
+     "end": 18.474
     },
     {
      "text": "baby.",
-     "start": 19.58,
-     "end": 20.12
+     "start": 18.481,
+     "end": 18.868
     },
     {
      "text": "Goodnight.",
-     "start": 20.814,
-     "end": 21.636
+     "start": 18.868,
+     "end": 19.816
     }
    ]
   },
   {
    "id": "n04",
    "text": "But lately, people have been coming back wrong. Little things.",
-   "start": 22.32,
-   "end": 25.781,
+   "start": 20.933,
+   "end": 23.557,
    "words": [
     {
      "text": "But",
-     "start": 22.32,
-     "end": 22.76
+     "start": 20.949,
+     "end": 21.017
     },
     {
      "text": "lately,",
-     "start": 22.76,
-     "end": 22.92
+     "start": 21.024,
+     "end": 21.341
     },
     {
      "text": "people",
-     "start": 23.26,
-     "end": 23.42
+     "start": 21.349,
+     "end": 21.635
     },
     {
      "text": "have",
-     "start": 23.42,
-     "end": 23.56
+     "start": 21.635,
+     "end": 21.703
     },
     {
      "text": "been",
-     "start": 23.56,
-     "end": 23.66
+     "start": 21.703,
+     "end": 21.824
     },
     {
      "text": "coming",
-     "start": 23.66,
-     "end": 23.82
+     "start": 21.832,
+     "end": 22.065
     },
     {
      "text": "back",
-     "start": 23.82,
-     "end": 24.06
+     "start": 22.072,
+     "end": 22.292
     },
     {
      "text": "wrong.",
-     "start": 24.06,
-     "end": 24.3
+     "start": 22.299,
+     "end": 22.609
     },
     {
      "text": "Little",
-     "start": 25.0,
-     "end": 25.12
+     "start": 22.82,
+     "end": 22.993
     },
     {
      "text": "things.",
-     "start": 25.12,
-     "end": 25.38
+     "start": 23.002,
+     "end": 23.508
     }
    ]
   },
   {
    "id": "n05",
    "text": "A boy in my class started parting his hair on the other side.",
-   "start": 26.04,
-   "end": 28.717,
+   "start": 23.825,
+   "end": 26.271,
    "words": [
     {
      "text": "A",
-     "start": 26.04,
-     "end": 26.2
+     "start": 23.84,
+     "end": 24.161
     },
     {
      "text": "boy",
-     "start": 26.2,
-     "end": 26.36
+     "start": 24.161,
+     "end": 24.361
     },
     {
      "text": "in",
-     "start": 26.36,
-     "end": 26.54
+     "start": 24.367,
+     "end": 24.421
     },
     {
      "text": "my",
-     "start": 26.54,
-     "end": 26.62
+     "start": 24.427,
+     "end": 24.521
     },
     {
      "text": "class",
-     "start": 26.62,
-     "end": 26.88
+     "start": 24.528,
+     "end": 24.868
     },
     {
      "text": "started",
-     "start": 26.88,
-     "end": 27.18
+     "start": 24.873,
+     "end": 25.068
     },
     {
      "text": "parting",
-     "start": 27.18,
-     "end": 27.4
+     "start": 25.074,
+     "end": 25.334
     },
     {
      "text": "his",
-     "start": 27.4,
-     "end": 27.64
+     "start": 25.334,
+     "end": 25.474
     },
     {
      "text": "hair",
-     "start": 27.64,
-     "end": 27.8
+     "start": 25.474,
+     "end": 25.614
     },
     {
      "text": "on",
-     "start": 27.8,
-     "end": 27.96
+     "start": 25.614,
+     "end": 25.687
     },
     {
      "text": "the",
-     "start": 27.96,
-     "end": 28.04
+     "start": 25.693,
+     "end": 25.773
     },
     {
      "text": "other",
-     "start": 28.04,
-     "end": 28.18
+     "start": 25.78,
+     "end": 25.887
     },
     {
      "text": "side.",
-     "start": 28.18,
-     "end": 28.44
+     "start": 25.893,
+     "end": 26.22
     }
    ]
   },
   {
    "id": "n06",
    "text": "A girl who loved chocolate suddenly couldn't stand the smell of it.",
-   "start": 28.44,
-   "end": 31.694,
+   "start": 26.537,
+   "end": 29.018,
    "words": [
     {
      "text": "A",
-     "start": 28.44,
-     "end": 29.14
+     "start": 26.555,
+     "end": 26.862
     },
     {
      "text": "girl",
-     "start": 29.14,
-     "end": 29.3
+     "start": 26.862,
+     "end": 27.038
     },
     {
      "text": "who",
-     "start": 29.3,
-     "end": 29.46
+     "start": 27.045,
+     "end": 27.098
     },
     {
      "text": "loved",
-     "start": 29.46,
-     "end": 29.68
+     "start": 27.098,
+     "end": 27.365
     },
     {
      "text": "chocolate",
-     "start": 29.68,
-     "end": 29.98
+     "start": 27.365,
+     "end": 27.758
     },
     {
      "text": "suddenly",
-     "start": 29.98,
-     "end": 30.5
+     "start": 27.765,
+     "end": 28.053
     },
     {
      "text": "couldn't",
-     "start": 30.5,
-     "end": 30.76
+     "start": 28.06,
+     "end": 28.197
     },
     {
      "text": "stand",
-     "start": 30.76,
-     "end": 30.92
+     "start": 28.204,
+     "end": 28.44
     },
     {
      "text": "the",
-     "start": 30.92,
-     "end": 31.08
+     "start": 28.446,
+     "end": 28.485
     },
     {
      "text": "smell",
-     "start": 31.08,
-     "end": 31.26
+     "start": 28.485,
+     "end": 28.72
     },
     {
      "text": "of",
-     "start": 31.26,
-     "end": 31.42
+     "start": 28.727,
+     "end": 28.773
     },
     {
      "text": "it.",
-     "start": 31.42,
-     "end": 31.52
+     "start": 28.78,
+     "end": 28.924
     }
    ]
   },
   {
    "id": "n07",
    "text": "People say their reflections climbed out in the night and took their place, and the real ones are stuck behind the glass.",
-   "start": 32.4,
-   "end": 37.648,
+   "start": 29.885,
+   "end": 34.752,
    "words": [
     {
      "text": "People",
-     "start": 32.4,
-     "end": 32.76
+     "start": 29.901,
+     "end": 30.137
     },
     {
      "text": "say",
-     "start": 32.76,
-     "end": 33.04
+     "start": 30.145,
+     "end": 30.373
     },
     {
      "text": "their",
-     "start": 33.04,
-     "end": 33.24
+     "start": 30.381,
+     "end": 30.51
     },
     {
      "text": "reflections",
-     "start": 33.24,
-     "end": 33.62
+     "start": 30.518,
+     "end": 31.057
     },
     {
      "text": "climbed",
-     "start": 33.62,
-     "end": 33.96
+     "start": 31.066,
+     "end": 31.385
     },
     {
      "text": "out",
-     "start": 33.96,
-     "end": 34.28
+     "start": 31.394,
+     "end": 31.538
     },
     {
      "text": "in",
-     "start": 34.28,
-     "end": 34.38
+     "start": 31.545,
+     "end": 31.606
     },
     {
      "text": "the",
-     "start": 34.38,
-     "end": 34.46
+     "start": 31.614,
+     "end": 31.66
     },
     {
      "text": "night",
-     "start": 34.46,
-     "end": 34.64
+     "start": 31.668,
+     "end": 31.956
     },
     {
      "text": "and",
-     "start": 34.64,
-     "end": 34.8
+     "start": 31.963,
+     "end": 32.056
     },
     {
      "text": "took",
-     "start": 34.8,
-     "end": 34.92
+     "start": 32.063,
+     "end": 32.217
     },
     {
      "text": "their",
-     "start": 34.92,
-     "end": 35.1
+     "start": 32.224,
+     "end": 32.345
     },
     {
      "text": "place,",
-     "start": 35.1,
-     "end": 35.34
+     "start": 32.351,
+     "end": 32.734
     },
     {
      "text": "and",
-     "start": 35.64,
-     "end": 35.82
+     "start": 32.931,
+     "end": 33.03
     },
     {
      "text": "the",
-     "start": 35.82,
-     "end": 35.88
+     "start": 33.037,
+     "end": 33.076
     },
     {
      "text": "real",
-     "start": 35.88,
-     "end": 36.04
+     "start": 33.083,
+     "end": 33.364
     },
     {
      "text": "ones",
-     "start": 36.04,
-     "end": 36.34
+     "start": 33.372,
+     "end": 33.601
     },
     {
      "text": "are",
-     "start": 36.34,
-     "end": 36.46
+     "start": 33.609,
+     "end": 33.67
     },
     {
      "text": "stuck",
-     "start": 36.46,
-     "end": 36.64
+     "start": 33.677,
+     "end": 33.929
     },
     {
      "text": "behind",
-     "start": 36.64,
-     "end": 36.9
+     "start": 33.936,
+     "end": 34.21
     },
     {
      "text": "the",
-     "start": 36.9,
-     "end": 37.08
+     "start": 34.218,
+     "end": 34.257
     },
     {
      "text": "glass.",
-     "start": 37.08,
-     "end": 37.28
+     "start": 34.262,
+     "end": 34.698
     }
    ]
   },
   {
    "id": "t01",
    "text": "That's crazy. But I'm still covering my mirror. Twice.",
-   "start": 37.92,
-   "end": 42.612,
+   "start": 35.02,
+   "end": 38.077,
    "words": [
     {
      "text": "That's",
-     "start": 37.92,
-     "end": 38.32
+     "start": 35.046,
+     "end": 35.246
     },
     {
      "text": "crazy.",
-     "start": 38.32,
-     "end": 38.54
+     "start": 35.254,
+     "end": 35.746
     },
     {
      "text": "But",
-     "start": 39.52,
-     "end": 39.64
+     "start": 35.755,
+     "end": 35.864
     },
     {
      "text": "I'm",
-     "start": 39.64,
-     "end": 39.84
+     "start": 35.873,
+     "end": 35.983
     },
     {
      "text": "still",
-     "start": 39.84,
-     "end": 40.08
+     "start": 35.99,
+     "end": 36.272
     },
     {
      "text": "covering",
-     "start": 40.08,
-     "end": 40.5
+     "start": 36.283,
+     "end": 36.654
     },
     {
      "text": "my",
-     "start": 40.5,
-     "end": 40.78
+     "start": 36.663,
+     "end": 36.835
     },
     {
      "text": "mirror.",
-     "start": 40.78,
-     "end": 41.14
+     "start": 36.843,
+     "end": 37.308
     },
     {
      "text": "Twice.",
-     "start": 41.74,
-     "end": 42.0
+     "start": 37.49,
+     "end": 38.016
     }
    ]
   },
   {
    "id": "z01",
    "text": "If it's real, we can figure out who's been swapped. We just have to look for what's different.",
-   "start": 42.8,
-   "end": 47.885,
+   "start": 38.399,
+   "end": 42.819,
    "words": [
     {
      "text": "If",
-     "start": 42.8,
-     "end": 43.08
+     "start": 38.418,
+     "end": 38.544
     },
     {
      "text": "it's",
-     "start": 43.08,
-     "end": 43.28
+     "start": 38.553,
+     "end": 38.728
     },
     {
      "text": "real,",
-     "start": 43.28,
-     "end": 43.5
+     "start": 38.736,
+     "end": 39.11
     },
     {
      "text": "we",
-     "start": 43.64,
-     "end": 43.8
+     "start": 39.119,
+     "end": 39.21
     },
     {
      "text": "can",
-     "start": 43.8,
-     "end": 43.92
+     "start": 39.22,
+     "end": 39.374
     },
     {
      "text": "figure",
-     "start": 43.92,
-     "end": 44.1
+     "start": 39.382,
+     "end": 39.702
     },
     {
      "text": "out",
-     "start": 44.1,
-     "end": 44.4
+     "start": 39.712,
+     "end": 39.921
     },
     {
      "text": "who's",
-     "start": 44.4,
-     "end": 44.66
+     "start": 39.931,
+     "end": 40.113
     },
     {
      "text": "been",
-     "start": 44.66,
-     "end": 44.8
+     "start": 40.122,
+     "end": 40.286
     },
     {
      "text": "swapped.",
-     "start": 44.8,
-     "end": 45.02
+     "start": 40.295,
+     "end": 40.825
     },
     {
      "text": "We",
-     "start": 45.84,
-     "end": 45.96
+     "start": 41.034,
+     "end": 41.143
     },
     {
      "text": "just",
-     "start": 45.96,
-     "end": 46.16
+     "start": 41.153,
+     "end": 41.37
     },
     {
      "text": "have",
-     "start": 46.16,
-     "end": 46.42
+     "start": 41.38,
+     "end": 41.535
     },
     {
      "text": "to",
-     "start": 46.42,
-     "end": 46.56
+     "start": 41.544,
+     "end": 41.645
     },
     {
      "text": "look",
-     "start": 46.56,
-     "end": 46.72
+     "start": 41.655,
+     "end": 41.864
     },
     {
      "text": "for",
-     "start": 46.72,
-     "end": 46.88
+     "start": 41.873,
+     "end": 41.991
     },
     {
      "text": "what's",
-     "start": 46.88,
-     "end": 47.14
+     "start": 42.0,
+     "end": 42.238
     },
     {
      "text": "different.",
-     "start": 47.14,
-     "end": 47.34
+     "start": 42.246,
+     "end": 42.758
     }
    ]
   },
   {
    "id": "n08",
    "text": "At home, Mom was watching me do my homework.",
-   "start": 48.74,
-   "end": 51.011,
+   "start": 43.843,
+   "end": 45.78,
    "words": [
     {
      "text": "At",
-     "start": 48.74,
-     "end": 49.06
+     "start": 43.858,
+     "end": 43.946
     },
     {
      "text": "home,",
-     "start": 49.06,
-     "end": 49.26
+     "start": 43.954,
+     "end": 44.293
     },
     {
      "text": "Mom",
-     "start": 49.5,
-     "end": 49.6
+     "start": 44.322,
+     "end": 44.565
     },
     {
      "text": "was",
-     "start": 49.6,
-     "end": 49.78
+     "start": 44.573,
+     "end": 44.662
     },
     {
      "text": "watching",
-     "start": 49.78,
-     "end": 50.06
+     "start": 44.668,
+     "end": 44.956
     },
     {
      "text": "me",
-     "start": 50.06,
-     "end": 50.22
+     "start": 44.964,
+     "end": 45.037
     },
     {
      "text": "do",
-     "start": 50.22,
-     "end": 50.269999999999996
+     "start": 45.044,
+     "end": 45.134
     },
     {
      "text": "my",
-     "start": 50.269999999999996,
-     "end": 50.42
+     "start": 45.14,
+     "end": 45.243
     },
     {
      "text": "homework.",
-     "start": 50.42,
-     "end": 50.6
+     "start": 45.251,
+     "end": 45.708
     }
    ]
   },
   {
    "id": "m02",
    "text": "Since when do you write with your left hand?",
-   "start": 51.22,
-   "end": 53.427,
+   "start": 46.046,
+   "end": 47.992,
    "words": [
     {
      "text": "Since",
-     "start": 51.22,
-     "end": 51.58
+     "start": 46.069,
+     "end": 46.389
     },
     {
      "text": "when",
-     "start": 51.58,
-     "end": 51.84
+     "start": 46.398,
+     "end": 46.524
     },
     {
      "text": "do",
-     "start": 51.84,
-     "end": 51.94
+     "start": 46.534,
+     "end": 46.603
     },
     {
      "text": "you",
-     "start": 51.94,
-     "end": 52.04
+     "start": 46.611,
+     "end": 46.748
     },
     {
      "text": "write",
-     "start": 52.04,
-     "end": 52.24
+     "start": 46.758,
+     "end": 47.001
     },
     {
      "text": "with",
-     "start": 52.24,
-     "end": 52.44
+     "start": 47.011,
+     "end": 47.137
     },
     {
      "text": "your",
-     "start": 52.44,
-     "end": 52.56
+     "start": 47.146,
+     "end": 47.225
     },
     {
      "text": "left",
-     "start": 52.56,
-     "end": 52.74
+     "start": 47.234,
+     "end": 47.507
     },
     {
      "text": "hand?",
-     "start": 52.74,
-     "end": 53.12
+     "start": 47.516,
+     "end": 47.915
     }
    ]
   },
   {
    "id": "l01",
    "text": "I've always written with this hand, Mom.",
-   "start": 53.52,
-   "end": 55.34,
+   "start": 48.338,
+   "end": 49.755,
    "words": [
     {
      "text": "I've",
-     "start": 53.52,
-     "end": 53.92
+     "start": 48.356,
+     "end": 48.473
     },
     {
      "text": "always",
-     "start": 53.92,
-     "end": 54.1
+     "start": 48.481,
+     "end": 48.672
     },
     {
      "text": "written",
-     "start": 54.1,
-     "end": 54.24
+     "start": 48.68,
+     "end": 48.871
     },
     {
      "text": "with",
-     "start": 54.24,
-     "end": 54.42
+     "start": 48.878,
+     "end": 48.959
     },
     {
      "text": "this",
-     "start": 54.42,
-     "end": 54.54
+     "start": 48.966,
+     "end": 49.107
     },
     {
      "text": "hand,",
-     "start": 54.54,
-     "end": 54.76
+     "start": 49.114,
+     "end": 49.364
     },
     {
      "text": "Mom.",
-     "start": 54.76,
-     "end": 55.06
+     "start": 49.372,
+     "end": 49.703
     }
    ]
   },
   {
    "id": "n09",
    "text": "She didn't say anything. She just looked at me for a long time.",
-   "start": 55.46,
-   "end": 58.669,
+   "start": 50.019,
+   "end": 52.595,
    "words": [
     {
      "text": "She",
-     "start": 55.46,
-     "end": 55.82
+     "start": 50.036,
+     "end": 50.158
     },
     {
      "text": "didn't",
-     "start": 55.82,
-     "end": 56.0
+     "start": 50.165,
+     "end": 50.317
     },
     {
      "text": "say",
-     "start": 56.0,
-     "end": 56.12
+     "start": 50.324,
+     "end": 50.537
     },
     {
      "text": "anything.",
-     "start": 56.12,
-     "end": 56.34
+     "start": 50.545,
+     "end": 50.985
     },
     {
      "text": "She",
-     "start": 56.78,
-     "end": 57.18
+     "start": 51.091,
+     "end": 51.197
     },
     {
      "text": "just",
-     "start": 57.18,
-     "end": 57.34
+     "start": 51.204,
+     "end": 51.38
     },
     {
      "text": "looked",
-     "start": 57.34,
-     "end": 57.52
+     "start": 51.387,
+     "end": 51.599
     },
     {
      "text": "at",
-     "start": 57.52,
-     "end": 57.66
+     "start": 51.606,
+     "end": 51.652
     },
     {
      "text": "me",
-     "start": 57.66,
-     "end": 57.74
+     "start": 51.66,
+     "end": 51.751
     },
     {
      "text": "for",
-     "start": 57.74,
-     "end": 57.88
+     "start": 51.758,
+     "end": 51.902
     },
     {
      "text": "a",
-     "start": 57.88,
-     "end": 57.98
+     "start": 51.91,
+     "end": 51.948
     },
     {
      "text": "long",
-     "start": 57.98,
-     "end": 58.1
+     "start": 51.933,
+     "end": 52.191
     },
     {
      "text": "time.",
-     "start": 58.1,
-     "end": 58.42
+     "start": 52.198,
+     "end": 52.54
     }
    ]
   },
   {
    "id": "n10",
    "text": "Some nights, I hear knocking from my mirror. Soft. Like knuckles on glass.",
-   "start": 59.66,
-   "end": 64.125,
+   "start": 53.763,
+   "end": 56.97,
    "words": [
     {
      "text": "Some",
-     "start": 59.66,
-     "end": 60.06
+     "start": 53.781,
+     "end": 53.933
     },
     {
      "text": "nights,",
-     "start": 60.06,
-     "end": 60.26
+     "start": 53.941,
+     "end": 54.167
     },
     {
      "text": "I",
-     "start": 60.34,
-     "end": 60.5
+     "start": 54.175,
+     "end": 54.259
     },
     {
      "text": "hear",
-     "start": 60.5,
-     "end": 60.64
+     "start": 54.266,
+     "end": 54.41
     },
     {
      "text": "knocking",
-     "start": 60.64,
-     "end": 60.8
+     "start": 54.417,
+     "end": 54.765
     },
     {
      "text": "from",
-     "start": 60.8,
-     "end": 61.12
+     "start": 54.765,
+     "end": 54.864
     },
     {
      "text": "my",
-     "start": 61.12,
-     "end": 61.24
+     "start": 54.864,
+     "end": 54.993
     },
     {
      "text": "mirror.",
-     "start": 61.24,
-     "end": 61.46
+     "start": 55.0,
+     "end": 55.341
     },
     {
      "text": "Soft.",
-     "start": 61.96,
-     "end": 62.22
+     "start": 55.507,
+     "end": 55.916
     },
     {
      "text": "Like",
-     "start": 62.42,
-     "end": 63.08
+     "start": 55.924,
+     "end": 56.091
     },
     {
      "text": "knuckles",
-     "start": 63.08,
-     "end": 63.4
+     "start": 56.096,
+     "end": 56.371
     },
     {
      "text": "on",
-     "start": 63.4,
-     "end": 63.52
+     "start": 56.379,
+     "end": 56.476
     },
     {
      "text": "glass.",
-     "start": 63.52,
-     "end": 63.74
+     "start": 56.484,
+     "end": 56.915
     }
    ]
   },
   {
    "id": "n11",
    "text": "Mom says it's the wind. Our windows are always shut, but I believed her.",
-   "start": 64.42,
-   "end": 67.888,
+   "start": 57.238,
+   "end": 60.421,
    "words": [
     {
      "text": "Mom",
-     "start": 64.42,
-     "end": 64.6
+     "start": 57.255,
+     "end": 57.491
     },
     {
      "text": "says",
-     "start": 64.6,
-     "end": 64.86
+     "start": 57.499,
+     "end": 57.704
     },
     {
      "text": "it's",
-     "start": 64.86,
-     "end": 65.0
+     "start": 57.711,
+     "end": 57.856
     },
     {
      "text": "the",
-     "start": 65.0,
-     "end": 65.14
+     "start": 57.864,
+     "end": 57.924
     },
     {
      "text": "wind.",
-     "start": 65.14,
-     "end": 65.28
+     "start": 57.924,
+     "end": 58.555
     },
     {
      "text": "Our",
-     "start": 65.96,
-     "end": 66.02
+     "start": 58.555,
+     "end": 58.632
     },
     {
      "text": "windows",
-     "start": 66.02,
-     "end": 66.2
+     "start": 58.639,
+     "end": 58.966
     },
     {
      "text": "are",
-     "start": 66.2,
-     "end": 66.38
+     "start": 58.974,
+     "end": 59.035
     },
     {
      "text": "always",
-     "start": 66.38,
-     "end": 66.62
+     "start": 59.043,
+     "end": 59.316
     },
     {
      "text": "shut,",
-     "start": 66.62,
-     "end": 66.88
+     "start": 59.316,
+     "end": 59.606
     },
     {
      "text": "but",
-     "start": 67.04,
-     "end": 67.12
+     "start": 59.606,
+     "end": 59.736
     },
     {
      "text": "I",
-     "start": 67.12,
-     "end": 67.22
+     "start": 59.742,
+     "end": 59.818
     },
     {
      "text": "believed",
-     "start": 67.22,
-     "end": 67.44
+     "start": 59.826,
+     "end": 60.176
     },
     {
      "text": "her.",
-     "start": 67.44,
-     "end": 67.68
+     "start": 60.183,
+     "end": 60.366
     }
    ]
   },
   {
    "id": "n12",
    "text": "Our first suspect was Brick. For three years, he pushed me into lockers.",
-   "start": 68.92,
-   "end": 72.364,
+   "start": 61.389,
+   "end": 64.482,
    "words": [
     {
      "text": "Our",
-     "start": 68.92,
-     "end": 69.04
+     "start": 61.406,
+     "end": 61.512
     },
     {
      "text": "first",
-     "start": 69.04,
-     "end": 69.24
+     "start": 61.519,
+     "end": 61.754
     },
     {
      "text": "suspect",
-     "start": 69.24,
-     "end": 69.48
+     "start": 61.762,
+     "end": 62.155
     },
     {
      "text": "was",
-     "start": 69.48,
-     "end": 69.7
+     "start": 62.163,
+     "end": 62.261
     },
     {
      "text": "Brick.",
-     "start": 69.7,
-     "end": 69.9
+     "start": 62.261,
+     "end": 62.769
     },
     {
      "text": "For",
-     "start": 70.44,
-     "end": 70.62
+     "start": 62.769,
+     "end": 62.867
     },
     {
      "text": "three",
-     "start": 70.62,
-     "end": 70.8
+     "start": 62.874,
+     "end": 63.08
     },
     {
      "text": "years,",
-     "start": 70.8,
-     "end": 71.02
+     "start": 63.087,
+     "end": 63.321
     },
     {
      "text": "he",
-     "start": 71.14,
-     "end": 71.26
+     "start": 63.328,
+     "end": 63.405
     },
     {
      "text": "pushed",
-     "start": 71.26,
-     "end": 71.38
+     "start": 63.411,
+     "end": 63.608
     },
     {
      "text": "me",
-     "start": 71.38,
-     "end": 71.54
+     "start": 63.615,
+     "end": 63.715
     },
     {
      "text": "into",
-     "start": 71.54,
-     "end": 71.66
+     "start": 63.722,
+     "end": 63.851
     },
     {
      "text": "lockers.",
-     "start": 71.66,
-     "end": 72.08
+     "start": 63.858,
+     "end": 64.433
     }
    ]
   },
   {
    "id": "n13",
    "text": "Then one Monday, he just stopped. He even said sorry.",
-   "start": 72.7,
-   "end": 75.452,
+   "start": 64.749,
+   "end": 66.992,
    "words": [
     {
      "text": "Then",
-     "start": 72.7,
-     "end": 72.82
+     "start": 64.765,
+     "end": 65.115
     },
     {
      "text": "one",
-     "start": 72.82,
-     "end": 72.94
+     "start": 65.115,
+     "end": 65.24
     },
     {
      "text": "Monday,",
-     "start": 72.94,
-     "end": 73.22
+     "start": 65.247,
+     "end": 65.499
     },
     {
      "text": "he",
-     "start": 73.3,
-     "end": 73.38
+     "start": 65.505,
+     "end": 65.557
     },
     {
      "text": "just",
-     "start": 73.38,
-     "end": 73.48
+     "start": 65.564,
+     "end": 65.703
     },
     {
      "text": "stopped.",
-     "start": 73.48,
-     "end": 73.74
+     "start": 65.71,
+     "end": 66.054
     },
     {
      "text": "He",
-     "start": 74.38,
-     "end": 74.48
+     "start": 66.054,
+     "end": 66.193
     },
     {
      "text": "even",
-     "start": 74.48,
-     "end": 74.62
+     "start": 66.193,
+     "end": 66.385
     },
     {
      "text": "said",
-     "start": 74.62,
-     "end": 74.82
+     "start": 66.392,
+     "end": 66.55
     },
     {
      "text": "sorry.",
-     "start": 74.82,
-     "end": 75.12
+     "start": 66.558,
+     "end": 66.934
     }
    ]
   },
   {
    "id": "t02",
    "text": "Brick saying sorry? That's not Brick. That's a reflection.",
-   "start": 75.72,
-   "end": 80.51,
+   "start": 67.259,
+   "end": 70.251,
    "words": [
     {
      "text": "Brick",
-     "start": 75.72,
-     "end": 76.02
+     "start": 67.278,
+     "end": 67.466
     },
     {
      "text": "saying",
-     "start": 76.02,
-     "end": 76.28
+     "start": 67.477,
+     "end": 67.793
     },
     {
      "text": "sorry?",
-     "start": 76.28,
-     "end": 76.86
+     "start": 67.803,
+     "end": 68.289
     },
     {
      "text": "That's",
-     "start": 77.48,
-     "end": 77.84
+     "start": 68.298,
+     "end": 68.558
     },
     {
      "text": "not",
-     "start": 77.84,
-     "end": 78.02
+     "start": 68.568,
+     "end": 68.785
     },
     {
      "text": "Brick.",
-     "start": 78.02,
-     "end": 78.36
+     "start": 68.785,
+     "end": 69.337
     },
     {
      "text": "That's",
-     "start": 79.16,
-     "end": 79.48
+     "start": 69.337,
+     "end": 69.535
     },
     {
      "text": "a",
-     "start": 79.48,
-     "end": 79.58
+     "start": 69.544,
+     "end": 69.59
     },
     {
      "text": "reflection.",
-     "start": 79.58,
-     "end": 79.88
+     "start": 69.58,
+     "end": 70.194
     }
    ]
   },
   {
    "id": "b01",
    "text": "My dad said if I get in trouble one more time, I'm going to military school. Okay? Leave me alone.",
-   "start": 80.9,
-   "end": 88.208,
+   "start": 70.872,
+   "end": 76.527,
    "words": [
     {
      "text": "My",
-     "start": 80.9,
-     "end": 81.3
+     "start": 70.894,
+     "end": 71.017
     },
     {
      "text": "dad",
-     "start": 81.3,
-     "end": 81.48
+     "start": 71.026,
+     "end": 71.31
     },
     {
      "text": "said",
-     "start": 81.48,
-     "end": 81.8
+     "start": 71.32,
+     "end": 71.528
     },
     {
      "text": "if",
-     "start": 81.8,
-     "end": 82.0
+     "start": 71.537,
+     "end": 71.652
     },
     {
      "text": "I",
-     "start": 82.0,
-     "end": 82.1
+     "start": 71.661,
+     "end": 71.708
     },
     {
      "text": "get",
-     "start": 82.1,
-     "end": 82.24
+     "start": 71.717,
+     "end": 71.877
     },
     {
      "text": "in",
-     "start": 82.24,
-     "end": 82.36
+     "start": 71.887,
+     "end": 71.963
     },
     {
      "text": "trouble",
-     "start": 82.36,
-     "end": 82.56
+     "start": 71.973,
+     "end": 72.284
     },
     {
      "text": "one",
-     "start": 82.56,
-     "end": 82.9
+     "start": 72.294,
+     "end": 72.464
     },
     {
      "text": "more",
-     "start": 82.9,
-     "end": 83.12
+     "start": 72.475,
+     "end": 72.673
     },
     {
      "text": "time,",
-     "start": 83.12,
-     "end": 83.56
+     "start": 72.682,
+     "end": 73.126
     },
     {
      "text": "I'm",
-     "start": 83.82,
-     "end": 84.06
+     "start": 73.135,
+     "end": 73.269
     },
     {
      "text": "going",
-     "start": 84.06,
-     "end": 84.26
+     "start": 73.278,
+     "end": 73.476
     },
     {
      "text": "to",
-     "start": 84.26,
-     "end": 84.44
+     "start": 73.487,
+     "end": 73.572
     },
     {
      "text": "military",
-     "start": 84.44,
-     "end": 84.74
+     "start": 73.581,
+     "end": 74.016
     },
     {
      "text": "school.",
-     "start": 84.74,
-     "end": 85.2
+     "start": 74.026,
+     "end": 74.499
     },
     {
      "text": "Okay?",
-     "start": 85.98,
-     "end": 86.38
+     "start": 74.905,
+     "end": 75.511
     },
     {
      "text": "Leave",
-     "start": 86.98,
-     "end": 87.28
+     "start": 75.624,
+     "end": 75.833
     },
     {
      "text": "me",
-     "start": 87.28,
-     "end": 87.46
+     "start": 75.842,
+     "end": 75.984
     },
     {
      "text": "alone.",
-     "start": 87.46,
-     "end": 87.8
+     "start": 75.993,
+     "end": 76.456
     }
    ]
   },
   {
    "id": "n14",
    "text": "So it wasn't Brick. Just a scared kid.",
-   "start": 88.36,
-   "end": 90.798,
+   "start": 76.86,
+   "end": 78.409,
    "words": [
     {
      "text": "So",
-     "start": 88.36,
-     "end": 88.68
+     "start": 76.877,
+     "end": 77.027
     },
     {
      "text": "it",
-     "start": 88.68,
-     "end": 88.78
+     "start": 77.027,
+     "end": 77.135
     },
     {
      "text": "wasn't",
-     "start": 88.78,
-     "end": 88.98
+     "start": 77.135,
+     "end": 77.243
     },
     {
      "text": "Brick.",
-     "start": 88.98,
-     "end": 89.12
+     "start": 77.243,
+     "end": 77.527
     },
     {
      "text": "Just",
-     "start": 89.72,
-     "end": 89.94
+     "start": 77.565,
+     "end": 77.72
     },
     {
      "text": "a",
-     "start": 89.94,
-     "end": 90.08
+     "start": 77.72,
+     "end": 77.78
     },
     {
      "text": "scared",
-     "start": 90.08,
-     "end": 90.26
+     "start": 77.78,
+     "end": 78.012
     },
     {
      "text": "kid.",
-     "start": 90.26,
-     "end": 90.5
+     "start": 78.02,
+     "end": 78.355
     }
    ]
   },
   {
    "id": "n15",
    "text": "Next was the Mayor. Zara saw him smashing every mirror in his house.",
-   "start": 91.62,
-   "end": 95.229,
+   "start": 79.375,
+   "end": 82.422,
    "words": [
     {
      "text": "Next",
-     "start": 91.62,
-     "end": 92.02
+     "start": 79.391,
+     "end": 79.649
     },
     {
      "text": "was",
-     "start": 92.02,
-     "end": 92.18
+     "start": 79.656,
+     "end": 79.754
     },
     {
      "text": "the",
-     "start": 92.18,
-     "end": 92.26
+     "start": 79.761,
+     "end": 79.815
     },
     {
      "text": "Mayor.",
-     "start": 92.26,
-     "end": 92.44
+     "start": 79.823,
+     "end": 80.171
     },
     {
      "text": "Zara",
-     "start": 93.12,
-     "end": 93.3
+     "start": 80.171,
+     "end": 80.424
     },
     {
      "text": "saw",
-     "start": 93.3,
-     "end": 93.5
+     "start": 80.424,
+     "end": 80.676
     },
     {
      "text": "him",
-     "start": 93.5,
-     "end": 93.62
+     "start": 80.676,
+     "end": 80.929
     },
     {
      "text": "smashing",
-     "start": 93.62,
-     "end": 93.9
+     "start": 80.929,
+     "end": 81.33
     },
     {
      "text": "every",
-     "start": 93.9,
-     "end": 94.2
+     "start": 81.337,
+     "end": 81.557
     },
     {
      "text": "mirror",
-     "start": 94.2,
-     "end": 94.44
+     "start": 81.566,
+     "end": 81.807
     },
     {
      "text": "in",
-     "start": 94.44,
-     "end": 94.62
+     "start": 81.815,
+     "end": 81.86
     },
     {
      "text": "his",
-     "start": 94.62,
-     "end": 94.72
+     "start": 81.868,
+     "end": 81.966
     },
     {
      "text": "house.",
-     "start": 94.72,
-     "end": 94.94
+     "start": 81.973,
+     "end": 82.368
     }
    ]
   },
   {
    "id": "n16",
    "text": "But when we asked around, we found out why. His wife was taken years ago. He just can't stand to look at mirrors anymore.",
-   "start": 95.8,
-   "end": 101.748,
+   "start": 83.189,
+   "end": 88.502,
    "words": [
     {
      "text": "But",
-     "start": 95.8,
-     "end": 96.16
+     "start": 83.205,
+     "end": 83.484
     },
     {
      "text": "when",
-     "start": 96.16,
-     "end": 96.26
+     "start": 83.484,
+     "end": 83.674
     },
     {
      "text": "we",
-     "start": 96.26,
-     "end": 96.34
+     "start": 83.681,
+     "end": 83.77
     },
     {
      "text": "asked",
-     "start": 96.34,
-     "end": 96.5
+     "start": 83.777,
+     "end": 84.049
     },
     {
      "text": "around,",
-     "start": 96.5,
-     "end": 96.74
+     "start": 84.055,
+     "end": 84.363
     },
     {
      "text": "we",
-     "start": 97.0,
-     "end": 97.05
+     "start": 84.368,
+     "end": 84.436
     },
     {
      "text": "found",
-     "start": 97.05,
-     "end": 97.2
+     "start": 84.443,
+     "end": 84.667
     },
     {
      "text": "out",
-     "start": 97.2,
-     "end": 97.32
+     "start": 84.675,
+     "end": 84.791
     },
     {
      "text": "why.",
-     "start": 97.32,
-     "end": 97.52
+     "start": 84.798,
+     "end": 85.144
     },
     {
      "text": "His",
-     "start": 98.1,
-     "end": 98.28
+     "start": 85.396,
+     "end": 85.512
     },
     {
      "text": "wife",
-     "start": 98.28,
-     "end": 98.48
+     "start": 85.518,
+     "end": 85.749
     },
     {
      "text": "was",
-     "start": 98.48,
-     "end": 98.64
+     "start": 85.757,
+     "end": 85.845
     },
     {
      "text": "taken",
-     "start": 98.64,
-     "end": 98.86
+     "start": 85.845,
+     "end": 86.118
     },
     {
      "text": "years",
-     "start": 98.86,
-     "end": 99.1
+     "start": 86.118,
+     "end": 86.287
     },
     {
      "text": "ago.",
-     "start": 99.1,
-     "end": 99.36
+     "start": 86.294,
+     "end": 86.539
     },
     {
      "text": "He",
-     "start": 99.86,
-     "end": 100.04
+     "start": 86.661,
+     "end": 86.723
     },
     {
      "text": "just",
-     "start": 100.04,
-     "end": 100.16
+     "start": 86.729,
+     "end": 86.857
     },
     {
      "text": "can't",
-     "start": 100.16,
-     "end": 100.42
+     "start": 86.865,
+     "end": 87.036
     },
     {
      "text": "stand",
-     "start": 100.42,
-     "end": 100.58
+     "start": 87.042,
+     "end": 87.287
     },
     {
      "text": "to",
-     "start": 100.58,
-     "end": 100.74
+     "start": 87.294,
+     "end": 87.333
     },
     {
      "text": "look",
-     "start": 100.74,
-     "end": 100.84
+     "start": 87.334,
+     "end": 87.457
     },
     {
      "text": "at",
-     "start": 100.84,
-     "end": 100.9
+     "start": 87.457,
+     "end": 87.524
     },
     {
      "text": "mirrors",
-     "start": 100.9,
-     "end": 101.04
+     "start": 87.524,
+     "end": 87.798
     },
     {
      "text": "anymore.",
-     "start": 101.04,
-     "end": 101.3
+     "start": 87.798,
+     "end": 88.437
     }
    ]
   },
   {
    "id": "n17",
    "text": "Then I noticed Zara was writing with her other hand. For a whole week, I was sure it was her.",
-   "start": 102.52,
-   "end": 107.003,
+   "start": 89.469,
+   "end": 93.542,
    "words": [
     {
      "text": "Then",
-     "start": 102.52,
-     "end": 102.92
+     "start": 89.487,
+     "end": 89.638
     },
     {
      "text": "I",
-     "start": 102.92,
-     "end": 103.04
+     "start": 89.647,
+     "end": 89.715
     },
     {
      "text": "noticed",
-     "start": 103.04,
-     "end": 103.24
+     "start": 89.722,
+     "end": 90.049
     },
     {
      "text": "Zara",
-     "start": 103.24,
-     "end": 103.62
+     "start": 90.049,
+     "end": 90.376
     },
     {
      "text": "was",
-     "start": 103.62,
-     "end": 103.78
+     "start": 90.376,
+     "end": 90.499
     },
     {
      "text": "writing",
-     "start": 103.78,
-     "end": 104.04
+     "start": 90.499,
+     "end": 90.879
     },
     {
      "text": "with",
-     "start": 104.04,
-     "end": 104.26
+     "start": 90.879,
+     "end": 90.985
     },
     {
      "text": "her",
-     "start": 104.26,
-     "end": 104.36
+     "start": 90.993,
+     "end": 91.108
     },
     {
      "text": "other",
-     "start": 104.36,
-     "end": 104.54
+     "start": 91.115,
+     "end": 91.252
     },
     {
      "text": "hand.",
-     "start": 104.54,
-     "end": 104.78
+     "start": 91.259,
+     "end": 91.617
     },
     {
      "text": "For",
-     "start": 105.32,
-     "end": 105.46
+     "start": 91.868,
+     "end": 92.027
     },
     {
      "text": "a",
-     "start": 105.46,
-     "end": 105.56
+     "start": 92.035,
+     "end": 92.073
     },
     {
      "text": "whole",
-     "start": 105.56,
-     "end": 105.68
+     "start": 92.058,
+     "end": 92.278
     },
     {
      "text": "week,",
-     "start": 105.68,
-     "end": 105.92
+     "start": 92.285,
+     "end": 92.537
     },
     {
      "text": "I",
-     "start": 106.02,
-     "end": 106.14
+     "start": 92.598,
+     "end": 92.651
     },
     {
      "text": "was",
-     "start": 106.14,
-     "end": 106.19
+     "start": 92.659,
+     "end": 92.759
     },
     {
      "text": "sure",
-     "start": 106.19,
-     "end": 106.36
+     "start": 92.766,
+     "end": 92.995
     },
     {
      "text": "it",
-     "start": 106.36,
-     "end": 106.44
+     "start": 93.001,
+     "end": 93.04
     },
     {
      "text": "was",
-     "start": 106.44,
-     "end": 106.56
+     "start": 93.047,
+     "end": 93.214
     },
     {
      "text": "her.",
-     "start": 106.56,
-     "end": 106.72
+     "start": 93.222,
+     "end": 93.48
     }
    ]
   },
   {
    "id": "z02",
    "text": "I fell off my bike, Leo. You were standing right there.",
-   "start": 107.48,
-   "end": 111.299,
+   "start": 94.209,
+   "end": 96.89,
    "words": [
     {
      "text": "I",
-     "start": 107.48,
-     "end": 107.88
+     "start": 94.227,
+     "end": 94.318
     },
     {
      "text": "fell",
-     "start": 107.88,
-     "end": 108.04
+     "start": 94.326,
+     "end": 94.55
     },
     {
      "text": "off",
-     "start": 108.04,
-     "end": 108.3
+     "start": 94.559,
+     "end": 94.712
     },
     {
      "text": "my",
-     "start": 108.3,
-     "end": 108.5
+     "start": 94.721,
+     "end": 94.883
     },
     {
      "text": "bike,",
-     "start": 108.5,
-     "end": 108.82
+     "start": 94.893,
+     "end": 95.207
     },
     {
      "text": "Leo.",
-     "start": 108.92,
-     "end": 109.0
+     "start": 95.217,
+     "end": 95.565
     },
     {
      "text": "You",
-     "start": 109.7,
-     "end": 109.92
+     "start": 95.565,
+     "end": 95.678
     },
     {
      "text": "were",
-     "start": 109.92,
-     "end": 110.04
+     "start": 95.678,
+     "end": 95.79
     },
     {
      "text": "standing",
-     "start": 110.04,
-     "end": 110.3
+     "start": 95.79,
+     "end": 96.24
     },
     {
      "text": "right",
-     "start": 110.3,
-     "end": 110.64
+     "start": 96.249,
+     "end": 96.474
     },
     {
      "text": "there.",
-     "start": 110.64,
-     "end": 111.0
+     "start": 96.519,
+     "end": 96.798
     }
    ]
   },
   {
    "id": "n18",
    "text": "I didn't remember that. But I laughed it off.",
-   "start": 111.4,
-   "end": 114.027,
+   "start": 97.213,
+   "end": 98.911,
    "words": [
     {
      "text": "I",
-     "start": 111.4,
-     "end": 111.74
+     "start": 97.23,
+     "end": 97.289
     },
     {
      "text": "didn't",
-     "start": 111.74,
-     "end": 111.92
+     "start": 97.296,
+     "end": 97.432
     },
     {
      "text": "remember",
-     "start": 111.92,
-     "end": 112.06
+     "start": 97.439,
+     "end": 97.716
     },
     {
      "text": "that.",
-     "start": 112.06,
-     "end": 112.42
+     "start": 97.724,
+     "end": 97.963
     },
     {
      "text": "But",
-     "start": 112.74,
-     "end": 113.1
+     "start": 97.971,
+     "end": 98.15
     },
     {
      "text": "I",
-     "start": 113.1,
-     "end": 113.2
+     "start": 98.158,
+     "end": 98.225
     },
     {
      "text": "laughed",
-     "start": 113.2,
-     "end": 113.38
+     "start": 98.232,
+     "end": 98.502
     },
     {
      "text": "it",
-     "start": 113.38,
-     "end": 113.56
+     "start": 98.509,
+     "end": 98.554
     },
     {
      "text": "off.",
-     "start": 113.56,
-     "end": 113.74
+     "start": 98.561,
+     "end": 98.853
     }
    ]
   },
   {
    "id": "n19",
    "text": "Every answer made things more confusing. Walking home that day, an ambulance went by.",
-   "start": 114.76,
-   "end": 119.34,
+   "start": 99.877,
+   "end": 103.82,
    "words": [
     {
      "text": "Every",
-     "start": 114.76,
-     "end": 115.2
+     "start": 99.894,
+     "end": 100.123
     },
     {
      "text": "answer",
-     "start": 115.2,
-     "end": 115.5
+     "start": 100.13,
+     "end": 100.403
     },
     {
      "text": "made",
-     "start": 115.5,
-     "end": 115.8
+     "start": 100.411,
+     "end": 100.631
     },
     {
      "text": "things",
-     "start": 115.8,
-     "end": 116.0
+     "start": 100.64,
+     "end": 100.875
     },
     {
      "text": "more",
-     "start": 116.0,
-     "end": 116.2
+     "start": 100.883,
+     "end": 101.035
     },
     {
      "text": "confusing.",
-     "start": 116.2,
-     "end": 116.56
+     "start": 101.043,
+     "end": 101.583
     },
     {
      "text": "Walking",
-     "start": 117.18,
-     "end": 117.48
+     "start": 101.848,
+     "end": 102.125
     },
     {
      "text": "home",
-     "start": 117.48,
-     "end": 117.68
+     "start": 102.131,
+     "end": 102.367
     },
     {
      "text": "that",
-     "start": 117.68,
-     "end": 117.88
+     "start": 102.375,
+     "end": 102.527
     },
     {
      "text": "day,",
-     "start": 117.88,
-     "end": 118.08
+     "start": 102.535,
+     "end": 102.748
     },
     {
      "text": "an",
-     "start": 118.26,
-     "end": 118.31
+     "start": 102.755,
+     "end": 102.823
     },
     {
      "text": "ambulance",
-     "start": 118.31,
-     "end": 118.56
+     "start": 102.831,
+     "end": 103.258
     },
     {
      "text": "went",
-     "start": 118.56,
-     "end": 118.84
+     "start": 103.266,
+     "end": 103.417
     },
     {
      "text": "by.",
-     "start": 118.84,
-     "end": 119.02
+     "start": 103.425,
+     "end": 103.76
     }
    ]
   },
   {
    "id": "t03",
    "text": "Did you know they write ambulance backward on the front? So drivers can read it in their mirrors.",
-   "start": 119.58,
-   "end": 125.191,
+   "start": 104.088,
+   "end": 108.878,
    "words": [
     {
      "text": "Did",
-     "start": 119.58,
-     "end": 119.8
+     "start": 104.108,
+     "end": 104.378
     },
     {
      "text": "you",
-     "start": 119.8,
-     "end": 119.9
+     "start": 104.378,
+     "end": 104.647
     },
     {
      "text": "know",
-     "start": 119.9,
-     "end": 120.12
+     "start": 104.647,
+     "end": 104.909
     },
     {
      "text": "they",
-     "start": 120.12,
-     "end": 120.36
+     "start": 104.909,
+     "end": 105.137
     },
     {
      "text": "write",
-     "start": 120.36,
-     "end": 120.54
+     "start": 105.137,
+     "end": 105.365
     },
     {
      "text": "ambulance",
-     "start": 120.54,
-     "end": 121.02
+     "start": 105.365,
+     "end": 105.786
     },
     {
      "text": "backward",
-     "start": 121.02,
-     "end": 121.44
+     "start": 105.796,
+     "end": 106.217
     },
     {
      "text": "on",
-     "start": 121.44,
-     "end": 121.82
+     "start": 106.225,
+     "end": 106.327
     },
     {
      "text": "the",
-     "start": 121.82,
-     "end": 121.94
+     "start": 106.335,
+     "end": 106.382
     },
     {
      "text": "front?",
-     "start": 121.94,
-     "end": 122.16
+     "start": 106.385,
+     "end": 106.782
     },
     {
      "text": "So",
-     "start": 122.88,
-     "end": 122.94
+     "start": 106.943,
+     "end": 107.086
     },
     {
      "text": "drivers",
-     "start": 122.94,
-     "end": 123.24
+     "start": 107.095,
+     "end": 107.542
     },
     {
      "text": "can",
-     "start": 123.24,
-     "end": 123.62
+     "start": 107.55,
+     "end": 107.703
     },
     {
      "text": "read",
-     "start": 123.62,
-     "end": 123.88
+     "start": 107.712,
+     "end": 107.964
     },
     {
      "text": "it",
-     "start": 123.88,
-     "end": 124.06
+     "start": 107.972,
+     "end": 108.116
     },
     {
      "text": "in",
-     "start": 124.06,
-     "end": 124.32
+     "start": 108.125,
+     "end": 108.209
     },
     {
      "text": "their",
-     "start": 124.32,
-     "end": 124.44
+     "start": 108.217,
+     "end": 108.31
     },
     {
      "text": "mirrors.",
-     "start": 124.44,
-     "end": 124.74
+     "start": 108.319,
+     "end": 108.816
     }
    ]
   },
   {
    "id": "l02",
    "text": "What are you talking about? It looks normal to me.",
-   "start": 125.46,
-   "end": 127.987,
+   "start": 109.2,
+   "end": 111.088,
    "words": [
     {
      "text": "What",
-     "start": 125.46,
-     "end": 125.66
+     "start": 109.218,
+     "end": 109.316
     },
     {
      "text": "are",
-     "start": 125.66,
-     "end": 125.72
+     "start": 109.323,
+     "end": 109.361
     },
     {
      "text": "you",
-     "start": 125.72,
-     "end": 125.8
+     "start": 109.361,
+     "end": 109.452
     },
     {
      "text": "talking",
-     "start": 125.8,
-     "end": 125.96
+     "start": 109.457,
+     "end": 109.765
     },
     {
      "text": "about?",
-     "start": 125.96,
-     "end": 126.34
+     "start": 109.773,
+     "end": 110.013
     },
     {
      "text": "It",
-     "start": 126.86,
-     "end": 127.0
+     "start": 110.103,
+     "end": 110.2
     },
     {
      "text": "looks",
-     "start": 127.0,
-     "end": 127.1
+     "start": 110.208,
+     "end": 110.395
     },
     {
      "text": "normal",
-     "start": 127.1,
-     "end": 127.36
+     "start": 110.402,
+     "end": 110.694
     },
     {
      "text": "to",
-     "start": 127.36,
-     "end": 127.6
+     "start": 110.702,
+     "end": 110.792
     },
     {
      "text": "me.",
-     "start": 127.6,
-     "end": 127.76
+     "start": 110.799,
+     "end": 111.039
     }
    ]
   },
   {
    "id": "t04",
    "text": "Very funny.",
-   "start": 128.26,
-   "end": 129.44,
+   "start": 111.355,
+   "end": 112.356,
    "words": [
     {
      "text": "Very",
-     "start": 128.26,
-     "end": 128.56
+     "start": 111.374,
+     "end": 111.625
     },
     {
      "text": "funny.",
-     "start": 128.56,
-     "end": 128.98
+     "start": 111.625,
+     "end": 112.278
     }
    ]
   },
   {
    "id": "n20",
    "text": "I wasn't joking.",
-   "start": 130.0,
-   "end": 131.051,
+   "start": 112.975,
+   "end": 113.798,
    "words": [
     {
      "text": "I",
-     "start": 130.0,
-     "end": 130.2
+     "start": 112.99,
+     "end": 113.043
     },
     {
      "text": "wasn't",
-     "start": 130.2,
-     "end": 130.42
+     "start": 113.05,
+     "end": 113.311
     },
     {
      "text": "joking.",
-     "start": 130.42,
-     "end": 130.64
+     "start": 113.318,
+     "end": 113.751
     }
    ]
   },
   {
    "id": "n21",
    "text": "That night, I looked through old family photos, trying to remember Zara falling off her bike.",
-   "start": 131.98,
-   "end": 136.313,
+   "start": 114.961,
+   "end": 118.836,
    "words": [
     {
      "text": "That",
-     "start": 131.98,
-     "end": 132.42
+     "start": 114.981,
+     "end": 115.117
     },
     {
      "text": "night,",
-     "start": 132.42,
-     "end": 132.62
+     "start": 115.124,
+     "end": 115.381
     },
     {
      "text": "I",
-     "start": 132.76,
-     "end": 132.81
+     "start": 115.388,
+     "end": 115.463
     },
     {
      "text": "looked",
-     "start": 132.81,
-     "end": 132.94
+     "start": 115.47,
+     "end": 115.645
     },
     {
      "text": "through",
-     "start": 132.94,
-     "end": 133.14
+     "start": 115.652,
+     "end": 115.833
     },
     {
      "text": "old",
-     "start": 133.14,
-     "end": 133.34
+     "start": 115.84,
+     "end": 116.081
     },
     {
      "text": "family",
-     "start": 133.34,
-     "end": 133.64
+     "start": 116.088,
+     "end": 116.405
     },
     {
      "text": "photos,",
-     "start": 133.64,
-     "end": 134.1
+     "start": 116.412,
+     "end": 116.969
     },
     {
      "text": "trying",
-     "start": 134.1,
-     "end": 134.58
+     "start": 117.046,
+     "end": 117.249
     },
     {
      "text": "to",
-     "start": 134.58,
-     "end": 134.7
+     "start": 117.256,
+     "end": 117.324
     },
     {
      "text": "remember",
-     "start": 134.7,
-     "end": 134.92
+     "start": 117.331,
+     "end": 117.58
     },
     {
      "text": "Zara",
-     "start": 134.92,
-     "end": 135.22
+     "start": 117.58,
+     "end": 117.908
     },
     {
      "text": "falling",
-     "start": 135.22,
-     "end": 135.5
+     "start": 117.908,
+     "end": 118.235
     },
     {
      "text": "off",
-     "start": 135.5,
-     "end": 135.76
+     "start": 118.235,
+     "end": 118.363
     },
     {
      "text": "her",
-     "start": 135.76,
-     "end": 135.82
+     "start": 118.372,
+     "end": 118.431
     },
     {
      "text": "bike.",
-     "start": 135.82,
-     "end": 136.02
+     "start": 118.439,
+     "end": 118.77
     }
    ]
   },
   {
    "id": "n22",
    "text": "I didn't find that. But I found something else.",
-   "start": 136.64,
-   "end": 139.106,
+   "start": 119.103,
+   "end": 120.842,
    "words": [
     {
      "text": "I",
-     "start": 136.64,
-     "end": 136.76
+     "start": 119.12,
+     "end": 119.187
     },
     {
      "text": "didn't",
-     "start": 136.76,
-     "end": 136.92
+     "start": 119.194,
+     "end": 119.322
     },
     {
      "text": "find",
-     "start": 136.92,
-     "end": 137.06
+     "start": 119.329,
+     "end": 119.569
     },
     {
      "text": "that.",
-     "start": 137.06,
-     "end": 137.3
+     "start": 119.577,
+     "end": 119.771
     },
     {
      "text": "But",
-     "start": 137.84,
-     "end": 138.0
+     "start": 119.779,
+     "end": 119.913
     },
     {
      "text": "I",
-     "start": 138.0,
-     "end": 138.1
+     "start": 119.92,
+     "end": 119.989
     },
     {
      "text": "found",
-     "start": 138.1,
-     "end": 138.24
+     "start": 119.996,
+     "end": 120.221
     },
     {
      "text": "something",
-     "start": 138.24,
-     "end": 138.52
+     "start": 120.228,
+     "end": 120.483
     },
     {
      "text": "else.",
-     "start": 138.52,
-     "end": 138.78
+     "start": 120.49,
+     "end": 120.789
     }
    ]
   },
   {
    "id": "n23",
    "text": "In every photo from before I was ten, I wore my watch on my left wrist.",
-   "start": 139.62,
-   "end": 143.451,
+   "start": 121.607,
+   "end": 124.962,
    "words": [
     {
      "text": "In",
-     "start": 139.62,
-     "end": 140.06
+     "start": 121.624,
+     "end": 121.7
     },
     {
      "text": "every",
-     "start": 140.06,
-     "end": 140.2
+     "start": 121.708,
+     "end": 121.942
     },
     {
      "text": "photo",
-     "start": 140.2,
-     "end": 140.52
+     "start": 121.951,
+     "end": 122.292
     },
     {
      "text": "from",
-     "start": 140.52,
-     "end": 140.76
+     "start": 122.3,
+     "end": 122.421
     },
     {
      "text": "before",
-     "start": 140.76,
-     "end": 140.96
+     "start": 122.429,
+     "end": 122.673
     },
     {
      "text": "I",
-     "start": 140.96,
-     "end": 141.12
+     "start": 122.68,
+     "end": 122.725
     },
     {
      "text": "was",
-     "start": 141.12,
-     "end": 141.22
+     "start": 122.732,
+     "end": 122.884
     },
     {
      "text": "ten,",
-     "start": 141.22,
-     "end": 141.44
+     "start": 122.892,
+     "end": 123.234
     },
     {
      "text": "I",
-     "start": 141.44,
-     "end": 141.92
+     "start": 123.439,
+     "end": 123.507
     },
     {
      "text": "wore",
-     "start": 141.92,
-     "end": 142.04
+     "start": 123.515,
+     "end": 123.689
     },
     {
      "text": "my",
-     "start": 142.04,
-     "end": 142.18
+     "start": 123.697,
+     "end": 123.819
     },
     {
      "text": "watch",
-     "start": 142.18,
-     "end": 142.46
+     "start": 123.827,
+     "end": 124.146
     },
     {
      "text": "on",
-     "start": 142.46,
-     "end": 142.6
+     "start": 124.153,
+     "end": 124.191
     },
     {
      "text": "my",
-     "start": 142.6,
-     "end": 142.72
+     "start": 124.198,
+     "end": 124.32
     },
     {
      "text": "left",
-     "start": 142.72,
-     "end": 142.82
+     "start": 124.327,
+     "end": 124.54
     },
     {
      "text": "wrist.",
-     "start": 142.82,
-     "end": 143.14
+     "start": 124.548,
+     "end": 124.912
     }
    ]
   },
   {
    "id": "n24",
    "text": "I looked down. My watch was on my right.",
-   "start": 144.06,
-   "end": 146.807,
+   "start": 125.829,
+   "end": 127.472,
    "words": [
     {
      "text": "I",
-     "start": 144.06,
-     "end": 144.5
+     "start": 125.845,
+     "end": 125.934
     },
     {
      "text": "looked",
-     "start": 144.5,
-     "end": 144.64
+     "start": 125.941,
+     "end": 126.105
     },
     {
      "text": "down.",
-     "start": 144.64,
-     "end": 144.88
+     "start": 126.113,
+     "end": 126.389
     },
     {
      "text": "My",
-     "start": 145.2,
-     "end": 145.64
+     "start": 126.396,
+     "end": 126.53
     },
     {
      "text": "watch",
-     "start": 145.64,
-     "end": 145.9
+     "start": 126.53,
+     "end": 126.705
     },
     {
      "text": "was",
-     "start": 145.9,
-     "end": 146.06
+     "start": 126.705,
+     "end": 126.88
     },
     {
      "text": "on",
-     "start": 146.06,
-     "end": 146.16
+     "start": 126.88,
+     "end": 126.94
     },
     {
      "text": "my",
-     "start": 146.16,
-     "end": 146.28
+     "start": 126.947,
+     "end": 127.052
     },
     {
      "text": "right.",
-     "start": 146.28,
-     "end": 146.52
+     "start": 127.06,
+     "end": 127.417
     }
    ]
   },
   {
    "id": "n25",
    "text": "And some photos were turned face-down.",
-   "start": 147.3,
-   "end": 149.346,
+   "start": 128.237,
+   "end": 129.79,
    "words": [
     {
      "text": "And",
-     "start": 147.3,
-     "end": 147.74
+     "start": 128.255,
+     "end": 128.316
     },
     {
      "text": "some",
-     "start": 147.74,
-     "end": 147.84
+     "start": 128.322,
+     "end": 128.427
     },
     {
      "text": "photos",
-     "start": 147.84,
-     "end": 148.12
+     "start": 128.433,
+     "end": 128.71
     },
     {
      "text": "were",
-     "start": 148.12,
-     "end": 148.32
+     "start": 128.717,
+     "end": 128.766
     },
     {
      "text": "turned",
-     "start": 148.32,
-     "end": 148.56
+     "start": 128.772,
+     "end": 128.969
     },
     {
      "text": "face-down.",
-     "start": 148.899,
-     "end": 149.346
+     "start": 128.969,
+     "end": 129.734
     }
    ]
   },
   {
    "id": "n26",
    "text": "When I flipped them over, every one was from the summer I turned ten. The summer I had that bad fever and don't remember anything.",
-   "start": 149.6,
-   "end": 155.565,
+   "start": 130.056,
+   "end": 135.766,
    "words": [
     {
      "text": "When",
-     "start": 149.6,
-     "end": 149.78
+     "start": 130.075,
+     "end": 130.167
     },
     {
      "text": "I",
-     "start": 149.78,
-     "end": 149.9
+     "start": 130.174,
+     "end": 130.236
     },
     {
      "text": "flipped",
-     "start": 149.9,
-     "end": 150.06
+     "start": 130.236,
+     "end": 130.509
     },
     {
      "text": "them",
-     "start": 150.06,
-     "end": 150.24
+     "start": 130.509,
+     "end": 130.639
     },
     {
      "text": "over,",
-     "start": 150.24,
-     "end": 150.46
+     "start": 130.646,
+     "end": 130.958
     },
     {
      "text": "every",
-     "start": 150.726,
-     "end": 151.078
+     "start": 130.958,
+     "end": 131.153
     },
     {
      "text": "one",
-     "start": 151.078,
-     "end": 151.235
+     "start": 131.153,
+     "end": 131.347
     },
     {
      "text": "was",
-     "start": 151.235,
-     "end": 151.28500000000003
+     "start": 131.347,
+     "end": 131.507
     },
     {
      "text": "from",
-     "start": 151.28500000000003,
-     "end": 151.33500000000004
+     "start": 131.514,
+     "end": 131.635
     },
     {
      "text": "the",
-     "start": 151.33500000000004,
-     "end": 151.38500000000005
+     "start": 131.643,
+     "end": 131.689
     },
     {
      "text": "summer",
-     "start": 151.38500000000005,
-     "end": 151.54
+     "start": 131.697,
+     "end": 132.001
     },
     {
      "text": "I",
-     "start": 151.54,
-     "end": 151.72
+     "start": 132.009,
+     "end": 132.123
     },
     {
      "text": "turned",
-     "start": 151.72,
-     "end": 151.9
+     "start": 132.131,
+     "end": 132.405
     },
     {
      "text": "ten.",
-     "start": 151.9,
-     "end": 152.18
+     "start": 132.412,
+     "end": 132.778
     },
     {
      "text": "The",
-     "start": 152.74,
-     "end": 152.92
+     "start": 133.143,
+     "end": 133.197
     },
     {
      "text": "summer",
-     "start": 152.92,
-     "end": 153.1
+     "start": 133.205,
+     "end": 133.5
     },
     {
      "text": "I",
-     "start": 153.1,
-     "end": 153.3
+     "start": 133.509,
+     "end": 133.592
     },
     {
      "text": "had",
-     "start": 153.3,
-     "end": 153.46
+     "start": 133.6,
+     "end": 133.784
     },
     {
      "text": "that",
-     "start": 153.46,
-     "end": 153.6
+     "start": 133.791,
+     "end": 133.927
     },
     {
      "text": "bad",
-     "start": 153.6,
-     "end": 153.84
+     "start": 133.935,
+     "end": 134.171
     },
     {
      "text": "fever",
-     "start": 153.84,
-     "end": 154.1
+     "start": 134.178,
+     "end": 134.596
     },
     {
      "text": "and",
-     "start": 154.1,
-     "end": 154.48
+     "start": 134.605,
+     "end": 134.719
     },
     {
      "text": "don't",
-     "start": 154.48,
-     "end": 154.7
+     "start": 134.726,
+     "end": 134.916
     },
     {
      "text": "remember",
-     "start": 154.7,
-     "end": 154.9
+     "start": 134.924,
+     "end": 135.29
     },
     {
      "text": "anything.",
-     "start": 154.9,
-     "end": 155.22
+     "start": 135.298,
+     "end": 135.716
     }
    ]
   },
   {
    "id": "n27",
    "text": "That night, the knocking came again. Louder than ever. Like someone begging.",
-   "start": 156.6,
-   "end": 160.797,
+   "start": 137.035,
+   "end": 140.046,
    "words": [
     {
      "text": "That",
-     "start": 156.6,
-     "end": 157.04
+     "start": 137.05,
+     "end": 137.194
     },
     {
      "text": "night,",
-     "start": 157.04,
-     "end": 157.18
+     "start": 137.194,
+     "end": 137.326
     },
     {
      "text": "the",
-     "start": 157.18,
-     "end": 157.32
+     "start": 137.326,
+     "end": 137.457
     },
     {
      "text": "knocking",
-     "start": 157.32,
-     "end": 157.48
+     "start": 137.457,
+     "end": 137.795
     },
     {
      "text": "came",
-     "start": 157.48,
-     "end": 157.76
+     "start": 137.803,
+     "end": 137.999
     },
     {
      "text": "again.",
-     "start": 157.76,
-     "end": 158.0
+     "start": 138.006,
+     "end": 138.307
     },
     {
      "text": "Louder",
-     "start": 158.66,
-     "end": 158.88
+     "start": 138.518,
+     "end": 138.766
     },
     {
      "text": "than",
-     "start": 158.88,
-     "end": 159.0
+     "start": 138.774,
+     "end": 138.895
     },
     {
      "text": "ever.",
-     "start": 159.0,
-     "end": 159.18
+     "start": 138.901,
+     "end": 139.112
     },
     {
      "text": "Like",
-     "start": 159.86,
-     "end": 159.92
+     "start": 139.188,
+     "end": 139.339
     },
     {
      "text": "someone",
-     "start": 159.92,
-     "end": 160.16
+     "start": 139.346,
+     "end": 139.625
     },
     {
      "text": "begging.",
-     "start": 160.16,
-     "end": 160.4
+     "start": 139.631,
+     "end": 139.986
     }
    ]
   },
   {
    "id": "n28",
    "text": "I had to know. So I pulled the cover off.",
-   "start": 161.72,
-   "end": 164.391,
+   "start": 141.214,
+   "end": 142.807,
    "words": [
     {
      "text": "I",
-     "start": 161.72,
-     "end": 162.16
+     "start": 141.229,
+     "end": 141.295
     },
     {
      "text": "had",
-     "start": 162.16,
-     "end": 162.28
+     "start": 141.303,
+     "end": 141.444
     },
     {
      "text": "to",
-     "start": 162.28,
-     "end": 162.42
+     "start": 141.451,
+     "end": 141.51
     },
     {
      "text": "know.",
-     "start": 162.42,
-     "end": 162.6
+     "start": 141.518,
+     "end": 141.769
     },
     {
      "text": "So",
-     "start": 163.3,
-     "end": 163.35000000000002
+     "start": 141.777,
+     "end": 141.903
     },
     {
      "text": "I",
-     "start": 163.35000000000002,
-     "end": 163.42
+     "start": 141.91,
+     "end": 141.947
     },
     {
      "text": "pulled",
-     "start": 163.42,
-     "end": 163.58
+     "start": 141.955,
+     "end": 142.162
     },
     {
      "text": "the",
-     "start": 163.58,
-     "end": 163.7
+     "start": 142.17,
+     "end": 142.214
     },
     {
      "text": "cover",
-     "start": 163.7,
-     "end": 163.86
+     "start": 142.222,
+     "end": 142.481
     },
     {
      "text": "off.",
-     "start": 163.86,
-     "end": 164.1
+     "start": 142.487,
+     "end": 142.747
     }
    ]
   },
   {
    "id": "n29",
    "text": "My reflection was there. But it wasn't copying me. I was standing still. It was crying.",
-   "start": 165.82,
-   "end": 171.255,
+   "start": 144.472,
+   "end": 148.348,
    "words": [
     {
      "text": "My",
-     "start": 165.82,
-     "end": 166.26
+     "start": 144.49,
+     "end": 144.605
     },
     {
      "text": "reflection",
-     "start": 166.26,
-     "end": 166.52
+     "start": 144.612,
+     "end": 145.025
     },
     {
      "text": "was",
-     "start": 166.52,
-     "end": 166.82
+     "start": 145.032,
+     "end": 145.207
     },
     {
      "text": "there.",
-     "start": 166.82,
-     "end": 167.04
+     "start": 145.214,
+     "end": 145.436
     },
     {
      "text": "But",
-     "start": 167.64,
-     "end": 167.72
+     "start": 145.444,
+     "end": 145.552
     },
     {
      "text": "it",
-     "start": 167.72,
-     "end": 167.8
+     "start": 145.559,
+     "end": 145.597
     },
     {
      "text": "wasn't",
-     "start": 167.8,
-     "end": 168.06
+     "start": 145.596,
+     "end": 145.863
     },
     {
      "text": "copying",
-     "start": 168.06,
-     "end": 168.24
+     "start": 145.863,
+     "end": 146.252
     },
     {
      "text": "me.",
-     "start": 168.24,
-     "end": 168.54
+     "start": 146.259,
+     "end": 146.472
     },
     {
      "text": "I",
-     "start": 169.0,
-     "end": 169.22
+     "start": 146.725,
+     "end": 146.778
     },
     {
      "text": "was",
-     "start": 169.22,
-     "end": 169.28
+     "start": 146.786,
+     "end": 146.892
     },
     {
      "text": "standing",
-     "start": 169.28,
-     "end": 169.46
+     "start": 146.9,
+     "end": 147.242
     },
     {
      "text": "still.",
-     "start": 169.46,
-     "end": 169.76
+     "start": 147.25,
+     "end": 147.624
     },
     {
      "text": "It",
-     "start": 170.16,
-     "end": 170.52
+     "start": 147.624,
+     "end": 147.715
     },
     {
      "text": "was",
-     "start": 170.52,
-     "end": 170.62
+     "start": 147.715,
+     "end": 147.837
     },
     {
      "text": "crying.",
-     "start": 170.62,
-     "end": 170.8
+     "start": 147.844,
+     "end": 148.287
     }
    ]
   },
   {
    "id": "n30",
    "text": "It breathed on the glass and wrote something with its finger. It was backward. But I could read it easily. I always could.",
-   "start": 172.04,
-   "end": 178.385,
+   "start": 149.315,
+   "end": 154.487,
    "words": [
     {
      "text": "It",
-     "start": 172.04,
-     "end": 172.4
+     "start": 149.332,
+     "end": 149.688
     },
     {
      "text": "breathed",
-     "start": 172.4,
-     "end": 172.6
+     "start": 149.688,
+     "end": 150.045
     },
     {
      "text": "on",
-     "start": 172.6,
-     "end": 172.78
+     "start": 150.045,
+     "end": 150.131
     },
     {
      "text": "the",
-     "start": 172.78,
-     "end": 172.86
+     "start": 150.136,
+     "end": 150.181
     },
     {
      "text": "glass",
-     "start": 172.86,
-     "end": 173.04
+     "start": 150.188,
+     "end": 150.501
     },
     {
      "text": "and",
-     "start": 173.04,
-     "end": 173.3
+     "start": 150.508,
+     "end": 150.579
     },
     {
      "text": "wrote",
-     "start": 173.3,
-     "end": 173.42
+     "start": 150.586,
+     "end": 150.75
     },
     {
      "text": "something",
-     "start": 173.42,
-     "end": 173.68
+     "start": 150.758,
+     "end": 151.05
     },
     {
      "text": "with",
-     "start": 173.68,
-     "end": 173.82
+     "start": 151.057,
+     "end": 151.149
     },
     {
      "text": "its",
-     "start": 173.82,
-     "end": 173.96
+     "start": 151.157,
+     "end": 151.27
     },
     {
      "text": "finger.",
-     "start": 173.96,
-     "end": 174.16
+     "start": 151.279,
+     "end": 151.591
     },
     {
      "text": "It",
-     "start": 174.82,
-     "end": 174.88
+     "start": 151.777,
+     "end": 151.841
     },
     {
      "text": "was",
-     "start": 174.88,
-     "end": 174.98
+     "start": 151.848,
+     "end": 151.963
     },
     {
      "text": "backward.",
-     "start": 174.98,
-     "end": 175.26
+     "start": 151.968,
+     "end": 152.411
     },
     {
      "text": "But",
-     "start": 175.88,
-     "end": 176.08
+     "start": 152.502,
+     "end": 152.61
     },
     {
      "text": "I",
-     "start": 176.08,
-     "end": 176.18
+     "start": 152.617,
+     "end": 152.689
     },
     {
      "text": "could",
-     "start": 176.18,
-     "end": 176.28
+     "start": 152.696,
+     "end": 152.839
     },
     {
      "text": "read",
-     "start": 176.28,
-     "end": 176.44
+     "start": 152.844,
+     "end": 153.009
     },
     {
      "text": "it",
-     "start": 176.44,
-     "end": 176.56
+     "start": 153.016,
+     "end": 153.081
     },
     {
      "text": "easily.",
-     "start": 176.56,
-     "end": 176.76
+     "start": 153.087,
+     "end": 153.601
     },
     {
      "text": "I",
-     "start": 177.48,
-     "end": 177.6
+     "start": 153.708,
+     "end": 153.793
     },
     {
      "text": "always",
-     "start": 177.6,
-     "end": 177.76
+     "start": 153.8,
+     "end": 154.086
     },
     {
      "text": "could.",
-     "start": 177.76,
-     "end": 178.08
+     "start": 154.093,
+     "end": 154.42
     }
    ]
   },
   {
    "id": "n31",
    "text": "Give it back.",
-   "start": 179.7,
-   "end": 180.66,
+   "start": 155.955,
+   "end": 156.543,
    "words": [
     {
      "text": "Give",
-     "start": 179.7,
-     "end": 180.06
+     "start": 155.972,
+     "end": 156.085
     },
     {
      "text": "it",
-     "start": 180.06,
-     "end": 180.16
+     "start": 156.091,
+     "end": 156.156
     },
     {
      "text": "back.",
-     "start": 180.16,
-     "end": 180.34
+     "start": 156.164,
+     "end": 156.483
     }
    ]
   },
   {
    "id": "n32",
    "text": "And then everything made sense. The left hand. The watch. The ambulance. The summer I can't remember.",
-   "start": 182.0,
-   "end": 188.316,
+   "start": 158.004,
+   "end": 162.269,
    "words": [
     {
      "text": "And",
-     "start": 182.0,
-     "end": 182.3
+     "start": 158.02,
+     "end": 158.105
     },
     {
      "text": "then",
-     "start": 182.3,
-     "end": 182.4
+     "start": 158.112,
+     "end": 158.203
     },
     {
      "text": "everything",
-     "start": 182.4,
-     "end": 182.68
+     "start": 158.21,
+     "end": 158.606
     },
     {
      "text": "made",
-     "start": 182.68,
-     "end": 182.94
+     "start": 158.614,
+     "end": 158.789
     },
     {
      "text": "sense.",
-     "start": 182.94,
-     "end": 183.16
+     "start": 158.797,
+     "end": 159.17
     },
     {
      "text": "The",
-     "start": 183.88,
-     "end": 183.93
+     "start": 159.375,
+     "end": 159.437
     },
     {
      "text": "left",
-     "start": 183.93,
-     "end": 184.06
+     "start": 159.444,
+     "end": 159.672
     },
     {
      "text": "hand.",
-     "start": 184.06,
-     "end": 184.28
+     "start": 159.681,
+     "end": 159.985
     },
     {
      "text": "The",
-     "start": 185.04,
-     "end": 185.09
+     "start": 159.992,
+     "end": 160.053
     },
     {
      "text": "watch.",
-     "start": 185.09,
-     "end": 185.22
+     "start": 160.06,
+     "end": 160.466
     },
     {
      "text": "The",
-     "start": 185.98,
-     "end": 186.04
+     "start": 160.473,
+     "end": 160.586
     },
     {
      "text": "ambulance.",
-     "start": 186.04,
-     "end": 186.26
+     "start": 160.594,
+     "end": 161.074
     },
     {
      "text": "The",
-     "start": 187.18,
-     "end": 187.23000000000002
+     "start": 161.127,
+     "end": 161.18
     },
     {
      "text": "summer",
-     "start": 187.23000000000002,
-     "end": 187.34
+     "start": 161.187,
+     "end": 161.477
     },
     {
      "text": "I",
-     "start": 187.34,
-     "end": 187.54
+     "start": 161.485,
+     "end": 161.552
     },
     {
      "text": "can't",
-     "start": 187.54,
-     "end": 187.76
+     "start": 161.561,
+     "end": 161.79
     },
     {
      "text": "remember.",
-     "start": 187.76,
-     "end": 187.9
+     "start": 161.797,
+     "end": 162.224
     }
    ]
   },
   {
    "id": "n33",
    "text": "I'm not Leo. I'm the reflection. I climbed out when I was ten.",
-   "start": 188.666,
-   "end": 192.32,
+   "start": 162.537,
+   "end": 165.35,
    "words": [
     {
      "text": "I'm",
-     "start": 188.7,
-     "end": 188.82
+     "start": 162.553,
+     "end": 162.673
     },
     {
      "text": "not",
-     "start": 188.82,
-     "end": 188.92
+     "start": 162.682,
+     "end": 162.824
     },
     {
      "text": "Leo.",
-     "start": 188.92,
-     "end": 189.04
+     "start": 162.831,
+     "end": 163.178
     },
     {
      "text": "I'm",
-     "start": 189.86,
-     "end": 189.98
+     "start": 163.185,
+     "end": 163.321
     },
     {
      "text": "the",
-     "start": 189.98,
-     "end": 190.04
+     "start": 163.329,
+     "end": 163.373
     },
     {
      "text": "reflection.",
-     "start": 190.04,
-     "end": 190.22
+     "start": 163.381,
+     "end": 163.916
     },
     {
      "text": "I",
-     "start": 191.12,
-     "end": 191.17000000000002
+     "start": 164.125,
+     "end": 164.194
     },
     {
      "text": "climbed",
-     "start": 191.17000000000002,
-     "end": 191.28
+     "start": 164.202,
+     "end": 164.517
     },
     {
      "text": "out",
-     "start": 191.28,
-     "end": 191.52
+     "start": 164.525,
+     "end": 164.63
     },
     {
      "text": "when",
-     "start": 191.52,
-     "end": 191.64
+     "start": 164.637,
+     "end": 164.728
     },
     {
      "text": "I",
-     "start": 191.64,
-     "end": 191.72
+     "start": 164.735,
+     "end": 164.78
     },
     {
      "text": "was",
-     "start": 191.72,
-     "end": 191.8
+     "start": 164.788,
+     "end": 164.924
     },
     {
      "text": "ten.",
-     "start": 191.8,
-     "end": 191.98
+     "start": 164.93,
+     "end": 165.285
     }
    ]
   },
   {
    "id": "n34",
    "text": "The real Leo has been behind the glass ever since, knocking. Every night.",
-   "start": 192.67,
-   "end": 196.452,
+   "start": 165.618,
+   "end": 168.87,
    "words": [
     {
      "text": "The",
-     "start": 192.68,
-     "end": 192.74
+     "start": 165.634,
+     "end": 165.681
     },
     {
      "text": "real",
-     "start": 192.74,
-     "end": 192.88
+     "start": 165.688,
+     "end": 165.921
     },
     {
      "text": "Leo",
-     "start": 192.88,
-     "end": 193.1
+     "start": 165.929,
+     "end": 166.193
     },
     {
      "text": "has",
-     "start": 193.1,
-     "end": 193.4
+     "start": 166.2,
+     "end": 166.351
     },
     {
      "text": "been",
-     "start": 193.4,
-     "end": 193.52
+     "start": 166.358,
+     "end": 166.465
     },
     {
      "text": "behind",
-     "start": 193.52,
-     "end": 193.68
+     "start": 166.472,
+     "end": 166.713
     },
     {
      "text": "the",
-     "start": 193.68,
-     "end": 193.88
+     "start": 166.721,
+     "end": 166.76
     },
     {
      "text": "glass",
-     "start": 193.88,
-     "end": 194.06
+     "start": 166.767,
+     "end": 167.061
     },
     {
      "text": "ever",
-     "start": 194.06,
-     "end": 194.3
+     "start": 167.069,
+     "end": 167.227
     },
     {
      "text": "since,",
-     "start": 194.3,
-     "end": 194.54
+     "start": 167.234,
+     "end": 167.598
     },
     {
      "text": "knocking.",
-     "start": 194.84,
-     "end": 195.02
+     "start": 167.604,
+     "end": 168.081
     },
     {
      "text": "Every",
-     "start": 195.76,
-     "end": 195.88
+     "start": 168.284,
+     "end": 168.472
     },
     {
      "text": "night.",
-     "start": 195.88,
-     "end": 196.1
+     "start": 168.48,
+     "end": 168.811
     }
    ]
   },
   {
    "id": "n35",
    "text": "Then I heard the door. Mom was standing there, looking at the mirror. She didn't scream. She didn't even look surprised.",
-   "start": 197.42,
-   "end": 203.59,
+   "start": 170.036,
+   "end": 174.859,
    "words": [
     {
      "text": "Then",
-     "start": 197.42,
-     "end": 197.78
+     "start": 170.055,
+     "end": 170.177
     },
     {
      "text": "I",
-     "start": 197.78,
-     "end": 197.9
+     "start": 170.184,
+     "end": 170.268
     },
     {
      "text": "heard",
-     "start": 197.9,
-     "end": 198.02
+     "start": 170.276,
+     "end": 170.505
     },
     {
      "text": "the",
-     "start": 198.02,
-     "end": 198.18
+     "start": 170.513,
+     "end": 170.558
     },
     {
      "text": "door.",
-     "start": 198.18,
-     "end": 198.34
+     "start": 170.565,
+     "end": 170.903
     },
     {
      "text": "Mom",
-     "start": 198.34,
-     "end": 199.12
+     "start": 171.132,
+     "end": 171.429
     },
     {
      "text": "was",
-     "start": 199.12,
-     "end": 199.28
+     "start": 171.436,
+     "end": 171.514
     },
     {
      "text": "standing",
-     "start": 199.28,
-     "end": 199.48
+     "start": 171.521,
+     "end": 171.895
     },
     {
      "text": "there,",
-     "start": 199.48,
-     "end": 199.78
+     "start": 171.903,
+     "end": 172.04
     },
     {
      "text": "looking",
-     "start": 199.78,
-     "end": 199.98
+     "start": 172.047,
+     "end": 172.315
     },
     {
      "text": "at",
-     "start": 199.98,
-     "end": 200.16
+     "start": 172.322,
+     "end": 172.384
     },
     {
      "text": "the",
-     "start": 200.16,
-     "end": 200.21
+     "start": 172.392,
+     "end": 172.43
     },
     {
      "text": "mirror.",
-     "start": 200.21,
-     "end": 200.38
+     "start": 172.437,
+     "end": 172.75
     },
     {
      "text": "She",
-     "start": 200.98,
-     "end": 201.14
+     "start": 172.873,
+     "end": 172.993
     },
     {
      "text": "didn't",
-     "start": 201.14,
-     "end": 201.3
+     "start": 173.002,
+     "end": 173.132
     },
     {
      "text": "scream.",
-     "start": 201.3,
-     "end": 201.48
+     "start": 173.141,
+     "end": 173.552
     },
     {
      "text": "She",
-     "start": 202.24,
-     "end": 202.36
+     "start": 173.559,
+     "end": 173.674
     },
     {
      "text": "didn't",
-     "start": 202.36,
-     "end": 202.5
+     "start": 173.681,
+     "end": 173.812
     },
     {
      "text": "even",
-     "start": 202.5,
-     "end": 202.68
+     "start": 173.819,
+     "end": 173.987
     },
     {
      "text": "look",
-     "start": 202.68,
-     "end": 202.82
+     "start": 173.994,
+     "end": 174.163
     },
     {
      "text": "surprised.",
-     "start": 202.82,
-     "end": 203.2
+     "start": 174.171,
+     "end": 174.804
     }
    ]
   },
   {
    "id": "m03",
    "text": "Hi, baby.",
-   "start": 204.36,
-   "end": 205.521,
+   "start": 175.728,
+   "end": 176.609,
    "words": [
     {
      "text": "Hi,",
-     "start": 204.36,
-     "end": 204.76
+     "start": 175.757,
+     "end": 176.023
     },
     {
      "text": "baby.",
-     "start": 204.76,
-     "end": 205.08
+     "start": 176.033,
+     "end": 176.519
     }
    ]
   },
   {
    "id": "n36",
    "text": "She wasn't talking to me. She was talking to him.",
-   "start": 205.74,
-   "end": 208.479,
+   "start": 176.952,
+   "end": 178.891,
    "words": [
     {
      "text": "She",
-     "start": 205.74,
-     "end": 205.98
+     "start": 176.97,
+     "end": 177.076
     },
     {
      "text": "wasn't",
-     "start": 205.98,
-     "end": 206.26
+     "start": 177.083,
+     "end": 177.302
     },
     {
      "text": "talking",
-     "start": 206.26,
-     "end": 206.42
+     "start": 177.309,
+     "end": 177.604
     },
     {
      "text": "to",
-     "start": 206.42,
-     "end": 206.66
+     "start": 177.612,
+     "end": 177.679
     },
     {
      "text": "me.",
-     "start": 206.66,
-     "end": 206.82
+     "start": 177.686,
+     "end": 177.921
     },
     {
      "text": "She",
-     "start": 207.32,
-     "end": 207.5
+     "start": 177.951,
+     "end": 178.08
     },
     {
      "text": "was",
-     "start": 207.5,
-     "end": 207.58
+     "start": 178.086,
+     "end": 178.185
     },
     {
      "text": "talking",
-     "start": 207.58,
-     "end": 207.76
+     "start": 178.192,
+     "end": 178.494
     },
     {
      "text": "to",
-     "start": 207.76,
-     "end": 208.02
+     "start": 178.502,
+     "end": 178.606
     },
     {
      "text": "him.",
-     "start": 208.02,
-     "end": 208.22
+     "start": 178.615,
+     "end": 178.841
     }
    ]
   },
   {
    "id": "m04",
    "text": "I've known for five years. I talk to him every night, after you fall asleep. I tell him I'm going to get him out.",
-   "start": 209.12,
-   "end": 216.545,
+   "start": 179.657,
+   "end": 186.468,
    "words": [
     {
      "text": "I've",
-     "start": 209.12,
-     "end": 209.52
+     "start": 179.677,
+     "end": 179.866
     },
     {
      "text": "known",
-     "start": 209.52,
-     "end": 209.66
+     "start": 179.875,
+     "end": 180.154
     },
     {
      "text": "for",
-     "start": 209.66,
-     "end": 209.94
+     "start": 180.162,
+     "end": 180.282
     },
     {
      "text": "five",
-     "start": 209.94,
-     "end": 210.22
+     "start": 180.292,
+     "end": 180.689
     },
     {
      "text": "years.",
-     "start": 210.22,
-     "end": 210.5
+     "start": 180.698,
+     "end": 181.174
     },
     {
      "text": "I",
-     "start": 211.14,
-     "end": 211.3
+     "start": 181.582,
+     "end": 181.682
     },
     {
      "text": "talk",
-     "start": 211.3,
-     "end": 211.48
+     "start": 181.682,
+     "end": 181.97
     },
     {
      "text": "to",
-     "start": 211.48,
-     "end": 211.7
+     "start": 181.97,
+     "end": 182.05
     },
     {
      "text": "him",
-     "start": 211.7,
-     "end": 211.86
+     "start": 182.059,
+     "end": 182.217
     },
     {
      "text": "every",
-     "start": 211.86,
-     "end": 212.02
+     "start": 182.227,
+     "end": 182.505
     },
     {
      "text": "night,",
-     "start": 212.02,
-     "end": 212.4
+     "start": 182.515,
+     "end": 182.943
     },
     {
      "text": "after",
-     "start": 212.4,
-     "end": 212.98
+     "start": 182.983,
+     "end": 183.25
     },
     {
      "text": "you",
-     "start": 212.98,
-     "end": 213.24
+     "start": 183.261,
+     "end": 183.4
     },
     {
      "text": "fall",
-     "start": 213.24,
-     "end": 213.42
+     "start": 183.409,
+     "end": 183.668
     },
     {
      "text": "asleep.",
-     "start": 213.42,
-     "end": 213.64
+     "start": 183.677,
+     "end": 184.123
     },
     {
      "text": "I",
-     "start": 214.48,
-     "end": 214.53
+     "start": 184.64,
+     "end": 184.719
     },
     {
      "text": "tell",
-     "start": 214.53,
-     "end": 214.74
+     "start": 184.728,
+     "end": 184.986
     },
     {
      "text": "him",
-     "start": 214.74,
-     "end": 215.0
+     "start": 184.997,
+     "end": 185.227
     },
     {
      "text": "I'm",
-     "start": 215.0,
-     "end": 215.38
+     "start": 185.236,
+     "end": 185.454
     },
     {
      "text": "going",
-     "start": 215.38,
-     "end": 215.6
+     "start": 185.464,
+     "end": 185.661
     },
     {
      "text": "to",
-     "start": 215.6,
-     "end": 215.76
+     "start": 185.672,
+     "end": 185.742
     },
     {
      "text": "get",
-     "start": 215.76,
-     "end": 215.9
+     "start": 185.752,
+     "end": 185.901
     },
     {
      "text": "him",
-     "start": 215.9,
-     "end": 216.02
+     "start": 185.911,
+     "end": 186.019
     },
     {
      "text": "out.",
-     "start": 216.02,
-     "end": 216.22
+     "start": 186.03,
+     "end": 186.396
     }
    ]
   },
   {
    "id": "n37",
    "text": "Not tonight, baby. She'd been saying it to him all along.",
-   "start": 216.76,
-   "end": 219.76,
+   "start": 186.817,
+   "end": 189.27,
    "words": [
     {
      "text": "Not",
-     "start": 216.76,
-     "end": 217.06
+     "start": 186.835,
+     "end": 187.025
     },
     {
      "text": "tonight,",
-     "start": 217.06,
-     "end": 217.22
+     "start": 187.032,
+     "end": 187.311
     },
     {
      "text": "baby.",
-     "start": 217.22,
-     "end": 217.5
+     "start": 187.319,
+     "end": 187.713
     },
     {
      "text": "She'd",
-     "start": 218.22,
-     "end": 218.399
+     "start": 187.713,
+     "end": 187.97
     },
     {
      "text": "been",
-     "start": 218.399,
-     "end": 218.48
+     "start": 187.97,
+     "end": 188.083
     },
     {
      "text": "saying",
-     "start": 218.48,
-     "end": 218.7
+     "start": 188.092,
+     "end": 188.356
     },
     {
      "text": "it",
-     "start": 218.7,
-     "end": 218.84
+     "start": 188.364,
+     "end": 188.426
     },
     {
      "text": "to",
-     "start": 218.84,
-     "end": 218.9
+     "start": 188.432,
+     "end": 188.492
     },
     {
      "text": "him",
-     "start": 218.9,
-     "end": 219.04
+     "start": 188.5,
+     "end": 188.682
     },
     {
      "text": "all",
-     "start": 219.04,
-     "end": 219.24
+     "start": 188.689,
+     "end": 188.842
     },
     {
      "text": "along.",
-     "start": 219.24,
-     "end": 219.5
+     "start": 188.849,
+     "end": 189.197
     }
    ]
   },
   {
    "id": "m05",
    "text": "Please. Let him come home.",
-   "start": 220.66,
-   "end": 223.088,
+   "start": 190.237,
+   "end": 191.801,
    "words": [
     {
      "text": "Please.",
-     "start": 220.66,
-     "end": 221.06
+     "start": 190.255,
+     "end": 190.818
     },
     {
      "text": "Let",
-     "start": 222.02,
-     "end": 222.07000000000002
+     "start": 190.866,
+     "end": 191.004
     },
     {
      "text": "him",
-     "start": 222.07000000000002,
-     "end": 222.2
+     "start": 191.013,
+     "end": 191.113
     },
     {
      "text": "come",
-     "start": 222.2,
-     "end": 222.4
+     "start": 191.123,
+     "end": 191.3
     },
     {
      "text": "home.",
-     "start": 222.4,
-     "end": 222.72
+     "start": 191.309,
+     "end": 191.723
     }
    ]
   },
   {
    "id": "n38",
    "text": "I looked at her for a long time. Then I picked up the cloth and covered the mirror.",
-   "start": 223.84,
-   "end": 227.709,
+   "start": 192.847,
+   "end": 196.041,
    "words": [
     {
      "text": "I",
-     "start": 223.84,
-     "end": 224.24
+     "start": 192.863,
+     "end": 192.97
     },
     {
      "text": "looked",
-     "start": 224.24,
-     "end": 224.36
+     "start": 192.978,
+     "end": 193.191
     },
     {
      "text": "at",
-     "start": 224.36,
-     "end": 224.5
+     "start": 193.198,
+     "end": 193.26
     },
     {
      "text": "her",
-     "start": 224.5,
-     "end": 224.58
+     "start": 193.268,
+     "end": 193.328
     },
     {
      "text": "for",
-     "start": 224.58,
-     "end": 224.7
+     "start": 193.336,
+     "end": 193.48
     },
     {
      "text": "a",
-     "start": 224.7,
-     "end": 224.78
+     "start": 193.488,
+     "end": 193.527
     },
     {
      "text": "long",
-     "start": 224.78,
-     "end": 224.92
+     "start": 193.512,
+     "end": 193.795
     },
     {
      "text": "time.",
-     "start": 224.92,
-     "end": 225.24
+     "start": 193.803,
+     "end": 194.153
     },
     {
      "text": "Then",
-     "start": 225.88,
-     "end": 225.93
+     "start": 194.344,
+     "end": 194.458
     },
     {
      "text": "I",
-     "start": 225.93,
-     "end": 226.02
+     "start": 194.466,
+     "end": 194.535
     },
     {
      "text": "picked",
-     "start": 226.02,
-     "end": 226.14
+     "start": 194.543,
+     "end": 194.771
     },
     {
      "text": "up",
-     "start": 226.14,
-     "end": 226.32
+     "start": 194.78,
+     "end": 194.863
     },
     {
      "text": "the",
-     "start": 226.32,
-     "end": 226.42
+     "start": 194.871,
+     "end": 194.932
     },
     {
      "text": "cloth",
-     "start": 226.42,
-     "end": 226.6
+     "start": 194.939,
+     "end": 195.291
     },
     {
      "text": "and",
-     "start": 226.6,
-     "end": 226.86
+     "start": 195.291,
+     "end": 195.462
     },
     {
      "text": "covered",
-     "start": 226.86,
-     "end": 227.08
+     "start": 195.462,
+     "end": 195.635
     },
     {
      "text": "the",
-     "start": 227.08,
-     "end": 227.22
+     "start": 195.635,
+     "end": 195.673
     },
     {
      "text": "mirror.",
-     "start": 227.22,
-     "end": 227.36
+     "start": 195.68,
+     "end": 195.986
     }
    ]
   },
   {
    "id": "l03",
    "text": "I like it out here.",
-   "start": 228.36,
-   "end": 229.567,
+   "start": 196.907,
+   "end": 197.683,
    "words": [
     {
      "text": "I",
-     "start": 228.36,
-     "end": 228.76
+     "start": 196.925,
+     "end": 196.992
     },
     {
      "text": "like",
-     "start": 228.76,
-     "end": 228.9
+     "start": 196.999,
+     "end": 197.189
     },
     {
      "text": "it",
-     "start": 228.9,
-     "end": 229.02
+     "start": 197.197,
+     "end": 197.242
     },
     {
      "text": "out",
-     "start": 229.02,
-     "end": 229.12
+     "start": 197.249,
+     "end": 197.394
     },
     {
      "text": "here.",
-     "start": 229.12,
-     "end": 229.34
+     "start": 197.401,
+     "end": 197.613
     }
    ]
   },
   {
    "id": "n39",
    "text": "At 3 a.m., I woke up. Mom was in my room. She'd pulled the cover off again.",
-   "start": 231.22,
-   "end": 235.879,
+   "start": 199.546,
+   "end": 203.213,
    "words": [
     {
      "text": "At",
-     "start": 231.22,
-     "end": 231.62
+     "start": 199.562,
+     "end": 199.661
     },
     {
      "text": "3",
-     "start": 231.62,
-     "end": 231.82
+     "start": 199.661,
+     "end": 199.895
     },
     {
      "text": "a.m.,",
-     "start": 231.977,
-     "end": 232.208
+     "start": 199.895,
+     "end": 200.38
     },
     {
      "text": "I",
-     "start": 232.28,
-     "end": 232.33
+     "start": 200.388,
+     "end": 200.478
     },
     {
      "text": "woke",
-     "start": 232.33,
-     "end": 232.44
+     "start": 200.487,
+     "end": 200.714
     },
     {
      "text": "up.",
-     "start": 232.44,
-     "end": 232.64
+     "start": 200.721,
+     "end": 200.918
     },
     {
      "text": "Mom",
-     "start": 233.08,
-     "end": 233.34
+     "start": 201.054,
+     "end": 201.304
     },
     {
      "text": "was",
-     "start": 233.34,
-     "end": 233.56
+     "start": 201.312,
+     "end": 201.419
     },
     {
      "text": "in",
-     "start": 233.56,
-     "end": 233.66
+     "start": 201.426,
+     "end": 201.485
     },
     {
      "text": "my",
-     "start": 233.66,
-     "end": 233.74
+     "start": 201.494,
+     "end": 201.608
     },
     {
      "text": "room.",
-     "start": 233.74,
-     "end": 233.98
+     "start": 201.614,
+     "end": 201.955
     },
     {
      "text": "She'd",
-     "start": 234.553,
-     "end": 234.722
+     "start": 201.955,
+     "end": 202.146
     },
     {
      "text": "pulled",
-     "start": 234.722,
-     "end": 234.84
+     "start": 202.146,
+     "end": 202.365
     },
     {
      "text": "the",
-     "start": 234.84,
-     "end": 234.98
+     "start": 202.372,
+     "end": 202.418
     },
     {
      "text": "cover",
-     "start": 234.98,
-     "end": 235.16
+     "start": 202.426,
+     "end": 202.691
     },
     {
      "text": "off",
-     "start": 235.16,
-     "end": 235.36
+     "start": 202.698,
+     "end": 202.842
     },
     {
      "text": "again.",
-     "start": 235.36,
-     "end": 235.6
+     "start": 202.849,
+     "end": 203.153
     }
    ]
   },
   {
    "id": "n40",
    "text": "She pushed her hands into the glass, and it moved like water. She grabbed his hands and pulled.",
-   "start": 236.46,
-   "end": 241.008,
+   "start": 203.981,
+   "end": 208.014,
    "words": [
     {
      "text": "She",
-     "start": 236.46,
-     "end": 236.86
+     "start": 203.999,
+     "end": 204.119
     },
     {
      "text": "pushed",
-     "start": 236.86,
-     "end": 237.02
+     "start": 204.128,
+     "end": 204.338
     },
     {
      "text": "her",
-     "start": 237.02,
-     "end": 237.16
+     "start": 204.347,
+     "end": 204.407
     },
     {
      "text": "hands",
-     "start": 237.16,
-     "end": 237.36
+     "start": 204.415,
+     "end": 204.717
     },
     {
      "text": "into",
-     "start": 237.36,
-     "end": 237.54
+     "start": 204.724,
+     "end": 204.838
     },
     {
      "text": "the",
-     "start": 237.54,
-     "end": 237.66
+     "start": 204.846,
+     "end": 204.897
     },
     {
      "text": "glass,",
-     "start": 237.66,
-     "end": 237.88
+     "start": 204.906,
+     "end": 205.284
     },
     {
      "text": "and",
-     "start": 237.88,
-     "end": 238.26
+     "start": 205.291,
+     "end": 205.366
     },
     {
      "text": "it",
-     "start": 238.26,
-     "end": 238.34
+     "start": 205.373,
+     "end": 205.427
     },
     {
      "text": "moved",
-     "start": 238.34,
-     "end": 238.5
+     "start": 205.434,
+     "end": 205.782
     },
     {
      "text": "like",
-     "start": 238.5,
-     "end": 238.76
+     "start": 205.789,
+     "end": 205.978
     },
     {
      "text": "water.",
-     "start": 238.76,
-     "end": 239.04
+     "start": 205.985,
+     "end": 206.348
     },
     {
      "text": "She",
-     "start": 239.64,
-     "end": 239.78
+     "start": 206.612,
+     "end": 206.733
     },
     {
      "text": "grabbed",
-     "start": 239.78,
-     "end": 239.94
+     "start": 206.741,
+     "end": 206.99
     },
     {
      "text": "his",
-     "start": 239.94,
-     "end": 240.16
+     "start": 206.996,
+     "end": 207.104
     },
     {
      "text": "hands",
-     "start": 240.16,
-     "end": 240.36
+     "start": 207.11,
+     "end": 207.465
     },
     {
      "text": "and",
-     "start": 240.36,
-     "end": 240.5
+     "start": 207.473,
+     "end": 207.57
     },
     {
      "text": "pulled.",
-     "start": 240.5,
-     "end": 240.68
+     "start": 207.579,
+     "end": 207.949
     }
    ]
   },
   {
    "id": "m06",
    "text": "Come on, baby. Come home.",
-   "start": 241.18,
-   "end": 243.62,
+   "start": 208.282,
+   "end": 209.908,
    "words": [
     {
      "text": "Come",
-     "start": 241.18,
-     "end": 241.5
+     "start": 208.301,
+     "end": 208.44
     },
     {
      "text": "on,",
-     "start": 241.5,
-     "end": 241.68
+     "start": 208.448,
+     "end": 208.577
     },
     {
      "text": "baby.",
-     "start": 241.68,
-     "end": 241.92
+     "start": 208.585,
+     "end": 208.946
     },
     {
      "text": "Come",
-     "start": 242.66,
-     "end": 242.88
+     "start": 208.984,
+     "end": 209.153
     },
     {
      "text": "home.",
-     "start": 242.88,
-     "end": 243.2
+     "start": 209.153,
+     "end": 209.836
     }
    ]
   },
   {
    "id": "n41",
    "text": "I jumped up and grabbed her. I don't know why. Maybe because if he came out, I'd have to go back in.",
-   "start": 244.1,
-   "end": 249.456,
+   "start": 210.653,
+   "end": 214.869,
    "words": [
     {
      "text": "I",
-     "start": 244.1,
-     "end": 244.48
+     "start": 210.67,
+     "end": 210.754
     },
     {
      "text": "jumped",
-     "start": 244.48,
-     "end": 244.6
+     "start": 210.761,
+     "end": 211.033
     },
     {
      "text": "up",
-     "start": 244.6,
-     "end": 244.82
+     "start": 211.041,
+     "end": 211.154
     },
     {
      "text": "and",
-     "start": 244.82,
-     "end": 244.92
+     "start": 211.162,
+     "end": 211.26
     },
     {
      "text": "grabbed",
-     "start": 244.92,
-     "end": 245.1
+     "start": 211.268,
+     "end": 211.541
     },
     {
      "text": "her.",
-     "start": 245.1,
-     "end": 245.34
+     "start": 211.548,
+     "end": 211.691
     },
     {
      "text": "I",
-     "start": 245.88,
-     "end": 245.96
+     "start": 211.889,
+     "end": 211.949
     },
     {
      "text": "don't",
-     "start": 245.96,
-     "end": 246.06
+     "start": 211.958,
+     "end": 212.071
     },
     {
      "text": "know",
-     "start": 246.06,
-     "end": 246.2
+     "start": 212.078,
+     "end": 212.153
     },
     {
      "text": "why.",
-     "start": 246.2,
-     "end": 246.44
+     "start": 212.161,
+     "end": 212.539
     },
     {
      "text": "Maybe",
-     "start": 246.98,
-     "end": 247.24
+     "start": 212.714,
+     "end": 212.986
     },
     {
      "text": "because",
-     "start": 247.24,
-     "end": 247.58
+     "start": 212.994,
+     "end": 213.206
     },
     {
      "text": "if",
-     "start": 247.58,
-     "end": 247.7
+     "start": 213.213,
+     "end": 213.281
     },
     {
      "text": "he",
-     "start": 247.7,
-     "end": 247.8
+     "start": 213.289,
+     "end": 213.35
     },
     {
      "text": "came",
-     "start": 247.8,
-     "end": 247.92
+     "start": 213.358,
+     "end": 213.578
     },
     {
      "text": "out,",
-     "start": 247.92,
-     "end": 248.12
+     "start": 213.586,
+     "end": 213.798
     },
     {
      "text": "I'd",
-     "start": 248.12,
-     "end": 248.48
+     "start": 213.798,
+     "end": 213.91
     },
     {
      "text": "have",
-     "start": 248.48,
-     "end": 248.56
+     "start": 213.91,
+     "end": 214.084
     },
     {
      "text": "to",
-     "start": 248.56,
-     "end": 248.7
+     "start": 214.092,
+     "end": 214.168
     },
     {
      "text": "go",
-     "start": 248.7,
-     "end": 248.82
+     "start": 214.176,
+     "end": 214.281
     },
     {
      "text": "back",
-     "start": 248.82,
-     "end": 249.0
+     "start": 214.288,
+     "end": 214.554
     },
     {
      "text": "in.",
-     "start": 249.0,
-     "end": 249.2
+     "start": 214.561,
+     "end": 214.811
     }
    ]
   },
   {
    "id": "n42",
    "text": "Then the mirror pulled back. Hard.",
-   "start": 250.02,
-   "end": 252.308,
+   "start": 215.638,
+   "end": 217.018,
    "words": [
     {
      "text": "Then",
-     "start": 250.02,
-     "end": 250.42
+     "start": 215.655,
+     "end": 215.89
     },
     {
      "text": "the",
-     "start": 250.42,
-     "end": 250.47
+     "start": 215.89,
+     "end": 216.006
     },
     {
      "text": "mirror",
-     "start": 250.47,
-     "end": 250.64
+     "start": 216.013,
+     "end": 216.186
     },
     {
      "text": "pulled",
-     "start": 250.64,
-     "end": 250.82
+     "start": 216.193,
+     "end": 216.343
     },
     {
      "text": "back.",
-     "start": 250.82,
-     "end": 251.12
+     "start": 216.351,
+     "end": 216.604
     },
     {
      "text": "Hard.",
-     "start": 251.78,
-     "end": 251.94
+     "start": 216.639,
+     "end": 216.966
     }
    ]
   },
   {
    "id": "n43",
    "text": "And Mom fell in.",
-   "start": 253.04,
-   "end": 254.272,
+   "start": 217.983,
+   "end": 218.758,
    "words": [
     {
      "text": "And",
-     "start": 253.04,
-     "end": 253.44
+     "start": 217.999,
+     "end": 218.078
     },
     {
      "text": "Mom",
-     "start": 253.44,
-     "end": 253.6
+     "start": 218.086,
+     "end": 218.275
     },
     {
      "text": "fell",
-     "start": 253.6,
-     "end": 253.82
+     "start": 218.282,
+     "end": 218.478
     },
     {
      "text": "in.",
-     "start": 253.82,
-     "end": 253.98
+     "start": 218.486,
+     "end": 218.689
     }
    ]
   },
   {
    "id": "n44",
    "text": "On the other side, she held him so tight. Five years she'd waited to hug her real son. She finally got to. Just not out here.",
-   "start": 255.52,
-   "end": 262.595,
+   "start": 220.221,
+   "end": 226.025,
    "words": [
     {
      "text": "On",
-     "start": 255.52,
-     "end": 255.92
+     "start": 220.238,
+     "end": 220.337
     },
     {
      "text": "the",
-     "start": 255.92,
-     "end": 256.02
+     "start": 220.345,
+     "end": 220.435
     },
     {
      "text": "other",
-     "start": 256.02,
-     "end": 256.12
+     "start": 220.444,
+     "end": 220.565
     },
     {
      "text": "side,",
-     "start": 256.12,
-     "end": 256.44
+     "start": 220.573,
+     "end": 220.893
     },
     {
      "text": "she",
-     "start": 256.44,
-     "end": 256.64
+     "start": 220.901,
+     "end": 221.023
     },
     {
      "text": "held",
-     "start": 256.64,
-     "end": 256.76
+     "start": 221.031,
+     "end": 221.222
     },
     {
      "text": "him",
-     "start": 256.76,
-     "end": 256.86
+     "start": 221.229,
+     "end": 221.306
     },
     {
      "text": "so",
-     "start": 256.86,
-     "end": 257.04
+     "start": 221.313,
+     "end": 221.519
     },
     {
      "text": "tight.",
-     "start": 257.04,
-     "end": 257.34
+     "start": 221.527,
+     "end": 221.899
     },
     {
      "text": "Five",
-     "start": 257.34,
-     "end": 258.08
+     "start": 222.107,
+     "end": 222.42
     },
     {
      "text": "years",
-     "start": 258.08,
-     "end": 258.3
+     "start": 222.427,
+     "end": 222.664
     },
     {
      "text": "she'd",
-     "start": 258.3,
-     "end": 258.6
+     "start": 222.664,
+     "end": 222.808
     },
     {
      "text": "waited",
-     "start": 258.6,
-     "end": 258.7
+     "start": 222.808,
+     "end": 223.106
     },
     {
      "text": "to",
-     "start": 258.7,
-     "end": 258.9
+     "start": 223.113,
+     "end": 223.159
     },
     {
      "text": "hug",
-     "start": 258.9,
-     "end": 259.04
+     "start": 223.167,
+     "end": 223.358
     },
     {
      "text": "her",
-     "start": 259.04,
-     "end": 259.18
+     "start": 223.366,
+     "end": 223.442
     },
     {
      "text": "real",
-     "start": 259.18,
-     "end": 259.32
+     "start": 223.449,
+     "end": 223.687
     },
     {
      "text": "son.",
-     "start": 259.32,
-     "end": 259.62
+     "start": 223.694,
+     "end": 224.028
     },
     {
      "text": "She",
-     "start": 260.1,
-     "end": 260.32
+     "start": 224.236,
+     "end": 224.35
     },
     {
      "text": "finally",
-     "start": 260.32,
-     "end": 260.58
+     "start": 224.357,
+     "end": 224.678
     },
     {
      "text": "got",
-     "start": 260.58,
-     "end": 260.82
+     "start": 224.685,
+     "end": 224.945
     },
     {
      "text": "to.",
-     "start": 260.82,
-     "end": 261.04
+     "start": 224.952,
+     "end": 225.189
     },
     {
      "text": "Just",
-     "start": 261.52,
-     "end": 261.8
+     "start": 225.221,
+     "end": 225.425
     },
     {
      "text": "not",
-     "start": 261.8,
-     "end": 261.96
+     "start": 225.432,
+     "end": 225.578
     },
     {
      "text": "out",
-     "start": 261.96,
-     "end": 262.14
+     "start": 225.585,
+     "end": 225.739
     },
     {
      "text": "here.",
-     "start": 262.14,
-     "end": 262.34
+     "start": 225.747,
+     "end": 225.975
     }
    ]
   },
   {
    "id": "n45",
    "text": "I pressed my hands on the glass. She looked at me one last time. Not angry. Just sad.",
-   "start": 263.3,
-   "end": 268.871,
+   "start": 226.994,
+   "end": 230.895,
    "words": [
     {
      "text": "I",
-     "start": 263.3,
-     "end": 263.74
+     "start": 227.011,
+     "end": 227.079
     },
     {
      "text": "pressed",
-     "start": 263.74,
-     "end": 263.88
+     "start": 227.087,
+     "end": 227.338
     },
     {
      "text": "my",
-     "start": 263.88,
-     "end": 264.08
+     "start": 227.345,
+     "end": 227.443
     },
     {
      "text": "hands",
-     "start": 264.08,
-     "end": 264.3
+     "start": 227.45,
+     "end": 227.769
     },
     {
      "text": "on",
-     "start": 264.3,
-     "end": 264.44
+     "start": 227.778,
+     "end": 227.86
     },
     {
      "text": "the",
-     "start": 264.44,
-     "end": 264.52
+     "start": 227.868,
+     "end": 227.913
     },
     {
      "text": "glass.",
-     "start": 264.52,
-     "end": 264.68
+     "start": 227.921,
+     "end": 228.337
     },
     {
      "text": "She",
-     "start": 265.22,
-     "end": 265.5
+     "start": 228.544,
+     "end": 228.656
     },
     {
      "text": "looked",
-     "start": 265.5,
-     "end": 265.62
+     "start": 228.664,
+     "end": 228.801
     },
     {
      "text": "at",
-     "start": 265.62,
-     "end": 265.74
+     "start": 228.801,
+     "end": 228.877
     },
     {
      "text": "me",
-     "start": 265.74,
-     "end": 265.84
+     "start": 228.877,
+     "end": 228.97
     },
     {
      "text": "one",
-     "start": 265.84,
-     "end": 265.96
+     "start": 228.975,
+     "end": 229.089
     },
     {
      "text": "last",
-     "start": 265.96,
-     "end": 266.1
+     "start": 229.097,
+     "end": 229.332
     },
     {
      "text": "time.",
-     "start": 266.1,
-     "end": 266.4
+     "start": 229.34,
+     "end": 229.642
     },
     {
      "text": "Not",
-     "start": 266.96,
-     "end": 267.2
+     "start": 229.651,
+     "end": 229.825
     },
     {
      "text": "angry.",
-     "start": 267.2,
-     "end": 267.42
+     "start": 229.832,
+     "end": 230.182
     },
     {
      "text": "Just",
-     "start": 268.1,
-     "end": 268.26
+     "start": 230.213,
+     "end": 230.402
     },
     {
      "text": "sad.",
-     "start": 268.26,
-     "end": 268.58
+     "start": 230.41,
+     "end": 230.827
     }
    ]
   },
   {
    "id": "n46",
    "text": "Then they started to fade. Slowly. Until there was nothing left but an empty room.",
-   "start": 269.82,
-   "end": 274.252,
+   "start": 231.865,
+   "end": 235.445,
    "words": [
     {
      "text": "Then",
-     "start": 269.82,
-     "end": 270.02
+     "start": 231.879,
+     "end": 231.985
     },
     {
      "text": "they",
-     "start": 270.125,
-     "end": 270.328
+     "start": 231.992,
+     "end": 232.068
     },
     {
      "text": "started",
-     "start": 270.328,
-     "end": 270.378
+     "start": 232.076,
+     "end": 232.378
     },
     {
      "text": "to",
-     "start": 270.378,
-     "end": 270.5
+     "start": 232.386,
+     "end": 232.43
     },
     {
      "text": "fade.",
-     "start": 270.5,
-     "end": 270.72
+     "start": 232.439,
+     "end": 232.892
     },
     {
      "text": "Slowly.",
-     "start": 271.32,
-     "end": 271.64
+     "start": 233.005,
+     "end": 233.535
     },
     {
      "text": "Until",
-     "start": 272.38,
-     "end": 272.52
+     "start": 233.723,
+     "end": 233.936
     },
     {
      "text": "there",
-     "start": 272.52,
-     "end": 272.7
+     "start": 233.943,
+     "end": 234.003
     },
     {
      "text": "was",
-     "start": 272.7,
-     "end": 272.78
+     "start": 234.011,
+     "end": 234.093
     },
     {
      "text": "nothing",
-     "start": 272.78,
-     "end": 272.94
+     "start": 234.102,
+     "end": 234.351
     },
     {
      "text": "left",
-     "start": 272.94,
-     "end": 273.2
+     "start": 234.359,
+     "end": 234.63
     },
     {
      "text": "but",
-     "start": 273.2,
-     "end": 273.46
+     "start": 234.638,
+     "end": 234.722
     },
     {
      "text": "an",
-     "start": 273.46,
-     "end": 273.52
+     "start": 234.729,
+     "end": 234.797
     },
     {
      "text": "empty",
-     "start": 273.52,
-     "end": 273.7
+     "start": 234.805,
+     "end": 235.055
     },
     {
      "text": "room.",
-     "start": 273.7,
-     "end": 273.96
+     "start": 235.062,
+     "end": 235.38
     }
    ]
   },
   {
    "id": "n47",
    "text": "The house is quiet now. Nobody covers my mirror at night. Nobody asks why I write with my left hand.",
-   "start": 275.84,
-   "end": 281.588,
+   "start": 237.313,
+   "end": 242.155,
    "words": [
     {
      "text": "The",
-     "start": 275.84,
-     "end": 276.28
+     "start": 237.332,
+     "end": 237.393
     },
     {
      "text": "house",
-     "start": 276.28,
-     "end": 276.44
+     "start": 237.401,
+     "end": 237.636
     },
     {
      "text": "is",
-     "start": 276.44,
-     "end": 276.58
+     "start": 237.642,
+     "end": 237.734
     },
     {
      "text": "quiet",
-     "start": 276.58,
-     "end": 276.76
+     "start": 237.741,
+     "end": 238.038
     },
     {
      "text": "now.",
-     "start": 276.76,
-     "end": 277.04
+     "start": 238.045,
+     "end": 238.333
     },
     {
      "text": "Nobody",
-     "start": 277.62,
-     "end": 277.92
+     "start": 238.498,
+     "end": 238.811
     },
     {
      "text": "covers",
-     "start": 277.92,
-     "end": 278.16
+     "start": 238.818,
+     "end": 239.113
     },
     {
      "text": "my",
-     "start": 278.16,
-     "end": 278.4
+     "start": 239.12,
+     "end": 239.25
     },
     {
      "text": "mirror",
-     "start": 278.4,
-     "end": 278.62
+     "start": 239.257,
+     "end": 239.531
     },
     {
      "text": "at",
-     "start": 278.62,
-     "end": 278.78
+     "start": 239.538,
+     "end": 239.591
     },
     {
      "text": "night.",
-     "start": 278.78,
-     "end": 278.88
+     "start": 239.598,
+     "end": 239.917
     },
     {
      "text": "Nobody",
-     "start": 279.58,
-     "end": 279.76
+     "start": 240.099,
+     "end": 240.433
     },
     {
      "text": "asks",
-     "start": 279.76,
-     "end": 280.06
+     "start": 240.44,
+     "end": 240.727
     },
     {
      "text": "why",
-     "start": 280.06,
-     "end": 280.32
+     "start": 240.736,
+     "end": 240.918
     },
     {
      "text": "I",
-     "start": 280.32,
-     "end": 280.44
+     "start": 240.926,
+     "end": 240.985
     },
     {
      "text": "write",
-     "start": 280.44,
-     "end": 280.6
+     "start": 240.994,
+     "end": 241.251
     },
     {
      "text": "with",
-     "start": 280.6,
-     "end": 280.76
+     "start": 241.26,
+     "end": 241.373
     },
     {
      "text": "my",
-     "start": 280.76,
-     "end": 280.88
+     "start": 241.38,
+     "end": 241.509
     },
     {
      "text": "left",
-     "start": 280.88,
-     "end": 281.02
+     "start": 241.517,
+     "end": 241.744
     },
     {
      "text": "hand.",
-     "start": 281.02,
-     "end": 281.34
+     "start": 241.752,
+     "end": 242.1
     }
    ]
   },
   {
    "id": "n48",
    "text": "And the knocking stopped. Forever.",
-   "start": 282.68,
-   "end": 284.862,
+   "start": 243.323,
+   "end": 244.718,
    "words": [
     {
      "text": "And",
-     "start": 282.68,
-     "end": 282.94
+     "start": 243.338,
+     "end": 243.475
     },
     {
      "text": "the",
-     "start": 282.94,
-     "end": 283.0
+     "start": 243.475,
+     "end": 243.513
     },
     {
      "text": "knocking",
-     "start": 283.0,
-     "end": 283.2
+     "start": 243.49,
+     "end": 243.795
     },
     {
      "text": "stopped.",
-     "start": 283.2,
-     "end": 283.48
+     "start": 243.802,
+     "end": 244.185
     },
     {
      "text": "Forever.",
-     "start": 284.32,
-     "end": 284.38
+     "start": 244.213,
+     "end": 244.656
     }
    ]
   },
   {
    "id": "n49",
    "text": "Because when I look in the mirror now, there's nobody in it at all. Not even me.",
-   "start": 285.92,
-   "end": 289.919,
+   "start": 245.883,
+   "end": 249.095,
    "words": [
     {
      "text": "Because",
-     "start": 285.92,
-     "end": 286.28
+     "start": 245.898,
+     "end": 246.104
     },
     {
      "text": "when",
-     "start": 286.28,
-     "end": 286.44
+     "start": 246.111,
+     "end": 246.248
     },
     {
      "text": "I",
-     "start": 286.44,
-     "end": 286.56
+     "start": 246.255,
+     "end": 246.324
     },
     {
      "text": "look",
-     "start": 286.56,
-     "end": 286.7
+     "start": 246.331,
+     "end": 246.491
     },
     {
      "text": "in",
-     "start": 286.7,
-     "end": 286.82
+     "start": 246.498,
+     "end": 246.551
     },
     {
      "text": "the",
-     "start": 286.82,
-     "end": 286.87
+     "start": 246.559,
+     "end": 246.605
     },
     {
      "text": "mirror",
-     "start": 286.87,
-     "end": 287.04
+     "start": 246.613,
+     "end": 246.827
     },
     {
      "text": "now,",
-     "start": 287.04,
-     "end": 287.28
+     "start": 246.833,
+     "end": 247.129
     },
     {
      "text": "there's",
-     "start": 287.5,
-     "end": 287.68
+     "start": 247.137,
+     "end": 247.304
     },
     {
      "text": "nobody",
-     "start": 287.68,
-     "end": 287.94
+     "start": 247.312,
+     "end": 247.745
     },
     {
      "text": "in",
-     "start": 287.94,
-     "end": 288.2
+     "start": 247.753,
+     "end": 247.814
     },
     {
      "text": "it",
-     "start": 288.2,
-     "end": 288.28
+     "start": 247.822,
+     "end": 247.874
     },
     {
      "text": "at",
-     "start": 288.28,
-     "end": 288.36
+     "start": 247.882,
+     "end": 247.958
     },
     {
      "text": "all.",
-     "start": 288.36,
-     "end": 288.5
+     "start": 247.966,
+     "end": 248.224
     },
     {
      "text": "Not",
-     "start": 289.02,
-     "end": 289.2
+     "start": 248.467,
+     "end": 248.612
     },
     {
      "text": "even",
-     "start": 289.2,
-     "end": 289.38
+     "start": 248.619,
+     "end": 248.817
     },
     {
      "text": "me.",
-     "start": 289.38,
-     "end": 289.6
+     "start": 248.824,
+     "end": 249.037
     }
    ]
   }
