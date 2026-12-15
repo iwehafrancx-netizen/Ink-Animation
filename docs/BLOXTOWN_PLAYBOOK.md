@@ -9,6 +9,9 @@ reread it while building. (Old versions live in git history only; never use them
 - Every video uses new, big places. Never reuse places from earlier videos.
 
 ## 2. The camera MOVES (most important rule)
+- EVERY video OPENS in the sky (user order, Dec 15 2026): the first shot starts high up in the sky looking at
+  the house/building where the story starts, then flies smoothly DOWN and in to where the first scene happens
+  (e.g. sky -> house -> down to the girl facing her reflection). No cut on the way down.
 - The camera flies like a drone: forward, backward, sideways, up, down, and all the way round (360).
 - Almost never cut/swap scenes. One shot flows into the next by MOVING the camera.
 - When the voice names something, the camera FLIES to it. Example: the video opens high above the city;
@@ -63,6 +66,11 @@ reread it while building. (Old versions live in git history only; never use them
   read on a phone, never covering faces.
 
 ## 9. Before sending
+- Voice-over must flow smoothly (user order, Dec 15 2026): no sudden stops, no words cut off or clipped, no odd
+  gaps or jumps between lines. Listen to the whole mix before rendering.
+- No body glitches (user order, Dec 15 2026): nobody walks (legs moving) unless the story says they move;
+  nobody slides; everyone faces the right way (the person they talk to, or what they look at). Check every
+  scene for this before sending.
 - Watch the whole video (tools/watch_video.sh) and fix anything wrong.
 - Send with every finished video: the MP4, the upload pack (title, description with #shorts first, YouTube
   settings), the subtitles as a plain .txt, the spoken words in a code block in the chat, and the render time.
