@@ -1,6 +1,6 @@
 # Ink Animation: how this channel's videos are made
 
-**Dec 11 2026, user order: ALL old rules are erased. The ONLY rules are in `docs/BLOXTOWN_PLAYBOOK.md` (THE BOOK).
+**Dec 18 2026, user order: ALL old rules are erased. The ONLY rules are in `docs/BLOXTOWN_PLAYBOOK.md` (THE BOOK, written from the 4 reference videos).
 Read the whole book before every video and reread it while building. Ignore old rules anywhere else (old docs,
 old episode comments, git history).**
 

@@ -1,76 +1,75 @@
-# THE BOOK: how we make our videos (user order, Dec 11 2026)
+# THE BOOK (new start, Dec 18 2026)
 
-The user erased all the old rules. ONLY these rules count now. Read this whole book before every video and
-reread it while building. (Old versions live in git history only; never use them.)
+All old rules are gone. This book was written by studying 4 hit Roblox story videos the user sent
+("Fair Is Fair", "Zombies", "Red Button", and the "nobody can lie" story), frame by frame at 40 fps and by
+measuring their sound. Read the whole book before every video and reread it while building.
 
-## 1. The script
-- The USER writes the script and the scenes. Read it, understand it, and reread it while building.
-- Once the user says go, build everything start to finish. Never ask the user any question.
-- Every video uses new, big places. Never reuse places from earlier videos.
+## 1. What we measured
+| | Length | Cuts | Words spoken | Speed | Longest pause | Loudness |
+|---|---|---|---|---|---|---|
+| Fair Is Fair | 2:42 | 131 | 724 | 4.5 words/s | 0.7 s | -13.6 LUFS |
+| Zombies | 2:42 | 131 | (narrated) | fast | short | -15.4 LUFS |
+| Red Button | 2:38 | 123 | 729 | 4.6 words/s | 0.7 s | -14.1 LUFS |
+| Nobody Can Lie | 2:45 | 129 | 720 | 4.4 words/s | 0.5 s | -14.1 LUFS |
 
-## 2. The camera MOVES (most important rule)
-- EVERY video OPENS in the sky (user order, Dec 15 2026): the first shot starts high up in the sky looking at
-  the house/building where the story starts, then flies smoothly DOWN and in to where the first scene happens
-  (e.g. sky -> house -> down to the girl facing her reflection). No cut on the way down.
-- The camera flies like a drone: forward, backward, sideways, up, down, and all the way round (360).
-- Almost never cut/swap scenes. One shot flows into the next by MOVING the camera.
-- When the voice names something, the camera FLIES to it. Example: the video opens high above the city;
-  when the voice says "when the bell rings", the camera flies from up there straight down to the bell, in one
-  smooth move.
-- When one person stops talking and another starts, the camera TURNS/FLIES from the first face to the next
-  face, even if the next person stands behind. No cut.
-- Cut only when there is truly no other way (a new day, a new place far away), and even then rarely.
+So: about 2:40 long, a NEW SHOT ABOUT EVERY 1.2 SECONDS, a voice that talks fast and never stops, and the
+sound never drops to silence (always a music/ambience bed under the voice).
 
-### When to CHANGE SCENES (cut) and when to MOVE / go 360 (user order, Dec 11 2026)
-- CHANGE SCENES (cut) when the script changes scene: a new [Scene] with a new place, a new time (morning,
-  Friday night, Monday), a flashback, footage on a screen, a black screen. Never fly the camera through walls
-  or across town to get there: cut.
-- MOVE the camera (fly, no cut) inside one place: from one speaker to the next, to the thing the voice names,
-  following someone walking.
-- Go 360 (orbit) on big moments that stand still in one spot: a reveal, a transformation, a person frozen in
-  shock, a group plan, a new place shown for the first time.
-- The camera must NEVER go behind a wall, a block or a building, and nothing may stand between the camera and
-  the people. Check every shot: if something blocks the view, move the camera or cut.
+## 2. The script
+- First sentence = the whole hook, starting "In this town, ..." with a strange rule and a danger.
+  e.g. "In this town, a demon gives you one wish, but whatever you wish for, the demon gets double."
+- Second/third sentence: the stakes and "tonight it's my turn" / "my job is ...". Inside 5 seconds the viewer
+  knows the rule, the danger and that the hero is next.
+- Short, plain sentences (most 3-10 words). Kid's voice, first person ("I"). No fancy words.
+- Then EXAMPLES of the rule, quick-fire, each 1-2 lines with a twist: "One kid wished for a giant sword. He got
+  one. The demon got two." Three or four examples, each worse/funnier than the last.
+- A death or loss raises the stakes (dad, best friend, smartest kid). Said flat, no drama: "It ate him first."
+- Middle: the hero tries things, fails, fear builds (a voice through the floor, "I can hear your heart").
+- Ending: the hero beats the rule with a clever trick that uses the rule itself (wish for one demon that
+  wants to eat it -> it gets two). Then one last twist line in the final 3 seconds, often a callback to the
+  opening ("Fair is fair." / "Next." / "it was the only time I ever told the truth").
+- Characters' lines are short and punchy, said in the middle of narration ("Break my arm!" "Snap!").
+- About 700-730 words for a 2:40 video. Long-form = the same style, just more examples, more tries, bigger
+  twist; keep the speed.
 
-## 3. Distance: keep the camera back
-- Never close to people. Keep the camera at a distance and angle where EVERYBODY in the scene is seen,
-  whole bodies, nobody cut off.
-- Make every frame detailed and full.
+## 3. The voice
+- One narrator, fast (about 4.5 words a second), lines run straight into each other. Pauses under 0.7 s.
+- Character voices are different from the narrator, also quick. Monster lines lower/creepy.
+- The voice starts at 0.0 s. No intro, no silent sky flight before the first word.
 
-## 4. Places: big, real cities
-- Cities must be big and detailed, never small.
-- Go online, find real free-to-use 3D city/town models (and buildings, streets, interiors) and use them as the
-  scenes, instead of building small towns from boxes.
-- Everything that is not a person looks realistic: real 3D models for every object (a couch is a real couch model).
+## 4. Sound
+- A music/ambience bed ALL the time under the voice (never silence). Loud final mix about -14 LUFS.
+- A sound effect on almost every action word: snap, bang, whoosh on cuts, crowd cheer, heartbeat, beep.
+- Use free real sound recordings only.
 
-## 5. The monster
-- If the script's monster is one of our Roblox people (a person who transforms): it stays a RIGGED Roblox
-  character that moves with real animations. When it transforms it grows TALL (not huge, tall and thin), its
-  smile gets wider and wider and wider, its eyes turn scary, and blood-like veins/marks spread over its body.
-- Other monsters are NOT Roblox. Go online, find a real scary 3D monster model that is free to use, and use it.
-- Match the script: if it says tall, it is tall and towering over people. It must look scary.
+## 5. Pictures: cut, cut, cut
+- New shot about every 1-1.5 seconds, usually on a new sentence or a key word. The camera does NOT fly around
+  for a long time. Each shot is a short, mostly still picture with a slow push-in or small drift.
+- Every shot shows exactly what the voice is saying at that moment (the voice says "a giant sword" -> we see
+  the sword; "kitchen knives" -> close-up of the teeth; "a name in the sand" -> the name scratched in sand).
+- Mix of shot sizes: big close-up of the monster's face, medium shot of the hero (head to knees), wide shot of
+  the crowd/place, close-ups of objects (notebook, button, clock, photo, missing poster).
+- Quick whip/blur transition on some cuts (the very first frames of Fair Is Fair are a motion-blur whip into
+  the shot).
+- Comic action marks: yellow/red "impact" lines around a hit or snap, little sparkles on magic items.
+- Hero in the middle of the frame most of the time, facing the camera.
 
-## 6. Things move for real
-- If the script says something moves, it really moves: a swinging bell swings and shakes, things fall, crack, shake.
+## 6. Look
+- Bright, colourful, clean, cartoon Roblox look. Strong colours (sunset purple/orange, red demon, green
+  buttons). Even night scenes are blue and readable, never muddy dark.
+- Places: detailed Roblox-style sets (arena with flags and crowd, mall, city street with lights, bedroom,
+  kitchen, hospital). Lots of props and background people.
+- Monster: big, cartoon-scary, readable in one glance (huge teeth, glowing yellow eyes, horns), close to the
+  camera so it fills the screen. Simple, not realistic.
+- Our hero has one look in every video (the same outfit every time) so viewers know him.
+- Faces: clear Roblox face expressions that match the line (scared, crying, smiling, angry).
 
-## 7. People (Roblox)
-- All people are Roblox characters.
-- The way people move is fine (user approved). Keep it.
-- Faces match the body: the face expression reacts to the body movement, body language and what the person
-  is saying or feeling. A scared body = a scared face; laughing body = laughing face.
-- Girls' and women's faces: pick the RIGHT expression for the moment and keep it. Never flick between
-  random faces.
+## 7. Captions
+- ONE word at a time, white, bold, black outline, centred in the lower-middle of the screen (below faces),
+  changing exactly with each spoken word. Key words can be coloured.
 
-## 8. Captions (user order, Dec 11 2026)
-- Every video has on-screen captions: the spoken words appear on screen, timed to the voice, big and easy to
-  read on a phone, never covering faces.
-
-## 9. Before sending
-- Voice-over must flow smoothly (user order, Dec 15 2026): no sudden stops, no words cut off or clipped, no odd
-  gaps or jumps between lines. Listen to the whole mix before rendering.
-- No body glitches (user order, Dec 15 2026): nobody walks (legs moving) unless the story says they move;
-  nobody slides; everyone faces the right way (the person they talk to, or what they look at). Check every
-  scene for this before sending.
-- Watch the whole video (tools/watch_video.sh) and fix anything wrong.
-- Send with every finished video: the MP4, the upload pack (title, description with #shorts first, YouTube
-  settings), the subtitles as a plain .txt, the spoken words in a code block in the chat, and the render time.
+## 8. Format
+- Vertical 1080x1920. Shorts: under 3:00 (aim 2:35-2:50). Long-form: same style, longer story.
+- Before sending: watch the whole video at 40 fps; every shot matches its words; no silence; no broken shots.
+- Send: the MP4, the upload pack (title, description with #shorts first, settings), the subtitles .txt, the
+  spoken words, and the render time.
