@@ -1,0 +1,263 @@
+{
+ "title": "The Monster Under My Bed",
+ "voice": "am_adam+am_puck",
+ "speed": 1.0,
+ "lines": [
+  {
+   "id": "n01",
+   "text": "In this world, every kid has a monster under their bed.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n02",
+   "text": "It keeps you safe. It growls at strangers. It pulls your blanket up when you're cold.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n03",
+   "text": "There's only one rule. You never look at it.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n04",
+   "text": "Brick's cousin looked once, just to see.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n05",
+   "text": "The next night, his monster was gone. The night after that, so was he.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n06",
+   "text": "My monster showed up when I was four, the same year my dad left.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n07",
+   "text": "When I can't sleep, it hums. Always the same song. I don't know where I learned it, but I always hum along.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n08",
+   "text": "It never growls at my mom. But when she comes in to say goodnight, it goes completely still. Like it's holding its breath.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n09",
+   "text": "One night I let my hand hang off the bed, and something held it. It was cold. And it had a ring on.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n10",
+   "text": "Then kids started disappearing.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n11",
+   "text": "Tobi's little sister was first. Her monster went quiet, and in the morning, her room was empty.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n12",
+   "text": "The Mayor said to lock our windows. Brick said the monsters were getting hungry.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n13",
+   "text": "That same day, Brick shoved me so hard I hit the floor. So I told him his monster was the one taking kids, and he should look at it to be sure.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n14",
+   "text": "He looked.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n15",
+   "text": "Two nights later, Brick was gone. I never told anyone what I said.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n16",
+   "text": "Then the noises under my bed changed. Growling. Scratching. Something fighting.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n17",
+   "text": "Every morning there were new claw marks on the floor. My monster hummed slower. Like it was tired.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n18",
+   "text": "I thought it was turning, like the others. So I broke the rule. I looked.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n19",
+   "text": "It was hurt. Scars everywhere. And on one claw was a ring.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n20",
+   "text": "The same ring my mom still wears.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n21",
+   "text": "It said,",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "d01",
+   "text": "You weren't supposed to look, buddy.",
+   "voice": "am_onyx",
+   "speed": 0.85,
+   "pause": 0.12,
+   "speaker": "D"
+  },
+  {
+   "id": "n22",
+   "text": "Only one person ever called me buddy.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n23",
+   "text": "The night he left, my dad made a deal. He could stay with me forever, but only like this.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n24",
+   "text": "The other monsters got hungry a long time ago. Every night, my dad was fighting them off, so they couldn't reach me.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n25",
+   "text": "Now that I'd looked, he couldn't stay.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n26",
+   "text": "That night I heard the worst fighting yet. I wanted to help, but he told me to stay under the blanket.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n27",
+   "text": "Then it stopped. No growling. No humming.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n28",
+   "text": "In the morning, there was just the ring.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n29",
+   "text": "I gave it to my mom. She didn't ask where I found it. She just held it and cried.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n30",
+   "text": "Now when I can't sleep, I hum the song myself.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  },
+  {
+   "id": "n31",
+   "text": "Nobody hums back.",
+   "voice": "am_adam+am_puck",
+   "speed": 1.0,
+   "pause": 0.12,
+   "speaker": "N"
+  }
+ ]
+}
