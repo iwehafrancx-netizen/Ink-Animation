@@ -111,7 +111,7 @@ reg('leoroom', 'leo', {
 		k(T.i18 - 0.05, FOURS, 'pop'),
 		k(T.n22 - 0.05, P({head: [d(8), 0, 0]}), 'pop'),
 		k(T.n23, LIE({head: [d(10), d(20), 0]}), 'pop'),
-		k(T.n26 - 0.1, LIE({head: [d(10), d(40), 0], la: [d(100), 0, d(20)], ra: [d(100), 0, d(-20)]}), 'pop'),
+		k(T.n26 - 0.1, LIE({head: [d(14), d(50), 0]}), 'pop'),
 		k(T.n29 - 0.05, P({...GIVE}), 'pop'),
 		k(T.n30 - 0.05, LIE({head: [d(10), d(10), 0]}), 'pop'),
 	],
