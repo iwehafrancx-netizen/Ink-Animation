@@ -102,18 +102,18 @@ reg('leoroom', 'leo', {
 	},
 	keys: [
 		k(0, LIE({head: [d(10), d(20), 0]})),
-		k(T.n09 - 0.1, HANG, 'pop'),
-		k(T.n10 - 0.1, LIE({head: [d(10), d(20), 0]}), 'pop'),
-		k(T.n16 - 0.1, LIE({head: [d(10), d(40), 0], la: [d(60), 0, d(30)], ra: [d(60), 0, d(-30)]}), 'pop'),
-		k(MORNING17[0], SIT({la: [d(55), 0, d(25)], le: [d(90), 0, 0], ra: [d(55), 0, d(-25)], re: [d(90), 0, 0], head: [d(-14), 0, 0]}), 'pop'),
-		k(MORNING17[1], LIE({head: [d(10), d(40), 0]}), 'pop'),
-		k(T.so18 - 0.1, SIT({la: [d(20), 0, d(-30)], ra: [d(20), 0, d(30)], head: [d(-30), 0, 0], torso: [d(-12), 0, 0]}), 'pop'),
-		k(T.i18 - 0.05, FOURS, 'pop'),
-		k(T.n22 - 0.05, P({head: [d(8), 0, 0]}), 'pop'),
-		k(T.n23, LIE({head: [d(10), d(20), 0]}), 'pop'),
-		k(T.n26 - 0.1, LIE({head: [d(14), d(50), 0]}), 'pop'),
-		k(T.n29 - 0.05, P({...GIVE}), 'pop'),
-		k(T.n30 - 0.05, LIE({head: [d(10), d(10), 0]}), 'pop'),
+		k(T.n09 - 0.1, HANG),
+		k(T.n10 - 0.1, LIE({head: [d(10), d(20), 0]})),
+		k(T.n16 - 0.1, LIE({head: [d(10), d(40), 0], la: [d(60), 0, d(30)], ra: [d(60), 0, d(-30)]})),
+		k(MORNING17[0], SIT({la: [d(55), 0, d(25)], le: [d(90), 0, 0], ra: [d(55), 0, d(-25)], re: [d(90), 0, 0], head: [d(-14), 0, 0]})),
+		k(MORNING17[1], LIE({head: [d(10), d(40), 0]})),
+		k(T.so18 - 0.1, SIT({la: [d(20), 0, d(-30)], ra: [d(20), 0, d(30)], head: [d(-30), 0, 0], torso: [d(-12), 0, 0]})),
+		k(T.i18 - 0.05, FOURS),
+		k(T.n22 - 0.05, P({head: [d(8), 0, 0]})),
+		k(T.n23, LIE({head: [d(10), d(20), 0]})),
+		k(T.n26 - 0.1, LIE({head: [d(14), d(50), 0]})),
+		k(T.n29 - 0.05, P({...GIVE})),
+		k(T.n30 - 0.05, LIE({head: [d(10), d(10), 0]})),
 	],
 	faces: [
 		f(0, 'sleep'), f(T.n03, 'neutral'), f(T.n06, 'neutral'), f(T.dad6, 'sad'), f(T.n07, 'neutral'), f(T.know, 'sleep'),
@@ -124,7 +124,7 @@ reg('leoroom', 'leo', {
 });
 reg('leoroom', 'mom', {
 	...MOM, start: MOM_DOOR, yaw0: -PI / 2, vis: [[T.n08 - 0.05, T.n09 - 0.05], [T.n20 - 0.05, T.n21 - 0.05], [T.n29 - 0.05, T.n30 - 0.05]],
-	keys: [k(0, P({ra: [d(40), 0, d(10)], head: [d(-4), 0, 0]})), k(T.n20 - 0.05, P({rh: [0.25, 0.75, -0.9], hw: [0, 1, 0], head: [d(-20), 0, 0]}), 'pop'), k(T.n29 - 0.05, P({lh: [-0.1, 0.65, -1.2], hw: [1, 0, 0], head: [d(-14), 0, 0]}), 'pop')],
+	keys: [k(0, P({ra: [d(40), 0, d(10)], head: [d(-4), 0, 0]})), k(T.n20 - 0.05, P({rh: [0.25, 0.75, -0.9], hw: [0, 1, 0], head: [d(-20), 0, 0]})), k(T.n29 - 0.05, P({lh: [-0.1, 0.65, -1.2], hw: [1, 0, 0], head: [d(-14), 0, 0]}))],
 	faces: [f(0, 'smile'), f(T.n20, 'neutral'), f(T.n29, 'worried'), f(T.she29, 'teary')],
 	rHand: (t) => (t >= T.n20 - 0.05 && t < T.n21 ? <Ring p={[0, -0.55, -0.1]} s={1.6} r={[0, 0, 0]} /> : undefined),
 	lHand: (t) => (t >= T.n29 + 0.6 && t < T.n30 ? <Ring p={[0, -0.6, -0.2]} s={1.6} /> : undefined),
@@ -132,7 +132,7 @@ reg('leoroom', 'mom', {
 // little Leo + Dad (flashback, the night Dad left)
 reg('fb', 'leo', {...LEO, size: 0.78, start: LIE_AT, yaw0: 0, vis: ALWAYS, keys: [k(0, LIE({head: [d(10), d(40), 0]}))], faces: [f(0, 'neutral'), f(T.only23, 'sad')]});
 reg('fb', 'dad', {
-	...DAD, start: [BED[0] + 1.05, 0, BED[2] + 0.1], yaw0: -PI / 2, vis: ALWAYS,
+	...DAD, start: [BED[0] + 1.05, 0, BED[2] + 0.1], yaw0: -PI / 2, vis: [[0, T.only23 - 0.05]],
 	keys: [k(0, P({...HUNCH, waist: [d(-30), 0, 0], ra: [d(60), 0, d(10)], re: [d(40), 0, 0], head: [d(10), 0, 0]}))],
 	faces: [f(0, 'sad'), f(T.he23, 'smile')],
 });
@@ -141,7 +141,7 @@ reg('cousin', 'kid', {
 	avatar: 'jax', fs: 'crowd', start: LIE_AT, yaw0: 0, vis: [[0, T.n05 - 0.05]],
 	yawFn: (t) => (t >= T.n04 ? PI / 2 : 0),
 	posFn: (t) => (t >= T.n04 ? [BED[0] + 0.62, BED_TOP - 0.05, BED[2] + 0.2] : LIE_AT),
-	keys: [k(0, LIE({head: [d(10), d(20), 0]})), k(T.n04 - 0.05, SIT({waist: [d(-45), 0, 0], head: [d(-40), 0, 0], la: [d(20), 0, d(-30)], ra: [d(20), 0, d(30)]}), 'pop')],
+	keys: [k(0, LIE({head: [d(10), d(20), 0]})), k(T.n04 - 0.05, SIT({waist: [d(-45), 0, 0], head: [d(-40), 0, 0], la: [d(20), 0, d(-30)], ra: [d(20), 0, d(30)]}))],
 	faces: [f(0, 'sleep'), f(T.n04, 'sus'), f(T.looked4, 'shock')],
 });
 // Tobi's little sister
@@ -157,7 +157,7 @@ reg('brick', 'leo', {...LEO, start: [BR.w / 2 - 0.9, 0, DOOR[2]], yaw0: -PI / 2 
 const HZ = 0.6;
 reg('hall', 'brick', {
 	...BRICK, start: [0.9, 0, HZ], yaw0: -PI / 2, vis: ALWAYS,
-	keys: [k(0, P(CROSS)), k(T.brick13 - 0.05, P({...HUNCH, waist: [d(-20), 0, 0], la: [d(95), 0, d(8)], le: [d(5), 0, 0], ra: [d(95), 0, d(-8)], re: [d(5), 0, 0]}), 'pop'), k(T.so13 - 0.05, P(CROSS), 'pop'), k(T.and13 - 0.05, P({...CROSS, head: [d(-6), d(10), 0]}), 'pop')],
+	keys: [k(0, P(CROSS)), k(T.brick13 - 0.05, P({...HUNCH, waist: [d(-20), 0, 0], la: [d(95), 0, d(8)], le: [d(5), 0, 0], ra: [d(95), 0, d(-8)], re: [d(5), 0, 0]})), k(T.so13 - 0.05, P(CROSS)), k(T.and13 - 0.05, P({...CROSS, head: [d(-6), d(10), 0]}))],
 	faces: [f(0, 'sus'), f(T.n12, 'sus'), f(T.brick12, 'laugh'), f(T.n13, 'sus'), f(T.so13, 'sus'), f(T.and13, 'worried')],
 	yawFn: (t) => (t >= T.n04 - 0.05 && t < T.n05 ? 0.3 : undefined),
 	talk: ['n12'],
@@ -165,7 +165,7 @@ reg('hall', 'brick', {
 reg('hall', 'leo', {
 	...LEO, start: [-0.4, 0, HZ], yaw0: PI / 2, vis: [[T.n13 - 0.05, T.n14]],
 	posFn: (t) => (t >= T.hit - 0.15 && t < T.so13 - 0.05 ? [-1.1, 0, HZ] : undefined),
-	keys: [k(0, P({head: [d(4), 0, 0]})), k(T.brick13 + 0.25, P({torso: [d(-20), 0, 0], la: [d(-40), 0, d(-30)], ra: [d(-40), 0, d(30)]}), 'pop'), k(T.hit - 0.15, FLOOR({torso: [d(-30), 0, 0], la: [d(-30), 0, d(-20)], ra: [d(-30), 0, d(20)]}), 'pop'), k(T.so13 - 0.05, P({ra: [d(70), 0, 0], re: [d(20), 0, 0], head: [d(6), 0, 0]}), 'pop')],
+	keys: [k(0, P({head: [d(4), 0, 0]})), k(T.brick13 + 0.25, P({torso: [d(-20), 0, 0], la: [d(-40), 0, d(-30)], ra: [d(-40), 0, d(30)]})), k(T.hit - 0.15, FLOOR({torso: [d(-30), 0, 0], la: [d(-30), 0, d(-20)], ra: [d(-30), 0, d(20)]})), k(T.so13 - 0.05, P({ra: [d(70), 0, 0], re: [d(20), 0, 0], head: [d(6), 0, 0]}))],
 	faces: [f(0, 'neutral'), f(T.brick13, 'shock'), f(T.hit, 'teary'), f(T.so13, 'sus')],
 });
 reg('hall', 'tobi', {...TOBI, start: [-3.2, 0, -HL.d / 2 + 0.85], yaw0: 0.2, vis: [[T.n11 - 0.05, T.n12]], keys: [k(0, P({...SCARED, head: [d(-10), 0, 0]}))], faces: [f(0, 'worried'), f(T.her, 'teary')]});
@@ -182,7 +182,7 @@ WHISP.forEach((w, i) =>
 	}),
 );
 // town square: the Mayor at a podium, the town listening
-reg('street', 'mayor', {avatar: 'mayor', fs: 'crowd', start: [0, 0.35, -ROAD_HALF - 0.2], yaw0: 0, vis: ALWAYS, keys: [k(0, P({ra: [d(80), 0, d(-10)], re: [d(30), 0, 0]})), k(T.n12 + 0.6, P({la: [d(80), 0, d(10)], le: [d(30), 0, 0]}))], faces: [f(0, 'worried')], talk: ['n12']});
+reg('street', 'mayor', {avatar: 'mayor', fs: 'crowd', start: [2.5, 0.35, -ROAD_HALF - 0.2], yaw0: 0, vis: ALWAYS, keys: [k(0, P({ra: [d(80), 0, d(-10)], re: [d(30), 0, 0]})), k(T.n12 + 0.6, P({la: [d(80), 0, d(10)], le: [d(30), 0, 0]}))], faces: [f(0, 'worried')], talk: ['n12']});
 const TOWN = ['theo', 'nora', 'dex', 'mia', 'ben', 'gary', 'rosa', 'doug', 'tess', 'remy', 'skye', 'grandma'];
 TOWN.forEach((av, i) => reg('street', `c${i}`, {avatar: av, fs: ['nora', 'mia', 'tess', 'skye', 'rosa', 'grandma'].includes(av) ? 'girl' : 'crowd', start: [-3.3 + (i % 6) * 1.3 + (Math.floor(i / 6) % 2) * 0.6, 0, -ROAD_HALF + 2.4 + Math.floor(i / 6) * 1.2], yaw0: PI + (i % 3 - 1) * 0.15, vis: ALWAYS, keys: [k(0, P({head: [d(6), 0, 0]}))], faces: [f(0, i % 3 ? 'worried' : 'sus')]}));
 
@@ -304,8 +304,8 @@ const StreetScene = (t: number) => {
 			<Street night={night} t={t} />
 			{!night && (
 				<>
-					<B p={[0, 0.17, -ROAD_HALF - 0.2]} s={[2.4, 0.34, 1.6]} m={std('#8a6a4a', 0.8)} />
-					<B p={[0, 0.85, -ROAD_HALF + 0.35]} s={[0.7, 1.0, 0.4]} m={std('#3a5a9a', 0.6)} />
+					<B p={[2.5, 0.17, -ROAD_HALF - 0.2]} s={[2.4, 0.34, 1.6]} m={std('#8a6a4a', 0.8)} />
+					<B p={[2.5, 0.85, -ROAD_HALF + 0.35]} s={[0.7, 1.0, 0.4]} m={std('#3a5a9a', 0.6)} />
 					<Cast pl="street" t={t} />
 				</>
 			)}
@@ -362,7 +362,7 @@ const SHL: Sh[] = [
 	[T.n11 - 0.05, 'hall', [-3.2, 1.2, -HL.d / 2 + 0.85], 0.25, 6, 2.4, 50],
 	[T.her - 0.05, 'sis', GAP, PI / 2, 5, 1.5, 50],
 	[T.morning11 - 0.05, 'sis', BEDW, 0.9, 20, 3.4, 52],
-	[T.n12 - 0.05, 'street', [0, 1.6, -ROAD_HALF], 0.2, 8, 5.5, 52],
+	[T.n12 - 0.05, 'street', [2.5, 1.4, -ROAD_HALF], 0.3, 22, 6.0, 50],
 	[T.brick12 - 0.05, 'hall', [0.9, 1.2, HZ], -PI / 2 + 0.4, 6, 2.6, 50],
 	// n13-n15: Brick shoves Leo; Brick looks
 	[T.n13 - 0.05, 'hall', [0.25, 1.0, HZ], 0.05, 6, 3.8, 52],
@@ -381,7 +381,7 @@ const SHL: Sh[] = [
 	// n18-n20: Leo looks: the hurt monster, the ring
 	[T.n18 - 0.05, 'leoroom', LIEH, 0.9, 18, 1.7, 48],
 	[T.so18 - 0.1, 'leoroom', [BED[0] + 0.62, 0.9, BED[2] + 0.2], PI / 2 - 0.2, 6, 2.2, 50],
-	[T.i18 - 0.05, 'leoroom', KNEEH, 0.3, 8, 2.0, 50],
+	[T.i18 - 0.05, 'leoroom', KNEEH, KY - 1.1, 12, 2.2, 50],
 	[T.n19 - 0.05, 'leoroom', [UNDER[0] + 0.3, 0.25, UNDER[2]], PI / 2 + 0.3, 8, 2.3, 55],
 	[T.scars - 0.05, 'leoroom', [UNDER[0] + 0.4, 0.22, UNDER[2]], PI / 2 - 0.2, 5, 1.5, 45],
 	[T.and19 - 0.05, 'leoroom', [UNDER[0] + 0.7, 0.08, UNDER[2] - 0.28], PI / 2 - 0.3, 20, 0.9, 40, 0.85],
@@ -392,11 +392,11 @@ const SHL: Sh[] = [
 	// n23: flashback
 	[FB0, 'fb', [BED[0] + 0.6, 0.8, BED[2]], 0.9, 12, 2.8, 50],
 	[T.he23 - 0.05, 'fb', [BED[0] + 1.05, 1.3, BED[2] + 0.1], -PI / 2 + 0.9, 4, 1.8, 48],
-	[T.only23 - 0.05, 'fb', GAP, PI / 2, 4, 1.4, 50],
+	[T.only23 - 0.05, 'fb', [BED[0] + 0.75, 0.35, BED[2] + 0.1], 0.25, 12, 2.2, 50],
 	// n24-n25: the town, the fight, he can't stay
 	[FB1, 'street', [0, 2, 0], 0.15, 30, 26, 55, 0.85],
 	[T.every24 - 0.05, 'leoroom', GAP, PI / 2 + 0.2, 5, 1.6, 52],
-	[T.n25 - 0.05, 'leoroom', [UNDER[0] + 0.45, 0.25, UNDER[2]], PI / 2 - 0.35, 4, 1.6, 45],
+	[T.n25 - 0.05, 'leoroom', [UNDER[0] + 0.4, 0.4, UNDER[2] + 0.3], 0.75, 16, 2.6, 50],
 	// n26-n27: the worst fight, then silence
 	[T.n26 - 0.05, 'leoroom', [BED[0] + 0.3, 0.7, BED[2]], 0.8, 18, 3.0, 55],
 	[T.but26 - 0.05, 'leoroom', LIEH, 0.7, 24, 1.6, 48],
@@ -405,7 +405,7 @@ const SHL: Sh[] = [
 	// n28-n31: the ring, Mom, alone
 	[T.n28 - 0.05, 'leoroom', [BED[0] + 0.75, 0.05, BED[2] + 0.45], 0.6, 45, 0.9, 45],
 	[T.n29 - 0.05, 'leoroom', [(LEO_DOOR[0] + MOM_DOOR[0]) / 2, 1.1, DOOR[2]], 0.2, 6, 2.8, 50],
-	[T.she29 - 0.05, 'leoroom', [MOM_DOOR[0], 1.45, MOM_DOOR[2]], -PI / 2 + 0.25, 4, 1.5, 45],
+	[T.she29 - 0.05, 'leoroom', [MOM_DOOR[0], 1.45, MOM_DOOR[2]], -PI / 2 + 0.95, 4, 1.7, 45],
 	[T.n30 - 0.05, 'leoroom', LIEH, 0.4, 45, 1.9, 50],
 	[T.i30 - 0.05, 'leoroom', LIEH, 1.0, 18, 1.5, 45],
 	[T.n31 - 0.05, 'leoroom', GAP, PI / 2, 3, 1.8, 50, 0.6],

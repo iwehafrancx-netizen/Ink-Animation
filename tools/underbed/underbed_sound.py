@@ -98,7 +98,7 @@ v, vsr = sf.read(ROOT / "public/underbed/voice.wav")
 if v.ndim > 1: v = v.mean(1)
 v = np.pad(v, (0, max(0, n - len(v))))[:n]
 env = np.sqrt(np.convolve(v ** 2, np.ones(SR // 10) / (SR // 10), mode="same"))
-duck = np.where(env > 0.01, db(-20), db(-13))
+duck = np.where(env > 0.01, db(-9), db(-5))
 duck = np.convolve(duck, np.ones(SR // 5) / (SR // 5), mode="same")
 fo = np.ones(n); fl = int(1.5 * SR); fo[-fl:] = np.linspace(1, 0, fl)
 mix = v * 1.0 + m * duck * fo * 0.9 + sfx

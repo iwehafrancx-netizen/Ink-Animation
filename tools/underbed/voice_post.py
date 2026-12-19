@@ -6,7 +6,7 @@ P = 'public/underbed'
 v, sr = sf.read(f'{P}/voice_lines.wav')
 if v.ndim > 1: v = v.mean(1)
 T = json.load(open(f'{P}/timings_lines.json'))
-GAP = {'n10': 0.35, 'n14': 0.45, 'n15': 0.35, 'n18': 0.3, 'n19': 0.4, 'n21': 0.3, 'd01': 0.25, 'n22': 0.45, 'n23': 0.3, 'n27': 0.35, 'n28': 0.3, 'n31': 0.4, 'n32': 0.6}
+GAP = {'n22': 0.3, 'n23': 0.3, 'n31': 0.4}
 out = []; t_new = 0.0; prev = 0.0
 for i, L in enumerate(T['lines']):
     s0 = prev; s1 = T['lines'][i + 1]['start'] if i + 1 < len(T['lines']) else T['duration']

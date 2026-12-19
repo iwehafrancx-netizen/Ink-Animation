@@ -33,11 +33,22 @@ sound never drops to silence (always a music/ambience bed under the voice).
   twist; keep the speed.
 
 ## 3. The voice
-- One narrator, fast (about 4.5 words a second), lines run straight into each other. Pauses under 0.7 s.
+- **USER ORDER Dec 19 2026 (after "Monster Under My Bed" v1): the voice was far too fast and could not be understood.**
+  - Measured: the references and our v1 both say about 4.5 words a second, BUT their narrator is a clear, natural
+    voice. Our v1 was machine-squeezed (pitch x1.4, speed x1.3), so it sounded rushed and blurry. Word count is not
+    the test: the test is that every single word is easy to hear and understand on a phone.
+  - So: NO speed-up and only a light pitch lift on the narrator (pitch x1.12, speed x1.0, about 3.5 words a second).
+    Only the narrator's delivery is like that; never speed up the music.
+  - Lines run straight into each other (no talk-stop-talk). Only tiny pauses, a slightly longer one before a big
+    reveal or a flashback.
+- One narrator, lines run straight into each other. Pauses under 0.7 s.
 - Character voices are different from the narrator, also quick. Monster lines lower/creepy.
 - The voice starts at 0.0 s. No intro, no silent sky flight before the first word.
 
 ## 4. Sound
+- **USER ORDER Dec 19 2026: the background music must be clearly heard the whole time.** In v1 it was pushed
+  down 20 dB under the voice and disappeared. Keep the music only a little lower than the voice (about -9 dB
+  while talking, -5 dB in the gaps). The music plays at its normal speed, never sped up.
 - A music/ambience bed ALL the time under the voice (never silence). Loud final mix about -14 LUFS.
 - A sound effect on almost every action word: snap, bang, whoosh on cuts, crowd cheer, heartbeat, beep.
 - Use free real sound recordings only.
@@ -73,3 +84,12 @@ sound never drops to silence (always a music/ambience bed under the voice).
 - Before sending: watch the whole video at 40 fps; every shot matches its words; no silence; no broken shots.
 - Send: the MP4, the upload pack (title, description with #shorts first, settings), the subtitles .txt, the
   spoken words, and the render time.
+
+
+## USER ORDERS Dec 19 2026 (read these before every video)
+1. Voice: clear and easy to understand, normal speed (see section 3). Listen to it yourself before rendering.
+2. Music: clearly heard all the way through, never sped up (see section 4).
+3. What is on screen must match what the voice says at that exact moment: every shot starts on the word it shows.
+4. It must look made by a real human animator, not by AI: smooth movements (no poses snapping from one to
+   another, no things popping in or out inside a shot), steady natural camera moves, people and objects clearly
+   framed, faces visible, nothing blocking the camera.
