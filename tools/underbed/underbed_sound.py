@@ -94,8 +94,8 @@ sfx = out.copy()
 raw = subprocess.run(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", MUSIC, "-t", str(dur), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
 m = np.frombuffer(raw, np.float32).astype(np.float64)[:n]
 m = np.pad(m, (0, n - len(m)))
-v, vsr = sf.read(ROOT / "public/underbed/voice.wav")
-if v.ndim > 1: v = v.mean(1)
+raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(ROOT / "public/underbed/voice.wav"), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+v = np.frombuffer(raw, np.float32).astype(np.float64)  # resampled to the mix rate (v1/v2 bug: 24 kHz voice played at double speed)
 v = np.pad(v, (0, max(0, n - len(v))))[:n]
 env = np.sqrt(np.convolve(v ** 2, np.ones(SR // 10) / (SR // 10), mode="same"))
 duck = np.where(env > 0.01, db(-9), db(-5))

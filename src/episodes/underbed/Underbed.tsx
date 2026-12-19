@@ -198,10 +198,10 @@ const monAt = (t: number): MonO | null => {
 	if (t >= NIGHT_GONE) return null;
 	if (inW(t, MORNING17)) return null;
 	const fight = FIGHT(t);
-	if (t >= T.goes && t < T.n09 - 0.1) return {eyes: 'glow', dim: 0.15};
+	if (t >= T.goes && t < T.n09 - 0.1) return {eyes: 'red', dim: 0.15, fur: '#1c1424'};
 	if (t >= T.my17 && t < T.n18) return {eyes: 'sad', dim: 0.45};
 	if (t >= T.n19) return {eyes: fight ? 'glow' : 'sad', scars: true, mouth: t >= T.d01 && t < LE('d01') ? mouthAt(t) : 0, dim: 1};
-	return {eyes: 'glow', mouth: fight ? 0.8 : 0};
+	return {eyes: 'red', mouth: fight ? 0.9 : 0.45 + 0.2 * Math.sin(t * 2.2), fur: '#1c1424'};
 };
 /** extra monsters in the fight: red eyes in the dark */
 const Fighters: React.FC<{t: number}> = ({t}) => (
@@ -224,7 +224,7 @@ const Room: React.FC<{pl: 'leoroom' | 'cousin' | 'sis' | 'brick' | 'fb'; t: numb
 					<pointLight position={[-BR.w / 2 + 0.6, 1.8, 1.0]} intensity={4} color="#8aa0ff" distance={8} decay={1.3} />
 					<pointLight position={[BED[0] + 1.05, 1.0, -BR.d / 2 + 0.7]} intensity={2.2} color="#ffcf9a" distance={5} decay={1.5} />
 					{door > 0 && <pointLight position={[BR.w / 2 + 0.5, 2.0, DOOR[2]]} intensity={14 * door} color="#ffd8a0" distance={8} decay={1.3} />}
-					{mon && mon.eyes !== 'off' && <pointLight position={[UNDER[0] + 0.7, 0.25, UNDER[2]]} intensity={(mon.eyes === 'red' ? 2 : 1.6) * (mon.dim ?? 1) + warm * 2.5} color={warm ? '#ffc070' : '#ffd84a'} distance={2.6} decay={1.5} />}
+					{mon && mon.eyes !== 'off' && <pointLight position={[UNDER[0] + 0.7, 0.25, UNDER[2]]} intensity={(mon.eyes === 'red' ? 1.1 : 1.6) * (mon.dim ?? 1) + warm * 2.5} color={warm ? '#ffc070' : mon.eyes === 'red' ? '#ff2418' : '#ffd84a'} distance={2.6} decay={1.5} />}
 				</>
 			) : (
 				<>
@@ -271,9 +271,9 @@ const LeoScene = (t: number) => {
 	return <Room pl="leoroom" t={t} night={night} mon={night ? monAt(t) : null} door={door} marks={inW(t, MORNING17)} shake={shake ? t : 0} extra={extra} warm={t >= T.n07 && t < T.n08 ? 1 : 0} />;
 };
 const FbScene = (t: number) => <Room pl="fb" t={t} night mon={t >= T.only23 ? {eyes: 'sad'} : null} />;
-const CousinScene = (t: number) => <Room pl="cousin" t={t} night={t < T.after || t < T.n05 + 9} mon={t < T.n05 ? {eyes: 'glow'} : null} empty={t >= T.n05} />;
-const SisScene = (t: number) => <Room pl="sis" t={t} night={t < T.morning11 - 0.05} mon={t < T.her ? {eyes: 'glow'} : null} empty={t >= T.morning11 - 0.05} />;
-const BrickScene = (t: number) => <Room pl="brick" t={t} night mon={t < T.n15 ? {eyes: 'glow', mouth: 0.6} : null} empty={t >= T.n15} door={t >= T.n15 ? 1 : 0} />;
+const CousinScene = (t: number) => <Room pl="cousin" t={t} night={t < T.after || t < T.n05 + 9} mon={t < T.n05 ? {eyes: 'red', mouth: 0.5, fur: '#1c1424'} : null} empty={t >= T.n05} />;
+const SisScene = (t: number) => <Room pl="sis" t={t} night={t < T.morning11 - 0.05} mon={t < T.her ? {eyes: 'red', mouth: 0.5, fur: '#1c1424'} : null} empty={t >= T.morning11 - 0.05} />;
+const BrickScene = (t: number) => <Room pl="brick" t={t} night mon={t < T.n15 ? {eyes: 'red', mouth: 0.8, fur: '#1c1424'} : null} empty={t >= T.n15} door={t >= T.n15 ? 1 : 0} />;
 const HallScene = (t: number) => (
 	<>
 		<Lit bg="#d8e4f0" />

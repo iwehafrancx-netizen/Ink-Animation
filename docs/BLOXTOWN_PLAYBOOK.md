@@ -93,3 +93,10 @@ sound never drops to silence (always a music/ambience bed under the voice).
 4. It must look made by a real human animator, not by AI: smooth movements (no poses snapping from one to
    another, no things popping in or out inside a shot), steady natural camera moves, people and objects clearly
    framed, faces visible, nothing blocking the camera.
+
+5. CHECK THE FINAL MP4's SOUND, not the voice file (Dec 19 2026 bug): the voice file was 24 kHz and the mix was
+   48 kHz, so the voice played at DOUBLE speed and ended halfway through the video. Always load the voice with
+   ffmpeg resampled to the mix rate. Before sending, transcribe the finished MP4 and check the last word ends at the
+   end of the video, and that the words heard at a time are the words on screen.
+6. The monster must look scary: dark body, red glowing eyes, red light on its face, open mouth with teeth,
+   slow breathing. It only looks soft and sad when the story says so.
