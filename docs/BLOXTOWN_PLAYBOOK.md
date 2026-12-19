@@ -105,8 +105,9 @@ sound never drops to silence (always a music/ambience bed under the voice).
 Skins are made by `tools/cast_avatars.py` -> `public/rb/avatars/c_<name>`; picture: CastSheet composition.
 | Character | Role | Avatar | Look (always the same in every video) |
 |---|---|---|---|
-| Xavi | the narrator / hero | c_xavi | black + green striped long sleeve, dark green trousers, black shoes, dark curly hair |
-| Remy | Xavi's best friend | c_remy | orange hoodie with a white zip band, grey trousers, white shoes, brown hair, round glasses |
-| Nia | the girl Xavi likes | c_nia | lavender long sleeve, light blue jeans, white shoes, long black hair |
-| Duke | the bully (bigger, size 1.12) | c_duke | black jacket with one red sleeve, dark navy jeans, white shoes, black messy hair |
-| Mrs. Bell | an old woman | c_bell | plum cardigan, long brown skirt, grey hair in buns, round glasses |
+| Xavi | the narrator / hero | c_xavi (kai shape) | thin black + green striped long sleeve, dark green trousers, black shoes, GREEN curly hair (same green as the shirt) |
+| Remy | Xavi's best friend (boy) | c_remy (jax shape) | navy hoodie with white drawstrings and a front pocket, beige chinos, white trainers, sandy-orange spiky hair |
+| Nia | the girl Xavi likes | c_nia (lily shape) | rose-pink blouse with small white dots and a white collar, light denim jeans, white shoes, long wavy chestnut hair |
+| Duke | the bully (boy, size 1.12) | c_duke (milo shape) | black leather jacket over a grey tee, dark ripped jeans, red trainers, big black curly hair |
+| Mrs. Bell | an old woman | c_bell (grandma shape) | plum knitted cardigan with gold buttons, long brown tweed skirt, white-grey hair in buns, glasses; she stoops a little and walks with a wooden stick |
+Every character's hands show (skin-coloured ends on the sleeves). 3D files: out/cast_glb/*.glb.
