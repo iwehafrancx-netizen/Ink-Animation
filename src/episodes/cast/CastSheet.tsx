@@ -4,7 +4,7 @@ import {AbsoluteFill, continueRender, delayRender} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import {RbxLoader, simulate} from '../../engine/roblox/Rbx';
 const STAND = simulate([{t: 0, pose: 'idle'}], 1, 30)[20];
-const OLD = simulate([{t: 0, pose: {waist: [-0.22, 0, 0], head: [0.12, 0, 0], ra: [0.35, 0, -0.1]}}], 1, 30)[20];
+const OLD = simulate([{t: 0, pose: {waist: [-0.2, 0, 0], head: [-0.05, 0, 0], ra: [0.4, 0, -0.1], lk: [-0.12, 0, 0], rk: [-0.12, 0, 0]}}], 1, 30)[20];
 const Cane = () => (
 	<mesh position={[0, -0.5, 0.05]}>
 		<cylinderGeometry args={[0.025, 0.025, 1.0, 10]} />
@@ -44,7 +44,7 @@ export const CastSheet: React.FC = () => (
 						<meshStandardMaterial color="#9ad37a" />
 					</mesh>
 					{CAST.map(([n, , x, s]) => (
-						<RigAvatar key={n} name={n} pos={[x, 0, 0]} yaw={0} pose={n === 'c_bell' ? OLD : STAND} rHand={n === 'c_bell' ? <Cane /> : undefined} anim={animAt([], 1, false, 0, false, 0)} face="friendly_smile" size={s} />
+						<RigAvatar key={n} name={n} pos={[x, 0, 0]} yaw={0} pose={n === 'c_bell' ? OLD : STAND} rHand={n === 'c_bell' ? <Cane /> : undefined} anim={animAt([], 1, false, 0, false, 0)} face={n === 'c_nia' ? 'c_nia_face' : n === 'c_bell' ? 'c_bell_face' : 'friendly_smile'} size={s} />
 					))}
 				</ThreeCanvas>
 				{CAST.map(([, label, x]) => (

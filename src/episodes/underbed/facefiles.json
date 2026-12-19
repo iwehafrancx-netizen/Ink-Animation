@@ -166,5 +166,7 @@
  "ref_s5": "ref_s5",
  "ref_s6": "ref_s6",
  "ref_s7": "ref_s7",
- "ref_s8": "ref_s8"
+ "ref_s8": "ref_s8",
+ "c_nia_face": "c_nia_face",
+ "c_bell_face": "c_bell_face"
 }

@@ -94,3 +94,73 @@ b = dress('grandma', 'c_bell', cg, tw, flat((90, 60, 40)), (225, 225, 228))
 b = draw(b, lambda d: [d.ellipse([388 - 14, y - 14, 388 + 14, y + 14], fill=(225, 180, 60, 255)) for y in (170, 290, 410, 530)])
 save(b, 'c_bell')
 print('ok')
+
+# ---- our own faces (drawn here): Nia (eyes lower so her fringe never hides them), Mrs. Bell (old: wrinkles, grey brows)
+def face(name, fn):
+    S = 4; im = Image.new('RGBA', (512 * S, 512 * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    fn(d, S); im.resize((512, 512), Image.LANCZOS).save(f'public/rb/faces4/{name}.png')
+def nia_face(d, S):
+    k = lambda *v: [x * S for x in v]
+    for cx in (190, 322):
+        d.ellipse(k(cx - 34, 215, cx + 34, 300), fill=(35, 22, 20, 255))                  # big eyes
+        d.ellipse(k(cx - 22, 228, cx + 22, 285), fill=(95, 55, 35, 255))                  # brown iris
+        d.ellipse(k(cx - 12, 232, cx + 2, 248), fill=(255, 255, 255, 255))               # shine
+        d.ellipse(k(cx + 6, 262, cx + 14, 270), fill=(255, 255, 255, 230))
+        sgn = -1 if cx < 256 else 1
+        for j in range(3):                                                                 # lashes
+            x0 = cx + sgn * (18 + j * 9); d.line(k(x0, 222 - j * 2, x0 + sgn * 16, 205 - j * 4), fill=(25, 15, 15, 255), width=5 * S)
+        d.arc(k(cx - 34, 210, cx + 34, 300), 200, 340, fill=(25, 15, 15, 255), width=6 * S)
+        d.arc(k(cx - 30, 175, cx + 30, 205), 200, 340, fill=(80, 45, 30, 255), width=6 * S)   # brows
+    for cx in (160, 352): d.ellipse(k(cx - 32, 318, cx + 32, 350), fill=(245, 120, 140, 120))  # blush
+    d.chord(k(222, 318, 290, 368), 0, 180, fill=(200, 70, 90, 255))                           # smile
+    d.chord(k(232, 320, 280, 340), 0, 180, fill=(255, 255, 255, 255))
+def bell_face(d, S):
+    k = lambda *v: [x * S for x in v]
+    ln = (95, 70, 60, 255)
+    for cx in (195, 317):
+        d.ellipse(k(cx - 15, 240, cx + 15, 272), fill=(30, 25, 25, 255))                  # small kind eyes
+        d.ellipse(k(cx - 6, 245, cx + 1, 252), fill=(255, 255, 255, 255))
+        d.arc(k(cx - 26, 228, cx + 26, 262), 200, 340, fill=ln, width=4 * S)               # heavy lids
+        d.arc(k(cx - 28, 262, cx + 28, 292), 20, 160, fill=ln, width=3 * S)                # bags under eyes
+        sgn = -1 if cx < 256 else 1
+        for j in range(3):                                                                  # crow's feet
+            d.line(k(cx + sgn * 32, 250 + (j - 1) * 4, cx + sgn * 52, 240 + (j - 1) * 14), fill=ln, width=3 * S)
+        d.line(k(cx - 30, 212 + (6 if sgn < 0 else 0), cx + 30, 212 + (0 if sgn < 0 else 6)), fill=(210, 210, 214, 255), width=9 * S)  # grey brows
+    for y in (160, 178, 196): d.arc(k(190, y - 10, 322, y + 14), 200, 340, fill=ln, width=3 * S)  # forehead lines
+    d.arc(k(150, 280, 230, 380), 100, 200, fill=ln, width=4 * S); d.arc(k(282, 280, 362, 380), 340, 80, fill=ln, width=4 * S)  # smile lines
+    d.arc(k(225, 330, 287, 372), 20, 160, fill=(120, 60, 60, 255), width=6 * S)           # thin gentle smile
+    d.line(k(236, 392, 276, 392), fill=ln, width=3 * S)                                    # chin line
+face('c_nia_face', nia_face); face('c_bell_face', bell_face)
+j = json.load(open(f'{A}/c_bell/avatar.json')); j['height'] = 0.95; json.dump(j, open(f'{A}/c_bell/avatar.json', 'w'))
+ff = 'src/episodes/underbed/facefiles.json'; m = json.load(open(ff)); m['c_nia_face'] = 'c_nia_face'; m['c_bell_face'] = 'c_bell_face'; json.dump(m, open(ff, 'w'), indent=1)
+print('faces ok')
+
+# ---- Mrs. Bell's own hair: neat grey hair combed back (no fringe, face fully showing) with a round bun at the back
+def sphere(c, r, sc=(1, 1, 1), keep=lambda p: True, nu=48, nv=32):
+    V, N, U, Fc, idx = [], [], [], [], {}
+    for i in range(nv + 1):
+        th = np.pi * i / nv
+        for k in range(nu + 1):
+            ph = 2 * np.pi * k / nu
+            n = np.array([np.sin(th) * np.sin(ph), np.cos(th), np.sin(th) * np.cos(ph)])
+            idx[(i, k)] = len(V); V.append(list(np.array(c) + r * n * sc)); N.append(list(n)); U.append([k / nu * 4 % 1, i / nv])
+    for i in range(nv):
+        for k in range(nu):
+            a, b, c2, d2 = idx[(i, k)], idx[(i + 1, k)], idx[(i + 1, k + 1)], idx[(i, k + 1)]
+            if all(keep(np.array(V[q])) for q in (a, b, c2, d2)): Fc += [[a, b, c2], [a, c2, d2]]
+    return V, N, U, Fc
+def hair_keep(p):  # cap: whole top and back, stops at a hairline above the eyes at the front, at the ears on the sides
+    return p[1] > 0.12 or (p[2] > 0.05 and p[1] > -0.45) or (abs(p[0]) > 0.45 and p[1] > -0.05 and p[2] > -0.25)
+V1, N1, U1, F1 = sphere((0, 0.06, 0.02), 0.8, (1.03, 0.98, 1.03), hair_keep)
+V2, N2, U2, F2 = sphere((0, 0.55, 0.62), 0.28, (1, 1, 1))
+o = len(V1); hair = {'id': 1, 'name': 'Old lady bun (our own)', 'part': 'Head', 'texture': 'acc_bellhair.png', 'tint': [1.0, 1.0, 1.0],
+       'verts': [[round(x, 5) for x in v] for v in V1 + V2], 'normals': [[round(x, 4) for x in n] for n in N1 + N2], 'uvs': U1 + U2,
+       'faces': F1 + [[a + o, b + o, c + o] for a, b, c in F2]}
+t = np.zeros((128, 128, 4), np.uint8); t[..., 3] = 255
+base = 160 + 12 * np.sin(np.arange(128) / 1.7)[None, :] - 25 * (np.arange(128)[:, None] < 14) + rng.normal(0, 8, (128, 128))
+t[..., 0] = np.clip(base, 0, 255); t[..., 1] = np.clip(base, 0, 255); t[..., 2] = np.clip(base + 6, 0, 255)
+Image.fromarray(t, 'RGBA').save(f'{A}/c_bell/acc_bellhair.png')
+j = json.load(open(f'{A}/c_bell/avatar.json'))
+j['accessories'] = [a for a in j['accessories'] if 'buns' not in a['name']] + [hair]
+json.dump(j, open(f'{A}/c_bell/avatar.json', 'w'))
+print('hair ok')

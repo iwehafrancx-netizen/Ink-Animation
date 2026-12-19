@@ -107,7 +107,7 @@ Skins are made by `tools/cast_avatars.py` -> `public/rb/avatars/c_<name>`; pictu
 |---|---|---|---|
 | Xavi | the narrator / hero | c_xavi (kai shape) | thin black + green striped long sleeve, dark green trousers, black shoes, GREEN curly hair (same green as the shirt) |
 | Remy | Xavi's best friend (boy) | c_remy (jax shape) | navy hoodie with white drawstrings and a front pocket, beige chinos, white trainers, sandy-orange spiky hair |
-| Nia | the girl Xavi likes | c_nia (lily shape) | rose-pink blouse with small white dots and a white collar, light denim jeans, white shoes, long wavy chestnut hair |
+| Nia | the girl Xavi likes | c_nia (lily shape), face c_nia_face (big brown eyes with lashes, rosy cheeks) | rose-pink blouse with small white dots and a white collar, light denim jeans, white shoes, long wavy chestnut hair |
 | Duke | the bully (boy, size 1.12) | c_duke (milo shape) | black leather jacket over a grey tee, dark ripped jeans, red trainers, big black curly hair |
-| Mrs. Bell | an old woman | c_bell (grandma shape) | plum knitted cardigan with gold buttons, long brown tweed skirt, white-grey hair in buns, glasses; she stoops a little and walks with a wooden stick |
+| Mrs. Bell | an old woman | c_bell (grandma shape, shorter), face c_bell_face (wrinkles, grey brows, crow's feet) | plum knitted cardigan with gold buttons, long brown tweed skirt, grey hair combed back into a bun (our own hair model), round glasses on a chain; she stoops a little and walks with a wooden stick |
 Every character's hands show (skin-coloured ends on the sleeves). 3D files: out/cast_glb/*.glb.
