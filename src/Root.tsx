@@ -43,6 +43,7 @@ import {BellShort, BELL_FPS, BELL_FRAMES} from './episodes/bell/Bell';
 import {PropTest} from './episodes/cheese/PropTest';
 import {MirrorShort, MIRROR_FPS, MIRROR_FRAMES} from './episodes/mirror/Mirror';
 import {UnderbedShort, UB_FPS, UB_FRAMES} from './episodes/underbed/Underbed';
+import {CastSheet} from './episodes/cast/CastSheet';
 import {TestReal} from './episodes/bell2/TestReal';
 import {Bell2Short, BELL2_FPS, BELL2_FRAMES} from './episodes/bell2/Bell2';
 import {Days7, D7_FPS, D7_FRAMES} from './episodes/days7/Days7';
@@ -96,6 +97,7 @@ export const RemotionRoot: React.FC = () => (
 			<Composition id="Race" component={RaceShort} durationInFrames={RACE_FRAMES} fps={RACE_FPS} width={1080} height={1920} />
 			<Composition id="Mirror" component={MirrorShort} durationInFrames={MIRROR_FRAMES} fps={MIRROR_FPS} width={1080} height={1920} />
 			<Composition id="Underbed" component={UnderbedShort} durationInFrames={UB_FRAMES} fps={UB_FPS} width={1080} height={1920} />
+			<Composition id="CastSheet" component={CastSheet} durationInFrames={1} fps={30} width={1920} height={1080} />
 			<Composition id="Cheese" component={CheeseShort} durationInFrames={CHEESE_FRAMES} fps={CHEESE_FPS} width={1080} height={1920} />
 			<Composition id="Cenat" component={CenatShort} durationInFrames={CENAT_FRAMES} fps={CENAT_FPS} width={1080} height={1920} />
 			<Composition id="Snow" component={SnowShort} durationInFrames={SNOW_FRAMES} fps={SNOW_FPS} width={1080} height={1920} />

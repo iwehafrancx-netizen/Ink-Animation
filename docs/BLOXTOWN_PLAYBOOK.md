@@ -100,3 +100,13 @@ sound never drops to silence (always a music/ambience bed under the voice).
    end of the video, and that the words heard at a time are the words on screen.
 6. The monster must look scary: dark body, red glowing eyes, red light on its face, open mouth with teeth,
    slow breathing. It only looks soft and sad when the story says so.
+
+## OUR CAST (Dec 19 2026, user order: our own brand, our own skins, never copy anyone's outfit)
+Skins are made by `tools/cast_avatars.py` -> `public/rb/avatars/c_<name>`; picture: CastSheet composition.
+| Character | Role | Avatar | Look (always the same in every video) |
+|---|---|---|---|
+| Xavi | the narrator / hero | c_xavi | black + green striped long sleeve, dark green trousers, black shoes, dark curly hair |
+| Remy | Xavi's best friend | c_remy | orange hoodie with a white zip band, grey trousers, white shoes, brown hair, round glasses |
+| Nia | the girl Xavi likes | c_nia | lavender long sleeve, light blue jeans, white shoes, long black hair |
+| Duke | the bully (bigger, size 1.12) | c_duke | black jacket with one red sleeve, dark navy jeans, white shoes, black messy hair |
+| Mrs. Bell | an old woman | c_bell | plum cardigan, long brown skirt, grey hair in buns, round glasses |
