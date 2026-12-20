@@ -164,3 +164,31 @@ j = json.load(open(f'{A}/c_bell/avatar.json'))
 j['accessories'] = [a for a in j['accessories'] if 'buns' not in a['name']] + [hair]
 json.dump(j, open(f'{A}/c_bell/avatar.json', 'w'))
 print('hair ok')
+
+# ---- EXTRAS (Dec 20 2026): random people for scenes. Own outfits, painted from scratch like the main cast.
+def solid(c, k=0.05, w=0): return fabric(c, k, w)
+def stripe_h(c1, c2, p=30):
+    a = fabric(c1, 0.04); m = (xx // p) % 2 == 0; a[m] = fabric(c2, 0.04)[m]; return a
+def plaid(c1, c2):
+    a = fabric(c1, 0.05); m = ((xx // 36) % 3 == 0) | ((yy // 36) % 3 == 0); a[m] = (np.array(c2) * (1 + 0.04 * NOISE[m][:, None])); return a
+EXTRAS = [  # name, base, shirt, pants, shoes, hair
+    ('e_maya', 'nora', stripe_h((250, 250, 245), (230, 70, 70), 26), solid((40, 50, 90), 0.08, 0.05), flat((240, 240, 240)), (25, 18, 15)),
+    ('e_leo', 'ben', solid((240, 190, 40), 0.05), solid((60, 75, 110), 0.08, 0.05), flat((230, 230, 230)), (70, 45, 25)),
+    ('e_kofi', 'remy', plaid((40, 110, 170), (230, 230, 235)), solid((30, 30, 34), 0.06), flat((200, 40, 40)), (20, 18, 18)),
+    ('e_zara', 'zoe', solid((120, 200, 190), 0.05), solid((240, 238, 230), 0.05), flat((250, 250, 250)), (60, 30, 20)),
+    ('e_sam', 'theo', solid((150, 40, 40), 0.06, 0.03), solid((90, 110, 70), 0.07, 0.04), flat((70, 50, 35)), (30, 25, 20)),
+    ('e_ivy', 'tess', plaid((240, 200, 210), (190, 90, 120)), solid((50, 50, 58), 0.06), flat((30, 30, 30)), (230, 200, 120)),
+    ('e_omar', 'gary', solid((70, 80, 90), 0.05, 0.03), solid((45, 45, 50), 0.06, 0.04), flat((20, 20, 20)), (25, 22, 20)),
+    ('e_lucy', 'skye', solid((250, 160, 60), 0.05), solid((100, 140, 200), 0.08, 0.06), flat((250, 250, 250)), (180, 90, 40)),
+    ('e_mr_park', 'dad', plaid((235, 235, 240), (120, 150, 200)), solid((110, 95, 75), 0.06, 0.04), flat((60, 40, 30)), (40, 40, 45)),
+    ('e_mrs_ade', 'rosa', solid((40, 140, 90), 0.05), solid((40, 140, 90), 0.05), flat((180, 140, 60)), (20, 15, 15)),
+    ('e_coach', 'doug', solid((200, 30, 40), 0.05, 0.03), solid((30, 30, 80), 0.05), flat((245, 245, 245)), (60, 50, 40)),
+    ('e_nurse', 'mia', solid((120, 190, 230), 0.04), solid((120, 190, 230), 0.04), flat((250, 250, 250)), (90, 55, 30)),
+]
+def dress0(base, name, shirt, pants, shoes, hair):  # extras: no shading kept at all, so nothing of the old clothes shows
+    b = load(base)
+    b = paint(b, SHIRT, seams(shirt, SHIRT), 0.0); b = paint(b, PANTS, seams(pants, PANTS), 0.0); b = paint(b, FEET, shoes, 0.0)
+    b = paint(b, HANDS, flat(skin(base)), 0.0)
+    copy(base, name); save(b, name); acc_tint(name, hair)
+for n, base, sh, pa, shoes, hair in EXTRAS: dress0(base, n, sh, pa, shoes, hair)
+print('extras ok')

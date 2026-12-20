@@ -111,3 +111,6 @@ Skins are made by `tools/cast_avatars.py` -> `public/rb/avatars/c_<name>`; pictu
 | Duke | the bully (boy, size 1.12) | c_duke (milo shape) | black leather jacket over a grey tee, dark ripped jeans, red trainers, big black curly hair |
 | Mrs. Bell | an old woman | c_bell (grandma shape, shorter), face c_bell_face (wrinkles, grey brows, crow's feet) | plum knitted cardigan with gold buttons, long brown tweed skirt, grey hair combed back into a bun (our own hair model), round glasses on a chain; she stoops a little and walks with a wooden stick |
 Every character's hands show (skin-coloured ends on the sleeves). 3D files: out/cast_glb/*.glb.
+## EXTRAS (random people for any scene, avatars `e_*`)
+Maya, Leo, Kofi, Zara, Sam, Ivy (kids) · Omar, Lucy, Mr. Park, Mrs. Ade, Coach, Nurse (grown-ups/teens).
+Picture: out/Extras_12_Random_People.png. Remake: `python3 tools/cast_avatars.py`.
